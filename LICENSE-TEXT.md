@@ -1,4 +1,6 @@
-# License of texts, method and own data
+# License of texts, method and own data / Lizenz der Texte, Methode und eigenen Daten
+
+**English** below, [Deutsch](#deutsch) at the end.
 
 The file [`LICENSE`](LICENSE) (MIT) applies to the **programs and scripts** in this repository (`scripts/`, `tests/`, the scripts in `site/`).
 
@@ -12,4 +14,6 @@ The file [`LICENSE`](LICENSE) (MIT) applies to the **programs and scripts** in t
 
 ---
 
-**Deutsch.** Programme und Skripte: MIT. Texte, Methode und eigene Daten: CC BY 4.0 mit Namensnennung „AllTimePeak.com, Dreier Labs“. Fremde Daten behalten die Bedingungen ihrer Quelle; Ergebnisse aus Tennis- und Formel-1-Daten bleiben nichtkommerziell (CC BY-NC-SA 4.0). Bilder: alle Rechte vorbehalten. Schriften: SIL OFL 1.1. Übersicht in [`LIZENZ.md`](LIZENZ.md).
+## Deutsch
+
+Programme und Skripte: MIT. Texte, Methode und eigene Daten: CC BY 4.0 mit Namensnennung „AllTimePeak.com, Dreier Labs“. Fremde Daten behalten die Bedingungen ihrer Quelle; Ergebnisse aus Tennis- und Formel-1-Daten bleiben nichtkommerziell (CC BY-NC-SA 4.0). Bilder: alle Rechte vorbehalten. Schriften: SIL OFL 1.1. Übersicht in [`LIZENZ.md`](LIZENZ.md).

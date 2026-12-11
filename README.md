@@ -1,9 +1,12 @@
 # AllTimePeak.com
 
+**English** | [Deutsch](README.de.md)
+
 Who pulled furthest away from the rest? AllTimePeak.com measures it with open, documented rules instead of opinion, in separate areas:
 
 - **Sport** (`/sport/`): in every field, how far an athlete stood ahead of the competition of their time (dominance, best spell, career length, titles). It names who stood furthest ahead of their contemporaries within one discipline, not a "greatest of all time"; there is no verdict across sports. The page's tagline ("a take on the GOAT question") describes the question, not a title.
 - **Economy** (`/economy/`): each country's share of the world economy since 1960, its peak and where it stands today.
+- **History** (`/history/`): physics, mathematics, painting before 1800 and universal minds: the strongest of each century, measured by the traces in open data and only against their own contemporaries.
 
 Every number has a source and a date, every rule is written down before anything is computed, and whatever open data cannot measure fairly stays a named gap. Results are models, not proof.
 
@@ -11,14 +14,14 @@ Every number has a source and a date, every rule is written down before anything
 
 | Path | Content |
 |---|---|
-| `RULES.md` | The rules for both areas (sport: model 1.x; economy: section Economy, E1.x). Versioned; fixed before computing. |
+| `RULES.md` | The rules for all areas (sport: model 1.x; economy: section Economy, E1.x; history: H1.x). Versioned; fixed before computing. |
 | `STATUS.md` | Current pages and results, generated from the result files. |
 | `HYPOTHESES.md`, `PILOT.md` | Questions the work started from and the pilot set. |
 | `data/` | Source register (`SOURCES.md`), metric definitions (`METRICS.md`) and the data used. |
 | `scripts/` | Reproducible runs, one per sport or analysis. |
 | `results/` | Result tables and reports, each tied to a rules version. |
 | `profiles/`, `docs/` | Athlete profiles, plans and decisions. |
-| `site/` | The static site (no tracking, no cookies): start page `/`, `/sport/`, `/economy/`, legal pages. |
+| `site/` | The static site (no tracking, no cookies): start page `/`, `/sport/`, `/economy/`, `/history/`, legal pages. |
 | `tests/` | Unit tests for the model and the result files. |
 
 ## Build
