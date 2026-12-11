@@ -1,0 +1,5 @@
+Contact: mailto:kontakt@dreierlabs.com
+Contact: https://dreierlabs.com/impressum.html
+Expires: 2027-12-01T00:00:00.000Z
+Preferred-Languages: de, en
+Canonical: https://alltimepeak.com/.well-known/security.txt

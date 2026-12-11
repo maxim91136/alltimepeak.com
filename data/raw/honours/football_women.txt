@@ -1,0 +1,48 @@
+# Women's football honours (RULES v1.35), English Wikipedia (CC BY-SA 4.0), read 2026-12-05 via the MediaWiki API:
+# "The Best FIFA Women's Player" rev 1386218749, "FIFA World Player of the Year" rev 1386185360 (section FIFA Women's World Player of the Year),
+# "FIFA Women's World Cup awards" rev 1389591969 (Golden Ball, Golden Boot). Winners only; shared Golden Boot 1999 counted for both.
+# year|honour|player     honour: POY = FIFA women's player award (2001-2015 World Player, 2016 on The Best), BALL = World Cup Golden Ball, BOOT = World Cup Golden Boot
+1991|BALL|Carin Jennings
+1991|BOOT|Michelle Akers
+1995|BALL|Hege Riise
+1995|BOOT|Ann Kristin Aarønes
+1999|BALL|Sun Wen
+1999|BOOT|Sun Wen
+1999|BOOT|Sissi
+2001|POY|Mia Hamm
+2002|POY|Mia Hamm
+2003|POY|Birgit Prinz
+2003|BALL|Birgit Prinz
+2003|BOOT|Birgit Prinz
+2004|POY|Birgit Prinz
+2005|POY|Birgit Prinz
+2006|POY|Marta
+2007|POY|Marta
+2007|BALL|Marta
+2007|BOOT|Marta
+2008|POY|Marta
+2009|POY|Marta
+2010|POY|Marta
+2011|POY|Homare Sawa
+2011|BALL|Homare Sawa
+2011|BOOT|Homare Sawa
+2012|POY|Abby Wambach
+2013|POY|Nadine Angerer
+2014|POY|Nadine Keßler
+2015|POY|Carli Lloyd
+2015|BALL|Carli Lloyd
+2015|BOOT|Célia Šašić
+2016|POY|Carli Lloyd
+2017|POY|Lieke Martens
+2018|POY|Marta
+2019|POY|Megan Rapinoe
+2019|BALL|Megan Rapinoe
+2019|BOOT|Megan Rapinoe
+2020|POY|Lucy Bronze
+2021|POY|Alexia Putellas
+2022|POY|Alexia Putellas
+2023|POY|Aitana Bonmatí
+2023|BALL|Aitana Bonmatí
+2023|BOOT|Hinata Miyazawa
+2024|POY|Aitana Bonmatí
+2025|POY|Aitana Bonmatí

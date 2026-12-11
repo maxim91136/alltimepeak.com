@@ -1,0 +1,28 @@
+# Rugby union, men (RULES v1.36): "World Rugby Player of the Year" rev 1389555396 (men's 15s). 2020 not awarded.
+# English Wikipedia (CC BY-SA 4.0), read 2026-12-05 via the MediaWiki API. Winners only (first name listed for the year).
+# year|honour|player
+2001|POY|Keith Wood
+2002|POY|Fabien Galthié
+2003|POY|Jonny Wilkinson
+2004|POY|Schalk Burger
+2005|POY|Dan Carter
+2006|POY|Richie McCaw
+2007|POY|Bryan Habana
+2008|POY|Shane Williams
+2009|POY|Richie McCaw
+2010|POY|Richie McCaw
+2011|POY|Thierry Dusautoir
+2012|POY|Dan Carter
+2013|POY|Kieran Read
+2014|POY|Brodie Retallick
+2015|POY|Dan Carter
+2016|POY|Beauden Barrett
+2017|POY|Beauden Barrett
+2018|POY|Johnny Sexton
+2019|POY|Pieter-Steph du Toit
+2021|POY|Antoine Dupont
+2022|POY|Josh van der Flier
+2023|POY|Ardie Savea
+2024|POY|Pieter-Steph du Toit
+2025|POY|Malcolm Marx
+2026|POY|Jordie Barrett

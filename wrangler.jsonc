@@ -1,0 +1,12 @@
+{
+  // Public since 2026-12-11 (Steve): static files only, on alltimepeak.com and www.alltimepeak.com.
+  "name": "alltimepeak",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "alltimepeak.com", "custom_domain": true },
+    { "pattern": "www.alltimepeak.com", "custom_domain": true }
+  ],
+  "assets": { "directory": "./site" }
+}

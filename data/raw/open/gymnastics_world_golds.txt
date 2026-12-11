@@ -1,0 +1,269 @@
+# World Artistic Gymnastics Championships, individual golds (team events left out), editions 1950-2025 (RULES v1.80).
+# Source: English Wikipedia (CC BY-SA 4.0), the "Medalists" table (Event | Gold | Silver | Bronze) of each edition's page, read 2026-12-08 via the MediaWiki API in Chrome.
+# Names = article titles with redirects resolved ("[no article]" = name without article). A shared gold counts for each gymnast.
+# Revisions: 1950:1379533688 1954:1285441016 1958:1286839620 1962:1286839629 1966:1359708770 1970:1286839645 1974:1358555000 1978:1348468736 1979:1364769076 1981:1301180396 1983:1276844819 1985:1389744524 1987:1333872816 1989:1370406766 1991:1327920872 1992:1252909581 1993:1339718917 1994:1347106874 1995:1385084502 1996:1326911496 1997:1367569114 1999:1303240514 2001:1381667155 2002:1298777823 2003:1376731384 2005:1373557365 2006:1373557770 2007:1373557986 2009:1388923536 2010:1364599169 2011:1387373070 2013:1386494723 2014:1372185303 2015:1349336128 2017:1386499460 2018:1331332349 2019:1345396709 2021:1388975230 2022:1358079111 2023:1373229686 2025:1380231450
+# Golds per edition (check sum): 1950:14 1954:15 1958:12 1962:13 1966:12 1970:12 1974:13 1978:13 1979:14 1981:15 1983:14 1985:15 1987:16 1989:15 1991:14 1992:13 1993:12 1994:12 1995:14 1996:12 1997:12 1999:12 2001:13 2002:10 2003:16 2005:12 2006:12 2007:13 2009:12 2010:12 2011:12 2013:13 2014:12 2015:15 2017:12 2018:12 2019:12 2021:12 2022:12 2023:12 2025:12
+# Format: gender|name|individual world golds
+M|Adem Asil|1
+M|Akinori Nakayama|5
+M|Albert Azaryan|2
+M|Aleksandr Tkachyov (gymnast)|1
+M|Aleksey Voropayev|1
+M|Alexander Dityatin|5
+M|Alexei Nemov|5
+M|Aljaž Pegan|1
+M|Andreas Aguilar|1
+M|Andreas Wecker|1
+M|Artem Dolgopyat|1
+M|Arthur Mariano|1
+M|Arthur Zanetti|1
+M|Artur Akopyan|1
+M|Artur Dalaloyan|2
+M|Artur Davtyan|1
+M|Bart Conner|1
+M|Boris Shakhlin|4
+M|Brody Malone|2
+M|Carlos Yulo|3
+M|Chen Yibing|4
+M|Daiki Hashimoto|4
+M|Dan Grecu|1
+M|Danell Leyva|1
+M|Denis Ablyazin|1
+M|Diego Hypólito|2
+M|Dimosthenis Tampakos|1
+M|Dmitry Bilozerchev|7
+M|Dong Zhen (gymnast)|1
+M|Donnell Whittenburg|1
+M|Eberhard Gienger|1
+M|Eizo Kenmotsu|4
+M|Eleftherios Kosmidis|1
+M|Eleftherios Petrounias|3
+M|Epke Zonderland|3
+M|Ernst Gebendinger|2
+M|Fabian Hambüchen|1
+M|Feng Jing|1
+M|Feng Zhe|1
+M|Giarnni Regini-Moran|1
+M|Hans Eugster|1
+M|Haruhiro Yamashita|1
+M|Hiroyuki Tomita|1
+M|Hong Yanming|1
+M|Hrant Shahinyan|1
+M|Hrihoriy Misyutin|5
+M|Hu Xuwei|2
+M|Huang Liping|1
+M|Ihor Korobchynskyi|4
+M|Ivan Ivankov|2
+M|Jake Jarman|2
+M|Jani Tanskanen|1
+M|Jesús Carballo|2
+M|Joe Fraser|1
+M|Josef Stalder|2
+M|Junichi Shimizu [no article]|1
+M|Jury Chechi|5
+M|Jörg Behrend [no article]|1
+M|Kenzō Shirai|4
+M|Kim Dae-eun (gymnast)|1
+M|Krisztián Berki|3
+M|Kurt Thomas (gymnast)|3
+M|Kōhei Kameyama|1
+M|Kōhei Uchimura|9
+M|Kōji Gushiken|2
+M|Lan Xingyu|1
+M|Lee Joo-hyung|1
+M|Leo Sotorník|1
+M|Leszek Blanik|1
+M|Li Chunyang|2
+M|Li Donghua|1
+M|Li Jing (gymnast)|4
+M|Li Ning|1
+M|Li Xiaopeng (gymnast)|5
+M|Li Xiaoping|1
+M|Li Xiaoshuang|1
+M|Li Yuejiu|1
+M|Lin Chaopan|1
+M|Liu Yang (gymnast, born 1994)|2
+M|Lou Yun|3
+M|Lukas Dauser|1
+M|Marian Drăgulescu|8
+M|Marius Urzică|3
+M|Masao Takemoto|2
+M|Max Whitlock|3
+M|Michael Nikolay|1
+M|Mikhail Voronin|2
+M|Miroslav Cerar (gymnast)|4
+M|Mitja Petkovšek|2
+M|Mitsuo Tsukahara|1
+M|Nicola Bartolini|1
+M|Nikita Nagornyy|2
+M|Nikolai Andrianov|3
+M|Nikolai Kryukov (gymnast)|1
+M|Nobuyuki Aihara|1
+M|Oleg Verniaiev|1
+M|Paavo Aaltonen|1
+M|Pae Gil-su|3
+M|Paul Hamm|2
+M|Philippe Rizzo|1
+M|Přemysl Krbec|1
+M|Ralf Büchner|1
+M|Ralf-Peter Hemmann|1
+M|Rhys McClenaghan|2
+M|Ri Se-gwang|3
+M|Roland Brückner|1
+M|Rustam Sharipov|1
+M|Sean Townsend|1
+M|Sergey Diomidov|1
+M|Sergey Fedorchenko|1
+M|Sergey Kharkov|1
+M|Shigeru Kasamatsu|4
+M|Stephen Nedoroscik|1
+M|Sylvio Kroll|2
+M|Szilveszter Csollány|1
+M|Takashi Ono (gymnast)|1
+M|Takehiro Kashima|2
+M|Teng Haibin|1
+M|Thomas Bouhail|1
+M|Tin Srbić|1
+M|Tong Fei|3
+M|Valentin Mogilny|3
+M|Valentin Muratov|3
+M|Valery Belenky|2
+M|Viktor Chukarin|2
+M|Vitaly Scherbo|11
+M|Vladimir Artemov|3
+M|Vlasios Maras|2
+M|Walter Lehmann (gymnast)|2
+M|Wang Guanyin|1
+M|Xiao Qin|3
+M|Xiao Ruoteng|2
+M|Yan Mingyong|1
+M|Yang Hak-seon|2
+M|Yang Wei (gymnast)|3
+M|Yoo Ok-ryul|2
+M|Yordan Yovchev|4
+M|You Hao|1
+M|Yukio Endō|1
+M|Yuri Korolyov|6
+M|Yuri Titov|3
+M|Yuri van Gelder|1
+M|Zhang Boheng|1
+M|Zhang Chenglong|1
+M|Zhang Hongtao|1
+M|Zhang Jinjing|1
+M|Zoltán Magyar|3
+M|Zou Jingyuan|4
+M|Zou Kai|2
+M|Zsolt Borkai|1
+M|İbrahim Çolak (gymnast)|1
+W|Aiko Sugihara|1
+W|Alicia Sacramone|2
+W|Aliya Mustafina|2
+W|Ana Porgras|1
+W|Andreea Răducan|3
+W|Angelina Melnikova|3
+W|Ann-Sofi Pettersson|2
+W|Annelore Zinke|1
+W|Ashley Postell|1
+W|Aurelia Dobre|2
+W|Beth Tweddle|3
+W|Boriana Stoyanova|1
+W|Bridget Sloan|1
+W|Chellsie Memmel|2
+W|Cheng Fei|4
+W|Courtney Kupets|1
+W|Cristina Bontaș|1
+W|Daiane dos Santos|1
+W|Daniela Silivaș|6
+W|Daria Spiridonova|1
+W|Deng Linlin|1
+W|Dina Kochetkova|2
+W|Dumitrița Turner|1
+W|Dörte Thümmler|1
+W|Ecaterina Szabo|1
+W|Elena Gómez|1
+W|Elena Mukhina|2
+W|Elena Piskun|2
+W|Elena Zamolodchikova|2
+W|Emilia Eberle|1
+W|Erika Zuchold|2
+W|Eva Bosáková|2
+W|Fan Di|1
+W|Fan Ye (gymnast)|1
+W|Fan Yilin|2
+W|Gabriele Fähnrich|1
+W|Galina Shamrai|1
+W|Gertrude Kolar|1
+W|Gina Gogean|6
+W|Hazuki Watanabe|1
+W|He Kexin|1
+W|Helena Rakoczy|4
+W|Henrietta Ónodi|1
+W|Hollie Vise|1
+W|Hong Un-jong|1
+W|Huang Huidan|1
+W|Irina Pervushina|1
+W|Iryna Krasnianska|1
+W|Jade Carey|1
+W|Jessica Gadirova|1
+W|Jordyn Wieber|1
+W|Karin Büttner-Janz|1
+W|Kayla Williams (gymnast)|1
+W|Kaylia Nemour|1
+W|Keiko Tanaka-Ikeda|1
+W|Kim Gwang-suk|1
+W|Kim Zmeskal|3
+W|Ksenia Afanasyeva|1
+W|Ksenia Semyonova|1
+W|Kui Yuanyuan|1
+W|Larisa Latynina|6
+W|Lauren Mitchell|1
+W|Lavinia Miloșovici|3
+W|Lilia Podkopayeva|2
+W|Ling Jie|1
+W|Liu Tingting (gymnast)|1
+W|Ludmilla Tourischeva|5
+W|Luo Li|1
+W|Ma Yanhong|1
+W|Madison Kocian|1
+W|Mai Murakami|2
+W|Marcia Frederick|1
+W|Maria Olaru|1
+W|Maria Paseka|2
+W|Maxi Gnauck|5
+W|McKayla Maroney|2
+W|Mo Huilan|1
+W|Morgan Hurd|1
+W|Nadia Comăneci|1
+W|Nastia Liukin|3
+W|Natalia Ilienko|1
+W|Natalia Kuchinskaya|3
+W|Natalia Yurchenko|1
+W|Nellie Kim|3
+W|Nina Derwael|2
+W|Oksana Chusovitina|2
+W|Oksana Omelianchik|2
+W|Olesya Dudnik|1
+W|Olga Bicherova|1
+W|Olga Korbut|1
+W|Olga Mostepanova|1
+W|Pauline Schäfer|1
+W|Qiu Qiyuan|1
+W|Rebeca Andrade|3
+W|Shannon Miller|5
+W|Shawn Johnson East|2
+W|Simona Amânar|2
+W|Simone Biles|18
+W|Sui Lu|1
+W|Svetlana Boginskaya|3
+W|Svetlana Khorkina|9
+W|Tamara Manina|2
+W|Urara Ashikawa|1
+W|Vanessa Ferrari|1
+W|Viktoria Komova|2
+W|Věra Černá|1
+W|Věra Čáslavská|3
+W|Wei Xiaoyuan|2
+W|Yao Jinnan|1
+W|Yelena Shushunova|4
+W|Zhang Qingying|1
+W|Ágnes Keleti|1

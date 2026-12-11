@@ -1,0 +1,4 @@
+World Bank, World Development Indicators (WDI), via the public API (api.worldbank.org/v2), downloaded 2026-12-09.
+Licence: Creative Commons Attribution 4.0 (WDI entry in the World Bank Data Catalog). Credit: "World Bank, World Development Indicators".
+Files: NY.GDP.MKTP.CD.json (GDP, current US$, 1960–2025), NY.GDP.MKTP.PP.CD.json (GDP, PPP, current international $, 1990–2025),
+SP.POP.TOTL.json (population, 1960–2025), countries.json (economies and aggregates). API "lastupdated": 2026-11-11.

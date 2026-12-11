@@ -1,0 +1,210 @@
+# Eraless football career method v1 (METRICS v2.10). Source: English Wikipedia player infoboxes (league apps/goals, senior career), read 2026-12-04 via MediaWiki API in Chrome; revision ids in football_career_titles_v1.csv.
+# type: S = season league (keys start..end-1), C = calendar-year league (keys start..end), A = Argentina 1967-85 (Metropolitano + Nacional, two competitions per year). Stints with 0 or no league apps and indoor leagues left out. Open end = 2026.
+player,years,type,club,apps,goals
+Stanley Matthews,1932–1947,S,Stoke City,259,51
+Stanley Matthews,1947–1961,S,Blackpool,379,17
+Stanley Matthews,1961,C,Toronto City (loan),14,0
+Stanley Matthews,1961–1965,S,Stoke City,59,3
+Stanley Matthews,1965,C,Toronto City (loan),6,0
+Alfredo Di Stéfano,1945–1949,C,River Plate,66,49
+Alfredo Di Stéfano,1945–1946,C,Huracán (loan),25,10
+Alfredo Di Stéfano,1949–1953,C,Millonarios,101,90
+Alfredo Di Stéfano,1953–1964,S,Real Madrid,282,216
+Alfredo Di Stéfano,1964–1966,S,Espanyol,47,11
+Raymond Kopa,1949–1951,S,Angers,60,15
+Raymond Kopa,1951–1956,S,Reims,158,48
+Raymond Kopa,1956–1959,S,Real Madrid,79,24
+Raymond Kopa,1959–1967,S,Reims,244,36
+Luis Suárez Miramontes,1953–1954,S,Deportivo La Coruña,17,3
+Luis Suárez Miramontes,1954–1955,S,CD Condal,21,6
+Luis Suárez Miramontes,1955–1961,S,Barcelona,122,62
+Luis Suárez Miramontes,1961–1970,S,Inter Milan,256,42
+Luis Suárez Miramontes,1970–1973,S,Sampdoria,63,9
+Omar Sívori,1954–1957,C,River Plate,63,29
+Omar Sívori,1957–1965,S,Juventus,215,135
+Omar Sívori,1965–1969,S,Napoli,63,12
+Denis Law,1956–1960,S,Huddersfield Town,81,16
+Denis Law,1960–1961,S,Manchester City,44,21
+Denis Law,1961–1962,S,Torino,27,10
+Denis Law,1962–1973,S,Manchester United,309,171
+Denis Law,1973–1974,S,Manchester City,24,9
+Eusébio,1957–1960,C,Maxaquene,42,77
+Eusébio,1961–1975,S,Benfica,301,317
+Eusébio,1975,C,Boston Minutemen,7,2
+Eusébio,1975,S,Monterrey,10,1
+Eusébio,1975–1976,C,Toronto Metros-Croatia,21,16
+Eusébio,1976,S,Beira-Mar,12,3
+Eusébio,1976–1977,C,Las Vegas Quicksilvers,17,2
+Eusébio,1977–1978,S,União de Tomar,12,3
+Eusébio,1978–1979,C,New Jersey Americans,9,2
+Bobby Charlton,1956–1973,S,Manchester United,606,199
+Bobby Charlton,1974–1975,S,Preston North End,38,8
+Bobby Charlton,1976,S,Waterford,3,1
+Bobby Charlton,1978,C,Newcastle KB United,1,0
+Bobby Charlton,1980,C,Perth SC,3,2
+Bobby Charlton,1980,C,Blacktown City,1,1
+Flórián Albert,1958–1974,S,Ferencváros,351,256
+George Best,1963–1974,S,Manchester United,361,137
+George Best,1974,C,Jewish Guild,5,1
+George Best,1974,S,Dunstable Town,2,0
+George Best,1975,S,Stockport County,3,2
+George Best,1975–1976,S,Cork Celtic,3,0
+George Best,1976,C,Los Angeles Aztecs,23,15
+George Best,1976–1977,S,Fulham,42,8
+George Best,1977–1978,C,Los Angeles Aztecs,32,12
+George Best,1978–1979,C,Fort Lauderdale Strikers,28,6
+George Best,1979–1980,S,Hibernian,17,3
+George Best,1980–1981,C,San Jose Earthquakes,56,21
+George Best,1982–1983,S,Bournemouth,5,0
+George Best,1983,C,Brisbane Lions,4,0
+Gianni Rivera,1958–1960,S,Alessandria,26,6
+Gianni Rivera,1960–1979,S,AC Milan,501,122
+Gerd Müller,1963–1964,S,TSV Nördlingen,31,51
+Gerd Müller,1964–1979,S,Bayern Munich,453,398
+Gerd Müller,1979–1981,C,Fort Lauderdale Strikers,71,38
+Johan Cruyff,1964–1973,S,Ajax,245,193
+Johan Cruyff,1973–1978,S,Barcelona,143,48
+Johan Cruyff,1979,C,Los Angeles Aztecs,22,14
+Johan Cruyff,1980–1981,C,Washington Diplomats,29,12
+Johan Cruyff,1981,S,Levante (loan),10,2
+Johan Cruyff,1981–1983,S,Ajax,36,14
+Johan Cruyff,1983–1984,S,Feyenoord,33,11
+Oleh Blokhin,1969–1988,C,Dynamo Kyiv,432,211
+Oleh Blokhin,1988–1989,S,Vorwärts Steyr,41,9
+Oleh Blokhin,1989–1990,S,Aris Limassol,22,5
+Allan Simonsen,1971–1972,C,Vejle,42,16
+Allan Simonsen,1972–1979,S,Borussia Mönchengladbach,178,76
+Allan Simonsen,1979–1982,S,Barcelona,98,31
+Allan Simonsen,1982–1983,S,Charlton Athletic,16,9
+Allan Simonsen,1983–1989,C,Vejle,166,70
+Kevin Keegan,1968–1971,S,Scunthorpe United,124,18
+Kevin Keegan,1971–1977,S,Liverpool,230,68
+Kevin Keegan,1977–1980,S,Hamburger SV,90,32
+Kevin Keegan,1980–1982,S,Southampton,68,37
+Kevin Keegan,1982–1984,S,Newcastle United,78,48
+Kevin Keegan,1985,C,Blacktown City,2,1
+Karl-Heinz Rummenigge,1974–1984,S,Bayern Munich,310,162
+Karl-Heinz Rummenigge,1984–1987,S,Inter Milan,64,24
+Karl-Heinz Rummenigge,1987–1989,S,Servette,50,34
+Paolo Rossi,1975–1976,S,Como (loan),6,0
+Paolo Rossi,1976–1980,S,Vicenza,94,60
+Paolo Rossi,1979–1980,S,Perugia (loan),28,13
+Paolo Rossi,1981–1985,S,Juventus,83,24
+Paolo Rossi,1985–1986,S,AC Milan,20,2
+Paolo Rossi,1986–1987,S,Hellas Verona,20,4
+Michel Platini,1972–1979,S,Nancy,181,98
+Michel Platini,1979–1982,S,Saint-Étienne,104,58
+Michel Platini,1982–1987,S,Juventus,147,68
+Igor Belanov,1979–1981,C,SC Odesa,68,16
+Igor Belanov,1981–1985,C,Chornomorets Odesa,116,26
+Igor Belanov,1985–1989,C,Dynamo Kyiv,121,40
+Igor Belanov,1989–1991,S,Borussia Mönchengladbach,24,4
+Igor Belanov,1991–1995,S,Eintracht Braunschweig,63,21
+Igor Belanov,1995–1996,S,Chornomorets Odesa,3,1
+Igor Belanov,1996–1997,S,Mariupol,5,4
+Ruud Gullit,1979–1982,S,Haarlem,91,32
+Ruud Gullit,1982–1985,S,Feyenoord,85,30
+Ruud Gullit,1985–1987,S,PSV,68,46
+Ruud Gullit,1987–1994,S,AC Milan,125,38
+Ruud Gullit,1993–1994,S,Sampdoria (loan),31,15
+Ruud Gullit,1994–1995,S,Sampdoria,22,9
+Ruud Gullit,1995–1998,S,Chelsea,48,4
+Marco van Basten,1981–1987,S,Ajax,133,128
+Marco van Basten,1987–1995,S,AC Milan,147,90
+Jean-Pierre Papin,1981–1984,S,Vichy,49,13
+Jean-Pierre Papin,1984–1985,S,Valenciennes,33,15
+Jean-Pierre Papin,1985–1986,S,Club Brugge,33,21
+Jean-Pierre Papin,1986–1992,S,Marseille,214,134
+Jean-Pierre Papin,1992–1994,S,AC Milan,40,18
+Jean-Pierre Papin,1994–1996,S,Bayern Munich,27,3
+Jean-Pierre Papin,1996–1998,S,Bordeaux,55,22
+Jean-Pierre Papin,1998–1999,S,Guingamp,10,3
+Jean-Pierre Papin,1999–2001,C,JS Saint-Pierroise,27,13
+Jean-Pierre Papin,2001–2004,S,Lège-Cap-Ferret,57,24
+Roberto Baggio,1982–1985,S,Vicenza,36,13
+Roberto Baggio,1985–1990,S,Fiorentina,94,39
+Roberto Baggio,1990–1995,S,Juventus,141,78
+Roberto Baggio,1995–1997,S,AC Milan,51,12
+Roberto Baggio,1997–1998,S,Bologna,30,22
+Roberto Baggio,1998–2000,S,Inter Milan,41,9
+Roberto Baggio,2000–2004,S,Brescia,95,45
+Hristo Stoichkov,1981–1982,S,Yuri Gagarin,16,3
+Hristo Stoichkov,1982–1983,S,Hebros,32,14
+Hristo Stoichkov,1984–1990,S,CSKA Sofia,119,81
+Hristo Stoichkov,1990–1995,S,Barcelona,151,76
+Hristo Stoichkov,1995–1996,S,Parma,23,5
+Hristo Stoichkov,1996–1998,S,Barcelona,24,7
+Hristo Stoichkov,1997–1998,S,CSKA Sofia (loan),4,2
+Hristo Stoichkov,1998,S,Al-Nassr,2,1
+Hristo Stoichkov,1998–1999,C,Kashiwa Reysol,27,12
+Hristo Stoichkov,2000–2002,C,Chicago Fire,51,17
+Hristo Stoichkov,2003,C,D.C. United,21,5
+Pelé,1956–1974,C,Santos (league and state league),583,569
+Pelé,1975–1977,C,New York Cosmos,64,37
+Diego Maradona,1976–1981,A,Argentinos Juniors,166,116
+Diego Maradona,1981–1982,A,Boca Juniors,40,28
+Diego Maradona,1982–1984,S,Barcelona,36,22
+Diego Maradona,1984–1991,S,Napoli,188,81
+Diego Maradona,1992–1993,S,Sevilla,26,5
+Diego Maradona,1993–1994,S,Newell's Old Boys,5,0
+Diego Maradona,1995–1997,S,Boca Juniors,30,7
+Dennis Bergkamp,1986–1993,S,Ajax,185,103
+Dennis Bergkamp,1993–1995,S,Inter Milan,52,11
+Dennis Bergkamp,1995–2006,S,Arsenal,315,87
+Ronaldo Nazário,1993–1994,C,Cruzeiro (league and state league),34,34
+Ronaldo Nazário,1994–1996,S,PSV,46,42
+Ronaldo Nazário,1996–1997,S,Barcelona,37,34
+Ronaldo Nazário,1997–2002,S,Inter Milan,68,49
+Ronaldo Nazário,2002–2007,S,Real Madrid,127,83
+Ronaldo Nazário,2007–2008,S,AC Milan,20,9
+Ronaldo Nazário,2009–2011,C,Corinthians (league and state league),52,29
+Lionel Messi,2003–2004,S,Barcelona C,10,5
+Lionel Messi,2004–2005,S,Barcelona B,22,6
+Lionel Messi,2004–2021,S,Barcelona,520,474
+Lionel Messi,2021–2023,S,Paris Saint-Germain,58,22
+Lionel Messi,2023–2026,C,Inter Miami,84,76
+Cristiano Ronaldo,2002–2003,S,Sporting CP B,2,0
+Cristiano Ronaldo,2002–2003,S,Sporting CP,25,3
+Cristiano Ronaldo,2003–2009,S,Manchester United,196,84
+Cristiano Ronaldo,2009–2018,S,Real Madrid,292,311
+Cristiano Ronaldo,2018–2021,S,Juventus,98,81
+Cristiano Ronaldo,2021–2022,S,Manchester United,40,19
+Cristiano Ronaldo,2023–2026,S,Al-Nassr,119,110
+Robert Lewandowski,2005,S,Delta Warsaw,17,4
+Robert Lewandowski,2005–2006,S,Legia Warsaw II,13,2
+Robert Lewandowski,2006,S,Znicz Pruszków,4,8
+Robert Lewandowski,2006–2008,S,Znicz Pruszków,59,36
+Robert Lewandowski,2008–2010,S,Lech Poznań,58,32
+Robert Lewandowski,2010–2014,S,Borussia Dortmund,131,74
+Robert Lewandowski,2014–2022,S,Bayern Munich,253,238
+Robert Lewandowski,2022–2026,S,Barcelona,134,83
+Robert Lewandowski,2026–2026,C,Chicago Fire,19,9
+Harry Kane,2009–2023,S,Tottenham Hotspur,317,213
+Harry Kane,2011,S,Leyton Orient (loan),18,5
+Harry Kane,2012,S,Millwall (loan),22,7
+Harry Kane,2012–2013,S,Norwich City (loan),3,0
+Harry Kane,2013,S,Leicester City (loan),13,2
+Harry Kane,2023–2026,S,Bayern Munich,104,102
+Kylian Mbappé,2015–2016,S,Monaco II,12,4
+Kylian Mbappé,2015–2018,S,Monaco,41,16
+Kylian Mbappé,2017–2018,S,Paris Saint-Germain (loan),27,13
+Kylian Mbappé,2018–2024,S,Paris Saint-Germain,178,162
+Kylian Mbappé,2024–2026,S,Real Madrid,80,70
+Zlatan Ibrahimović,1999–2001,C,Malmö FF,40,16
+Zlatan Ibrahimović,2001–2004,S,Ajax,74,35
+Zlatan Ibrahimović,2004–2006,S,Juventus,70,23
+Zlatan Ibrahimović,2006–2009,S,Inter Milan,88,57
+Zlatan Ibrahimović,2009–2011,S,Barcelona,29,16
+Zlatan Ibrahimović,2010–2011,S,AC Milan (loan),29,14
+Zlatan Ibrahimović,2011–2012,S,AC Milan,32,28
+Zlatan Ibrahimović,2012–2016,S,Paris Saint-Germain,122,113
+Zlatan Ibrahimović,2016–2018,S,Manchester United,33,17
+Zlatan Ibrahimović,2018–2019,C,LA Galaxy,56,52
+Zlatan Ibrahimović,2019–2023,S,AC Milan,64,34
+Thierry Henry,1994–1995,S,Monaco B,19,6
+Thierry Henry,1994–1999,S,Monaco,105,20
+Thierry Henry,1999,S,Juventus,16,3
+Thierry Henry,1999–2007,S,Arsenal,254,174
+Thierry Henry,2007–2010,S,Barcelona,80,35
+Thierry Henry,2010–2014,C,New York Red Bulls,122,51
+Thierry Henry,2012,S,Arsenal (loan),4,1

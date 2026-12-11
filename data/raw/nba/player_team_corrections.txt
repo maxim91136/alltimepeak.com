@@ -1,0 +1,16 @@
+# Seasons with a trade: the fetched table row gives the first team; METRICS v2.29 wants the team the player finished the season with.
+# Format: player;season end year;team. Only seasons where it changes series credit are listed. Checked by hand against the player's Wikipedia article, 2026-12-04.
+Dwyane Wade;2018;Miami
+Jimmy Butler;2019;Philadelphia
+Jimmy Butler;2025;Golden State
+James Harden;2021;Brooklyn
+James Harden;2022;Philadelphia
+Josh Smith;2015;Houston
+Kevin Durant;2023;Phoenix
+Russell Westbrook;2023;Los Angeles Clippers
+DeMarcus Cousins;2022;Denver
+Allen Iverson;2009;Detroit
+Chris Webber;2007;Detroit
+# Series added for these corrections (winner;loser;loser record), same sources as the series file:
++2019;S;Philadelphia 76ers;Brooklyn Nets;42-40
++2022;S;Philadelphia 76ers;Toronto Raptors;48-34

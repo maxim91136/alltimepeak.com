@@ -1,0 +1,301 @@
+rank,player,noc,gender,olympic_gold,world_gold,gold,silver,bronze,medals
+1,Simone Biles,United States,W,5,18,23,1,2,26
+2,Vitaly Scherbo,Unified Team,M,5,11,16,0,4,20
+3,Larisa Latynina,Soviet Union,W,6,6,12,5,3,20
+4,Kōhei Uchimura,Japan,M,2,9,11,2,0,13
+5,Svetlana Khorkina,Russia,W,2,9,11,2,0,13
+6,Boris Shakhlin,Soviet Union,M,6,4,10,2,2,14
+7,Věra Čáslavská,Czechoslovakia,W,7,3,10,1,0,11
+8,Nikolai Andrianov,Soviet Union,M,6,3,9,3,3,15
+9,Akinori Nakayama,Japan,M,4,5,9,2,2,13
+10,Daniela Silivaș,Romania,W,3,6,9,1,1,11
+11,Dmitry Bilozerchev,Soviet Union,M,2,7,9,0,1,10
+12,Alexei Nemov,Russia,M,3,5,8,2,5,15
+13,Marian Drăgulescu,,M,0,8,8,0,0,8
+14,Alexander Dityatin,Soviet Union,M,2,5,7,5,1,13
+15,Viktor Chukarin,Soviet Union,M,5,2,7,3,1,11
+16,Li Xiaopeng,China,M,2,5,7,0,1,8
+17,Ludmilla Tourischeva,Soviet Union,W,1,5,6,3,2,11
+18,Shannon Miller,United States,W,1,5,6,2,2,10
+19,Maxi Gnauck,East Germany,W,1,5,6,1,1,8
+20,Nadia Comăneci,Romania,W,5,1,6,1,1,8
+21,Nellie Kim,Soviet Union,W,3,3,6,1,0,7
+22,Vladimir Artemov,Soviet Union,M,3,3,6,1,0,7
+23,Zou Jingyuan,China,M,2,4,6,1,0,7
+24,Max Whitlock,Great Britain,M,3,3,6,0,2,8
+25,Jury Chechi,Italy,M,1,5,6,0,1,7
+26,Miroslav Cerar,Yugoslavia,M,2,4,6,0,1,7
+27,Daiki Hashimoto,Japan,M,2,4,6,0,0,6
+28,Gina Gogean,,W,0,6,6,0,0,6
+29,Yuri Korolyov,,M,0,6,6,0,0,6
+30,Sawao Kato,Japan,M,5,0,5,3,1,9
+31,Rebeca Andrade,Brazil,W,2,3,5,3,0,8
+32,Lou Yun,China,M,2,3,5,1,1,7
+33,Yelena Shushunova,Soviet Union,W,1,4,5,1,1,7
+34,Chen Yibing,China,M,1,4,5,1,0,6
+35,Valentin Muratov,Soviet Union,M,2,3,5,1,0,6
+36,Lavinia Miloșovici,Romania,W,2,3,5,0,2,7
+37,Zou Kai,China,M,3,2,5,0,1,6
+38,Carlos Yulo,Philippines,M,2,3,5,0,0,5
+39,Hrihoriy Misyutin,,M,0,5,5,0,0,5
+40,Zoltán Magyar,Hungary,M,2,3,5,0,0,5
+41,Mikhail Voronin,Soviet Union,M,2,2,4,4,1,9
+42,Takashi Ono,Japan,M,3,1,4,3,4,11
+43,Eizo Kenmotsu,Japan,M,0,4,4,3,3,10
+44,Nastia Liukin,United States,W,1,3,4,2,1,7
+45,Li Jing,China,M,0,4,4,2,0,6
+46,Marius Urzică,Romania,M,1,3,4,2,0,6
+47,Yang Wei,China,M,1,3,4,2,0,6
+48,Simona Amânar,Romania,W,2,2,4,1,2,7
+49,Kōji Gushiken,Japan,M,2,2,4,1,1,6
+50,Li Ning,China,M,3,1,4,1,1,6
+51,Svetlana Boginskaya,Soviet Union,W,1,3,4,1,1,6
+52,Anton Heida,United States,M,4,0,4,1,0,5
+53,Ecaterina Szabo,Romania,W,3,1,4,1,0,5
+54,Lilia Podkopayeva,Ukraine,W,2,2,4,1,0,5
+55,Ágnes Keleti,Hungary,W,3,1,4,1,0,5
+56,Aliya Mustafina,Russia,W,2,2,4,0,3,7
+57,Eleftherios Petrounias,Greece,M,1,3,4,0,2,6
+58,Natalia Kuchinskaya,Soviet Union,W,1,3,4,0,2,6
+59,Albert Azaryan,Soviet Union,M,2,2,4,0,0,4
+60,Cheng Fei,,W,0,4,4,0,0,4
+61,Elena Zamolodchikova,Russia,W,2,2,4,0,0,4
+62,Epke Zonderland,Netherlands,M,1,3,4,0,0,4
+63,Helena Rakoczy,,W,0,4,4,0,0,4
+64,Ihor Korobchynskyi,,M,0,4,4,0,0,4
+65,Kenzō Shirai,,M,0,4,4,0,0,4
+66,Krisztián Berki,Hungary,M,1,3,4,0,0,4
+67,Liu Yang,China,M,2,2,4,0,0,4
+68,Pae Gil-su,North Korea,M,1,3,4,0,0,4
+69,Ri Se-gwang,North Korea,M,1,3,4,0,0,4
+70,Shigeru Kasamatsu,,M,0,4,4,0,0,4
+71,Xiao Qin,China,M,1,3,4,0,0,4
+72,Yordan Yovchev,,M,0,4,4,0,0,4
+73,Yuri Titov,Soviet Union,M,0,3,3,3,3,9
+74,Georges Miez,Switzerland,M,3,0,3,2,0,5
+75,Olga Korbut,Soviet Union,W,2,1,3,2,0,5
+76,Yukio Endo,Japan,M,2,1,3,2,0,5
+77,Josef Stalder,Switzerland,M,1,2,3,1,3,7
+78,Mitsuo Tsukahara,Japan,M,2,1,3,1,3,7
+79,Leon Štukelj,Yugoslavia,M,3,0,3,1,1,5
+80,Li Xiaoshuang,China,M,2,1,3,1,1,5
+81,Eva Bosáková,Czechoslovakia,W,1,2,3,1,0,4
+82,Paul Hamm,United States,M,1,2,3,1,0,4
+83,Paavo Aaltonen,Finland,M,2,1,3,0,1,4
+84,Andreea Răducan,,W,0,3,3,0,0,3
+85,Angelina Melnikova,,W,0,3,3,0,0,3
+86,Beth Tweddle,,W,0,3,3,0,0,3
+87,Kim Zmeskal,,W,0,3,3,0,0,3
+88,Kurt Thomas,,M,0,3,3,0,0,3
+89,Nina Derwael,Belgium,W,1,2,3,0,0,3
+90,Rhys McClenaghan,Ireland,M,1,2,3,0,0,3
+91,Tong Fei,,M,0,3,3,0,0,3
+92,Valentin Mogilny,,M,0,3,3,0,0,3
+93,Yang Hak-seon,South Korea,M,1,2,3,0,0,3
+94,Erika Zuchold,East Germany,W,0,2,2,3,0,5
+95,Tamara Manina,Soviet Union,W,0,2,2,3,0,5
+96,Masao Takemoto,Japan,M,0,2,2,2,3,7
+97,Polina Astakhova,Soviet Union,W,2,0,2,2,2,6
+98,George Eyser,United States,M,2,0,2,2,1,5
+99,Karin Janz,East Germany,W,2,0,2,2,1,5
+100,Hrant Shahinyan,Soviet Union,M,1,1,2,2,0,4
+101,István Pelle,Hungary,M,2,0,2,2,0,4
+102,Alfred Schwarzmann,Germany,M,2,0,2,1,2,5
+103,Andreas Wecker,Germany,M,1,1,2,1,2,5
+104,Konrad Frey,Germany,M,2,0,2,1,2,5
+105,Fabian Hambüchen,Germany,M,1,1,2,1,1,4
+106,Veikko Huhtanen,Finland,M,2,0,2,1,1,4
+107,Aleksandr Tkachyov,Soviet Union,M,1,1,2,1,0,3
+108,Artem Dolgopyat,Israel,M,1,1,2,1,0,3
+109,Arthur Zanetti,Brazil,M,1,1,2,1,0,3
+110,Cătălina Ponor,Romania,W,2,0,2,1,0,3
+111,Dimosthenis Tampakos,Greece,M,1,1,2,1,0,3
+112,Gervasio Deferr,Spain,M,2,0,2,1,0,3
+113,He Kexin,China,W,1,1,2,1,0,3
+114,Henrietta Ónodi,Hungary,W,1,1,2,1,0,3
+115,Nobuyuki Aihara,Japan,M,1,1,2,1,0,3
+116,Oleg Verniaiev,Ukraine,M,1,1,2,1,0,3
+117,Romeo Neri,Italy,M,2,0,2,1,0,3
+118,Szilveszter Csollány,Hungary,M,1,1,2,1,0,3
+119,Roland Brückner,East Germany,M,1,1,2,0,2,4
+120,Hans Eugster,Switzerland,M,1,1,2,0,1,3
+121,Jade Carey,United States,W,1,1,2,0,1,3
+122,Leszek Blanik,Poland,M,1,1,2,0,1,3
+123,Shinnosuke Oka,Japan,M,2,0,2,0,1,3
+124,Alberto Braglia,Italy,M,2,0,2,0,0,2
+125,Alicia Sacramone,,W,0,2,2,0,0,2
+126,Ann-Sofi Pettersson,,W,0,2,2,0,0,2
+127,Artur Dalaloyan,,M,0,2,2,0,0,2
+128,Aurelia Dobre,,W,0,2,2,0,0,2
+129,Bart Conner,United States,M,1,1,2,0,0,2
+130,Brody Malone,,M,0,2,2,0,0,2
+131,Chellsie Memmel,,W,0,2,2,0,0,2
+132,Deng Linlin,China,W,1,1,2,0,0,2
+133,Diego Hypólito,,M,0,2,2,0,0,2
+134,Dina Kochetkova,,W,0,2,2,0,0,2
+135,Elena Mukhina,,W,0,2,2,0,0,2
+136,Elena Piskun,,W,0,2,2,0,0,2
+137,Ernst Gebendinger,,M,0,2,2,0,0,2
+138,Fan Yilin,,W,0,2,2,0,0,2
+139,Feng Zhe,China,M,1,1,2,0,0,2
+140,Haruhiro Yamashita,Japan,M,1,1,2,0,0,2
+141,Hong Un-jong,North Korea,W,1,1,2,0,0,2
+142,Hu Xuwei,,M,0,2,2,0,0,2
+143,Ivan Ivankov,,M,0,2,2,0,0,2
+144,Jake Jarman,,M,0,2,2,0,0,2
+145,Jesús Carballo,,M,0,2,2,0,0,2
+146,Kaylia Nemour,Algeria,W,1,1,2,0,0,2
+147,Li Chunyang,,M,0,2,2,0,0,2
+148,Ma Yanhong,China,W,1,1,2,0,0,2
+149,Mai Murakami,,W,0,2,2,0,0,2
+150,Maria Paseka,,W,0,2,2,0,0,2
+151,McKayla Maroney,,W,0,2,2,0,0,2
+152,Mitja Petkovšek,,M,0,2,2,0,0,2
+153,Nikita Nagornyy,,M,0,2,2,0,0,2
+154,Oksana Chusovitina,,W,0,2,2,0,0,2
+155,Oksana Omelianchik,,W,0,2,2,0,0,2
+156,Rustam Sharipov,Ukraine,M,1,1,2,0,0,2
+157,Sandra Izbașa,Romania,W,2,0,2,0,0,2
+158,Shawn Johnson East,,W,0,2,2,0,0,2
+159,Sylvio Kroll,,M,0,2,2,0,0,2
+160,Takehiro Kashima,,M,0,2,2,0,0,2
+161,Teng Haibin,China,M,1,1,2,0,0,2
+162,Valery Belenky,,M,0,2,2,0,0,2
+163,Viktoria Komova,,W,0,2,2,0,0,2
+164,Vlasios Maras,,M,0,2,2,0,0,2
+165,Walter Lehmann,,M,0,2,2,0,0,2
+166,Wei Xiaoyuan,,W,0,2,2,0,0,2
+167,Xiao Ruoteng,,M,0,2,2,0,0,2
+168,Yoo Ok-ryul,,M,0,2,2,0,0,2
+169,Zsolt Borkai,Hungary,M,1,1,2,0,0,2
+170,Denis Ablyazin,Russia,M,0,1,1,3,2,6
+171,Eugen Mack,Switzerland,M,1,0,1,3,2,6
+172,Aly Raisman,United States,W,1,0,1,2,1,4
+173,Danell Leyva,United States,M,0,1,1,2,1,4
+174,Hermann Weingärtner,Germany,M,1,0,1,2,1,4
+175,Louis Zutter,Switzerland,M,1,0,1,2,0,3
+176,Michael Reusch,Switzerland,M,1,0,1,2,0,3
+177,Shawn Johnson,United States,W,1,0,1,2,0,3
+178,Valeri Liukin,Soviet Union,M,1,0,1,2,0,3
+179,Franco Menichelli,Italy,M,1,0,1,1,2,4
+180,Mary Lou Retton,United States,W,1,0,1,1,2,4
+181,Heikki Savolainen,Finland,M,1,0,1,1,1,3
+182,Hermann Hänggi,Switzerland,M,1,0,1,1,1,3
+183,Ladislav Vácha,Czechoslovakia,M,1,0,1,1,1,3
+184,Tatiana Gutsu,Unified Team,W,1,0,1,1,1,3
+185,Viktor Klimenko,Soviet Union,M,1,0,1,1,1,3
+186,Alfred Flatow,Germany,M,1,0,1,1,0,2
+187,Carly Patterson,United States,W,1,0,1,1,0,2
+188,Julianne McNamara,United States,W,1,0,1,1,0,2
+189,Julius Lenhart,Austria,M,1,0,1,1,0,2
+190,Lu Li,China,W,1,0,1,1,0,2
+191,Peter Vidmar,United States,M,1,0,1,1,0,2
+192,Shinji Morisue,Japan,M,1,0,1,1,0,2
+193,William Thoresson,Sweden,M,1,0,1,1,0,2
+194,Yelena Davydova,Soviet Union,W,1,0,1,1,0,2
+195,Sunisa Lee,United States,W,1,0,1,0,3,4
+196,Natalia Shaposhnikova,Soviet Union,W,1,0,1,0,2,3
+197,Adolf Spinnler,Germany,M,1,0,1,0,1,2
+198,Ferenc Pataki,Hungary,M,1,0,1,0,1,2
+199,Giorgio Zampori,Italy,M,1,0,1,0,1,2
+200,Holger Behrendt,East Germany,M,1,0,1,0,1,2
+201,Larisa Petrik,Soviet Union,W,1,0,1,0,1,2
+202,Liu Xuan,China,W,1,0,1,0,1,2
+203,Simona Păucă,Romania,W,1,0,1,0,1,2
+204,Stoyan Deltchev,Bulgaria,M,1,0,1,0,1,2
+205,Tatiana Lysenko,Unified Team,W,1,0,1,0,1,2
+206,Adem Asil,,M,0,1,1,0,0,1
+207,Aiko Sugihara,,W,0,1,1,0,0,1
+208,Albert Séguin,France,M,1,0,1,0,0,1
+209,Aleksanteri Saarvala,Finland,M,1,0,1,0,0,1
+210,Aleksey Voropayev,,M,0,1,1,0,0,1
+211,Alice D'Amato,Italy,W,1,0,1,0,0,1
+212,Aljaž Pegan,,M,0,1,1,0,0,1
+213,Alois Hudec,Czechoslovakia,M,1,0,1,0,0,1
+214,Ana Porgras,,W,0,1,1,0,0,1
+215,Andreas Aguilar,,M,0,1,1,0,0,1
+216,Annelore Zinke,,W,0,1,1,0,0,1
+217,Arthur Mariano,,M,0,1,1,0,0,1
+218,Artur Akopyan,,M,0,1,1,0,0,1
+219,Artur Davtyan,,M,0,1,1,0,0,1
+220,Ashley Postell,,W,0,1,1,0,0,1
+221,August Güttinger,Switzerland,M,1,0,1,0,0,1
+222,Boriana Stoyanova,,W,0,1,1,0,0,1
+223,Bridget Sloan,,W,0,1,1,0,0,1
+224,Carl Schuhmann,Germany,M,1,0,1,0,0,1
+225,Courtney Kupets,,W,0,1,1,0,0,1
+226,Cristina Bontaș,,W,0,1,1,0,0,1
+227,Daiane dos Santos,,W,0,1,1,0,0,1
+228,Dallas Bixler,United States,M,1,0,1,0,0,1
+229,Dan Grecu,,M,0,1,1,0,0,1
+230,Daria Spiridonova,,W,0,1,1,0,0,1
+231,Dong Zhen,,M,0,1,1,0,0,1
+232,Donghua Li,Switzerland,M,1,0,1,0,0,1
+233,Donnell Whittenburg,,M,0,1,1,0,0,1
+234,Dumitrița Turner,,W,0,1,1,0,0,1
+235,Dörte Thümmler,,W,0,1,1,0,0,1
+236,Eberhard Gienger,,M,0,1,1,0,0,1
+237,Edward Hennig,United States,M,1,0,1,0,0,1
+238,Eleftherios Kosmidis,,M,0,1,1,0,0,1
+239,Elena Gómez,,W,0,1,1,0,0,1
+240,Emilia Eberle,,W,0,1,1,0,0,1
+241,Eugen Ekman,Finland,M,1,0,1,0,0,1
+242,Fan Di,,W,0,1,1,0,0,1
+243,Fan Ye,,W,0,1,1,0,0,1
+244,Feng Jing,,M,0,1,1,0,0,1
+245,Francesco Martino,Italy,M,1,0,1,0,0,1
+246,Frank Kriz,United States,M,1,0,1,0,0,1
+247,Gabby Douglas,United States,W,1,0,1,0,0,1
+248,Gabriele Fähnrich,,W,0,1,1,0,0,1
+249,Galina Shamrai,,W,0,1,1,0,0,1
+250,George Gulack,United States,M,1,0,1,0,0,1
+251,George Roth,United States,M,1,0,1,0,0,1
+252,Gertrude Kolar,,W,0,1,1,0,0,1
+253,Giarnni Regini-Moran,,M,0,1,1,0,0,1
+254,Guan Chenchen,China,W,1,0,1,0,0,1
+255,Hazuki Watanabe,,W,0,1,1,0,0,1
+256,Helmut Bantz,United Team of Germany,M,1,0,1,0,0,1
+257,Herman Glass,United States,M,1,0,1,0,0,1
+258,Hiroyuki Tomita,,M,0,1,1,0,0,1
+259,Hollie Vise,,W,0,1,1,0,0,1
+260,Hong Yanming,,M,0,1,1,0,0,1
+261,Huang Huidan,,W,0,1,1,0,0,1
+262,Huang Liping,,M,0,1,1,0,0,1
+263,Igor Cassina,Italy,M,1,0,1,0,0,1
+264,Igors Vihrovs,Latvia,M,1,0,1,0,0,1
+265,Ioannis Melissanidis,Greece,M,1,0,1,0,0,1
+266,Ioannis Mitropoulos,Greece,M,1,0,1,0,0,1
+267,Irina Pervushina,,W,0,1,1,0,0,1
+268,Iryna Krasnianska,,W,0,1,1,0,0,1
+269,Jack Günthard,Switzerland,M,1,0,1,0,0,1
+270,Jani Tanskanen,,M,0,1,1,0,0,1
+271,Jessica Gadirova,,W,0,1,1,0,0,1
+272,Joe Fraser,,M,0,1,1,0,0,1
+273,Jordyn Wieber,,W,0,1,1,0,0,1
+274,Josef Wilhelm,Switzerland,M,1,0,1,0,0,1
+275,Junichi Shimizu,,M,0,1,1,0,0,1
+276,Jörg Behrend,,M,0,1,1,0,0,1
+277,Karin Büttner-Janz,,W,0,1,1,0,0,1
+278,Karl Frei,Switzerland,M,1,0,1,0,0,1
+279,Kayla Williams,,W,0,1,1,0,0,1
+280,Keiko Tanaka-Ikeda,,W,0,1,1,0,0,1
+281,Kim Dae-eun,,M,0,1,1,0,0,1
+282,Kim Gwang-suk,,W,0,1,1,0,0,1
+283,Klaus Köste,East Germany,M,1,0,1,0,0,1
+284,Ksenia Afanasyeva,,W,0,1,1,0,0,1
+285,Ksenia Semyonova,,W,0,1,1,0,0,1
+286,Kui Yuanyuan,,W,0,1,1,0,0,1
+287,Kyle Shewfelt,Canada,M,1,0,1,0,0,1
+288,Kōhei Kameyama,,M,0,1,1,0,0,1
+289,Lan Xingyu,,M,0,1,1,0,0,1
+290,Lauren Mitchell,,W,0,1,1,0,0,1
+291,Lee Joo-hyung,,M,0,1,1,0,0,1
+292,Leo Sotorník,,M,0,1,1,0,0,1
+293,Li Donghua,,M,0,1,1,0,0,1
+294,Li Xiaoping,,M,0,1,1,0,0,1
+295,Li Yuejiu,,M,0,1,1,0,0,1
+296,Lin Chaopan,,M,0,1,1,0,0,1
+297,Ling Jie,,W,0,1,1,0,0,1
+298,Liu Tingting,,W,0,1,1,0,0,1
+299,Lubomir Geraskov,Bulgaria,M,1,0,1,0,0,1
+300,Lukas Dauser,,M,0,1,1,0,0,1

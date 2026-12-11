@@ -1,0 +1,164 @@
+rank,player,noc,gold,silver,bronze
+1,Kjetil André Aamodt,Norway,4,2,2
+2,Alberto Tomba,Italy,3,2,0
+3,Matthias Mayer,Austria,3,0,1
+4,Jean-Claude Killy,France,3,0,0
+5,Toni Sailer,Austria,3,0,0
+6,Aksel Lund Svindal,Norway,2,1,1
+7,Hermann Maier,Austria,2,1,1
+8,Marcel Hirscher,Austria,2,1,0
+9,Benjamin Raich,Austria,2,0,2
+10,Henri Oreiller,France,2,0,1
+11,Ingemar Stenmark,Sweden,2,0,1
+12,Franjo von Allmen,Switzerland,2,0,0
+13,Markus Wasmeier,Germany,2,0,0
+14,Ted Ligety,United States,2,0,0
+15,Bode Miller,United States,1,3,2
+16,Lasse Kjus,Norway,1,3,1
+17,Kjetil Jansrud,Norway,1,2,2
+18,Stephan Eberharter,Austria,1,2,1
+19,Gustav Thöni,Italy,1,2,0
+20,Beat Feuz,Switzerland,1,1,1
+21,Franck Piccard,France,1,1,1
+22,Josef Stiegler,Austria,1,1,1
+23,Marco Odermatt,Switzerland,1,1,1
+24,Bernhard Russi,Switzerland,1,1,0
+25,Hubert Strolz,Austria,1,1,0
+26,Johannes Strolz,Austria,1,1,0
+27,Othmar Schneider,Austria,1,1,0
+28,Phil Mahre,United States,1,1,0
+29,Stein Eriksen,Norway,1,1,0
+30,Tommy Moe,United States,1,1,0
+31,André Myhrer,Sweden,1,0,1
+32,Ernst Hinterseer,Austria,1,0,1
+33,Loïc Meillard,Switzerland,1,0,1
+34,Pirmin Zurbriggen,Switzerland,1,0,1
+35,Antoine Dénériaz,France,1,0,0
+36,Bill Johnson,United States,1,0,0
+37,Carlo Janka,Switzerland,1,0,0
+38,Clément Noël,France,1,0,0
+39,Didier Défago,Switzerland,1,0,0
+40,Edy Reinalter,Switzerland,1,0,0
+41,Egon Zimmermann,Austria,1,0,0
+42,Finn Christian Jagge,Norway,1,0,0
+43,Francisco Fernández Ochoa,Spain,1,0,0
+44,Franz Klammer,Austria,1,0,0
+45,Franz Pfnür,Germany,1,0,0
+46,François Bonlieu,France,1,0,0
+47,Fritz Strobl,Austria,1,0,0
+48,Giuliano Razzoli,Italy,1,0,0
+49,Hans Petter Buraas,Norway,1,0,0
+50,Heini Hemmi,Switzerland,1,0,0
+51,Jean Vuarnet,France,1,0,0
+52,Jean-Luc Crétier,France,1,0,0
+53,Jean-Pierre Vidal,France,1,0,0
+54,Josef Polig,Italy,1,0,0
+55,Leonhard Stock,Austria,1,0,0
+56,Lucas Pinheiro Braathen,Brazil,1,0,0
+57,Mario Matt,Austria,1,0,0
+58,Mario Reiter,Austria,1,0,0
+59,Max Julen,Switzerland,1,0,0
+60,Patrick Ortlieb,Austria,1,0,0
+61,Piero Gros,Italy,1,0,0
+62,Roger Staub,Switzerland,1,0,0
+63,Sandro Viletta,Switzerland,1,0,0
+64,Thomas Stangassinger,Austria,1,0,0
+65,Zeno Colò,Italy,1,0,0
+66,Ivica Kostelić,Croatia,0,4,0
+67,Marc Girardelli,Luxembourg,0,2,0
+68,Peter Müller,Switzerland,0,2,0
+69,Ryan Cochran-Siegle,United States,0,2,0
+70,Alexis Pinturault,France,0,1,2
+71,Henrik Kristoffersen,Norway,0,1,2
+72,Aleksander Aamodt Kilde,Norway,0,1,1
+73,Anderl Molterer,Austria,0,1,1
+74,Andreas Wenzel,Liechtenstein,0,1,1
+75,Andrew Weibrecht,United States,0,1,1
+76,Christian Pravda,Austria,0,1,1
+77,Christof Innerhofer,Italy,0,1,1
+78,Guy Périllat,France,0,1,1
+79,James Couttet,France,0,1,1
+80,Karl Molitor,Switzerland,0,1,1
+81,Bernhard Gstrein,Austria,0,1,0
+82,Billy Kidd,United States,0,1,0
+83,Chiharu Igaya,Japan,0,1,0
+84,Didier Cuche,Switzerland,0,1,0
+85,Edmund Bruggmann,Switzerland,0,1,0
+86,Ernst Good,Switzerland,0,1,0
+87,Fabio Gstrein,Austria,0,1,0
+88,Frank Wörndl,West Germany,0,1,0
+89,Franz Gabl,Austria,0,1,0
+90,Gianfranco Martin,Italy,0,1,0
+91,Giovanni Franzoni,Italy,0,1,0
+92,Gustav Lantschner,Germany,0,1,0
+93,Hans Knauß,Austria,0,1,0
+94,Hans-Peter Lanig,United Team of Germany,0,1,0
+95,Helmut Mayer,Austria,0,1,0
+96,Herbert Huber,Austria,0,1,0
+97,Hias Leitner,Austria,0,1,0
+98,Johan Clarey,France,0,1,0
+99,Joël Chenal,France,0,1,0
+100,Jure Franko,Yugoslavia,0,1,0
+101,Karl Schranz,Austria,0,1,0
+102,Léo Lacroix,France,0,1,0
+103,Michael Walchhofer,Austria,0,1,0
+104,Ole Kristian Furuseth,Norway,0,1,0
+105,Peter Wirnsberger,Austria,0,1,0
+106,Ramon Zenhäusern,Switzerland,0,1,0
+107,Raymond Fellay,Switzerland,0,1,0
+108,Reinfried Herbst,Austria,0,1,0
+109,Roland Collombin,Switzerland,0,1,0
+110,Steve Mahre,United States,0,1,0
+111,Steve Missillier,France,0,1,0
+112,Sébastien Amiez,France,0,1,0
+113,Urs Kälin,Switzerland,0,1,0
+114,Willy Favre,Switzerland,0,1,0
+115,Žan Kranjec,Slovenia,0,1,0
+116,Christian Mayer,Austria,0,0,2
+117,Heinrich Messner,Austria,0,0,2
+118,Rainer Schönfelder,Austria,0,0,2
+119,Alfred Matt,Austria,0,0,1
+120,Ambrosi Hoffmann,Switzerland,0,0,1
+121,Andreas Schifferer,Austria,0,0,1
+122,Anton Steiner,Austria,0,0,1
+123,Bruno Kernen,Switzerland,0,0,1
+124,Charles Bozon,France,0,0,1
+125,Didier Bouvet,France,0,0,1
+126,Dominik Paris,Italy,0,0,1
+127,Ed Podivinsky,Canada,0,0,1
+128,Guttorm Berge,Norway,0,0,1
+129,Günther Mader,Austria,0,0,1
+130,Hannes Trinkl,Austria,0,0,1
+131,Hans Enn,Austria,0,0,1
+132,Harald Christian Strand Nilsen,,0,0,1
+133,Harald Strand Nilsen,Norway,0,0,1
+134,Herbert Plank,Italy,0,0,1
+135,Jacques Lüthy,Switzerland,0,0,1
+136,James Crawford,Canada,0,0,1
+137,Jan Einar Thorsen,Norway,0,0,1
+138,Jan Hudec,Canada,0,0,1
+139,Jean-Daniel Dätwyler,Switzerland,0,0,1
+140,Jimmy Heuga,United States,0,0,1
+141,Jure Košir,Slovenia,0,0,1
+142,Lars-Börje Eriksson,Sweden,0,0,1
+143,Mathieu Faivre,France,0,0,1
+144,Michael Matt,Austria,0,0,1
+145,Michael Tritscher,Austria,0,0,1
+146,Michael von Grünigen,Switzerland,0,0,1
+147,Paul Accola,Switzerland,0,0,1
+148,Paul Frommelt,Liechtenstein,0,0,1
+149,Roland Thöni,Italy,0,0,1
+150,Rolf Olinger,Switzerland,0,0,1
+151,Sebastian Foss-Solevåg,Norway,0,0,1
+152,Silvan Zurbriggen,Switzerland,0,0,1
+153,Steve Locher,Switzerland,0,0,1
+154,Steve Podborski,Canada,0,0,1
+155,Stig Sollander,Sweden,0,0,1
+156,Thomas Sykora,Austria,0,0,1
+157,Toni Spiss,Austria,0,0,1
+158,Victor Muffat-Jeandet,France,0,0,1
+159,Walter Schuster,Austria,0,0,1
+160,Werner Mattle,Switzerland,0,0,1
+161,Willi Frommelt,Liechtenstein,0,0,1
+162,Wolfgang Bartels,United Team of Germany,0,0,1
+163,Émile Allais,France,0,0,1

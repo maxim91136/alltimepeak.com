@@ -1,0 +1,32 @@
+# Position (Wikidata P413, CC0) of every player in the Wikipedia scoring-leader tables 2018-19 to 2025-26 (RULES v1.81: forwards field); read 2026-12-08.
+# name|qid|positions
+Aleksander Barkov|Q620356|winger;centre
+Artemi Panarin|Q593699|winger
+Auston Matthews|Q20090644|centre
+Brad Marchand|Q80733|winger
+Cale Makar|Q29342308|defenseman
+Connor McDavid|Q2806736|centre
+David Pastrnak|Q16224594|winger
+Elias Pettersson|Q28057083|centre
+J. T. Miller|Q540422|forward
+Jack Eichel|Q17285387|centre
+Jason Robertson|Q83617451|left wing (no P413 in Wikidata; English Wikipedia infobox, 2026-12-08)
+Johnny Gaudreau|Q94064|winger;forward
+Jonathan Huberdeau|Q984221|centre;winger
+Kirill Kaprizov|Q20164618|forward
+Kyle Connor|Q20067704|forward
+Leon Draisaitl|Q15012236|centre
+Macklin Celebrini|Q116369841|forward
+Mark Scheifele|Q982252|centre
+Martin Necas|Q28057077|forward
+Matthew Tkachuk|Q21064031|forward
+Mikko Rantanen|Q11882784|forward
+Mitch Marner|Q19896071|forward
+Nathan MacKinnon|Q1966594|centre
+Nick Suzuki|Q29287706|centre
+Nikita Kucherov|Q1693680|winger
+Patrick Kane|Q335876|centre;winger
+Ryan Nugent-Hopkins|Q715578|centre
+Sidney Crosby|Q311280|centre
+Steven Stamkos|Q520397|centre
+William Nylander|Q14614517|forward

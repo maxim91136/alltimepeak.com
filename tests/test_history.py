@@ -1,0 +1,110 @@
+"""Historical figures (RULES H1.0-H1.5): the result files keep the rules, and /history/ shows exactly what they hold."""
+import csv, json, os, re, sys, unittest
+
+ROOT = os.path.join(os.path.dirname(__file__), "..")
+sys.path.insert(0, os.path.join(ROOT, "scripts"))
+
+
+def rows(f):
+    return list(csv.DictReader(open(os.path.join(ROOT, "results", f"hist_{f}_v1.csv"), encoding="utf-8")))
+
+
+def rd(*p):
+    return open(os.path.join(ROOT, *p), encoding="utf-8").read()
+
+
+class Results(unittest.TestCase):
+    def test_dates_and_traces(self):
+        from hist_score import dates_ok, share_behind
+        for f, a, b in (("physics", "concepts", "students"), ("mathematics", "concepts", "students"), ("painting", "paintings", "museums")):
+            R = rows(f)
+            for r in R:
+                self.assertTrue(dates_ok(int(r["born"]), int(r["died"])), (f, r["name"]))   # H1.3 point 1
+                self.assertLessEqual(int(r["died"]), 2000)
+                if r["rank_in_century"]:   # H1.3 point 2: ranked only with a trace, window of at least 30
+                    self.assertGreater(int(r[a]) + int(r[b]), 0, (f, r["name"]))
+                    self.assertGreaterEqual(int(r["window_n"]), 30)
+            self.assertFalse(any(int(r["century"]) >= 2000 for r in R), f)
+        # share_behind: equal values count half
+        self.assertEqual(share_behind(1, [0, 1, 1, 2]), 100 * (1 + 0.5) / 3)
+
+    def test_physics_entrants(self):
+        # H1.6: Newton has no occupation physicist in Wikidata but enters physics through his named laws
+        R = {r["id"]: r for r in rows("physics")}
+        self.assertIn("Q935", R)
+        self.assertEqual(int(R["Q935"]["concepts"]), 13)
+        self.assertEqual(R["Q935"]["century"], "1600")
+
+    def test_breadth_rule(self):
+        pil = {"music": "arts", "theatre_film": "arts", "visual_arts": "arts", "literature": "arts", "mathematics": "science",
+               "physics_astronomy": "science", "chemistry": "science", "biology": "science", "medicine": "science",
+               "earth_geography": "science", "architecture": "tech", "engineering": "tech", "statecraft_military": "mind",
+               "history_languages": "mind", "law_economy_society": "mind", "philosophy_theology": "mind"}
+        for r in rows("breadth"):
+            fl = [x.split(":")[0] for x in r["field_list"].split()]
+            self.assertEqual(len(fl), int(r["fields"]))
+            self.assertGreaterEqual(len(fl), 3)
+            self.assertGreaterEqual(len({pil[x] for x in fl}), 2, r["name"])
+            self.assertNotEqual(r["name"], r["id"])
+
+    def test_museums_one_source_each(self):
+        own = json.load(open(os.path.join(ROOT, "data", "raw", "hist", "painting_museum_own.json")))
+        self.assertEqual({r["m"] for r in own}, {"Q160236", "Q214867"})
+        self.assertTrue(all(r["w"].startswith(("met:", "nga:")) for r in own))
+
+
+class Page(unittest.TestCase):
+    def setUp(self):
+        if not os.path.exists(os.path.join(ROOT, "site", "history", "hist-data.js")):
+            self.skipTest("site not built")
+        L = rd("site", "history", "hist-data.js").splitlines()
+        self.H = json.loads(L[0][len("const HIST="):].rstrip(";"))
+        self.W = json.loads(L[1][len("const WORKS="):].rstrip(";"))
+
+    def test_page_matches_results(self):
+        for f in ("physics", "mathematics", "painting"):
+            R = [r for r in rows(f) if r["rank_in_century"]]
+            self.assertEqual(self.H[f]["ranked"], len(R))
+            for c, n, w, ct, nr, early, top in self.H[f]["c"]:
+                firsts = sorted(r["id"] for r in R if int(r["century"]) == c and r["rank_in_century"] == "1")
+                self.assertEqual(sorted(p[-1] for p in top if p[7] == 1), firsts[:5], (f, c))
+                self.assertEqual(sum(ct.values()), n)
+        self.assertEqual(self.H["breadth"]["n"], len(rows("breadth")))
+        # H1.4: the pillar lists use the same shares; Einstein is level first by concepts in his century
+        pc = self.H["physics"]["pil"]["1800"][0]
+        self.assertIn("Q937", [p[-1] for p in pc if p[7] == 1])
+        for f in ("physics", "mathematics", "painting"):
+            for c, (A, B) in self.H[f]["pil"].items():
+                self.assertTrue(all(p[4] > 0 for p in A) and all(p[5] > 0 for p in B), (f, c))
+
+    def test_notable_works(self):
+        # H1.5: display only, at most 3, only for people shown, only from the fetched Wikidata file
+        for f in ("hist_score.py", "hist_breadth.py"):
+            self.assertNotIn("notable_works", rd("scripts", f))
+        raw = json.loads(rd("data", "raw", "hist", "notable_works.json"))["works"]
+        import build_history as bh
+        shown = bh.shown_ids(self.H)
+        self.assertTrue(set(self.W) <= shown)
+        for pid, W in self.W.items():
+            self.assertTrue(1 <= len(W) <= 3, pid)
+            titles = {t for w in raw[pid] for t in w[1:4] if t}
+            for en, de in W:
+                self.assertIn(en, titles); self.assertIn(de, titles)
+        self.assertEqual(self.W["Q207544"][0], ["The Wonderful Wizard of Oz", "Der Zauberer von Oz"])
+        self.assertEqual(self.W["Q762"][0], ["Mona Lisa", "Mona Lisa"])
+        self.assertNotIn("Q57103", self.W)     # only a "list of things named after" entry
+        self.assertTrue(all(not t.lower().startswith("list of") for W in self.W.values() for w in W for t in w))
+
+    def test_rules_of_the_page(self):
+        page, js = rd("site", "history", "index.html"), rd("site", "history", "hist.js")
+        self.assertNotIn('noindex', page)   # public since Steve's start of 11.12.2026
+        self.assertNotRegex(page, r"<script>(?!\s*$)")   # no inline script
+        self.assertIn("A Dreier Labs™ project", page)
+        for word in ("GOAT", "greatest of all time", "größte aller Zeiten", "größter aller Zeiten"):
+            self.assertNotIn(word, js + page)
+        for must in ("Wikidata (CC0)", "Wikidata P800", "RULES H1.5", "Metropolitan Museum of Art", "National Gallery of Art", "Ein Ergebnis ist ein Modell"):
+            self.assertIn(must, js)
+
+
+if __name__ == "__main__":
+    unittest.main()

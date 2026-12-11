@@ -1,0 +1,17 @@
+# NBA champion by Finals year; English Wikipedia "List of NBA champions" rev. 1387614241 (CC BY-SA), read 2026-12-04
+2011;Dallas Mavericks
+2012;Miami Heat
+2013;Miami Heat
+2014;San Antonio Spurs
+2015;Golden State Warriors
+2016;Cleveland Cavaliers
+2017;Golden State Warriors
+2018;Golden State Warriors
+2019;Toronto Raptors
+2020;Los Angeles Lakers
+2021;Milwaukee Bucks
+2022;Golden State Warriors
+2023;Denver Nuggets
+2024;Boston Celtics
+2025;Oklahoma City Thunder
+2026;New York Knicks

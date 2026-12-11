@@ -1,0 +1,3435 @@
+{{Short description|Weightlifting lists}}
+{{main article|World Weightlifting Championships}}
+This is a '''List of World Championships medalists in men's weightlifting'''.
+
+==Flyweight==
+* '''52 kg''': 1969–1991
+* '''54 kg''': 1993–1997
+* '''55 kg''': 2018–2024
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Vladislav Krishchishin]]|URS}}
+|{{flagathlete|[[Vladimir Smetanin]]|URS}}
+|{{flagathlete|[[Walter Szołtysek]]|POL|1928}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Sándor Holczreiter]]|HUN}}
+|{{flagathlete|[[Walter Szołtysek]]|POL|1928}}
+|{{flagathlete|[[Vladimir Smetanin]]|URS}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Zygmunt Smalcerz]]|POL|1928}}
+|{{flagathlete|[[Sándor Holczreiter]]|HUN}}
+|{{flagathlete|[[Masahiro Ueki]]|JPN|1947}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Zygmunt Smalcerz]]|POL|1928}}
+|{{flagathlete|[[Lajos Szűcs (weightlifter)|Lajos Szűcs]]|HUN}}
+|{{flagathlete|[[Sándor Holczreiter]]|HUN}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[Lajos Szűcs (weightlifter)|Lajos Szűcs]]|HUN}}
+|{{flagathlete|[[Zygmunt Smalcerz]]|POL|1928}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[György Kőszegi]]|HUN}}
+|{{flagathlete|[[Takeshi Horikoshi]]|JPN|1947}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Zygmunt Smalcerz]]|POL|1928}}
+|{{flagathlete|[[Aleksandr Voronin]]|URS}}
+|{{flagathlete|[[Lajos Szűcs (weightlifter)|Lajos Szűcs]]|HUN}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Aleksandr Voronin]]|URS}}
+|{{flagathlete|[[György Kőszegi]]|HUN}}
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Aleksandr Voronin]]|URS}}
+|{{flagathlete|[[György Kőszegi]]|HUN}}
+|{{flagathlete|[[Francisco Casamayor]]|CUB}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Kanybek Osmonaliyev]]|URS}}
+|{{flagathlete|[[Tadeusz Golik]]|POL|1928}}
+|{{flagathlete|[[Francisco Casamayor]]|CUB}}
+|-
+|rowspan=2|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|rowspan=2|{{flagathlete|[[Kanybek Osmonaliyev]]|URS}}
+|{{flagathlete|[[Ferenc Hornyák]]|HUN}}
+|rowspan=2|''Shared silver''
+|-
+|{{flagathlete|[[Aleksandr Voronin]]|URS}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Kanybek Osmonaliyev]]|URS}}
+|{{flagathlete|[[Ho Bong-chol]]|PRK|1948}}
+|{{flagathlete|[[Han Gyong-si]]|PRK|1948}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Kanybek Osmonaliyev]]|URS}}
+|{{flagathlete|[[Jacek Gutowski]]|POL}}
+|{{flagathlete|[[Kazushito Manabe]]|JPN|1947}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Stefan Leletko]]|POL}}
+|{{flagathlete|[[Zhenya Sarandaliev]]|BUL|1971}}
+|{{flagathlete|[[Jacek Gutowski]]|POL}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Neno Terziyski]]|BUL|1971}}
+|{{flagathlete|[[Jacek Gutowski]]|POL}}
+|{{flagathlete|[[Stefan Leletko]]|POL}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Zeng Guoqiang]]|CHN}}
+|{{flagathlete|[[Zhou Peishun]]|CHN}}
+|{{flagathlete|[[Kazushito Manabe]]|JPN|1947}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Sevdalin Marinov]]|BUL|1971}}
+|{{flagathlete|[[Zeng Guoqiang]]|CHN}}
+|{{flagathlete|[[Bernard Piekorz]]|POL}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Sevdalin Marinov]]|BUL|1971}}
+|{{flagathlete|[[Jacek Gutowski]]|POL}}
+|{{flagathlete|[[Aleksey Kolokoltsev]]|URS}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Sevdalin Marinov]]|BUL|1971}}
+|{{flagathlete|[[He Zhuoqiang]]|CHN}}
+|{{flagathlete|[[Jacek Gutowski]]|POL}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL|1971}}
+|{{flagathlete|[[He Zhuoqiang]]|CHN}}
+|{{flagathlete|[[Traian Cihărean]]|ROU|1965}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL|1971}}
+|{{flagathlete|[[Huang Xiliang]]|CHN}}
+|{{flagathlete|[[Zhang Zairong]]|CHN}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL}}
+|{{flagathlete|[[Sevdalin Minchev]]|BUL}}
+|{{flagathlete|[[Zhang Zairong]]|CHN}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL}}
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Ko Kwang-ku]]|KOR|1984}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL}}
+|{{flagathlete|[[Sevdalin Minchev]]|BUL}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Zhang Xiangsen]]|CHN}}
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Lan Shizhang]]|CHN}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Lan Shizhang]]|CHN}}
+|{{flagathlete|[[Yang Bin (weightlifter)|Yang Bin]]|CHN}}
+|{{flagathlete|[[Wang Shin-yuan]]|TPE}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Om Yun-chol]]|PRK}}
+|{{flagathlete|[[Arli Chontey]]|KAZ}}
+|{{flagathlete|[[Mirco Scarantino]]|ITA}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Om Yun-chol]]|PRK}}
+|{{flagathlete|[[Igor Son]]|KAZ}}
+|{{flagathlete|[[Mansour Al-Saleem]]|KSA}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Arli Chontey]]|KAZ}}
+|{{flagathlete|[[Thada Somboon-uan]]|THA}}
+|{{flagathlete|[[Angel Rusev (weightlifter)|Angel Rusev]]|BUL}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Theerapong Silachai]]|THA}}
+|{{flagathlete|[[Ngô Sơn Đỉnh]]|VIE}}
+|{{flagathlete|[[Kim Yong-ho (weightlifter)|Kim Yong-ho]]|KOR}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Lại Gia Thành]]|VIE}}
+|{{flagathlete|[[Ngô Sơn Đỉnh]]|VIE}}
+|{{flagathlete|[[Natthawat Chomchuen]]|THA}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Natthawat Chomchuen]]|THA}}
+|{{flagathlete|[[Thiago Silva (weightlifter)|Thiago Silva]]|BRA}}
+|{{flagathlete|[[Fernando Agad]]|PHI}}
+|}
+
+==Bantamweight==
+* '''56 kg''': 1947–1991
+* '''59 kg''': 1993–1997
+* '''56 kg''': 1998–2017
+* '''61 kg''': 2018–2024
+* '''60 kg''': 2025–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[Joseph DePietro]]|USA|1912}}
+|{{flagathlete|[[Richard Tom]]|USA|1912}}
+|{{flagathlete|[[Rosaire Smith]]|CAN|1921}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|{{flagathlete|[[Kamal Mahgoub]]|EGY|1922}}
+|{{flagathlete|[[Joseph DePietro]]|USA|1912}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|{{flagathlete|[[Rafael Chimishkyan]]|URS|1936}}
+|{{flagathlete|[[Kamal Mahgoub]]|EGY|1922}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|{{flagathlete|[[Ali Mirzaei (weightlifter)|Ali Mirzaei]]|IRI|1925}}
+|{{flagathlete|[[Kamal Mahgoub]]|EGY|1922}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Ivan Udodov]]|URS|1936}}
+|{{flagathlete|[[Kamal Mahgoub]]|EGY|1922}}
+|{{flagathlete|[[Karel Saitl]]|TCH}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Bakir Farkhutdinov]]|URS|1936}}
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|{{flagathlete|[[Ali Mirzaei (weightlifter)|Ali Mirzaei]]|IRI|1925}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|{{flagathlete|[[Charles Vinci]]|USA|1912}}
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|{{flagathlete|[[Ali Safa-Sonboli]]|IRI|1925}}
+|{{flagathlete|[[Mahmoud Namjoo]]|IRI|1925}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|{{flagathlete|[[Charles Vinci]]|USA|1912}}
+|{{flagathlete|[[Ali Safa-Sonboli]]|IRI|1925}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|{{flagathlete|[[Marian Jankowski]]|POL|1928}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Vladimir Stogov]]|URS}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Aleksey Vakhonin]]|URS}}
+|{{flagathlete|[[Hiroshi Fukuda]]|JPN|1947}}
+|{{flagathlete|[[Shiro Ichinoseki]]|JPN|1947}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Aleksey Vakhonin]]|URS}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Shiro Ichinoseki]]|JPN|1947}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Shiro Ichinoseki]]|JPN|1947}}
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Aleksey Vakhonin]]|URS}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Henryk Trębicki]]|POL|1928}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[Atanas Kirov]]|BUL|1968}}
+|{{flagathlete|[[Hiroshi Ono (weightlifter)|Hiroshi Ono]]|JPN|1947}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Henryk Trębicki]]|POL|1928}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Gennady Chetin]]|URS}}
+|{{flagathlete|[[Henryk Trębicki]]|POL|1928}}
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|{{flagathlete|[[Mohammad Nassiri]]|IRI|1964}}
+|{{flagathlete|[[Gennady Chetin]]|URS}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Atanas Kirov]]|BUL|1971}}
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Koji Miki]]|JPN|1947}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Atanas Kirov]]|BUL|1971}}
+|{{flagathlete|[[Leszek Skorupa]]|POL|1928}}
+|{{flagathlete|[[Jiro Hosotani]]|JPN|1947}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Atanas Kirov]]|BUL|1971}}
+|{{flagathlete|[[Waldemar Korcz]]|POL|1928}}
+|{{flagathlete|[[Karel Prohl]]|TCH}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Norair Nurikyan]]|BUL|1971}}
+|{{flagathlete|[[Grzegorz Cziura]]|POL|1928}}
+|{{flagathlete|[[Kenkichi Ando]]|JPN|1947}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Jiro Hosotani]]|JPN|1947}}
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Chen Manlin]]|CHN}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Daniel Núñez (weightlifter)|Daniel Núñez]]|CUB}}
+|{{flagathlete|[[Marek Seweryn]]|POL|1928}}
+|{{flagathlete|[[Kenkichi Ando]]|JPN|1947}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Anton Kodzhabashev]]|BUL|1971}}
+|{{flagathlete|[[Viktor Veretennikov]]|URS}}
+|{{flagathlete|[[Tadeusz Dembończyk]]|POL|1928}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Daniel Núñez (weightlifter)|Daniel Núñez]]|CUB}}
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[Tadeusz Dembończyk]]|POL}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Anton Kodzhabashev]]|BUL|1971}}
+|{{flagathlete|[[Andreas Letz]]|GDR}}
+|{{flagathlete|[[Nikolay Zakharov]]|URS}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Anton Kodzhabashev]]|BUL|1971}}
+|{{flagathlete|[[Oksen Mirzoyan]]|URS}}
+|{{flagathlete|[[Wu Shude]]|CHN}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Oksen Mirzoyan]]|URS}}
+|{{flagathlete|[[Naim Süleymanoğlu|Naim Suleymanov]]|BUL|1971}}
+|{{flagathlete|[[Andreas Letz]]|GDR}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Wu Shude]]|CHN}}
+|{{flagathlete|[[Lai Runming]]|CHN}}
+|{{flagathlete|[[Masahiro Kotaka]]|JPN|1947}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Neno Terziyski]]|BUL|1971}}
+|{{flagathlete|[[Oksen Mirzoyan]]|URS}}
+|{{flagathlete|[[He Yingqiang]]|CHN}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Mitko Grablev]]|BUL|1971}}
+|{{flagathlete|[[He Yingqiang]]|CHN}}
+|{{flagathlete|[[Oksen Mirzoyan]]|URS}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Neno Terziyski]]|BUL|1971}}
+|{{flagathlete|[[Liu Shoubin]]|CHN}}
+|{{flagathlete|[[Ri Jae-son]]|PRK|1948}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Hafız Süleymanoğlu|Hafiz Suleymanov]]|URS}}
+|{{flagathlete|[[Liu Shoubin]]|CHN}}
+|{{flagathlete|[[He Yingqiang]]|CHN}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Liu Shoubin]]|CHN}}
+|{{flagathlete|[[He Yingqiang]]|CHN}}
+|{{flagathlete|[[Chun Byung-kwan]]|KOR|1984}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Chun Byung-kwan]]|KOR|1984}}
+|{{flagathlete|[[Liu Shoubin]]|CHN}}
+|{{flagathlete|[[Luo Jianming]]|CHN}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Nikolaj Pešalov|Nikolay Peshalov]]|BUL}}
+|{{flagathlete|[[Hafız Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Tang Lingsheng]]|CHN}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Nikolaj Pešalov|Nikolay Peshalov]]|BUL}}
+|{{flagathlete|[[Hafız Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Radostin Panayotov]]|BUL}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Leonidas Sabanis]]|GRE}}
+|{{flagathlete|[[Chun Byung-kwan]]|KOR|1984}}
+|{{flagathlete|[[Nikolaj Pešalov|Nikolay Peshalov]]|BUL}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Stefan Georgiev (weightlifter)|Stefan Georgiev]]|BUL}}
+|{{flagathlete|[[Le Maosheng]]|CHN}}
+|{{flagathlete|[[Sevdalin Minchev]]|BUL}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Lan Shizhang]]|CHN}}
+|{{flagathlete|[[Ivan Ivanov (weightlifter)|Ivan Ivanov]]|BUL}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Adrian Jigău]]|ROU}}
+|{{flagathlete|[[Wang Shin-yuan]]|TPE}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Wang Shin-yuan]]|TPE}}
+|{{flagathlete|[[William Vargas]]|CUB}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Wu Meijin]]|CHN}}
+|{{flagathlete|[[Yang Chin-yi]]|TPE}}
+|{{flagathlete|[[Adrian Jigău]]|ROU}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Wu Meijin]]|CHN}}
+|{{flagathlete|[[Adrian Jigău]]|ROU}}
+|{{flagathlete|[[Sedat Artuç]]|TUR}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Wang Shin-yuan]]|TPE}}
+|{{flagathlete|[[Lee Jong-hoon]]|KOR|1997}}
+|{{flagathlete|[[Hoàng Anh Tuấn]]|VIE}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Li Zheng (weightlifter)|Li Zheng]]|CHN}}
+|{{flagathlete|[[Sergio Álvarez (weightlifter)|Sergio Álvarez]]|CUB}}
+|{{flagathlete|[[Hoàng Anh Tuấn]]|VIE}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Cha Kum-chol]]|PRK}}
+|{{flagathlete|[[Li Zheng (weightlifter)|Li Zheng]]|CHN}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Long Qingquan]]|CHN}}
+|{{flagathlete|[[Wu Jingbiao]]|CHN}}
+|{{flagathlete|[[Sergio Álvarez (weightlifter)|Sergio Álvarez]]|CUB}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Wu Jingbiao]]|CHN}}
+|{{flagathlete|[[Long Qingquan]]|CHN}}
+|{{flagathlete|[[Cha Kum-chol]]|PRK}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Wu Jingbiao]]|CHN}}
+|{{flagathlete|[[Zhao Chaojun]]|CHN}}
+|{{flagathlete|[[Valentin Hristov (weightlifter, born 1994)|Valentin Hristov]]|AZE|1991}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Om Yun-chol]]|PRK}}
+|{{flagathlete|[[Long Qingquan]]|CHN}}
+|{{flagathlete|[[Thạch Kim Tuấn]]|VIE}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Om Yun-chol]]|PRK}}
+|{{flagathlete|[[Thạch Kim Tuấn]]|VIE}}
+|{{flagathlete|[[Long Qingquan]]|CHN}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Om Yun-chol]]|PRK}}
+|{{flagathlete|[[Wu Jingbiao]]|CHN}}
+|{{flagathlete|[[Thạch Kim Tuấn]]|VIE}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Thạch Kim Tuấn]]|VIE}}
+|{{flagathlete|[[Trần Lê Quốc Toàn]]|VIE}}
+|{{flagathlete|[[Carlos Berna]]|COL}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[Li Fabin]]|CHN}}
+|{{flagathlete|[[Qin Fulin]]|CHN}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Li Fabin]]|CHN}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[Francisco Mosquera]]|COL}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Shin Rok]]|KOR}}
+|{{flagathlete|[[Shota Mishvelidze]]|GEO}}
+|{{flagathlete|[[Seraj Al-Saleem]]|KSA}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Li Fabin]]|CHN}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[He Yueji]]|CHN}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Li Fabin]]|CHN}}
+|{{flagathlete|[[Sergio Massidda]]|ITA}}
+|{{flagathlete|[[Ding Hongjie]]|CHN}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Pak Myong-jin]]|PRK}}
+|{{flagathlete|[[Aniq Kasdan]]|MAS}}
+|{{flagathlete|[[Nguyễn Trần Anh Tuấn]]|VIE}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Wang Hao (weightlifter)|Wang Hao]]|CHN}}
+|{{flagathlete|[[Theerapong Silachai]]|THA}}
+|{{flagathlete|[[Pang Un-chol]]|PRK}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Yang Yang (weightlifter)|Yang Yang]]|CHN}}
+|{{flagathlete|[[Pang Un-chol]]|PRK}}
+|{{flagathlete|[[Pak In-song]]|PRK}}
+|}
+
+==Featherweight==
+* '''60 kg''': 1906–1991
+* '''64 kg''': 1993–1997
+* '''62 kg''': 1998–2017
+* '''67 kg''': 2018–2024
+* '''65 kg''': 2025–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1906 World Weightlifting Championships|1906 Lille]]
+|{{flagathlete|[[Daniel de Lapalud]]|SUI}}
+|{{flagathlete|[[Joseph Staen]]|FRA}}
+|{{flagathlete|[[Charles Cellier]]|FRA}}
+|-
+|[[1910 World Weightlifting Championships|1910 Düsseldorf]]
+|{{flagathlete|[[Emil Kliment]]|AUT|empire}}
+|{{flagathlete|[[Alfred Anschütz]]|GER|empire}}
+|{{flagathlete|[[Franz Schmitz (weightlifter)|Franz Schmitz]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Stuttgart]]
+|{{flagathlete|[[Alfred Anschütz]]|GER|empire}}
+|{{flagathlete|[[Emil Kliment]]|AUT|empire}}
+|{{flagathlete|[[Georg Vogel]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Berlin]]
+|{{flagathlete|[[Emil Kliment]]|AUT|empire}}
+|{{flagathlete|[[Jakob Vogt]]|GER|empire}}
+|{{flagathlete|[[Oswald Greth]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Dresden]]
+|{{flagathlete|[[Rudolf Thamme]]|GER|empire}}
+|{{flagathlete|[[Oswald Greth]]|GER|empire}}
+|{{flagathlete|[[Georg Weißbeck]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Vienna]]
+|{{flagathlete|[[Emil Kliment]]|AUT|empire}}
+|{{flagathlete|[[Gustav Kubu]]|AUT|empire}}
+|{{flagathlete|[[Rudolf Meier (weightlifter)|Rudolf Meier]]|AUT|empire}}
+|-
+|[[1913 World Weightlifting Championships|1913 Breslau]]
+|{{flagathlete|[[Emil Kliment]]|AUT|empire}}
+|{{flagathlete|[[Piotr Cherudzinski]]|RUS}}
+|{{flagathlete|[[Georg Vogel]]|GER|empire}}
+|-
+|[[1920 World Weightlifting Championships|1920 Vienna]]
+|{{flagathlete|[[Eugen Wiedmann]]|GER|Weimar}}
+|{{flagathlete|[[Andreas Jaquemont]]|GER|Weimar}}
+|{{flagathlete|[[Gustav Kubu]]|AUT}}
+|-
+|[[1922 World Weightlifting Championships|1922 Tallinn]]
+|{{flagathlete|[[Heinrich Graf]]|SUI}}
+|{{flagathlete|[[Karl Kõiv]]|EST}}
+|{{flagathlete|[[Gustav Ernesaks (weightlifter)|Gustav Ernesaks]]|EST}}
+|-
+|[[1923 World Weightlifting Championships|1923 Vienna]]
+|{{flagathlete|[[Andreas Stadler (weightlifter)|Andreas Stadler]]|AUT}}
+|{{flagathlete|[[Wilhelm Rosinek]]|AUT}}
+|{{flagathlete|[[Emil Kliment]]|AUT}}
+|-
+|[[1937 World Weightlifting Championships|1937 Paris]]
+|{{flagathlete|[[Georg Liebsch]]|GER|Nazi}}
+|{{flagathlete|[[Anton Richter]]|AUT}}
+|{{flagathlete|[[Max Walter (weightlifter)|Max Walter]]|GER|Nazi}}
+|-
+|[[1938 World Weightlifting Championships|1938 Vienna]]
+|{{flagathlete|[[Georg Liebsch]]|GER|Nazi}}
+|{{flagathlete|[[Attilio Bescapè]]|ITA|1861}}
+|{{flagathlete|[[Anton Richter]]|AUT}}
+|-
+|[[1946 World Weightlifting Championships|1946 Paris]]
+|{{flagathlete|[[Arvid Andersson (weightlifter)|Arvid Andersson]]|SWE}}
+|{{flagathlete|[[Mahmoud Fayad]]|EGY|1922}}
+|{{flagathlete|[[Moisey Kasyanik]]|URS|1936}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[Robert Higgins (weightlifter)|Robert Higgins]]|USA|1912}}
+|{{flagathlete|[[Nam Su-il]]|KOR|1945}}
+|{{flagathlete|[[Emerick Ishikawa]]|USA|1912}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[Mahmoud Fayad]]|EGY|1922}}
+|{{flagathlete|[[Johan Runge]]|DEN}}
+|{{flagathlete|[[Max Heral]]|FRA}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[Mahmoud Fayad]]|EGY|1922}}
+|{{flagathlete|[[Yevgeny Lopatin]]|URS|1936}}
+|{{flagathlete|[[Julian Creus]]|GBR}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Said Khalifa Gouda]]|EGY|1922}}
+|{{flagathlete|[[Johan Runge]]|DEN}}
+|{{flagathlete|[[Julian Creus]]|GBR}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Nikolay Saksonov]]|URS|1936}}
+|{{flagathlete|[[Rafael Chimishkyan]]|URS|1936}}
+|{{flagathlete|[[Einar Eriksson]]|SWE}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Rafael Chimishkyan]]|URS|1936}}
+|{{flagathlete|[[Ivan Udodov]]|URS|1936}}
+|{{flagathlete|[[Nil Tun Maung]]|Burma|1948|code=BIR}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Rafael Chimishkyan]]|URS}}
+|{{flagathlete|[[Ivan Udodov]]|URS}}
+|{{flagathlete|[[Kamal Mahgoub]]|EGY|1922}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Yevgeny Minayev]]|URS}}
+|{{flagathlete|[[Sebastiano Mannironi]]|ITA}}
+|{{flagathlete|[[Isaac Berger]]|USA|1912}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Isaac Berger]]|USA|1912}}
+|{{flagathlete|[[Yevgeny Minayev]]|URS}}
+|{{flagathlete|[[Sebastiano Mannironi]]|ITA}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|{{flagathlete|[[Isaac Berger]]|USA|1959}}
+|{{flagathlete|[[Sebastiano Mannironi]]|ITA}}
+|-
+|rowspan=2|[[1961 World Weightlifting Championships|1961 Vienna]]
+|rowspan=2|{{flagathlete|[[Isaac Berger]]|USA}}
+|{{flagathlete|[[Sebastiano Mannironi]]|ITA}}
+|rowspan=2|''Shared silver''
+|-
+|{{flagathlete|[[Yevgeny Minayev]]|URS}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Yevgeny Minayev]]|URS}}
+|{{flagathlete|[[Yevgeny Katsura]]|URS}}
+|{{flagathlete|[[Rudolf Kozłowski]]|POL|1928}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Isaac Berger]]|USA}}
+|{{flagathlete|[[Imre Földi]]|HUN}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Isaac Berger]]|USA}}
+|{{flagathlete|[[Mieczysław Nowak]]|POL|1928}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Mieczysław Nowak]]|POL|1928}}
+|{{flagathlete|[[Rudolf Kozłowski]]|POL|1928}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Mieczysław Nowak]]|POL|1928}}
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Yoshinobu Miyake]]|JPN|1947}}
+|{{flagathlete|[[Dito Shanidze]]|URS}}
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|{{flagathlete|[[Mladen Kuchev]]|BUL|1968}}
+|{{flagathlete|[[Dito Shanidze]]|URS}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Mieczysław Nowak]]|POL|1928}}
+|{{flagathlete|[[Jan Wojnowski]]|POL|1928}}
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Yoshiyuki Miyake]]|JPN|1947}}
+|{{flagathlete|[[Kenkichi Ando]]|JPN|1947}}
+|{{flagathlete|[[Norair Nurikyan]]|BUL|1971}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Norair Nurikyan]]|BUL|1971}}
+|{{flagathlete|[[Dito Shanidze]]|URS}}
+|{{flagathlete|[[János Benedek]]|HUN}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Dito Shanidze]]|URS}}
+|{{flagathlete|[[Norair Nurikyan]]|BUL|1971}}
+|{{flagathlete|[[Jan Wojnowski]]|POL|1928}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Nikolay Kolesnikov (weightlifter)|Nikolay Kolesnikov]]|URS}}
+|{{flagathlete|[[Norair Nurikyan]]|BUL|1971}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Nikolay Kolesnikov (weightlifter)|Nikolay Kolesnikov]]|URS}}
+|{{flagathlete|[[Antoni Pawlak]]|POL|1928}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Nikolay Kolesnikov (weightlifter)|Nikolay Kolesnikov]]|URS}}
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Kazumasa Hirai (weightlifter)|Kazumasa Hirai]]|JPN|1947}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Nikolay Kolesnikov (weightlifter)|Nikolay Kolesnikov]]|URS}}
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Grzegorz Cziura]]|POL|1928}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Nikolay Kolesnikov (weightlifter)|Nikolay Kolesnikov]]|URS}}
+|{{flagathlete|[[Takashi Saito (weightlifter)|Takashi Saito]]|JPN|1947}}
+|{{flagathlete|[[Valentin Todorov]]|BUL|1971}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Marek Seweryn]]|POL|1928}}
+|{{flagathlete|[[Georgi Todorov (weightlifter)|Georgi Todorov]]|BUL|1971}}
+|{{flagathlete|[[Setsuya Goto]]|JPN|1947}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Viktor Mazin]]|URS}}
+|{{flagathlete|[[Stefan Dimitrov (weightlifter)|Stefan Dimitrov]]|BUL|1971}}
+|{{flagathlete|[[Marek Seweryn]]|POL}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Beloslav Manolov]]|BUL|1971}}
+|{{flagathlete|[[Daniel Núñez (weightlifter)|Daniel Núñez]]|CUB}}
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[Andreas Behm]]|GDR}}
+|{{flagathlete|[[Daniel Núñez (weightlifter)|Daniel Núñez]]|CUB}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[Stefan Topurov]]|BUL|1971}}
+|{{flagathlete|[[Gelu Radu]]|ROU|1965}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Chen Weiqiang]]|CHN}}
+|{{flagathlete|[[Gelu Radu]]|ROU|1965}}
+|{{flagathlete|[[Tsai Wen-yee]]|TPE}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Naim Süleymanoğlu|Naum Shalamanov]]|BUL|1971}}
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[Andreas Letz]]|GDR}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Naim Süleymanoğlu|Naum Shalamanov]]|BUL|1971}}
+|{{flagathlete|[[Attila Czanka]]|ROU|1965}}
+|{{flagathlete|[[Andreas Letz]]|GDR}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Stefan Topurov]]|BUL|1971}}
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[Oksen Mirzoyan]]|URS}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Naim Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Nikolaj Pešalov|Nikolay Peshalov]]|BUL|1971}}
+|{{flagathlete|[[Attila Czanka]]|ROU|1965}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Nikolaj Pešalov|Nikolay Peshalov]]|BUL|1971}}
+|{{flagathlete|[[Kim Yong-su (weightlifter)|Kim Yong-su]]|PRK|1948}}
+|{{flagathlete|[[Luo Jianming]]|CHN}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Naim Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Yurik Sarkisyan]]|URS}}
+|{{flagathlete|[[He Yingqiang]]|CHN}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Naim Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Ri Hi-bong]]|PRK}}
+|{{flagathlete|[[Yurik Sarkisyan]]|ARM}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Naim Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Valerios Leonidis]]|GRE}}
+|{{flagathlete|[[Attila Czanka]]|HUN}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Naim Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Valerios Leonidis]]|GRE}}
+|{{flagathlete|[[Peng Song]]|CHN}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Xiao Jiangang]]|CHN}}
+|{{flagathlete|[[Hafız Süleymanoğlu]]|TUR}}
+|{{flagathlete|[[Asif Malikov]]|AZE|1991}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Leonidas Sabanis]]|GRE}}
+|{{flagathlete|[[Nikolaj Pešalov]]|CRO}}
+|{{flagathlete|[[Sevdalin Minchev]]|BUL}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Le Maosheng]]|CHN}}
+|{{flagathlete|[[Leonidas Sabanis]]|GRE}}
+|{{flagathlete|[[Sevdalin Minchev]]|BUL}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Henadzi Aliashchuk]]|BLR|1995}}
+|{{flagathlete|[[Li Yinglong]]|CHN}}
+|{{flagathlete|[[Stefan Georgiev (weightlifter)|Stefan Georgiev]]|BUL}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Im Yong-su]]|PRK}}
+|{{flagathlete|[[Le Maosheng]]|CHN}}
+|{{flagathlete|[[Stefan Georgiev (weightlifter)|Stefan Georgiev]]|BUL}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Halil Mutlu]]|TUR}}
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1980)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Le Maosheng]]|CHN}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Qiu Le]]|CHN}}
+|{{flagathlete|[[Zhang Ping (weightlifter)|Zhang Ping]]|CHN}}
+|{{flagathlete|[[Adrian Jigău]]|ROU}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Qiu Le]]|CHN}}
+|{{flagathlete|[[Óscar Figueroa (weightlifter)|Óscar Figueroa]]|COL}}
+|{{flagathlete|[[Diego Salazar]]|COL}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Yang Fan (weightlifter)|Yang Fan]]|CHN}}
+|{{flagathlete|[[Im Yong-su]]|PRK}}
+|{{flagathlete|[[Ivaylo Filev]]|BUL}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Ding Jianjun]]|CHN}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[Yang Fan (weightlifter)|Yang Fan]]|CHN}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Kim Un-guk]]|PRK}}
+|{{flagathlete|[[Zhang Jie (weightlifter)|Zhang Jie]]|CHN}}
+|{{flagathlete|[[Erol Bilgin]]|TUR}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Zhang Jie (weightlifter)|Zhang Jie]]|CHN}}
+|{{flagathlete|[[Kim Un-guk]]|PRK}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Kim Un-guk]]|PRK}}
+|{{flagathlete|[[Óscar Figueroa (weightlifter)|Óscar Figueroa]]|COL}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Kim Un-guk]]|PRK}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[Ding Jianjun]]|CHN}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Francisco Mosquera]]|COL}}
+|{{flagathlete|[[Óscar Figueroa (weightlifter)|Óscar Figueroa]]|COL}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Francisco Mosquera]]|COL}}
+|{{flagathlete|[[Yoichi Itokazu]]|JPN}}
+|{{flagathlete|[[Shota Mishvelidze]]|GEO}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Huang Minhao]]|CHN}}
+|{{flagathlete|[[Julio Mayora]]|VEN}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Feng Lüdong]]|CHN}}
+|{{flagathlete|[[Pak Jong-ju]]|PRK}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Doston Yokubov]]|UZB}}
+|{{flagathlete|[[Francisco Mosquera]]|COL}}
+|{{flagicon image|RWF Weightlifting logo.png}} [[Zulfat Garaev]] {{Font|{{abbr|(RWF)|Russian Weightlifting Federation}}|size=90%}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Francisco Mosquera]]|COL}}
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Weeraphon Wichuma]]|THA}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Chen Lijun]]|CHN}}
+|{{flagathlete|[[Eko Yuli Irawan]]|INA}}
+|{{flagathlete|[[Gor Sahakyan]]|ARM}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Ri Won-ju]]|PRK}}
+|{{flagathlete|[[Pak Pyol]]|PRK}}
+|{{flagathlete|[[Yusuf Fehmi Genç]]|TUR}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Muhammed Furkan Özbek]]|TUR}}
+|{{flagathlete|[[Pak Myong-jin]]|PRK}}
+|{{flagathlete|[[Hampton Morris]]|USA}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Pak Myong-jin]]|PRK}}
+|{{flagathlete|[[Muhammed Furkan Özbek]]|TUR}}
+|{{flagathlete|[[Hampton Morris]]|USA}}
+|}
+
+==Lightweight==
+* '''67.5 kg''': 1905
+* '''70 kg''': 1906–1913
+* '''67.5 kg''': 1920–1991
+* '''70 kg''': 1993–1997
+* '''69 kg''': 1998–2017
+* '''73 kg''': 2018–2024
+* '''71 kg''': 2025
+* '''70 kg''': 2026–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1905 World Weightlifting Championships|1905 Berlin]]
+|{{flagathlete|[[Nikolaus Winkler]]|GER|empire}}
+|{{flagathlete|[[Albert Hansen (weightlifter)|Albert Hansen]]|GER|empire}}
+|{{flagathlete|[[Paul Grimm (weightlifter)|Paul Grimm]]|GER|empire}}
+|-
+|rowspan=2|[[1905 World Weightlifting Championships|1905 Paris]]
+|rowspan=2|{{flagathlete|[[Pierre Buisson]]|FRA}}
+|rowspan=2|{{flagathlete|[[Charles Liébault]]|FRA}}
+|{{flagathlete|[[Marcel Bouteiller]]|FRA}}
+|-
+|{{flagathlete|[[Robert Fredon]]|FRA}}
+|-
+|[[1906 World Weightlifting Championships|1906 Lille]]
+|{{flagathlete|[[Georges Lorthiois]]|FRA}}
+|{{flagathlete|[[Pierre Slosse]]|FRA}}
+|{{flagathlete|[[Arthur Fessler]]|SUI}}
+|-
+|[[1907 World Weightlifting Championships|1907 Frankfurt]]
+|{{flagathlete|[[Johannes Zebrowsky]]|GER|empire}}
+|{{flagathlete|[[Virgile Guerraz]]|SUI}}
+|{{flagathlete|[[Heinrich Glenzer]]|GER|empire}}
+|-
+|[[1910 World Weightlifting Championships|1910 Düsseldorf]]
+|{{flagathlete|[[Eugen Ruhland]]|GER|empire}}
+|{{flagathlete|[[Karl Swoboda (lightweight weightlifter)|Karl Swoboda]]|AUT|empire}}
+|{{flagathlete|[[Josef Schwabl]]|AUT|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Stuttgart]]
+|{{flagathlete|[[Ulrich Blaser]]|SUI}}
+|{{flagathlete|[[Franz Komarek]]|AUT|empire}}
+|{{flagathlete|[[Peter Reinmuth]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Berlin]]
+|{{flagathlete|[[Josef Schwabl]]|AUT|empire}}
+|{{flagathlete|[[Albert Meyer (weightlifter)|Albert Meyer]]|GER|empire}}
+|{{flagathlete|[[Paul Gnauk]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Dresden]]
+|{{flagathlete|[[Albert Meyer (weightlifter)|Albert Meyer]]|GER|empire}}
+|{{flagathlete|[[Nikolaus Winkler]]|GER|empire}}
+|{{flagathlete|[[Max Kempe]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Vienna]]
+|{{flagathlete|[[Franz Komarek]]|AUT|empire}}
+|{{flagathlete|[[Josef Schwabl]]|AUT|empire}}
+|{{flagathlete|[[Leopold Butzek]]|AUT|empire}}
+|-
+|[[1913 World Weightlifting Championships|1913 Breslau]]
+|{{flagathlete|[[Wilhelm Köhler]]|GER|empire}}
+|{{flagathlete|[[Karl Samfaß]]|GER|empire}}
+|{{flagathlete|[[Karl Swoboda (lightweight weightlifter)|Karl Swoboda]]|AUT|empire}}
+|-
+|[[1920 World Weightlifting Championships|1920 Vienna]]
+|{{flagathlete|[[Philipp List]]|GER|Weimar}}
+|{{flagathlete|[[Josef Zimmermann]]|GER|Weimar}}
+|{{flagathlete|[[Karl Palkowitz]]|AUT}}
+|-
+|[[1922 World Weightlifting Championships|1922 Tallinn]]
+|{{flagathlete|[[Alfred Neuland]]|EST}}
+|{{flagathlete|[[Eduard Vanaaseme]]|EST}}
+|{{flagathlete|[[Voldemar Noormägi]]|EST}}
+|-
+|[[1923 World Weightlifting Championships|1923 Vienna]]
+|{{flagathlete|[[Rudolf Edinger]]|AUT}}
+|{{flagathlete|[[Heinrich Baumann]]|GER|Weimar}}
+|{{flagathlete|[[Bohumil Durdis]]|TCH}}
+|-
+|[[1937 World Weightlifting Championships|1937 Paris]]
+|{{flagathlete|[[Tony Terlazzo]]|USA|1912}}
+|{{flagathlete|[[Robert Fein]]|AUT}}
+|{{flagathlete|[[Karl Jansen]]|GER|Nazi}}
+|-
+|[[1938 World Weightlifting Championships|1938 Vienna]]
+|{{flagathlete|[[Tony Terlazzo]]|USA|1912}}
+|{{flagathlete|[[Attia Hamouda]]|EGY|1922}}
+|{{flagathlete|[[Karl Schwitalle]]|GER|Nazi}}
+|-
+|[[1946 World Weightlifting Championships|1946 Paris]]
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|{{flagathlete|[[Vladimir Svetilko]]|URS|1936}}
+|{{flagathlete|[[Georgi Popov (weightlifter)|Georgi Popov]]|URS|1936}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[John Stuart (weightlifter)|John Stuart]]|CAN|1921}}
+|{{flagathlete|[[George Espeut]]|GBR}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[Ibrahim Shams]]|EGY|1922}}
+|{{flagathlete|[[Joe Pitman]]|USA|1912}}
+|{{flagathlete|[[Arvid Andersson (weightlifter)|Arvid Andersson]]|SWE}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[Joe Pitman]]|USA|1912}}
+|{{flagathlete|[[Attia Hamouda]]|EGY|1922}}
+|{{flagathlete|[[Vladimir Svetilko]]|URS|1936}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Ibrahim Shams]]|EGY|1922}}
+|{{flagathlete|[[Joe Pitman]]|USA|1912}}
+|{{flagathlete|[[Hassan Ferdos]]|IRI|1925}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Dmitry Ivanov (weightlifter)|Dmitry Ivanov]]|URS|1936}}
+|{{flagathlete|[[Said Khalifa Gouda]]|EGY|1922}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Dmitry Ivanov (weightlifter)|Dmitry Ivanov]]|URS|1936}}
+|{{flagathlete|[[Said Khalifa Gouda]]|EGY|1922}}
+|{{flagathlete|[[Josef Tauchner]]|AUT}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Nikolay Kostylev]]|URS}}
+|{{flagathlete|[[Said Khalifa Gouda]]|EGY|1922}}
+|{{flagathlete|[[Nil Tun Maung]]|Burma|1948|code=BIR}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Viktor Bushuev]]|URS}}
+|{{flagathlete|[[Ivan Abadzhiev]]|BUL|1948}}
+|{{flagathlete|[[Jan Czepułkowski]]|POL|1928}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Viktor Bushuev]]|URS}}
+|{{flagathlete|[[Luciano De Genova]]|ITA}}
+|{{flagathlete|[[Henrik Tamraz]]|IRI|1925}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Viktor Bushuev]]|URS}}
+|{{flagathlete|[[Akop Faradzhyan]]|URS}}
+|{{flagathlete|[[Abdul-Wahid Aziz]]|IRQ|1959}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Sergey Lopatin (weightlifter, born 1939)|Sergey Lopatin]]|URS}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Vladimir Kaplunov]]|URS}}
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Vladimir Kaplunov]]|URS}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Vladimir Kaplunov]]|URS}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|{{flagathlete|[[Vladimir Kaplunov]]|URS}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Yevgeny Katsura]]|URS}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|{{flagathlete|[[Parviz Jalayer]]|IRI|1964}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Parviz Jalayer]]|IRI|1964}}
+|{{flagathlete|[[Marian Zieliński]]|POL|1928}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[János Bagócs]]|HUN}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[János Bagócs]]|HUN}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Mukharby Kirzhinov]]|URS}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Mukharby Kirzhinov]]|URS}}
+|{{flagathlete|[[Mladen Kuchev]]|BUL|1971}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Mukharby Kirzhinov]]|URS}}
+|{{flagathlete|[[Mladen Kuchev]]|BUL|1971}}
+|{{flagathlete|[[Petar Yanev]]|BUL|1971}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Petro Korol]]|URS}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|{{flagathlete|[[Nasrollah Dehnavi]]|IRI|1964}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Petro Korol]]|URS}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|{{flagathlete|[[Mladen Kuchev]]|BUL|1971}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Petro Korol]]|URS}}
+|{{flagathlete|[[Daniel Senet]]|FRA}}
+|{{flagathlete|[[Kazimierz Czarnecki (weightlifter)|Kazimierz Czarnecki]]|POL|1928}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Roberto Urrutia]]|CUB}}
+|{{flagathlete|[[Sergey Pevsner]]|URS}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Zbigniew Kaczmarek (weightlifter)|Zbigniew Kaczmarek]]|POL|1928}}
+|{{flagathlete|[[Günter Ambraß]]|GDR}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Joachim Kunz]]|GDR}}
+|{{flagathlete|[[Daniel Senet]]|FRA}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Joachim Kunz]]|GDR}}
+|{{flagathlete|[[Mincho Pashov]]|BUL|1971}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Joachim Kunz]]|GDR}}
+|{{flagathlete|[[Mincho Pashov]]|BUL|1971}}
+|{{flagathlete|[[Daniel Senet]]|FRA}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Piotr Mandra]]|POL}}
+|{{flagathlete|[[Virgil Dociu]]|ROU|1965}}
+|{{flagathlete|[[Zhao Xinmin]]|CHN}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Joachim Kunz]]|GDR}}
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Andreas Behm]]|GDR}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Yao Jingyuan]]|CHN}}
+|{{flagathlete|[[Andrei Socaci]]|ROU|1965}}
+|{{flagathlete|[[Jouni Grönman]]|FIN}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Mikhail Petrov (weightlifter)|Mikhail Petrov]]|BUL|1971}}
+|{{flagathlete|[[Veselin Galabarov]]|BUL|1971}}
+|{{flagathlete|[[Yao Jingyuan]]|CHN}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Mikhail Petrov (weightlifter)|Mikhail Petrov]]|BUL|1971}}
+|{{flagathlete|[[Stefan Topurov]]|BUL|1971}}
+|{{flagathlete|[[Marek Seweryn]]|POL}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Mikhail Petrov (weightlifter)|Mikhail Petrov]]|BUL|1971}}
+|{{flagathlete|[[Andreas Behm]]|GDR}}
+|{{flagathlete|[[Israel Militosyan]]|URS}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Israel Militosyan]]|URS}}
+|{{flagathlete|[[Yoto Yotov]]|BUL|1971}}
+|{{flagathlete|[[Kim Myong-nam]]|PRK|1948}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Kim Myong-nam]]|PRK|1948}}
+|{{flagathlete|[[Yoto Yotov]]|BUL|1971}}
+|{{flagathlete|[[Ri Hi-bong]]|PRK|1948}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Yoto Yotov]]|BUL}}
+|{{flagathlete|[[Israel Militosyan]]|URS}}
+|{{flagathlete|[[Kim Myong-nam]]|PRK|1948}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Yoto Yotov]]|BUL}}
+|{{flagathlete|[[Ergün Batmaz]]|TUR}}
+|{{flagathlete|[[Andreas Behm]]|GER}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Fedail Güler]]|TUR}}
+|{{flagathlete|[[Yoto Yotov]]|BUL}}
+|{{flagathlete|[[Angel Genchev]]|BUL}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Zhan Xugang]]|CHN}}
+|{{flagathlete|[[Fedail Güler]]|TUR}}
+|{{flagathlete|[[Ergün Batmaz]]|TUR}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Zlatan Vanev]]|BUL}}
+|{{flagathlete|[[Zhan Xugang]]|CHN}}
+|{{flagathlete|[[Wan Jianhui]]|CHN}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Plamen Zhelyazkov]]|BUL}}
+|{{flagathlete|[[Georgios Tzelilis]]|GRE}}
+|{{flagathlete|[[Wan Jianhui]]|CHN}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Galabin Boevski]]|BUL}}
+|{{flagathlete|[[Georgios Tzelilis]]|GRE}}
+|{{flagathlete|[[Valerios Leonidis]]|GRE}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Galabin Boevski]]|BUL}}
+|{{flagathlete|[[Georgios Tzelilis]]|GRE}}
+|{{flagathlete|[[Reyhan Arabacıoğlu]]|TUR}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Zhang Guozheng]]|CHN}}
+|{{flagathlete|[[Chen Chufu]]|CHN}}
+|{{flagathlete|[[Youssef Sbai]]|TUN}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Zhang Guozheng]]|CHN}}
+|{{flagathlete|[[Lee Bae-young]]|KOR|1997}}
+|{{flagathlete|[[Turan Mirzayev]]|AZE|1991}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1980)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Lee Bae-young]]|KOR|1997}}
+|{{flagathlete|[[Vencelas Dabaya]]|FRA}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Vencelas Dabaya]]|FRA}}
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1980)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Demir Demirev]]|BUL}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Zhang Guozheng]]|CHN}}
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1980)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Demir Demirev]]|BUL}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Liao Hui (weightlifter)|Liao Hui]]|CHN}}
+|{{flagathlete|[[Arakel Mirzoyan]]|ARM}}
+|{{flagathlete|[[Triyatno]]|INA}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Mete Binay]]|TUR}}
+|{{flagathlete|[[Armen Ghazaryan]]|RUS}}
+|{{flagathlete|[[Triyatno]]|INA}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Tang Deshang]]|CHN}}
+|{{flagathlete|[[Oleg Chen]]|RUS}}
+|{{flagathlete|[[Wu Chao (weightlifter)|Wu Chao]]|CHN}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Liao Hui (weightlifter)|Liao Hui]]|CHN}}
+|{{flagathlete|[[Oleg Chen]]|RUS}}
+|{{flagathlete|[[Kim Myong-hyok]]|PRK}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Liao Hui (weightlifter)|Liao Hui]]|CHN}}
+|{{flagathlete|[[Mohamed Ehab]]|EGY}}
+|{{flagathlete|[[Kim Myong-hyok]]|PRK}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1993)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Oleg Chen]]|RUS}}
+|{{flagathlete|[[Daniyar İsmayilov]]|TUR}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Won Jeong-sik]]|KOR}}
+|{{flagathlete|[[Tairat Bunsuk]]|THA}}
+|{{flagathlete|[[Bernardin Matam]]|FRA}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1993)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[Won Jeong-sik]]|KOR}}
+|{{flagathlete|[[Vadzim Likharad]]|BLR}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Shi Zhiyong (weightlifter, born 1993)|Shi Zhiyong]]|CHN}}
+|{{flagathlete|[[O Kang-chol]]|PRK}}
+|{{flagathlete|[[Bozhidar Andreev]]|BUL}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Rahmat Erwin Abdullah]]|INA}}
+|{{flagathlete|[[Briken Calja]]|ALB}}
+|{{flagathlete|[[Suttipong Jeeram]]|THA}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Rahmat Erwin Abdullah]]|INA}}
+|{{flagathlete|[[Rizki Juniansyah]]|INA}}
+|{{flagathlete|[[Alexey Churkin]]|KAZ}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Weeraphon Wichuma]]|THA}}
+|{{flagathlete|[[Wei Yinting]]|CHN}}
+|{{flagathlete|[[Muhammed Furkan Özbek]]|TUR}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Ri Ryong-hyon]]|PRK}}
+|{{flagathlete|[[Rizki Juniansyah]]|INA}}
+|{{flagathlete|[[Zhong Zhiguang]]|CHN}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Weeraphon Wichuma]]|THA}}
+|{{flagathlete|[[Masanori Miyamoto]]|JPN}}
+|{{flagathlete|[[He Yueji]]|CHN}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Pak Pyol]]|PRK}}
+|{{flagathlete|[[Ri Won-ju]]|PRK}}
+|{{flagathlete|[[He Baozhen]]|CHN}}
+|}
+
+==Middleweight==
+* '''80 kg''': 1905–1913
+* '''75 kg''': 1920–1991
+* '''76 kg''': 1993–1997
+* '''77 kg''': 1998–2017
+* '''81 kg''': 2018–2024
+* '''79 kg''': 2025
+* '''75 kg''': 2026–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1905 World Weightlifting Championships|1905 Berlin]]
+|{{flagathlete|[[Otto Walther]]|GER|empire}}
+|{{flagathlete|[[Josef Lindinger]]|GER|empire}}
+|{{flagathlete|[[Edmund Danzer]]|AUT|empire}}
+|-
+|[[1905 World Weightlifting Championships|1905 Paris]]
+|{{flagathlete|[[André Dufour (weightlifter)|André Dufour]]|FRA}}
+|{{flagathlete|[[Miche Blayac]]|FRA}}
+|{{flagathlete|[[Roger Morbu]]|FRA}}
+|-
+|[[1906 World Weightlifting Championships|1906 Lille]]
+|{{flagathlete|[[Albert Deroubaix]]|FRA}}
+|{{flagathlete|[[Louis Vasseur]]|FRA}}
+|{{flagathlete|[[Gustave Lacroix]]|FRA}}
+|-
+|[[1907 World Weightlifting Championships|1907 Frankfurt]]
+|{{flagathlete|[[Andreas Lutz (weightlifter)|Andreas Lutz]]|GER|empire}}
+|{{flagathlete|[[Johann Formberger]]|GER|empire}}
+|{{flagathlete|[[Hans Abraham (weightlifter)|Hans Abraham]]|GER|empire}}
+|-
+|[[1908 World Weightlifting Championships|1908 Vienna]]
+|{{flagathlete|[[Johann Eibel]]|AUT|empire}}
+|{{flagathlete|[[Anton Nejedlik]]|AUT|empire}}
+|{{flagathlete|[[Johann Staudinger]]|AUT|empire}}
+|-
+|[[1909 World Weightlifting Championships|1909 Vienna]]
+|{{flagathlete|[[Johann Eibel]]|AUT|empire}}
+|{{flagathlete|[[Josef Hofböck]]|AUT|empire}}
+|{{flagathlete|[[Anton Lenz]]|AUT|empire}}
+|-
+|[[1910 World Weightlifting Championships|1910 Düsseldorf]]
+|{{flagathlete|[[Hans Abraham (weightlifter)|Hans Abraham]]|GER|empire}}
+|{{flagathlete|[[Karl Ackermann]]|GER|empire}}
+|{{flagathlete|[[Rudolf Oswald]]|AUT|empire}}
+|-
+|[[1910 World Weightlifting Championships|1910 Vienna]]
+|{{flagathlete|[[Leopold Hennermüller]]|AUT|empire}}
+|{{flagathlete|[[Johann Eibel]]|AUT|empire}}
+|{{flagathlete|[[Leopold Bartasek]]|AUT|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Stuttgart]]
+|{{flagathlete|[[Leopold Hennermüller]]|AUT|empire}}
+|{{flagathlete|[[Eugen Ruhland]]|GER|empire}}
+|{{flagathlete|[[Andreas Lutz (weightlifter)|Andreas Lutz]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Berlin]]
+|{{flagathlete|[[Rudolf Oswald]]|AUT|empire}}
+|{{flagathlete|[[Leopold Hennermüller]]|AUT|empire}}
+|{{flagathlete|[[Peter Haase (weightlifter)|Peter Haase]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Dresden]]
+|{{flagathlete|[[Hans Abraham (weightlifter)|Hans Abraham]]|GER|empire}}
+|{{flagathlete|[[Beertye Berculon]]|NED}}
+|{{flagathlete|[[August Stubner]]|AUT|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Vienna]]
+|{{flagathlete|[[Leopold Hennermüller]]|AUT|empire}}
+|{{flagathlete|[[Ulrich Blaser]]|SUI}}
+|{{flagathlete|[[August Stubner]]|AUT|empire}}
+|-
+|[[1913 World Weightlifting Championships|1913 Breslau]]
+|{{flagathlete|[[Leopold Hennermüller]]|AUT|empire}}
+|{{flagathlete|[[Hans Abraham (weightlifter)|Hans Abraham]]|GER|empire}}
+|{{flagathlete|[[Josef Buchegger]]|AUT|empire}}
+|-
+|[[1920 World Weightlifting Championships|1920 Vienna]]
+|{{flagathlete|[[Karl Stritesky]]|AUT}}
+|{{flagathlete|[[Ulrich Blaser]]|SUI}}
+|{{flagathlete|[[Josef Kammerer]]|AUT}}
+|-
+|[[1922 World Weightlifting Championships|1922 Tallinn]]
+|{{flagathlete|[[Saul Hallap]]|EST}}
+|{{flagathlete|[[Alberts Ozoliņš]]|LAT}}
+|{{flagathlete|[[Alfred Puusaag]]|EST}}
+|-
+|[[1923 World Weightlifting Championships|1923 Vienna]]
+|{{flagathlete|[[Karl Freiberger]]|AUT}}
+|{{flagathlete|[[Leopold Friedrich]]|AUT}}
+|{{flagathlete|[[Alberts Ozoliņš]]|LAT}}
+|-
+|[[1937 World Weightlifting Championships|1937 Paris]]
+|{{flagathlete|[[John Terpak]]|USA|1912}}
+|{{flagathlete|[[Adolf Wagner (weightlifter)|Adolf Wagner]]|GER|Nazi}}
+|{{flagathlete|[[Hans Valla]]|AUT}}
+|-
+|[[1938 World Weightlifting Championships|1938 Vienna]]
+|{{flagathlete|[[Adolf Wagner (weightlifter)|Adolf Wagner]]|GER|Nazi}}
+|{{flagathlete|[[Rudolf Ismayr]]|GER|Nazi}}
+|{{flagathlete|[[John Terpak]]|USA|1912}}
+|-
+|[[1946 World Weightlifting Championships|1946 Paris]]
+|{{flagathlete|[[Khadr El-Touni]]|EGY|1922}}
+|{{flagathlete|[[John Terpak]]|USA|1912}}
+|{{flagathlete|[[Frank Spellman]]|USA|1912}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|{{flagathlete|[[Frank Spellman]]|USA|1912}}
+|{{flagathlete|[[Kim Sung-jip]]|KOR|1945}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[Khadr El-Touni]]|EGY|1922}}
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Hassan Rahnavardi]]|IRI|1925}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[Khadr El-Touni]]|EGY|1922}}
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Vladimir Pushkarev]]|URS|1936}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Dave Sheppard]]|USA|1912}}
+|{{flagathlete|[[Khadr El-Touni]]|EGY|1922}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Tommy Kono]]|USA|1912}}
+|{{flagathlete|[[Dave Sheppard]]|USA|1912}}
+|{{flagathlete|[[Yury Duganov]]|URS|1936}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Fyodor Bogdanovsky]]|URS|1936}}
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Pete George]]|USA|1912}}
+|{{flagathlete|[[Fyodor Bogdanovsky]]|URS}}
+|{{flagathlete|[[Ingemar Franzén]]|SWE}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Tommy Kono]]|USA|1912}}
+|{{flagathlete|[[Fyodor Bogdanovsky]]|URS}}
+|{{flagathlete|[[Jan Bochenek]]|POL|1928}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Tommy Kono]]|USA|1912}}
+|{{flagathlete|[[Fyodor Bogdanovsky]]|URS}}
+|{{flagathlete|[[Marcel Paterni]]|FRA}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Tommy Kono]]|USA|1959}}
+|{{flagathlete|[[Fyodor Bogdanovsky]]|URS}}
+|{{flagathlete|[[Jan Bochenek]]|POL|1928}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Aleksandr Kurynov]]|URS}}
+|{{flagathlete|[[Győző Veres]]|HUN}}
+|{{flagathlete|[[Marcel Paterni]]|FRA}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Aleksandr Kurynov]]|URS}}
+|{{flagathlete|[[Mihály Huszka]]|HUN}}
+|{{flagathlete|[[Mohammad Ami-Tehrani]]|IRI|1925}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Aleksandr Kurynov]]|URS}}
+|{{flagathlete|[[Mihály Huszka]]|HUN}}
+|{{flagathlete|[[Hans Zdražila]]|TCH}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Hans Zdražila]]|TCH}}
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Masushi Ouchi]]|JPN|1947}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Werner Dittrich]]|GDR}}
+|{{flagathlete|[[Aleksandr Kurynov]]|URS}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Waldemar Baszanowski]]|POL|1928}}
+|{{flagathlete|[[Werner Dittrich]]|GDR}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Masushi Ouchi]]|JPN|1947}}
+|{{flagathlete|[[Károly Bakos]]|HUN}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Gábor Szarvas]]|HUN}}
+|{{flagathlete|[[Juhani Mursu]]|FIN}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Viktor Kurentsov]]|URS}}
+|{{flagathlete|[[Leif Jenssen]]|NOR}}
+|{{flagathlete|[[Gábor Szarvas]]|HUN}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Vladimir Kanygin]]|URS}}
+|{{flagathlete|[[Leif Jenssen]]|NOR}}
+|{{flagathlete|[[Anselmo Silvino]]|ITA}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Yordan Bikov]]|BUL|1971}}
+|{{flagathlete|[[Mohamed Tarabulsi]]|LBN|1943}}
+|{{flagathlete|[[Anselmo Silvino]]|ITA}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Nedelcho Kolev]]|BUL|1971}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|{{flagathlete|[[András Stark]]|HUN}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Nedelcho Kolev]]|BUL|1971}}
+|{{flagathlete|[[Rumen Rusev]]|BUL|1971}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|{{flagathlete|[[Yordan Mitkov]]|BUL|1971}}
+|{{flagathlete|[[Nedelcho Kolev]]|BUL|1971}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Yordan Mitkov]]|BUL|1971}}
+|{{flagathlete|[[Vardan Militosyan]]|URS}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|{{flagathlete|[[Günter Schliwka]]|GDR}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Roberto Urrutia]]|CUB}}
+|{{flagathlete|[[Vardan Militosyan]]|URS}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Roberto Urrutia]]|CUB}}
+|{{flagathlete|[[Nedelcho Kolev]]|BUL|1971}}
+|{{flagathlete|[[Peter Wenzel (weightlifter)|Peter Wenzel]]|GDR}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[Oleksandr Perviy|Aleksandr Pervy]]|URS}}
+|{{flagathlete|[[Nedelcho Kolev]]|BUL|1971}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Oleksandr Perviy|Aleksandr Pervy]]|URS}}
+|{{flagathlete|[[Julio Echenique]]|CUB}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Yanko Rusev]]|BUL|1971}}
+|{{flagathlete|[[Mincho Pashov]]|BUL|1971}}
+|{{flagathlete|[[Vladimir Mikhalev (weightlifter)|Vladimir Mikhalev]]|URS}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Aleksandar Varbanov]]|BUL|1971}}
+|{{flagathlete|[[Vladimir Kuznetsov (weightlifter, born 1963)|Vladimir Kuznetsov]]|URS}}
+|{{flagathlete|[[Zdravko Stoichkov]]|BUL|1971}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Karl-Heinz Radschinsky]]|FRG}}
+|{{flagathlete|[[Jacques Demers (weightlifter)|Jacques Demers]]|CAN}}
+|{{flagathlete|[[Dragomir Cioroslan]]|ROU|1965}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Aleksandar Varbanov]]|BUL|1971}}
+|{{flagathlete|[[Mincho Pashov]]|BUL|1971}}
+|{{flagathlete|[[Andrei Socaci]]|ROU|1965}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Aleksandar Varbanov]]|BUL|1971}}
+|{{flagathlete|[[Borislav Gidikov]]|BUL|1971}}
+|{{flagathlete|[[Andrei Socaci]]|ROU|1965}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Borislav Gidikov]]|BUL|1971}}
+|{{flagathlete|[[Aleksandar Varbanov]]|BUL|1971}}
+|{{flagathlete|[[Ingo Steinhöfel]]|GDR}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Altymyrat Orazdurdyýew|Altimurat Orazdurdiev]]|URS}}
+|{{flagathlete|[[Pablo Lara (weightlifter)|Pablo Lara]]|CUB}}
+|{{flagathlete|[[Jon Chol-ho]]|PRK|1948}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Tudor Casapu]]|URS}}
+|{{flagathlete|[[Andrei Socaci]]|ROU}}
+|{{flagathlete|[[Yordan Yordanov (weightlifter)|Yordan Yordanov]]|BUL|1971}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Pablo Lara (weightlifter)|Pablo Lara]]|CUB}}
+|{{flagathlete|[[Roman Sevasteyev]]|URS}}
+|{{flagathlete|[[Tudor Casapu]]|URS}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Altymyrat Orazdurdyýew]]|TKM|1992}}
+|{{flagathlete|[[Ruslan Savchenko]]|UKR}}
+|{{flagathlete|[[Kim Myong-nam]]|PRK}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Pablo Lara (weightlifter)|Pablo Lara]]|CUB}}
+|{{flagathlete|[[Ingo Steinhöfel]]|GER}}
+|{{flagathlete|[[Ruslan Savchenko]]|UKR}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Pablo Lara (weightlifter)|Pablo Lara]]|CUB}}
+|{{flagathlete|[[Yoto Yotov]]|BUL}}
+|{{flagathlete|[[Viktor Mitrou]]|GRE}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Yoto Yotov]]|BUL}}
+|{{flagathlete|[[Georgi Gardev]]|BUL}}
+|{{flagathlete|[[Waldemar Kosiński]]|POL}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Zlatan Vanev]]|BUL}}
+|{{flagathlete|[[Badr Salem Nayef|Petar Tanev]]|BUL}}
+|{{flagathlete|[[Mehmet Yılmaz (weightlifter)|Mehmet Yılmaz]]|TUR}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Badr Salem Nayef]]|QAT}}
+|{{flagathlete|[[Viktor Mitrou]]|GRE}}
+|{{flagathlete|[[Plamen Zhelyazkov]]|BUL}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Nader Sufyan Abbas]]|QAT}}
+|{{flagathlete|[[Oleg Perepetchenov]]|RUS}}
+|{{flagathlete|[[Mohammad Hossein Barkhah]]|IRI}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Georgi Markov (weightlifter)|Georgi Markov]]|BUL}}
+|{{flagathlete|[[Oleg Perepetchenov]]|RUS}}
+|{{flagathlete|[[Mohammad Hossein Barkhah]]|IRI}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Mohammad Ali Falahatinejad]]|IRI}}
+|{{flagathlete|[[Reyhan Arabacıoğlu]]|TUR}}
+|{{flagathlete|[[Li Hongli]]|CHN}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Li Hongli]]|CHN}}
+|{{flagathlete|[[Sebastian Dogariu]]|ROU}}
+|{{flagathlete|[[Nader Sufyan Abbas]]|QAT}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Taner Sağır]]|TUR}}
+|{{flagathlete|[[Li Hongli]]|CHN}}
+|{{flagathlete|[[Ara Khachatryan]]|ARM}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Ivan Stoitsov]]|BUL}}
+|{{flagathlete|[[Gevorg Davtyan]]|ARM}}
+|{{flagathlete|[[Li Hongli]]|CHN}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Tigran Gevorg Martirosyan|Tigran Martirosyan]]|ARM}}
+|{{flagathlete|[[Su Dajin]]|CHN}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Tigran Gevorg Martirosyan|Tigran Martirosyan]]|ARM}}
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Tarek Yehia (weightlifter)|Tarek Yehia]]|EGY}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Su Dajin]]|CHN}}
+|{{flagathlete|[[Sa Jae-hyouk]]|KOR}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Kim Kwang-song]]|PRK}}
+|{{flagathlete|[[Ulugbek Alimov]]|UZB}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Zhong Guoshun]]|CHN}}
+|{{flagathlete|[[Kim Kwang-song]]|PRK}}
+|{{flagathlete|[[Kirill Pavlov (weightlifter)|Kirill Pavlov]]|KAZ}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Nijat Rahimov]]|KAZ}}
+|{{flagathlete|[[Mohamed Ehab]]|EGY}}
+|{{flagathlete|[[Andranik Karapetyan]]|ARM}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Mohamed Ehab]]|EGY}}
+|{{flagathlete|[[Rejepbaý Rejepow]]|TKM}}
+|{{flagathlete|[[Harrison Maurus]]|USA}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Mohamed Ehab]]|EGY}}
+|{{flagathlete|[[Li Dayin]]|CHN}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Lü Xiaojun]]|CHN}}
+|{{flagathlete|[[Li Dayin]]|CHN}}
+|{{flagathlete|[[Brayan Rodallegas]]|COL}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Karlos Nasar]]|BUL}}
+|{{flagathlete|[[Mirmostafa Javadi]]|IRI}}
+|{{flagathlete|[[Marin Robu]]|MDA}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Li Dayin]]|CHN}}
+|{{flagathlete|[[Rejepbaý Rejepow]]|TKM}}
+|{{flagathlete|[[Kim Woo-jae]]|KOR}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Oscar Reyes]]|ITA}}
+|{{flagathlete|[[Rahmat Erwin Abdullah]]|INA}}
+|{{flagathlete|[[Mukhammadkodir Toshtemirov]]|UZB}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Ri Chong-song]]|PRK}}
+|{{flagathlete|[[Alexey Churkin]]|KAZ}}
+|{{flagathlete|[[Mukhammadkodir Toshtemirov]]|UZB}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Rizki Juniansyah]]|INA}}
+|{{flagathlete|[[Ri Chong-song]]|PRK}}
+|{{flagathlete|[[Abdelrahman Younes]]|EGY}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Ri Ryong-hyon]]|PRK}}
+|{{flagathlete|[[Rahmat Erwin Abdullah]]|INA}}
+|{{flagathlete|[[Weeraphon Wichuma]]|THA}}
+|}
+
+==Light heavyweight==
+* '''82.5 kg''': 1920–1991
+* '''83 kg''': 1993–1997
+* '''85 kg''': 1998–2017
+* '''89 kg''': 2018–2024
+* '''88 kg''': 2025
+* '''85 kg''': 2026–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1920 World Weightlifting Championships|1920 Vienna]]
+|{{flagathlete|[[Josef Straßberger]]|GER|Weimar}}
+|{{flagathlete|[[Franz Zuba]]|AUT}}
+|{{flagathlete|[[Leopold Hennermüller]]|AUT}}
+|-
+|[[1922 World Weightlifting Championships|1922 Tallinn]]
+|{{flagathlete|[[Roger François]]|FRA}}
+|{{flagathlete|[[Johannes Toom]]|EST}}
+|{{flagathlete|[[Rudolf Tihane]]|EST}}
+|-
+|[[1923 World Weightlifting Championships|1923 Vienna]]
+|{{flagathlete|[[Jaroslav Skobla]]|TCH}}
+|{{flagathlete|[[Sebastian Haberl]]|AUT}}
+|{{flagathlete|[[August Böhnel]]|AUT}}
+|-
+|[[1937 World Weightlifting Championships|1937 Paris]]
+|{{flagathlete|[[Fritz Haller (weightlifter)|Fritz Haller]]|AUT}}
+|{{flagathlete|[[Louis Hostin]]|FRA}}
+|{{flagathlete|[[Anton Gietl]]|GER|Nazi}}
+|-
+|[[1938 World Weightlifting Championships|1938 Vienna]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Fritz Haller (weightlifter)|Fritz Haller]]|AUT}}
+|{{flagathlete|[[Louis Hostin]]|FRA}}
+|-
+|[[1946 World Weightlifting Championships|1946 Paris]]
+|{{flagathlete|[[Grigory Novak]]|URS|1936}}
+|{{flagathlete|[[Frank Kay]]|USA|1912}}
+|{{flagathlete|[[Henri Ferrari]]|FRA}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[John Terpak]]|USA|1912}}
+|{{flagathlete|[[Keevil Daly]]|British Guiana|code=GUY}}
+|{{flagathlete|[[Juhani Vellamo]]|FIN}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|{{flagathlete|[[Jean Debuf]]|FRA}}
+|{{flagathlete|[[Rasoul Raeisi]]|IRI|1925}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|{{flagathlete|[[Arkady Vorobyov]]|URS|1936}}
+|{{flagathlete|[[Arabi Awadi]]|EGY|1922}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|{{flagathlete|[[Jean Debuf]]|FRA}}
+|{{flagathlete|[[Hassan Rahnavardi]]|IRI|1925}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Arkady Vorobyov]]|URS|1936}}
+|{{flagathlete|[[Trofim Lomakin]]|URS|1936}}
+|{{flagathlete|[[Stanley Stanczyk]]|USA|1912}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Tommy Kono]]|USA|1912}}
+|{{flagathlete|[[Trofim Lomakin]]|URS|1936}}
+|{{flagathlete|[[Jean Debuf]]|FRA}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Tommy Kono]]|USA|1912}}
+|{{flagathlete|[[Vasilijs Stepanovs|Vasily Stepanov]]|URS}}
+|{{flagathlete|[[Jim George (weightlifter)|Jim George]]|USA|1912}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Trofim Lomakin]]|URS}}
+|{{flagathlete|[[Jim George (weightlifter)|Jim George]]|USA|1912}}
+|{{flagathlete|[[Jalal Mansouri]]|IRI|1925}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Trofim Lomakin]]|URS}}
+|{{flagathlete|[[Jim George (weightlifter)|Jim George]]|USA|1912}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Rudolf Plyukfelder]]|URS}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|{{flagathlete|[[Jim George (weightlifter)|Jim George]]|USA|1959}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Rudolf Plyukfelder]]|URS}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|{{flagathlete|[[Tommy Kono]]|USA}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Győző Veres]]|HUN}}
+|{{flagathlete|[[Tommy Kono]]|USA}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Győző Veres]]|HUN}}
+|{{flagathlete|[[Rudolf Plyukfelder]]|URS}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Rudolf Plyukfelder]]|URS}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|{{flagathlete|[[Győző Veres]]|HUN}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Norbert Ozimek]]|POL|1928}}
+|{{flagathlete|[[Aleksandr Kidyayev]]|URS}}
+|{{flagathlete|[[Jerzy Kaczkowski]]|POL|1928}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Vladimir Belyaev (weightlifter)|Vladimir Belyaev]]|URS}}
+|{{flagathlete|[[Győző Veres]]|HUN}}
+|{{flagathlete|[[Hans Zdražila]]|TCH}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Boris Selitsky]]|URS}}
+|{{flagathlete|[[Vladimir Belyaev (weightlifter)|Vladimir Belyaev]]|URS}}
+|{{flagathlete|[[Norbert Ozimek]]|POL|1928}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Masushi Ouchi]]|JPN|1947}}
+|{{flagathlete|[[Károly Bakos]]|HUN}}
+|{{flagathlete|[[Boris Selitsky]]|URS}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Gennady Ivanchenko]]|URS}}
+|{{flagathlete|[[Norbert Ozimek]]|POL|1928}}
+|{{flagathlete|[[David Rigert]]|URS}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Boris Pavlov (weightlifter)|Boris Pavlov]]|URS}}
+|{{flagathlete|[[Kaarlo Kangasniemi]]|FIN}}
+|{{flagathlete|[[György Horváth]]|HUN}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Leif Jenssen]]|NOR}}
+|{{flagathlete|[[Norbert Ozimek]]|POL|1928}}
+|{{flagathlete|[[György Horváth]]|HUN}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Vladimir Ryzhenkov]]|URS}}
+|{{flagathlete|[[Frank Zielecke]]|GDR}}
+|{{flagathlete|[[Stefan Sochanski]]|POL|1928}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Trendafil Stoychev]]|BUL|1971}}
+|{{flagathlete|[[Leif Jenssen]]|NOR}}
+|{{flagathlete|[[Rolf Milser]]|FRG}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Valery Shary]]|URS}}
+|{{flagathlete|[[Trendafil Stoychev]]|BUL|1971}}
+|{{flagathlete|[[Juhani Avellan]]|FIN}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Valery Shary]]|URS}}
+|{{flagathlete|[[Trendafil Stoychev]]|BUL|1971}}
+|{{flagathlete|[[Péter Baczakó]]|HUN}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Gennady Bessonov (weightlifter)|Gennady Bessonov]]|URS}}
+|{{flagathlete|[[Péter Baczakó]]|HUN}}
+|{{flagathlete|[[Paweł Rabczewski]]|POL|1928}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Péter Baczakó]]|HUN}}
+|{{flagathlete|[[Paweł Rabczewski]]|POL|1928}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Blagoy Blagoev]]|BUL|1971}}
+|{{flagathlete|[[Dušan Poliačik]]|TCH}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Blagoy Blagoev]]|BUL|1971}}
+|{{flagathlete|[[Dušan Poliačik]]|TCH}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[Dušan Poliačik]]|TCH}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[Oleksandr Perviy|Aleksandr Pervy]]|URS}}
+|{{flagathlete|[[Bertalan Mandzák]]|HUN}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[László Barsi (weightlifter)|László Barsi]]|HUN}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Petre Becheru]]|ROU|1965}}
+|{{flagathlete|[[Robert Kabbas]]|AUS}}
+|{{flagathlete|[[Ryoji Isaoka]]|JPN|1947}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[László Király]]|HUN}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|{{flagathlete|[[Israil Arsamakov]]|URS}}
+|{{flagathlete|[[László Barsi (weightlifter)|László Barsi]]|HUN}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[László Barsi (weightlifter)|László Barsi]]|HUN}}
+|{{flagathlete|[[Sergey Li]]|URS}}
+|{{flagathlete|[[Asen Zlatev]]|BUL|1971}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Kiril Kounev]]|BUL|1971}}
+|{{flagathlete|[[Plamen Bratoychev]]|BUL|1971}}
+|{{flagathlete|[[Ingo Steinhöfel]]|GDR}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Altymyrat Orazdurdyýew|Altimurat Orazdurdiev]]|URS}}
+|{{flagathlete|[[Sergey Li]]|URS}}
+|{{flagathlete|[[Kiril Kounev]]|BUL|1971}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Ibragim Samadov]]|URS}}
+|{{flagathlete|[[Oleksandr Blyshchyk|Aleksandr Blyshchyk]]|URS}}
+|{{flagathlete|[[Plamen Bratoychev]]|BUL}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Pyrros Dimas]]|GRE}}
+|{{flagathlete|[[Marc Huster]]|GER}}
+|{{flagathlete|[[Kiril Kounev]]|AUS}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Marc Huster]]|GER}}
+|{{flagathlete|[[Sergo Chakhoyan]]|ARM}}
+|{{flagathlete|[[Sunay Bulut]]|TUR}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Pyrros Dimas]]|GRE}}
+|{{flagathlete|[[Marc Huster]]|GER}}
+|{{flagathlete|[[Vadim Vacarciuc]]|MDA}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Andrzej Cofalik]]|POL}}
+|{{flagathlete|[[Dursun Sevinç]]|TUR}}
+|{{flagathlete|[[Krzysztof Siemion]]|POL}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Pyrros Dimas]]|GRE}}
+|{{flagathlete|[[Marc Huster]]|GER}}
+|{{flagathlete|[[Yury Myshkovets]]|RUS}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Shahin Nassirinia]]|IRI}}
+|{{flagathlete|[[Pyrros Dimas]]|GRE}}
+|{{flagathlete|[[Marc Huster]]|GER}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Giorgi Asanidze]]|GEO|1990}}
+|{{flagathlete|[[Aliaksandr Anishchanka]]|BLR|1995}}
+|{{flagathlete|[[Milen Dobrev]]|BUL}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Zlatan Vanev]]|BUL}}
+|{{flagathlete|[[Giorgi Asanidze]]|GEO|1990}}
+|{{flagathlete|[[Ruslan Novikau]]|BLR|1995}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Valeriu Calancea]]|ROU}}
+|{{flagathlete|[[Yuan Aijun]]|CHN}}
+|{{flagathlete|[[Sergo Chakhoyan]]|AUS}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Ilya Ilyin]]|KAZ}}
+|{{flagathlete|[[Lu Yong]]|CHN}}
+|{{flagathlete|[[Aslanbek Ediev]]|RUS}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Andrei Rybakou]]|BLR|1995}}
+|{{flagathlete|[[Aslanbek Ediev]]|RUS}}
+|{{flagathlete|[[Tigran Vardan Martirosyan|Tigran Martirosyan]]|ARM}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Andrei Rybakou]]|BLR|1995}}
+|{{flagathlete|[[Aslanbek Ediev]]|RUS}}
+|{{flagathlete|[[Vadzim Straltsou]]|BLR|1995}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Lu Yong]]|CHN}}
+|{{flagathlete|[[Siarhei Lahun]]|BLR|1995}}
+|{{flagathlete|[[Vladimir Kuznetsov (weightlifter, born 1984)|Vladimir Kuznetsov]]|KAZ}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Adrian Zieliński]]|POL}}
+|{{flagathlete|[[Aleksey Yufkin]]|RUS}}
+|{{flagathlete|[[Siarhei Lahun]]|BLR|1995}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Kianoush Rostami]]|IRI}}
+|{{flagathlete|[[Benjamin Hennequin]]|FRA}}
+|{{flagathlete|[[Adrian Zieliński]]|POL}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Apti Aukhadov]]|RUS}}
+|{{flagathlete|[[Ivan Markov (weightlifter)|Ivan Markov]]|BUL}}
+|{{flagathlete|[[Artem Okulov]]|RUS}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Kianoush Rostami]]|IRI}}
+|{{flagathlete|[[Ivan Markov (weightlifter)|Ivan Markov]]|BUL}}
+|{{flagathlete|[[Artem Okulov]]|RUS}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Artem Okulov]]|RUS}}
+|{{flagathlete|[[Kianoush Rostami]]|IRI}}
+|{{flagathlete|[[Apti Aukhadov]]|RUS}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Arley Méndez]]|CHI}}
+|{{flagathlete|[[Krzysztof Zwarycz]]|POL}}
+|{{flagathlete|[[Antonino Pizzolato]]|ITA}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Artem Okulov]]|RUS}}
+|{{flagathlete|[[Pavel Khadasevich]]|BLR}}
+|{{flagathlete|[[Revaz Davitadze]]|GEO}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Hakob Mkrtchyan]]|ARM}}
+|{{flagathlete|[[Ali Miri]]|IRI}}
+|{{flagathlete|[[Revaz Davitadze]]|GEO}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Yu Dong-ju]]|KOR}}
+|{{flagathlete|[[Sarvarbek Zafarjonov]]|UZB}}
+|{{flagathlete|[[Revaz Davitadze]]|GEO}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Keydomar Vallenilla]]|VEN}}
+|{{flagathlete|[[Brayan Rodallegas]]|COL}}
+|{{flagathlete|[[Liu Huanhua]]|CHN}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Mirmostafa Javadi]]|IRI}}
+|{{flagathlete|[[Li Dayin]]|CHN}}
+|{{flagathlete|[[Keydomar Vallenilla]]|VEN}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Karlos Nasar]]|BUL}}
+|{{flagathlete|[[Ro Kwang-ryol]]|PRK}}
+|{{flagathlete|[[Marin Robu]]|MDA}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Yeison López]]|COL}}
+|{{flagathlete|[[Ro Kwang-ryol]]|PRK}}
+|{{flagathlete|[[Marin Robu]]|MDA}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Abdelrahman Younes]]|EGY}}
+|{{flagathlete|[[Yeison López]]|COL}}
+|{{flagathlete|[[Lei Jiangqing]]|CHN}}
+|}
+
+==Middle heavyweight==
+* '''90 kg''': 1951–1991
+* '''91 kg''': 1993–1997
+* '''94 kg''': 1998–2017
+* '''96 kg''': 2018–2024
+* '''94 kg''': 2025
+* '''95 kg''': 2026–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[Norbert Schemansky]]|USA|1912}}
+|{{flagathlete|[[Mohamed Ibrahim Saleh]]|EGY|1922}}
+|{{flagathlete|[[Firouz Pojhan]]|IRI|1925}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Norbert Schemansky]]|USA|1912}}
+|{{flagathlete|[[Mohamed Ibrahim Saleh]]|EGY|1922}}
+|{{flagathlete|[[Mohamed Ali Abdelkerim]]|EGY|1922}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Arkady Vorobyov]]|URS|1936}}
+|{{flagathlete|[[Dave Sheppard]]|USA|1912}}
+|{{flagathlete|[[Clyde Emrich]]|USA}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Arkady Vorobyov]]|URS}}
+|{{flagathlete|[[Clyde Emrich]]|USA|1912}}
+|{{flagathlete|[[Hassan Rahnavardi]]|IRI|1925}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Arkady Vorobyov]]|URS}}
+|{{flagathlete|[[Hassan Rahnavardi]]|IRI|1925}}
+|{{flagathlete|[[Firouz Pojhan]]|IRI|1925}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Arkady Vorobyov]]|URS}}
+|{{flagathlete|[[Dave Sheppard]]|USA|1912}}
+|{{flagathlete|[[Ivan Veselinov]]|BUL|1948}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Arkady Vorobyov]]|URS}}
+|{{flagathlete|[[Czesław Białas]]|POL|1928}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Arkady Vorobyov]]|URS}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|{{flagathlete|[[William March (weightlifter)|William March]]|USA}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|{{flagathlete|[[Eduard Brovko]]|URS}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Vladimir Golovanov]]|URS}}
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Louis Martin (weightlifter)|Louis Martin]]|GBR}}
+|{{flagathlete|[[Vladimir Golovanov]]|URS}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|{{flagathlete|[[Ireneusz Paliński]]|POL|1928}}
+|{{flagathlete|[[Marek Gołąb]]|POL|1928}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Kaarlo Kangasniemi]]|FIN}}
+|{{flagathlete|[[Jaan Talts]]|URS}}
+|{{flagathlete|[[Marek Gołąb]]|POL|1928}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Kaarlo Kangasniemi]]|FIN}}
+|{{flagathlete|[[Bo Johansson (weightlifter)|Bo Johansson]]|SWE}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Vasily Kolotov]]|URS}}
+|{{flagathlete|[[Phil Grippaldi]]|USA}}
+|{{flagathlete|[[Géza Tóth (weightlifter)|Géza Tóth]]|HUN}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Vasily Kolotov]]|URS}}
+|{{flagathlete|[[Bo Johansson (weightlifter)|Bo Johansson]]|SWE}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Andon Nikolov]]|BUL|1971}}
+|{{flagathlete|[[Atanas Shopov]]|BUL|1971}}
+|{{flagathlete|[[Hans Bettembourg]]|SWE}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Vasily Kolotov]]|URS}}
+|{{flagathlete|[[Peter Petzold]]|GDR}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Sergey Poltoratsky]]|URS}}
+|{{flagathlete|[[Peter Petzold]]|GDR}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Sergey Poltoratsky]]|URS}}
+|{{flagathlete|[[Peter Petzold]]|GDR}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Lee James (weightlifter)|Lee James]]|USA}}
+|{{flagathlete|[[Atanas Shopov]]|BUL|1971}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Sergey Poltoratsky]]|URS}}
+|{{flagathlete|[[Rolf Milser]]|FRG}}
+|{{flagathlete|[[Alberto Blanco (weightlifter)|Alberto Blanco]]|CUB}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Rolf Milser]]|FRG}}
+|{{flagathlete|[[Gennady Bessonov (weightlifter)|Gennady Bessonov]]|URS}}
+|{{flagathlete|[[Ferenc Antalovics]]|HUN}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Gennady Bessonov (weightlifter)|Gennady Bessonov]]|URS}}
+|{{flagathlete|[[Rolf Milser]]|FRG}}
+|{{flagathlete|[[Witold Walo]]|POL|1928}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Péter Baczakó]]|HUN}}
+|{{flagathlete|[[Rumen Aleksandrov]]|BUL|1971}}
+|{{flagathlete|[[Frank Mantek]]|GDR}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Blagoy Blagoev]]|BUL|1971}}
+|{{flagathlete|[[Yury Zakharevich]]|URS}}
+|{{flagathlete|[[Lubomir Usherov]]|BUL|1971}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Blagoy Blagoev]]|BUL|1971}}
+|{{flagathlete|[[Yurik Vardanyan]]|URS}}
+|{{flagathlete|[[Frank Mantek]]|GDR}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Blagoy Blagoev]]|BUL|1971}}
+|{{flagathlete|[[Viktor Solodov]]|URS}}
+|{{flagathlete|[[Andrzej Piotrowski (weightlifter)|Andrzej Piotrowski]]|POL}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Nicu Vlad]]|ROU|1965}}
+|{{flagathlete|[[Petre Dumitru]]|ROU|1965}}
+|{{flagathlete|[[David Mercer (weightlifter)|David Mercer]]|GBR}}
+|-
+|rowspan=2|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Anatoly Khrapaty]]|URS}}
+|rowspan=2|''Shared gold''
+|rowspan=2|{{flagathlete|[[Piotr Krukowski]]|POL}}
+|-
+|{{flagathlete|[[Viktor Solodov]]|URS}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Anatoly Khrapaty]]|URS}}
+|{{flagathlete|[[Viktor Solodov]]|URS}}
+|{{flagathlete|[[Zoltán Balázsfi]]|HUN}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Anatoly Khrapaty]]|URS}}
+|{{flagathlete|[[Ivan Chakarov]]|BUL|1971}}
+|{{flagathlete|[[Sławomir Zawada]]|POL}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Anatoly Khrapaty]]|URS}}
+|{{flagathlete|[[Sergey Syrtsov (weightlifter)|Sergey Syrtsov]]|URS}}
+|{{flagathlete|[[Ivan Chakarov]]|BUL|1971}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Anatoly Khrapaty]]|URS}}
+|{{flagathlete|[[Ivan Chakarov]]|BUL|1971}}
+|{{flagathlete|[[Kim Byung-chan]]|KOR|1984}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Sergey Syrtsov (weightlifter)|Sergey Syrtsov]]|URS}}
+|{{flagathlete|[[Ivan Chakarov]]|BUL}}
+|{{flagathlete|[[Kim Byung-chan]]|KOR|1984}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Ivan Chakarov]]|BUL}}
+|{{flagathlete|[[Kakhi Kakhiashvili]]|GEO|1990}}
+|{{flagathlete|[[Anatoly Khrapaty]]|KAZ}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Aleksey Petrov (weightlifter)|Aleksey Petrov]]|RUS}}
+|{{flagathlete|[[Kakhi Kakhiashvili|Akakios Kakiasvilis]]|GRE}}
+|{{flagathlete|[[Viktor Belyatsky]]|BLR|1991}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Igor Alekseyev (weightlifter)|Igor Alekseyev]]|RUS}}
+|{{flagathlete|[[Aleksander Karapetyan]]|ARM}}
+|{{flagathlete|[[Andrey Makarov (weightlifter)|Andrey Makarov]]|KAZ}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Maksim Agapitov]]|RUS}}
+|{{flagathlete|[[Tadeusz Drzazga]]|POL}}
+|{{flagathlete|[[Julio Luna (weightlifter)|Julio Luna]]|VEN|1954}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Kakhi Kakhiashvili|Akakios Kakiasvilis]]|GRE}}
+|{{flagathlete|[[Oliver Caruso]]|GER}}
+|{{flagathlete|[[Leonidas Kokas]]|GRE}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Kakhi Kakhiashvili|Akakios Kakiasvilis]]|GRE}}
+|{{flagathlete|[[Szymon Kołecki]]|POL}}
+|{{flagathlete|[[Leonidas Kokas]]|GRE}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Kourosh Bagheri]]|IRI}}
+|{{flagathlete|[[Nizami Pashayev]]|AZE|1991}}
+|{{flagathlete|[[Szymon Kołecki]]|POL}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Nizami Pashayev]]|AZE|1991}}
+|{{flagathlete|[[Milen Dobrev]]|BUL}}
+|{{flagathlete|[[Oliver Caruso]]|GER}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Milen Dobrev]]|BUL}}
+|{{flagathlete|[[Hakan Yılmaz (weightlifter)|Hakan Yılmaz]]|TUR}}
+|{{flagathlete|[[Vadim Vacarciuc]]|MDA}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Nizami Pashayev]]|AZE|1991}}
+|{{flagathlete|[[Mukhamat Sozaev]]|RUS}}
+|{{flagathlete|[[Milen Dobrev]]|BUL}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Ilya Ilyin]]|KAZ}}
+|{{flagathlete|[[Szymon Kołecki]]|POL}}
+|{{flagathlete|[[Roman Konstantinov]]|RUS}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Roman Konstantinov]]|RUS}}
+|{{flagathlete|[[Yoandry Hernández]]|CUB}}
+|{{flagathlete|[[Szymon Kołecki]]|POL}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Kim Min-jae (weightlifter)|Kim Min-jae]]|KOR|1997}}
+|{{flagathlete|[[Kim Seon-jong]]|KOR|1997}}
+|{{flagathlete|[[Andrey Demanov]]|RUS}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Aleksandr Ivanov (weightlifter)|Aleksandr Ivanov]]|RUS}}
+|{{flagathlete|[[Artem Ivanov (weightlifter)|Artem Ivanov]]|UKR}}
+|{{flagathlete|[[Valeriu Calancea]]|ROU}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Ilya Ilyin]]|KAZ}}
+|{{flagathlete|[[Artem Ivanov (weightlifter)|Artem Ivanov]]|UKR}}
+|{{flagathlete|[[Saeid Mohammadpour]]|IRI}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Aleksandr Ivanov (weightlifter)|Aleksandr Ivanov]]|RUS}}
+|{{flagathlete|[[Almas Uteshov]]|KAZ}}
+|{{flagathlete|[[Ramazan Rasulov]]|RUS}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Zhassulan Kydyrbayev]]|KAZ}}
+|{{flagathlete|[[Aurimas Didžbalis]]|LTU}}
+|{{flagathlete|[[Vadzim Straltsou]]|BLR}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Vadzim Straltsou]]|BLR}}
+|{{flagathlete|[[Adrian Zieliński]]|POL}}
+|{{flagathlete|[[Dmytro Chumak (weightlifter)|Dmytro Chumak]]|UKR}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Sohrab Moradi]]|IRI}}
+|{{flagathlete|[[Ayoub Mousavi]]|IRI}}
+|{{flagathlete|[[Fares El-Bakh]]|QAT}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Sohrab Moradi]]|IRI}}
+|{{flagathlete|[[Tian Tao]]|CHN}}
+|{{flagathlete|[[Nicolae Onică]]|ROU}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Tian Tao]]|CHN}}
+|{{flagathlete|[[Fares El-Bakh]]|QAT}}
+|{{flagathlete|[[Anton Pliesnoi]]|GEO}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Lesman Paredes]]|COL}}
+|{{flagathlete|[[Fares El-Bakh]]|QAT}}
+|{{flagathlete|[[Keydomar Vallenilla]]|VEN}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Lesman Paredes]]|BHR|code=BRN}}
+|{{flagathlete|[[Nurgissa Adiletuly]]|KAZ}}
+|{{flagathlete|[[Jhor Moreno]]|COL}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Karim Abokahla]]|EGY}}
+|{{flagathlete|[[Won Jong-beom]]|KOR}}
+|{{flagathlete|[[Qasim Hasan]]|IRQ}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Nurgissa Adiletuly]]|KAZ}}
+|{{flagathlete|[[Revaz Davitadze]]|GEO}}
+|{{flagathlete|[[Ali_Alipour (weightlifter)|Ali Alipour]]|IRI}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Karlos Nasar]]|BUL}}
+|{{flagathlete|[[Alireza Moeini]]|IRI}}
+|{{flagathlete|[[Jokser Albornoz]]|COL}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Karlos Nasar]]|BUL}}
+|{{flagathlete|[[Nurgissa Adiletuly]]|KAZ}}
+|{{flagathlete|[[Ali_Alipour (weightlifter)|Ali Alipour]]|IRI}}
+|}
+
+==First heavyweight==
+* '''100 kg''': 1977–1991
+* '''99 kg''': 1993–1997
+* '''102 kg''': 2018–2024
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Anatoly Kozlov]]|URS}}
+|{{flagathlete|[[Helmut Losch]]|GDR}}
+|{{flagathlete|[[Michel Broillet]]|SUI}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[David Rigert]]|URS}}
+|{{flagathlete|[[Sergey Arakelov]]|URS}}
+|{{flagathlete|[[Manfred Funke]]|GDR}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Pavel Syrchin]]|URS}}
+|{{flagathlete|[[János Sólyomvári]]|HUN}}
+|{{flagathlete|[[Alberto Blanco (weightlifter)|Alberto Blanco]]|CUB}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Ota Zaremba]]|TCH}}
+|{{flagathlete|[[Igor Nikitin (weightlifter)|Igor Nikitin]]|URS}}
+|{{flagathlete|[[Alberto Blanco (weightlifter)|Alberto Blanco]]|CUB}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Viktor Sots]]|URS}}
+|{{flagathlete|[[Bruno Matykiewicz]]|TCH}}
+|{{flagathlete|[[Veselin Osikovski]]|BUL|1971}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Viktor Sots]]|URS}}
+|{{flagathlete|[[Yury Zakharevich]]|URS}}
+|{{flagathlete|[[Bruno Matykiewicz]]|TCH}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Pavel Kuznetsov (weightlifter)|Pavel Kuznetsov]]|URS}}
+|{{flagathlete|[[Aleksandr Popov (weightlifter)|Aleksandr Popov]]|URS}}
+|{{flagathlete|[[Andrzej Komar]]|POL}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Rolf Milser]]|FRG}}
+|{{flagathlete|[[Vasile Groapă]]|ROU|1965}}
+|{{flagathlete|[[Pekka Niemi (weightlifter)|Pekka Niemi]]|FIN}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Andor Szanyi]]|HUN}}
+|{{flagathlete|[[Pavel Kuznetsov (weightlifter)|Pavel Kuznetsov]]|URS}}
+|{{flagathlete|[[Nicu Vlad]]|ROU|1965}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Nicu Vlad]]|ROU|1965}}
+|{{flagathlete|[[Boris Seregin]]|URS}}
+|{{flagathlete|[[Andor Szanyi]]|HUN}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Pavel Kuznetsov (weightlifter)|Pavel Kuznetsov]]|URS}}
+|{{flagathlete|[[Nicu Vlad]]|ROU|1965}}
+|{{flagathlete|[[Andor Szanyi]]|HUN}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Petar Stefanov]]|BUL|1971}}
+|{{flagathlete|[[Nicu Vlad]]|ROU|1965}}
+|{{flagathlete|[[Pavel Kuznetsov (weightlifter)|Pavel Kuznetsov]]|URS}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Nicu Vlad]]|ROU}}
+|{{flagathlete|[[Igor Sadykov]]|URS}}
+|{{flagathlete|[[Sergey Kopytov]]|URS}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Igor Sadykov]]|URS}}
+|{{flagathlete|[[Ivalin Raychev]]|BUL}}
+|{{flagathlete|[[Francis Tournefier]]|FRA}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Viktor Tregubov]]|RUS|1991}}
+|{{flagathlete|[[Sergey Syrtsov (weightlifter)|Sergey Syrtsov]]|RUS|1991}}
+|{{flagathlete|[[Igor Sadykov]]|GER}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Sergey Syrtsov (weightlifter)|Sergey Syrtsov]]|RUS}}
+|{{flagathlete|[[Viktor Tregubov]]|RUS}}
+|{{flagathlete|[[Stanislav Rybalchenko]]|UKR}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Kakhi Kakhiashvili|Akakios Kakiasvilis]]|GRE}}
+|{{flagathlete|[[Sergey Syrtsov (weightlifter)|Sergey Syrtsov]]|RUS}}
+|{{flagathlete|[[Anatoly Khrapaty]]|KAZ}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Martin Tešovič]]|SVK}}
+|{{flagathlete|[[Choi Jong-kun]]|KOR|1997}}
+|{{flagathlete|[[Oleksiy Obukhov]]|UKR}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Ali Hashemi (weightlifter)|Ali Hashemi]]|IRI}}
+|{{flagathlete|[[Dmytro Chumak (weightlifter)|Dmytro Chumak]]|UKR}}
+|{{flagathlete|[[Reza Beiranvand]]|IRI}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Yauheni Tsikhantsou]]|BLR}}
+|{{flagathlete|[[Jin Yun-seong]]|KOR}}
+|{{flagathlete|[[Reza Dehdar]]|IRI}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Rasoul Motamedi]]|IRI}}
+|{{flagathlete|[[Jin Yun-seong]]|KOR}}
+|{{flagathlete|[[Amir Hoghoughi]]|IRI}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Fares El-Bakh]]|QAT}}
+|{{flagathlete|[[Reza Dehdar]]|IRI}}
+|{{flagathlete|[[Samvel Gasparyan]]|ARM}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Liu Huanhua]]|CHN}}
+|{{flagathlete|[[Jang Yeon-hak]]|KOR}}
+|{{flagicon image|White flag of surrender.svg}} [[Yauheni Tsikhantsou]] {{Font|{{abbr|(AIN)|Individual Neutral Athletes}}|size=90%}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Artyom Antropov]]|KAZ}}
+|{{flagathlete|[[Fares El-Bakh]]|QAT}}
+|{{flagathlete|[[Marcos Ruiz]]|ESP}}
+|}
+
+==Heavyweight==
+* '''Open''': 1891–1904
+* '''+80 kg''': 1905–1913
+* '''+82.5 kg''': 1920–1950
+* '''+90 kg''': 1951–1968
+* '''110 kg''': 1969–1991
+* '''108 kg''': 1993–1997
+* '''105 kg''': 1998–2017
+* '''109 kg''': 2018–2024
+* '''110 kg''': 2025–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1891 World Weightlifting Championships|1891 London]]
+|{{flagathlete|[[Edward Lawrence Levy]]|GBR}}
+|{{flagathlete|[[Giacomo Zafarana]]|ITA|1861}}
+|{{flagathlete|[[Arthur François]]|BEL}}
+|-
+|[[1898 World Weightlifting Championships|1898 Vienna]]
+|{{flagathlete|[[Wilhelm Türk]]|AUT|empire}}
+|{{flagathlete|[[Eduard Binder]]|AUT|empire}}
+|{{flagathlete|[[George Hackenschmidt]]|RUS}}
+|-
+|[[1899 World Weightlifting Championships|1899 Milan]]
+|{{flagathlete|[[Sergey Yeliseyev (weightlifter)|Sergey Yeliseyev]]|RUS}}
+|{{flagathlete|[[Johannes Rödl]]|GER|empire}}
+|{{flagathlete|[[Enrico Scuri (weightlifter)|Enrico Scuri]]|ITA|1861}}
+|-
+|[[1903 World Weightlifting Championships|1903 Paris]]
+|{{flagathlete|[[François Lancoud]]|SUI}}
+|{{flagathlete|[[Heinrich Schneidereit]]|GER|empire}}
+|{{flagathlete|[[Gustave Empain]]|BEL}}
+|-
+|[[1904 World Weightlifting Championships|1904 Vienna]]
+|{{flagathlete|[[Josef Steinbach]]|AUT|empire}}
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Johann Staudinger]]|AUT|empire}}
+|-
+|[[1905 World Weightlifting Championships|1905 Berlin]]
+|{{flagathlete|[[Josef Steinbach]]|AUT|empire}}
+|{{flagathlete|[[Karl Witzelsberger]]|AUT|empire}}
+|{{flagathlete|[[Franz Pitka]]|AUT|empire}}
+|-
+|[[1905 World Weightlifting Championships|1905 Duisburg]]
+|{{flagathlete|[[Josef Steinbach]]|AUT|empire}}
+|{{flagathlete|[[Heinrich Neuhaus (weightlifter)|Heinrich Neuhaus]]|GER|empire}}
+|{{flagathlete|[[Alois Selos]]|GER|empire}}
+|-
+|[[1905 World Weightlifting Championships|1905 Paris]]
+|{{flagathlete|[[Émile Schweitzer]]|FRA}}
+|{{flagathlete|[[Jean-Pierre Péchaud]]|FRA}}
+|{{flagathlete|[[Gustave Laqueille]]|FRA}}
+|-
+|[[1906 World Weightlifting Championships|1906 Lille]]
+|{{flagathlete|[[Heinrich Schneidereit]]|GER|empire}}
+|{{flagathlete|[[Émile Besson]]|SUI}}
+|{{flagathlete|[[Gustave Falleur]]|FRA}}
+|-
+|[[1907 World Weightlifting Championships|1907 Frankfurt]]
+|{{flagathlete|[[Heinrich Rondi]]|GER|empire}}
+|{{flagathlete|[[Heinrich Schneidereit]]|GER|empire}}
+|{{flagathlete|[[Georg Schleidt]]|GER|empire}}
+|-
+|[[1908 World Weightlifting Championships|1908 Vienna]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|{{flagathlete|[[Edmund Danzer]]|AUT|empire}}
+|-
+|[[1909 World Weightlifting Championships|1909 Vienna]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Karl Swoboda]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|-
+|[[1910 World Weightlifting Championships|1910 Düsseldorf]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Heinrich Rondi]]|GER|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|-
+|[[1910 World Weightlifting Championships|1910 Vienna]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Karl Swoboda]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Stuttgart]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Heinrich Rondi]]|GER|empire}}
+|{{flagathlete|[[Heinrich Schneidereit]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Berlin]]
+|{{flagathlete|[[Karl Swoboda]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|{{flagathlete|[[Franz Buchholz]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Dresden]]
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|{{flagathlete|[[Anton Dorregeest]]|NED}}
+|{{flagathlete|[[Hermann Gäßler]]|GER|empire}}
+|-
+|[[1911 World Weightlifting Championships|1911 Vienna]]
+|{{flagathlete|[[Karl Swoboda]]|AUT|empire}}
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|-
+|[[1913 World Weightlifting Championships|1913 Breslau]]
+|{{flagathlete|[[Josef Grafl]]|AUT|empire}}
+|{{flagathlete|[[Berthold Tandler]]|AUT|empire}}
+|{{flagathlete|[[Jan Krause]]|RUS}}
+|-
+|[[1920 World Weightlifting Championships|1920 Vienna]]
+|{{flagathlete|[[Karl Mörke]]|GER|Weimar}}
+|{{flagathlete|[[Franz Aigner (weightlifter)|Franz Aigner]]|AUT}}
+|{{flagathlete|[[Heinrich Alscher]]|AUT}}
+|-
+|[[1922 World Weightlifting Championships|1922 Tallinn]]
+|{{flagathlete|[[Harald Tammer]]|EST}}
+|{{flagathlete|[[Kārlis Leilands]]|LAT}}
+|{{flagathlete|[[Kaljo Raag]]|EST}}
+|-
+|[[1923 World Weightlifting Championships|1923 Vienna]]
+|{{flagathlete|[[Franz Aigner (weightlifter)|Franz Aigner]]|AUT}}
+|{{flagathlete|[[Josef Leppelt]]|AUT}}
+|{{flagathlete|[[Georg Schrammel]]|AUT}}
+|-
+|[[1937 World Weightlifting Championships|1937 Paris]]
+|{{flagathlete|[[Josef Manger]]|GER|Nazi}}
+|{{flagathlete|[[Václav Pšenička]]|TCH}}
+|{{flagathlete|[[Heinz Schattner]]|GER|Nazi}}
+|-
+|[[1938 World Weightlifting Championships|1938 Vienna]]
+|{{flagathlete|[[Josef Manger]]|GER|Nazi}}
+|{{flagathlete|[[Steve Stanko]]|USA|1912}}
+|{{flagathlete|[[Arnold Luhaäär]]|EST}}
+|-
+|[[1946 World Weightlifting Championships|1946 Paris]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Yakov Kutsenko]]|URS|1936}}
+|{{flagathlete|[[Mohamed Geisa]]|EGY|1922}}
+|-
+|[[1947 World Weightlifting Championships|1947 Philadelphia]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Norbert Schemansky]]|USA|1912}}
+|{{flagathlete|[[Václav Bečvář (weightlifter)|Václav Bečvář]]|TCH}}
+|-
+|[[1949 World Weightlifting Championships|1949 Scheveningen]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Niels Petersen (weightlifter)|Niels Petersen]]|DEN}}
+|{{flagathlete|[[Robert Allart]]|BEL}}
+|-
+|[[1950 World Weightlifting Championships|1950 Paris]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Yakov Kutsenko]]|URS|1936}}
+|{{flagathlete|[[Joseph Barnett (weightlifter)|Joseph Barnett]]|GBR}}
+|-
+|[[1951 World Weightlifting Championships|1951 Milan]]
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[James Bradford (weightlifter)|James Bradford]]|USA|1912}}
+|{{flagathlete|[[Mohamed Geisa]]|EGY|1922}}
+|-
+|[[1953 World Weightlifting Championships|1953 Stockholm]]
+|{{flagathlete|[[Doug Hepburn]]|CAN|1921}}
+|{{flagathlete|[[John Davis (weightlifter)|John Davis]]|USA|1912}}
+|{{flagathlete|[[Humberto Selvetti]]|ARG}}
+|-
+|[[1954 World Weightlifting Championships|1954 Vienna]]
+|{{flagathlete|[[Norbert Schemansky]]|USA|1912}}
+|{{flagathlete|[[James Bradford (weightlifter)|James Bradford]]|USA|1912}}
+|{{flagathlete|[[Franz Hölbl]]|AUT}}
+|-
+|[[1955 World Weightlifting Championships|1955 Munich]]
+|{{flagathlete|[[Paul Anderson (weightlifter)|Paul Anderson]]|USA|1912}}
+|{{flagathlete|[[James Bradford (weightlifter)|James Bradford]]|USA|1912}}
+|{{flagathlete|[[Eino Mäkinen]]|FIN}}
+|-
+|[[1957 World Weightlifting Championships|1957 Tehran]]
+|{{flagathlete|[[Aleksey Medvedev (weightlifter)|Aleksey Medvedev]]|URS}}
+|{{flagathlete|[[Humberto Selvetti]]|ARG}}
+|{{flagathlete|[[Alberto Pigaiani]]|ITA}}
+|-
+|[[1958 World Weightlifting Championships|1958 Stockholm]]
+|{{flagathlete|[[Aleksey Medvedev (weightlifter)|Aleksey Medvedev]]|URS}}
+|{{flagathlete|[[Dave Ashman]]|USA|1912}}
+|{{flagathlete|[[Firouz Pojhan]]|IRI|1925}}
+|-
+|[[1959 World Weightlifting Championships|1959 Warsaw]]
+|{{flagathlete|[[Yury Vlasov]]|URS}}
+|{{flagathlete|[[James Bradford (weightlifter)|James Bradford]]|USA|1959}}
+|{{flagathlete|[[Ivan Veselinov]]|BUL|1948}}
+|-
+|[[1961 World Weightlifting Championships|1961 Vienna]]
+|{{flagathlete|[[Yury Vlasov]]|URS}}
+|{{flagathlete|[[Richard Zirk]]|USA}}
+|{{flagathlete|[[Eino Mäkinen]]|FIN}}
+|-
+|[[1962 World Weightlifting Championships|1962 Budapest]]
+|{{flagathlete|[[Yury Vlasov]]|URS}}
+|{{flagathlete|[[Norbert Schemansky]]|USA}}
+|{{flagathlete|[[Gary Gubner]]|USA}}
+|-
+|[[1963 World Weightlifting Championships|1963 Stockholm]]
+|{{flagathlete|[[Yury Vlasov]]|URS}}
+|{{flagathlete|[[Norbert Schemansky]]|USA}}
+|{{flagathlete|[[Leonid Zhabotinsky]]|URS}}
+|-
+|[[1964 World Weightlifting Championships|1964 Tokyo]]
+|{{flagathlete|[[Leonid Zhabotinsky]]|URS}}
+|{{flagathlete|[[Yury Vlasov]]|URS}}
+|{{flagathlete|[[Norbert Schemansky]]|USA}}
+|-
+|[[1965 World Weightlifting Championships|1965 Tehran]]
+|{{flagathlete|[[Leonid Zhabotinsky]]|URS}}
+|{{flagathlete|[[Gary Gubner]]|USA}}
+|{{flagathlete|[[Károly Ecser]]|HUN}}
+|-
+|[[1966 World Weightlifting Championships|1966 East Berlin]]
+|{{flagathlete|[[Leonid Zhabotinsky]]|URS}}
+|{{flagathlete|[[Bob Bednarski]]|USA}}
+|{{flagathlete|[[Stanislav Batishchev]]|URS}}
+|-
+|[[1968 World Weightlifting Championships|1968 Mexico City]]
+|{{flagathlete|[[Leonid Zhabotinsky]]|URS}}
+|{{flagathlete|[[Serge Reding]]|BEL}}
+|{{flagathlete|[[Joseph Dube]]|USA}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Bob Bednarski]]|USA}}
+|{{flagathlete|[[Jaan Talts]]|URS}}
+|{{flagathlete|[[Kauko Kangasniemi]]|FIN}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Jaan Talts]]|URS}}
+|{{flagathlete|[[Aleksandar Kraychev]]|BUL|1968}}
+|{{flagathlete|[[Bob Bednarski]]|USA}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Yury Kozin]]|URS}}
+|{{flagathlete|[[Stefan Grützner]]|GDR}}
+|{{flagathlete|[[Aleksandar Kraychev]]|BUL|1971}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Jaan Talts]]|URS}}
+|{{flagathlete|[[Aleksandar Kraychev]]|BUL|1971}}
+|{{flagathlete|[[Stefan Grützner]]|GDR}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Pavel Pervushin]]|URS}}
+|{{flagathlete|[[Helmut Losch]]|GDR}}
+|{{flagathlete|[[Javier González (weightlifter)|Javier González]]|CUB}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Valery Ustyuzhin]]|URS}}
+|{{flagathlete|[[Jürgen Ciezki]]|GDR}}
+|{{flagathlete|[[Yury Zaitsev (weightlifter)|Yury Zaitsev]]|URS}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Valentin Hristov (weightlifter, born 1956)|Valentin Hristov]]|BUL|1971}}
+|{{flagathlete|[[Vasily Mazheikov]]|URS}}
+|{{flagathlete|[[Jürgen Ciezki]]|GDR}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Yury Zaitsev (weightlifter)|Yury Zaitsev]]|URS}}
+|{{flagathlete|[[Krastyu Semerdzhiev]]|BUL|1971}}
+|{{flagathlete|[[Tadeusz Rutkowski]]|POL|1928}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Valentin Hristov (weightlifter, born 1956)|Valentin Hristov]]|BUL|1971}}
+|{{flagathlete|[[Yury Zaitsev (weightlifter)|Yury Zaitsev]]|URS}}
+|{{flagathlete|[[Jürgen Ciezki]]|GDR}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Yury Zaitsev (weightlifter)|Yury Zaitsev]]|URS}}
+|{{flagathlete|[[Jürgen Ciezki]]|GDR}}
+|{{flagathlete|[[Leif Nilsson (weightlifter)|Leif Nilsson]]|SWE}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Sergey Arakelov]]|URS}}
+|{{flagathlete|[[Valentin Hristov (weightlifter, born 1956)|Valentin Hristov]]|BUL|1971}}
+|{{flagathlete|[[Leonid Taranenko]]|URS}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Leonid Taranenko]]|URS}}
+|{{flagathlete|[[Valentin Hristov (weightlifter, born 1956)|Valentin Hristov]]|BUL|1971}}
+|{{flagathlete|[[György Szalai]]|HUN}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Valery Kravchuk]]|URS}}
+|{{flagathlete|[[Vyacheslav Klokov]]|URS}}
+|{{flagathlete|[[Plamen Asparukhov]]|BUL|1971}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Sergey Arakelov]]|URS}}
+|{{flagathlete|[[Vyacheslav Klokov]]|URS}}
+|{{flagathlete|[[Anton Baraniak]]|TCH}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Vyacheslav Klokov]]|URS}}
+|{{flagathlete|[[József Jacsó]]|HUN}}
+|{{flagathlete|[[Anton Baraniak]]|TCH}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Norberto Oberburger]]|ITA}}
+|{{flagathlete|[[Ștefan Tașnadi]]|ROU|1965}}
+|{{flagathlete|[[Guy Carlton]]|USA}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Yury Zakharevich]]|URS}}
+|{{flagathlete|[[Miloš Čiernik]]|TCH}}
+|{{flagathlete|[[Norberto Oberburger]]|ITA}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Yury Zakharevich]]|URS}}
+|{{flagathlete|[[Sergey Nagirny]]|URS}}
+|{{flagathlete|[[József Jacsó]]|HUN}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Yury Zakharevich]]|URS}}
+|{{flagathlete|[[József Jacsó]]|HUN}}
+|{{flagathlete|[[Anton Baraniak]]|TCH}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Stefan Botev]]|BUL|1971}}
+|{{flagathlete|[[Andrew Davies (weightlifter)|Andrew Davies]]|GBR}}
+|{{flagathlete|[[Mirosław Dąbrowski]]|POL}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Stefan Botev]]|BUL|1971}}
+|{{flagathlete|[[Nail Mukhamedyarov]]|URS}}
+|{{flagathlete|[[Pavlos Saltsidis]]|GRE}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Artur Akoyev]]|URS}}
+|{{flagathlete|[[Ronny Weller]]|GER}}
+|{{flagathlete|[[Ernesto Montoya]]|CUB}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Timur Taymazov]]|UKR}}
+|{{flagathlete|[[Stefan Botev]]|AUS}}
+|{{flagathlete|[[Ihor Razoronov]]|UKR}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Timur Taymazov]]|UKR}}
+|{{flagathlete|[[Nicu Vlad]]|AUS}}
+|{{flagathlete|[[Artur Akoyev]]|RUS}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Ihor Razoronov]]|UKR}}
+|{{flagathlete|[[Cui Wenhua]]|CHN}}
+|{{flagathlete|[[Sergey Flerko]]|RUS}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Cui Wenhua]]|CHN}}
+|{{flagathlete|[[Mariusz Jędra]]|POL}}
+|{{flagathlete|[[Wes Barnett]]|USA}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Ihor Razoronov]]|UKR}}
+|{{flagathlete|[[Cui Wenhua]]|CHN}}
+|{{flagathlete|[[Denys Hotfrid]]|UKR}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Denys Hotfrid]]|UKR}}
+|{{flagathlete|[[Evgeny Shishlyannikov]]|RUS}}
+|{{flagathlete|[[Choi Jong-kun]]|KOR|1997}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Vladimir Smorchkov]]|RUS}}
+|{{flagathlete|[[Bünyamin Sudaş]]|TUR}}
+|{{flagathlete|[[Ihor Razoronov]]|UKR}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Denys Hotfrid]]|UKR}}
+|{{flagathlete|[[Alan Tsagaev]]|BUL}}
+|{{flagathlete|[[Vladimir Smorchkov]]|RUS}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Said Saif Asaad]]|QAT}}
+|{{flagathlete|[[Vladimir Smorchkov]]|RUS}}
+|{{flagathlete|[[Bünyamin Sudaş]]|TUR}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Dmitry Klokov]]|RUS}}
+|{{flagathlete|[[Alexandru Bratan]]|MDA}}
+|{{flagathlete|[[Martin Tešovič]]|SVK}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Marcin Dołęga]]|POL}}
+|{{flagathlete|[[Dmitry Lapikov]]|RUS}}
+|{{flagathlete|[[Dmitry Klokov]]|RUS}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Andrei Aramnau]]|BLR|1995}}
+|{{flagathlete|[[Alan Tsagaev]]|BUL}}
+|{{flagathlete|[[Dmitry Klokov]]|RUS}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[Marcin Dołęga]]|POL}}
+|{{flagathlete|[[Roman Konstantinov]]|RUS}}
+|{{flagathlete|[[Oleksiy Torokhtiy]]|UKR}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Marcin Dołęga]]|POL}}
+|{{flagathlete|[[Dmitry Klokov]]|RUS}}
+|{{flagathlete|[[Vladimir Smorchkov]]|RUS}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Khadzhimurat Akkaev]]|RUS}}
+|{{flagathlete|[[Dmitry Klokov]]|RUS}}
+|{{flagathlete|[[Oleksiy Torokhtiy]]|UKR}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[David Bedzhanyan]]|RUS}}
+|{{flagathlete|[[Bartłomiej Bonk]]|POL}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Ilya Ilyin]]|KAZ}}
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[David Bedzhanyan]]|RUS}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Alexandr Zaichikov]]|KAZ}}
+|{{flagathlete|[[David Bedzhanyan]]|RUS}}
+|{{flagathlete|[[Artūrs Plēsnieks]]|LAT}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Ali Hashemi (weightlifter)|Ali Hashemi]]|IRI}}
+|{{flagathlete|[[Artūrs Plēsnieks]]|LAT}}
+|{{flagathlete|[[Ivan Efremov (weightlifter)|Ivan Efremov]]|UZB}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Simon Martirosyan]]|ARM}}
+|{{flagathlete|[[Yang Zhe]]|CHN}}
+|{{flagathlete|[[Arkadiusz Michalski]]|POL}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Simon Martirosyan]]|ARM}}
+|{{flagathlete|[[Andrei Aramnau]]|BLR}}
+|{{flagathlete|[[Yang Zhe]]|CHN}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Akbar Djuraev]]|UZB}}
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[Simon Martirosyan]]|ARM}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[Giorgi Chkheidze]]|GEO}}
+|{{flagathlete|[[Rafael Cerro (weightlifter)|Rafael Cerro]]|COL}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Akbar Djuraev]]|UZB}}
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[Dadash Dadashbayli]]|AZE}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|{{flagathlete|[[Dadash Dadashbayli]]|AZE}}
+|{{flagathlete|[[Mehdi Karami]]|IRI}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Akbar Djuraev]]|UZB}}
+|{{flagathlete|[[Alireza Nassiri (weightlifter)|Alireza Nassiri]]|IRI}}
+|{{flagathlete|[[Ruslan Nurudinov]]|UZB}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Akbar Djuraev]]|UZB}}
+|{{flagathlete|[[Alireza Nassiri (weightlifter)|Alireza Nassiri]]|IRI}}
+|{{flagathlete|[[Şahzadbek Matýakubow]]|TKM}}
+|}
+
+==Super heavyweight==
+* '''+110 kg''': 1969–1991
+* '''+108 kg''': 1993–1997
+* '''+105 kg''': 1998–2017
+* '''+109 kg''': 2018–2024
+* '''+110 kg''': 2025–
+
+{| {{MedalistTable|type=Games|labelwidth=150|width=250}}
+|-
+|[[1969 World Weightlifting Championships|1969 Warsaw]]
+|{{flagathlete|[[Joseph Dube]]|USA}}
+|{{flagathlete|[[Serge Reding]]|BEL}}
+|{{flagathlete|[[Stanislav Batishchev]]|URS}}
+|-
+|[[1970 World Weightlifting Championships|1970 Columbus]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Serge Reding]]|BEL}}
+|{{flagathlete|[[Kalevi Lahdenranta]]|FIN}}
+|-
+|[[1971 World Weightlifting Championships|1971 Lima]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Ken Patera]]|USA}}
+|{{flagathlete|[[Ivan Atanasov (weightlifter)|Ivan Atanasov]]|BUL|1971}}
+|-
+|[[1972 World Weightlifting Championships|1972 Munich]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Rudolf Mang]]|FRG}}
+|{{flagathlete|[[Gerd Bonk]]|GDR}}
+|-
+|[[1973 World Weightlifting Championships|1973 Havana]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Rudolf Mang]]|FRG}}
+|{{flagathlete|[[Stanislav Batishchev]]|URS}}
+|-
+|[[1974 World Weightlifting Championships|1974 Manila]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Serge Reding]]|BEL}}
+|{{flagathlete|[[Jürgen Heuser]]|GDR}}
+|-
+|[[1975 World Weightlifting Championships|1975 Moscow]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Gerd Bonk]]|GDR}}
+|{{flagathlete|[[Hristo Plachkov]]|BUL|1971}}
+|-
+|[[1976 World Weightlifting Championships|1976 Montreal]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Gerd Bonk]]|GDR}}
+|{{flagathlete|[[Helmut Losch]]|GDR}}
+|-
+|[[1977 World Weightlifting Championships|1977 Stuttgart]]
+|{{flagathlete|[[Vasily Alekseyev]]|URS}}
+|{{flagathlete|[[Aslanbek Yenaldiev]]|URS}}
+|{{flagathlete|[[Jürgen Heuser]]|GDR}}
+|-
+|[[1978 World Weightlifting Championships|1978 Gettysburg]]
+|{{flagathlete|[[Jürgen Heuser]]|GDR}}
+|{{flagathlete|[[Sultan Rakhmanov]]|URS}}
+|{{flagathlete|[[Gerd Bonk]]|GDR}}
+|-
+|[[1979 World Weightlifting Championships|1979 Thessaloniki]]
+|{{flagathlete|[[Sultan Rakhmanov]]|URS}}
+|{{flagathlete|[[Jürgen Heuser]]|GDR}}
+|{{flagathlete|[[Gerd Bonk]]|GDR}}
+|-
+|[[1980 World Weightlifting Championships|1980 Moscow]]
+|{{flagathlete|[[Sultan Rakhmanov]]|URS}}
+|{{flagathlete|[[Jürgen Heuser]]|GDR}}
+|{{flagathlete|[[Tadeusz Rutkowski]]|POL}}
+|-
+|[[1981 World Weightlifting Championships|1981 Lille]]
+|{{flagathlete|[[Anatoly Pisarenko]]|URS}}
+|{{flagathlete|[[Senno Salzwedel]]|GDR}}
+|{{flagathlete|[[Tadeusz Rutkowski]]|POL}}
+|-
+|[[1982 World Weightlifting Championships|1982 Ljubljana]]
+|{{flagathlete|[[Anatoly Pisarenko]]|URS}}
+|{{flagathlete|[[Antonio Krastev]]|BUL|1971}}
+|{{flagathlete|[[Bohuslav Braum]]|TCH}}
+|-
+|[[1983 World Weightlifting Championships|1983 Moscow]]
+|{{flagathlete|[[Anatoly Pisarenko]]|URS}}
+|{{flagathlete|[[Aleksandr Kurlovich]]|URS}}
+|{{flagathlete|[[Antonio Krastev]]|BUL|1971}}
+|-
+|[[1984 World Weightlifting Championships|1984 Los Angeles]]
+|{{flagathlete|[[Dean Lukin]]|AUS}}
+|{{flagathlete|[[Mario Martinez (weightlifter)|Mario Martinez]]|USA}}
+|{{flagathlete|[[Manfred Nerlinger]]|FRG}}
+|-
+|[[1985 World Weightlifting Championships|1985 Södertälje]]
+|{{flagathlete|[[Antonio Krastev]]|BUL|1971}}
+|{{flagathlete|[[Aleksandr Gunyashev]]|URS}}
+|{{flagathlete|[[Manfred Nerlinger]]|FRG}}
+|-
+|[[1986 World Weightlifting Championships|1986 Sofia]]
+|{{flagathlete|[[Antonio Krastev]]|BUL|1971}}
+|{{flagathlete|[[Manfred Nerlinger]]|FRG}}
+|{{flagathlete|[[Robert Skolimowski]]|POL}}
+|-
+|[[1987 World Weightlifting Championships|1987 Ostrava]]
+|{{flagathlete|[[Aleksandr Kurlovich]]|URS}}
+|{{flagathlete|[[Leonid Taranenko]]|URS}}
+|{{flagathlete|[[Antonio Krastev]]|BUL|1971}}
+|-
+|[[1989 World Weightlifting Championships|1989 Athens]]
+|{{flagathlete|[[Aleksandr Kurlovich]]|URS}}
+|{{flagathlete|[[Rizvan Geliskhanov]]|URS}}
+|{{flagathlete|[[Michael Schubert]]|GDR}}
+|-
+|[[1990 World Weightlifting Championships|1990 Budapest]]
+|{{flagathlete|[[Leonid Taranenko]]|URS}}
+|{{flagathlete|[[Artur Akoyev]]|URS}}
+|{{flagathlete|[[Jiří Zubrický]]|TCH}}
+|-
+|[[1991 World Weightlifting Championships|1991 Donaueschingen]]
+|{{flagathlete|[[Aleksandr Kurlovich]]|URS}}
+|{{flagathlete|[[Manfred Nerlinger]]|GER}}
+|{{flagathlete|[[Kim Tae-hyun (weightlifter)|Kim Tae-hyun]]|KOR|1984}}
+|-
+|[[1993 World Weightlifting Championships|1993 Melbourne]]
+|{{flagathlete|[[Ronny Weller]]|GER}}
+|{{flagathlete|[[Manfred Nerlinger]]|GER}}
+|{{flagathlete|[[Andrey Chemerkin]]|RUS|1991}}
+|-
+|[[1994 World Weightlifting Championships|1994 Istanbul]]
+|{{flagathlete|[[Aleksandr Kurlovich]]|BLR|1991}}
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|{{flagathlete|[[Stefan Botev]]|AUS}}
+|-
+|[[1995 World Weightlifting Championships|1995 Guangzhou]]
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|{{flagathlete|[[Ronny Weller]]|GER}}
+|{{flagathlete|[[Stefan Botev]]|AUS}}
+|-
+|[[1997 World Weightlifting Championships|1997 Chiang Mai]]
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|{{flagathlete|[[Ronny Weller]]|GER}}
+|{{flagathlete|[[Viktors Ščerbatihs]]|LAT}}
+|-
+|[[1998 World Weightlifting Championships|1998 Lahti]]
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|{{flagathlete|[[Ara Vardanyan (weightlifter)|Ara Vardanyan]]|ARM}}
+|{{flagathlete|[[Viktors Ščerbatihs]]|LAT}}
+|-
+|[[1999 World Weightlifting Championships|1999 Athens]]
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|{{flagathlete|[[Jaber Saeed Salem]]|QAT}}
+|{{flagathlete|[[Hossein Rezazadeh]]|IRI}}
+|-
+|[[2001 World Weightlifting Championships|2001 Antalya]]
+|{{flagathlete|[[Jaber Saeed Salem]]|QAT}}
+|{{flagathlete|[[Roman Meshcheryakov]]|RUS}}
+|{{flagathlete|[[Andrey Chemerkin]]|RUS}}
+|-
+|[[2002 World Weightlifting Championships|2002 Warsaw]]
+|{{flagathlete|[[Hossein Rezazadeh]]|IRI}}
+|{{flagathlete|[[Damyan Damyanov (weightlifter)|Damyan Damyanov]]|BUL}}
+|{{flagathlete|[[Artem Udachyn]]|UKR}}
+|-
+|[[2003 World Weightlifting Championships|2003 Vancouver]]
+|{{flagathlete|[[Hossein Rezazadeh]]|IRI}}
+|{{flagathlete|[[Velichko Cholakov]]|BUL}}
+|{{flagathlete|[[Viktors Ščerbatihs]]|LAT}}
+|-
+|[[2005 World Weightlifting Championships|2005 Doha]]
+|{{flagathlete|[[Hossein Rezazadeh]]|IRI}}
+|{{flagathlete|[[Evgeny Chigishev]]|RUS}}
+|{{flagathlete|[[Jaber Saeed Salem]]|QAT}}
+|-
+|[[2006 World Weightlifting Championships|2006 Santo Domingo]]
+|{{flagathlete|[[Hossein Rezazadeh]]|IRI}}
+|{{flagathlete|[[Artem Udachyn]]|UKR}}
+|{{flagathlete|[[Dong Feng (weightlifter)|Dong Feng]]|CHN}}
+|-
+|[[2007 World Weightlifting Championships|2007 Chiang Mai]]
+|{{flagathlete|[[Viktors Ščerbatihs]]|LAT}}
+|{{flagathlete|[[Evgeny Chigishev]]|RUS}}
+|{{flagathlete|[[Jaber Saeed Salem]]|QAT}}
+|-
+|[[2009 World Weightlifting Championships|2009 Goyang]]
+|{{flagathlete|[[An Yong-kwon]]|KOR|1997}}
+|{{flagathlete|[[Artem Udachyn]]|UKR}}
+|{{flagathlete|[[Ihor Shymechko]]|UKR}}
+|-
+|[[2010 World Weightlifting Championships|2010 Antalya]]
+|{{flagathlete|[[Behdad Salimi]]|IRI}}
+|{{flagathlete|[[Matthias Steiner]]|GER}}
+|{{flagathlete|[[Artem Udachyn]]|UKR}}
+|-
+|[[2011 World Weightlifting Championships|2011 Paris]]
+|{{flagathlete|[[Behdad Salimi]]|IRI}}
+|{{flagathlete|[[Sajjad Anoushiravani]]|IRI}}
+|{{flagathlete|[[Jeon Sang-guen]]|KOR}}
+|-
+|[[2013 World Weightlifting Championships|2013 Wrocław]]
+|{{flagathlete|[[Ruslan Albegov]]|RUS}}
+|{{flagathlete|[[Bahador Molaei]]|IRI}}
+|{{flagathlete|[[Aleksey Lovchev]]|RUS}}
+|-
+|[[2014 World Weightlifting Championships|2014 Almaty]]
+|{{flagathlete|[[Ruslan Albegov]]|RUS}}
+|{{flagathlete|[[Behdad Salimi]]|IRI}}
+|{{flagathlete|[[Mohamed Ihsan]]|EGY}}
+|-
+|[[2015 World Weightlifting Championships|2015 Houston]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Mart Seim]]|EST}}
+|{{flagathlete|[[Gor Minasyan]]|ARM}}
+|-
+|[[2017 World Weightlifting Championships|2017 Anaheim]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Saeid Alihosseini]]|IRI}}
+|{{flagathlete|[[Behdad Salimi]]|IRI}}
+|-
+|[[2018 World Weightlifting Championships|2018 Ashgabat]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Gor Minasyan]]|ARM}}
+|{{flagathlete|[[Fernando Reis]]|BRA}}
+|-
+|[[2019 World Weightlifting Championships|2019 Pattaya]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Gor Minasyan]]|ARM}}
+|{{flagathlete|[[Ruben Aleksanyan]]|ARM}}
+|-
+|[[2021 World Weightlifting Championships|2021 Tashkent]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|{{flagathlete|[[Gor Minasyan]]|ARM}}
+|-
+|[[2022 World Weightlifting Championships|2022 Bogotá]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Gor Minasyan]]|BHR|code=BRN}}
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|-
+|[[2023 World Weightlifting Championships|2023 Riyadh]]
+|{{flagathlete|[[Lasha Talakhadze]]|GEO}}
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|{{flagathlete|[[Gor Minasyan]]|BHR|code=BRN}}
+|-
+|[[2024 World Weightlifting Championships|2024 Manama]]
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|{{flagathlete|[[Ali Davoudi]]|IRI}}
+|{{flagathlete|[[Alireza Yousefi]]|IRI}}
+|-
+|[[2025 World Weightlifting Championships|2025 Førde]]
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|{{flagathlete|[[Gor Minasyan]]|BHR|code=BRN}}
+|{{flagathlete|[[Song Yeong-hwan]]|KOR}}
+|-
+|[[2026 World Weightlifting Championships|2026 Ningbo]]
+|{{flagathlete|[[Ali Ammar (weightlifter)|Ali Ammar]]|IRQ}}
+|{{flagathlete|[[Alireza Yousefi]]|IRI}}
+|{{flagathlete|[[Varazdat Lalayan]]|ARM}}
+|}
+
+==Medal table==
+{{Medals table
+ | caption        = 
+ | host           = 
+ | flag_template  = flagcountry
+ | event          = 
+ | team           = 
+ | gold_URS = 151 | silver_URS = 90 | bronze_URS = 33 | name_URS = ''{{URS}}''
+ | gold_BUL = 78 | silver_BUL = 62 | bronze_BUL = 43
+ | gold_CHN = 54 | silver_CHN = 45 | bronze_CHN = 35
+ | gold_USA = 37 | silver_USA = 38 | bronze_USA = 21
+ | gold_AUT = 32 | silver_AUT = 27 | bronze_AUT = 31
+ | gold_IRI = 25 | silver_IRI = 20 | bronze_IRI = 32
+ | gold_GER = 24 | silver_GER = 34 | bronze_GER = 27
+ | gold_POL = 23 | silver_POL = 36 | bronze_POL = 56
+ | gold_RUS = 21 | silver_RUS = 26 | bronze_RUS = 20
+ | gold_PRK = 17 | silver_PRK = 16 | bronze_PRK = 13
+ | gold_TUR = 14 | silver_TUR = 12 | bronze_TUR = 10
+ | gold_EGY = 11 | silver_EGY = 12 | bronze_EGY = 12
+ | gold_JPN = 10 | silver_JPN = 7 | bronze_JPN = 21
+ | gold_KAZ = 10 | silver_KAZ = 6 | bronze_KAZ = 6
+ | gold_HUN = 9 | silver_HUN = 27 | bronze_HUN = 30
+ | gold_GRE = 8 | silver_GRE = 9 | bronze_GRE = 5
+ | gold_GEO = 8 | silver_GEO = 5 | bronze_GEO = 5
+ | gold_CUB = 8 | silver_CUB = 4 | bronze_CUB = 11
+ | gold_UZB = 8 | silver_UZB = 4 | bronze_UZB = 5
+ | gold_FRA = 7 | silver_FRA = 11 | bronze_FRA = 18
+ | gold_BLR = 7 | silver_BLR = 4 | bronze_BLR = 6
+ | gold_KOR = 6 | silver_KOR = 12 | bronze_KOR = 12
+ | gold_ARM = 6 | silver_ARM = 10 | bronze_ARM = 12
+ | gold_UKR = 6 | silver_UKR = 6 | bronze_UKR = 12
+ | gold_ROU = 5 | silver_ROU = 13 | bronze_ROU = 11
+ | gold_QAT = 5 | silver_QAT = 4 | bronze_QAT = 4
+ | gold_GBR = 5 | silver_GBR = 3 | bronze_GBR = 5
+ | gold_GDR = 4 | silver_GDR = 19 | bronze_GDR = 29 | name_GDR = ''{{GDR}}''
+ | gold_INA = 4 | silver_INA = 9 | bronze_INA = 4
+ | gold_COL = 4 | silver_COL = 5 | bronze_COL = 9
+ | gold_SUI = 4 | silver_SUI = 4 | bronze_SUI = 2
+ | gold_THA = 4 | silver_THA = 3 | bronze_THA = 4
+ | gold_FRG = 3 | silver_FRG = 5 | bronze_FRG = 3 | name_FRG = ''{{FRG}}''
+ | gold_EST = 3 | silver_EST = 4 | bronze_EST = 6
+ | gold_TCH = 3 | silver_TCH = 3 | bronze_TCH = 15 | name_TCH = ''{{TCH}}''
+ | gold_ITA = 2 | silver_ITA = 6 | bronze_ITA = 9
+ | gold_VIE = 2 | silver_VIE = 4 | bronze_VIE = 5
+ | gold_AZE = 2 | silver_AZE = 2 | bronze_AZE = 4
+ | gold_FIN = 2 | silver_FIN = 1 | bronze_FIN = 9
+ | gold_LAT = 1 | silver_LAT = 3 | bronze_LAT = 5
+ | gold_AUS = 1 | silver_AUS = 3 | bronze_AUS = 4
+ | gold_NOR = 1 | silver_NOR = 3 | bronze_NOR = 0
+ | gold_TPE = 1 | silver_TPE = 2 | bronze_TPE = 3
+ | gold_BHR = 1 | silver_BHR = 2 | bronze_BHR = 1
+ | gold_CAN = 1 | silver_CAN = 2 | bronze_CAN = 1
+ | gold_TKM = 1 | silver_TKM = 2 | bronze_TKM = 1
+ | gold_SWE = 1 | silver_SWE = 1 | bronze_SWE = 6
+ | gold_VEN = 1 | silver_VEN = 0 | bronze_VEN = 4
+ | gold_IRQ = 1 | silver_IRQ = 0 | bronze_IRQ = 2
+ | gold_SVK = 1 | silver_SVK = 0 | bronze_SVK = 1
+ | gold_CHI = 1 | silver_CHI = 0 | bronze_CHI = 0
+ | gold_BEL = 0 | silver_BEL = 4 | bronze_BEL = 3
+ | gold_DEN = 0 | silver_DEN = 3 | bronze_DEN = 0
+ | gold_NED = 0 | silver_NED = 2 | bronze_NED = 0
+ | gold_MDA = 0 | silver_MDA = 1 | bronze_MDA = 5
+ | gold_ARG = 0 | silver_ARG = 1 | bronze_ARG = 1
+ | gold_ALB = 0 | silver_ALB = 1 | bronze_ALB = 0
+ | gold_CRO = 0 | silver_CRO = 1 | bronze_CRO = 0
+ | gold_GUY = 0 | silver_GUY = 1 | bronze_GUY = 0
+ | gold_LBN = 0 | silver_LBN = 1 | bronze_LBN = 0
+ | gold_LTU = 0 | silver_LTU = 1 | bronze_LTU = 0
+ | gold_MAS = 0 | silver_MAS = 1 | bronze_MAS = 0
+ | gold_MYA = 0 | silver_MYA = 0 | bronze_MYA = 2
+ | gold_KSA = 0 | silver_KSA = 0 | bronze_KSA = 2
+ | gold_BRA = 0 | silver_BRA = 1 | bronze_BRA = 1
+ | gold_RWF = 0 | silver_RWF = 0 | bronze_RWF = 1 | name_RWF = ''{{flagicon image|RWF Weightlifting logo.png}} [[Russia|Russian Weightlifting Federation]]''{{efn|name=NoteA|At the [[2021 World Weightlifting Championships|2021 World Championships]], in accordance with a ban by the [[World Anti-Doping Agency]] (WADA) and a decision by the [[Court of Arbitration for Sport]] (CAS), weightlifters from [[Russia]] were not permitted to use the Russian name, flag, or anthem. They instead participated under the name and the modified flag of the Russian Weightlifting Federation (RWF).}}
+ | gold_ESP = 0 | silver_ESP = 0 | bronze_ESP = 1
+ | gold_PHI = 0 | silver_PHI = 0 | bronze_PHI = 1
+ | gold_TUN = 0 | silver_TUN = 0 | bronze_TUN = 1
+ | gold_AIN = 0 | silver_AIN = 0 | bronze_AIN = 1 | name_AIN = ''{{flagicon image|White flag of surrender.svg}} [[Individual Neutral Athletes]]''{{efn|name=NoteB|At the [[2023 World Weightlifting Championships|2023 World Championships]], in accordance with sanctions imposed following by the [[Russian invasion of Ukraine|2022 Russian invasion of Ukraine]], weightlifters from [[Belarus]] were not permitted to use the name, flag, or anthem of Belarus. They instead participated as "Individual Neutral Athletes (AIN)", their medals were not included in the official medal table.}} | skip_AIN = yes
+}}
+
+* Names in italic are national entities that no longer exist.
+
+==See also==
+*[[List of Olympic medalists in weightlifting]]
+
+==Notes==
+{{Notelist}}
+
+==References==
+*[http://www.iwf.net/doc/statistics/WORLD_CHAMP_SENIOR_001_146.PDF Weightlifting World Championships Seniors Statistics] {{Webarchive|url=https://web.archive.org/web/20110527172617/http://www.iwf.net/doc/statistics/WORLD_CHAMP_SENIOR_001_146.PDF |date=2011-05-27 }}
+*[https://web.archive.org/web/20110917075630/http://www.iwf.net/results/results_alap.php IWF Results]
+*{{Deprecated archive|url=https://archive.today/20130104195620/http://info.2008.sohu.com/Global/BCK/WL/44762.shtml|title=2008.sohu.com}}
+
+==External links==
+*[https://iwrp.net/ Database IWRP]
+
+{{World Weightlifting Championships}}
+
+[[Category:World Weightlifting Championships|Medalists]]
+[[Category:Medalists in weightlifting|World Championships men]]
+[[Category:Lists of weightlifters|World Championships men]]
+[[Category:Lists of sports medalists|Weightlifting]]

@@ -1,0 +1,541 @@
+rank,player,field,aura,editions,field_median_editions,article
+1,Michael Phelps,"Swimming, men",2.67,101,38,Michael Phelps
+2,Nicol David,"Squash, women",2.62,21,7,Nicol David
+3,Luciana Aymar,"Field hockey, women",2.58,32,18,Luciana Aymar
+4,Annika Sörenstam,"Golf, women",2.53,40,11,Annika Sörenstam
+5,Jahangir Khan,"Squash, men",2.52,17,10,Jahangir Khan
+6,Don Bradman,"Cricket, Test batting",2.51,56,15,Don Bradman
+7,Tiger Woods,"Golf, men",2.35,88,33,Tiger Woods
+8,Bobby Orr,"Ice hockey, defencemen",2.31,37,19,Bobby Orr
+9,Katie Ledecky,"Swimming, women",2.3,51,34,Katie Ledecky
+10,Usain Bolt,"Athletics, men",2.24,119,51,Usain Bolt
+11,Marit Bjørgen,"Cross-country skiing, women",2.21,44,28,Marit Bjørgen
+12,Michael Schumacher,Formula 1,2.14,145,92,Michael Schumacher
+13,Ole Einar Bjørndalen,"Biathlon, men",2.06,57,32,Ole Einar Bjørndalen
+14,Bjørn Dæhlie,"Cross-country skiing, men",2.02,47,28,Bjørn Dæhlie
+15,Serena Williams,"Tennis, women",2.01,106,77,Serena Williams
+16,Lionel Messi,Football,1.97,197,101,Lionel Messi
+17,Wayne Gretzky,"Ice hockey, skaters",1.89,64,41,Wayne Gretzky
+18,Diana Taurasi,"Basketball, women",1.83,37,26,Diana Taurasi
+19,Michael Jordan,Basketball,1.81,115,75,Michael Jordan
+20,Nadia Comăneci,"Gymnastics, women",1.81,81,43,Nadia Comăneci
+21,Babe Ruth,"Baseball, batters",1.79,65,32,Babe Ruth
+22,Lindsey Vonn,"Alpine skiing, women",1.77,58,38,Lindsey Vonn
+23,Ronda Rousey,"MMA, women",1.77,52,23,Ronda Rousey
+24,Cristiano Ronaldo,Football,1.76,185,101,Cristiano Ronaldo
+25,Aleksandr Karelin,"Wrestling, men",1.72,54,30,Aleksandr Karelin
+26,Phil Taylor,"Darts, men",1.68,22,11,Phil Taylor (darts player)
+27,Deta Hedman,"Darts, women",1.65,10,5,Deta Hedman
+28,Hayley Wickenheiser,"Ice hockey, women",1.64,28,14,Hayley Wickenheiser
+29,Ingemar Stenmark,"Alpine skiing, men",1.61,48,35,Ingemar Stenmark
+30,Dominik Hasek,"Ice hockey, goalkeepers",1.61,36,25,Dominik Hasek
+31,Mikkel Hansen,Handball,1.57,45,29,Mikkel Hansen
+32,Megan Rapinoe,"Football, women",1.56,62,49,Megan Rapinoe
+33,Eddy Merckx,"Road cycling, men",1.54,67,45,Eddy Merckx
+34,Tom Brady,"American football, quarterbacks",1.54,56,33,Tom Brady
+35,Teddy Riner,"Judo, men",1.54,40,33,Teddy Riner
+36,Roger Federer,"Tennis, men",1.53,141,75,Roger Federer
+37,Manny Pacquiao,Boxing,1.51,66,30,Manny Pacquiao
+38,Hermann Maier,"Alpine skiing, men",1.5,47,35,Hermann Maier
+39,Shelly-Ann Fraser-Pryce,"Athletics, women",1.49,57,44,Shelly-Ann Fraser-Pryce
+40,Nikola Karabatić,Handball,1.48,44,29,Nikola Karabatić
+41,Johannes Høsflot Klæbo,"Cross-country skiing, men",1.44,41,28,Johannes Høsflot Klæbo
+42,Novak Djokovic,"Tennis, men",1.43,136,75,Novak Djokovic
+43,Clarisse Agbegnenou,"Judo, women",1.43,35,23,Clarisse Agbegnenou
+44,Rafael Nadal,"Tennis, men",1.41,135,75,Rafael Nadal
+45,Ma Long,"Table tennis, men",1.41,42,28,Ma Long
+46,Floyd Mayweather Jr,Boxing,1.4,62,30,Floyd Mayweather Jr
+47,Cristina Neagu,"Handball, women",1.4,31,25,Cristina Neagu
+48,Nora Mørk,"Handball, women",1.4,31,25,Nora Mørk
+49,Hifumi Abe,"Judo, men",1.39,39,33,Hifumi Abe
+50,Sandra Sánchez,"Karate, women",1.38,21,5,Sandra Sánchez
+51,Marianne Vos,"Road cycling, women",1.37,35,28,Marianne Vos
+52,Sandy Koufax,"Baseball, pitchers",1.34,26,19,Sandy Koufax
+53,Richie McCaw,"Rugby union, men",1.33,24,17,Richie McCaw
+54,Harmanpreet Singh,"Field hockey, men",1.33,21,15,Harmanpreet Singh
+55,Manpreet Singh,"Field hockey, men",1.33,21,15,Manpreet Singh (field hockey)
+56,LeBron James,Basketball,1.32,101,75,LeBron James
+57,Roger Clemens,"Baseball, pitchers",1.26,25,19,Roger Clemens
+58,Darya Domracheva,"Biathlon, women",1.25,46,33,Darya Domracheva
+59,Laura Dahlmeier,"Biathlon, women",1.25,46,33,Laura Dahlmeier
+60,Marta,"Football, women",1.24,59,49,Marta (footballer)
+61,Jovana Preković,"Karate, women",1.24,19,5,Jovana Preković
+62,Sarah Sjöström,"Swimming, women",1.23,43,34,Sarah Sjöström
+63,Taihō Kōki,Sumo,1.23,30,22,Taihō Kōki
+64,Larisa Latynina,"Gymnastics, women",1.22,65,43,Larisa Latynina
+65,Simone Biles,"Gymnastics, women",1.22,65,43,Simone Biles
+66,Uta Abe,"Judo, women",1.22,33,23,Uta Abe
+67,Rafael Aghayev,"Karate, men",1.22,18,7,Rafael Aghayev
+68,Ryo Kiyuna,"Karate, men",1.22,18,7,Ryo Kiyuna
+69,Magnus Carlsen,Chess,1.2,98,77,Magnus Carlsen
+70,Nikolai Andrianov,"Gymnastics, men",1.19,41,30,Nikolai Andrianov
+71,Nikolay Andrianov,"Gymnastics, men",1.19,41,30,Nikolay Andrianov
+72,Vitali Shcherba,"Gymnastics, men",1.19,41,30,Vitaly Scherbo
+73,Vitaly Scherbo,"Gymnastics, men",1.19,41,30,Vitaly Scherbo
+74,Dan Carter,"Rugby union, men",1.18,23,17,Dan Carter
+75,Tadej Pogačar,"Road cycling, men",1.17,59,45,Tadej Pogačar
+76,Joe Louis,Boxing,1.17,55,30,Joe Louis
+77,Irina Zaretska,"Karate, women",1.17,18,5,Irina Zaretska
+78,Mijaín López,"Wrestling, men",1.14,43,30,Mijaín López
+79,Marie-Philip Poulin,"Ice hockey, women",1.13,23,14,Marie-Philip Poulin
+80,"Fischer, Robert James",Chess,1.11,96,77,Bobby Fischer
+81,Annemiek van Vleuten,"Road cycling, women",1.11,33,28,Annemiek van Vleuten
+82,Kaori Icho,"Wrestling, women",1.11,31,24,Kaori Icho
+83,Jan-Ove Waldner,"Table tennis, men",1.08,37,28,Jan-Ove Waldner
+84,Martin Fourcade,"Biathlon, men",1.05,43,32,Martin Fourcade
+85,Steven Da Costa,"Karate, men",1.04,16,7,Steven Da Costa
+86,Jackie Joyner-Kersee,"Athletics, women",1.03,52,44,Jackie Joyner-Kersee
+87,Kumar Sangakkara,"Cricket, Test batting",1.03,27,15,Kumar Sangakkara
+88,Hilary Knight,"Ice hockey, women",1.02,22,14,Hilary Knight
+89,Michael van Gerwen,"Darts, men",1.02,17,11,Michael van Gerwen
+90,Garry Kasparov,Chess,1.01,94,77,Garry Kasparov
+91,Magdalena Neuner,"Biathlon, women",1.01,43,33,Magdalena Neuner
+92,Peyton Manning,"American football, quarterbacks",1.0,42,33,Peyton Manning
+93,Sawao Kato,"Gymnastics, men",1.0,39,30,Sawao Kato
+94,Chiyonofuji Mitsugu,Sumo,1.0,27,22,Chiyonofuji Mitsugu
+95,Mario Lemieux,"Ice hockey, skaters",0.99,49,41,Mario Lemieux
+96,Jon Jones,"MMA, men",0.98,39,27,Jon Jones
+97,Ivano Balić,Handball,0.97,39,29,Ivano Balić
+98,Anna van der Breggen,"Road cycling, women",0.97,32,28,Anna van der Breggen
+99,Viswanathan Anand,Chess,0.96,93,77,Viswanathan Anand
+100,Buvaisar Saitiev,"Wrestling, men",0.96,40,30,Buvaisar Saitiev
+101,Martin Brodeur,"Ice hockey, goalkeepers",0.96,30,25,Martin Brodeur
+102,Nicklas Lidstrom,"Ice hockey, defencemen",0.95,25,19,Nicklas Lidstrom
+103,Carl Lewis,"Athletics, men",0.94,73,51,Carl Lewis
+104,Ian Thorpe,"Swimming, men",0.94,55,38,Ian Thorpe
+105,Saori Yoshida,"Wrestling, women",0.94,29,24,Saori Yoshida
+106,Allyson Felix,"Athletics, women",0.93,51,44,Allyson Felix
+107,Ding Ning,"Table tennis, women",0.93,30,27,Ding Ning
+108,Mikaela Shiffrin,"Alpine skiing, women",0.92,47,38,Mikaela Shiffrin
+109,Lauren Jackson,"Basketball, women",0.92,32,26,Lauren Jackson
+110,Lisa Leslie,"Basketball, women",0.92,32,26,Lisa Leslie
+111,Akebono Tarō,Sumo,0.92,26,22,Akebono Tarō
+112,Georges St-Pierre,"MMA, men",0.89,37,27,Georges St-Pierre
+113,Therese Johaug,"Cross-country skiing, women",0.89,34,28,Therese Johaug
+114,Jamie Dwyer,"Field hockey, men",0.87,19,15,Jamie Dwyer
+115,Teun de Nooijer,"Field hockey, men",0.87,19,15,Teun de Nooijer
+116,Fausto Coppi,"Road cycling, men",0.86,53,45,Fausto Coppi
+117,Antoine Dupont,"Rugby union, men",0.86,21,17,Antoine Dupont
+118,Eric Bristow,"Darts, men",0.86,16,11,Eric Bristow
+119,Mikuru Suzuki,"Darts, women",0.85,8,5,Mikuru Muramatsu
+120,Trina Gulliver,"Darts, women",0.85,8,5,Trina Gulliver
+121,Inbee Park,"Golf, women",0.84,19,11,Inbee Park
+122,Lara Gut-Behrami,"Alpine skiing, women",0.83,46,38,Lara Gut-Behrami
+123,Chen Meng,"Table tennis, women",0.83,29,27,Chen Meng
+124,Zhang Yining,"Table tennis, women",0.83,29,27,Zhang Yining
+125,Stine Oftedal Dahmke,"Handball, women",0.83,28,25,Stine Oftedal Dahmke
+126,Hakuhō Shō,Sumo,0.83,25,22,Hakuhō Shō
+127,Heather McKay,"Squash, women",0.83,10,7,Heather McKay
+128,Luigi Busà,"Karate, men",0.82,14,7,Luigi Busà
+129,Mia Hamm,"Football, women",0.8,55,49,Mia Hamm
+130,Katinka Hosszú,"Swimming, women",0.78,40,34,Katinka Hosszú
+131,Steffi Graf,"Tennis, women",0.77,84,77,Steffi Graf
+132,Venus Williams,"Tennis, women",0.77,84,77,Venus Williams
+133,Risako Kawai,"Wrestling, women",0.77,27,24,Risako Kawai
+134,Clayton Kershaw,"Baseball, pitchers",0.77,20,19,Clayton Kershaw
+135,Oleksandr Usyk,Boxing,0.76,44,30,Oleksandr Usyk
+136,Fernando Alonso,Formula 1,0.74,104,92,Fernando Alonso
+137,Anja Pärson,"Alpine skiing, women",0.74,45,38,Anja Pärson
+138,Tirunesh Dibaba,"Athletics, women",0.73,49,44,Tirunesh Dibaba
+139,Yasuhiro Yamashita,"Judo, men",0.73,35,33,Yasuhiro Yamashita
+140,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",0.73,33,28,Justyna Kowalczyk-Tekieli
+141,Li Xiaoxia,"Table tennis, women",0.73,28,27,Li Xiaoxia
+142,Sugar Ray Robinson,Boxing,0.72,43,30,Sugar Ray Robinson
+143,Candace Parker,"Basketball, women",0.72,31,26,Candace Parker
+144,Paavo Nurmi,"Athletics, men",0.71,67,51,Paavo Nurmi
+145,Barry Bonds,"Baseball, batters",0.71,37,32,Barry Bonds
+146,Patrick Roy,"Ice hockey, goalkeepers",0.71,28,25,Patrick Roy
+147,Garfield Sobers,"Cricket, Test batting",0.71,23,15,Garfield Sobers
+148,Zhang Jike,"Table tennis, men",0.7,32,28,Zhang Jike
+149,Amanda Nunes,"MMA, women",0.69,28,23,Amanda Nunes
+150,Arnold Palmer,"Golf, men",0.68,44,33,Arnold Palmer
+151,Lou Gehrig,"Baseball, batters",0.66,36,32,Lou Gehrig
+152,Pedro Martinez,"Baseball, pitchers",0.66,19,19,Pedro Martinez
+153,Walter Johnson,"Baseball, pitchers",0.66,19,19,Walter Johnson
+154,Jayna Hefford,"Ice hockey, women",0.64,19,14,Jayna Hefford
+155,Deng Yaping,"Table tennis, women",0.63,27,27,Deng Yaping
+156,Israel Adesanya,"MMA, men",0.62,32,27,Israel Adesanya
+157,Ryoko Tani,"Judo, women",0.62,28,23,Ryoko Tani
+158,Ty Cobb,"Baseball, batters",0.6,35,32,Ty Cobb
+159,Joe Montana,"American football, quarterbacks",0.6,34,33,Joe Montana
+160,Oscar De La Hoya,Boxing,0.59,40,30,Oscar De La Hoya
+161,Delfina Merino,"Field hockey, women",0.59,21,18,Delfina Merino
+162,Hitomi Obara,"Wrestling, women",0.58,25,24,Hitomi Obara
+163,Jack Nicklaus,"Golf, men",0.57,42,33,Jack Nicklaus
+164,Marcel Hirscher,"Alpine skiing, men",0.56,39,35,Marcel Hirscher
+165,Anderson Silva,"MMA, men",0.56,31,27,Anderson Silva
+166,Asashoryu Akinori,Sumo,0.56,22,22,Asashōryū Akinori
+167,Johnny Unitas,"American football, quarterbacks",0.54,33,33,Johnny Unitas
+168,Patrick Mahomes,"American football, quarterbacks",0.54,33,33,Patrick Mahomes
+169,Martina Navratilova,"Tennis, women",0.51,80,77,Martina Navratilova
+170,Raymond Bourque,"Ice hockey, defencemen",0.51,22,19,Raymond Bourque
+171,Lewis Hamilton,Formula 1,0.5,98,92,Lewis Hamilton
+172,Ryan Lochte,"Swimming, men",0.49,47,38,Ryan Lochte
+173,Roy Jones Jr,Boxing,0.49,38,30,Roy Jones Jr
+174,Adeline Gray,"Wrestling, women",0.49,24,24,Adeline Gray
+175,Tora Berger,"Biathlon, women",0.48,37,33,Tora Berger
+176,Gordie Howe,"Ice hockey, skaters",0.47,42,41,Gordie Howe
+177,Sidney Crosby,"Ice hockey, skaters",0.47,42,41,Sidney Crosby
+178,Abdulrashid Sadulaev,"Wrestling, men",0.47,33,30,Abdulrashid Sadulaev
+179,Jansher Khan,"Squash, men",0.47,11,10,Jansher Khan
+180,Gino Bartali,"Road cycling, men",0.45,46,45,Gino Bartali
+181,Carey Price,"Ice hockey, goalkeepers",0.45,26,25,Carey Price
+182,Karrie Webb,"Golf, women",0.45,16,11,Karrie Webb
+183,Kareem Abdul-Jabbar,Basketball,0.44,80,75,Kareem Abdul-Jabbar
+184,Alexia Putellas,"Football, women",0.44,52,49,Alexia Putellas
+185,Fan Zhendong,"Table tennis, men",0.44,29,28,Fan Zhendong
+186,Mickey Mantle,"Baseball, batters",0.43,32,32,Mickey Mantle
+187,Rose Namajunas,"MMA, women",0.42,24,23,Rose Namajunas
+188,Valentina Shevchenko,"MMA, women",0.42,24,23,Valentina Shevchenko
+189,Max Verstappen,Formula 1,0.41,96,92,Max Verstappen
+190,Emil Hegle Svendsen,"Biathlon, men",0.41,36,32,Emil Hegle Svendsen
+191,Johannes Thingnes Bø,"Biathlon, men",0.41,36,32,Johannes Thingnes Bø
+192,Dario Cologna,"Cross-country skiing, men",0.4,32,28,Dario Cologna
+193,Bernard Hinault,"Road cycling, men",0.39,45,45,Bernard Hinault
+194,Jaromir Jagr,"Ice hockey, skaters",0.39,41,41,Jaromir Jagr
+195,Lukáš Krpálek,"Judo, men",0.37,33,33,Lukáš Krpálek
+196,Shohei Ono,"Judo, men",0.37,33,33,Shohei Ono
+197,Demi Vollering,"Road cycling, women",0.37,28,28,Demi Vollering
+198,Lizzie Deignan,"Road cycling, women",0.37,28,28,Lizzie Deignan
+199,Wang Liqin,"Table tennis, men",0.35,28,28,Wang Liqin
+200,Cris Cyborg,"MMA, women",0.35,23,23,Cris Cyborg
+201,Jack Hobbs,"Cricket, Test batting",0.32,19,15,Jack Hobbs
+202,Martina Hingis,"Tennis, women",0.31,77,77,Martina Hingis
+203,Ted Williams,"Baseball, batters",0.31,30,32,Ted Williams
+204,Alexander Volkanovski,"MMA, men",0.31,27,27,Alexander Volkanovski
+205,Roberto Luongo,"Ice hockey, goalkeepers",0.31,25,25,Roberto Luongo
+206,Bryan Habana,"Rugby union, men",0.31,18,17,Bryan Habana
+207,Shaquille O'Neal,Basketball,0.3,77,75,Shaquille O'Neal
+208,Léon Marchand,"Swimming, men",0.3,44,38,Léon Marchand
+209,Wang Nan,"Table tennis, women",0.3,24,27,Wang Nan (table tennis)
+210,Alberto Tomba,"Alpine skiing, men",0.29,37,35,Alberto Tomba
+211,Alexander Bolshunov,"Cross-country skiing, men",0.26,31,28,Alexander Bolshunov
+212,Kong Linghui,"Table tennis, men",0.26,27,28,Kong Linghui
+213,Věra Čáslavská,"Gymnastics, women",0.25,45,43,Věra Čáslavská
+214,Kylian Mbappé,Football,0.24,119,101,Kylian Mbappé
+215,José Aldo,"MMA, men",0.24,26,27,José Aldo
+216,Ayrton Senna,Formula 1,0.23,92,92,Ayrton Senna
+217,Aleksandr Medved,"Wrestling, men",0.23,30,30,Aleksandr Medved
+218,Magic Johnson,Basketball,0.2,75,75,Magic Johnson
+219,Anna Vyakhireva,"Handball, women",0.2,25,25,Anna Vyakhireva
+220,Henny Reistad,"Handball, women",0.2,25,25,Henny Reistad
+221,Linn-Kristin Riegelhuth Koren,"Handball, women",0.2,25,25,Linn-Kristin Riegelhuth Koren
+222,Anita Włodarczyk,"Athletics, women",0.19,44,44,Anita Włodarczyk
+223,Ágnes Keleti,"Gymnastics, women",0.19,44,43,Ágnes Keleti
+224,Sun Yingsha,"Table tennis, women",0.19,23,27,Sun Yingsha
+225,Joanna Jędrzejczyk,"MMA, women",0.19,21,23,Joanna Jędrzejczyk
+226,Zhang Weili,"MMA, women",0.19,21,23,Zhang Weili
+227,Erik Karlsson,"Ice hockey, defencemen",0.18,20,19,Erik Karlsson
+228,Yui Susaki,"Wrestling, women",0.16,21,24,Yui Susaki
+229,Nelli Kim,"Gymnastics, women",0.12,43,43,Nelli Kim
+230,Nellie Kim,"Gymnastics, women",0.12,43,43,Nellie Kim
+231,Federica Pellegrini,"Swimming, women",0.12,36,34,Federica Pellegrini
+232,Alyson Annan,"Field hockey, women",0.12,19,18,Alyson Annan
+233,Eva de Goede,"Field hockey, women",0.12,19,18,Eva de Goede
+234,John Part,"Darts, men",0.12,12,11,John Part
+235,Beauden Barrett,"Rugby union, men",0.11,17,17,Beauden Barrett
+236,Johnny Sexton,"Rugby union, men",0.11,17,17,Johnny Sexton
+237,Sebastian Vettel,Formula 1,0.09,89,92,Sebastian Vettel
+238,Drew Brees,"American football, quarterbacks",0.09,26,33,Drew Brees
+239,Demetrious Johnson,"MMA, men",0.09,24,27,Demetrious Johnson
+240,Anatoly Karpov,Chess,0.08,77,77,Anatoly Karpov
+241,Homare Sawa,"Football, women",0.07,49,49,Homare Sawa
+242,Tiril Eckhoff,"Biathlon, women",0.07,33,33,Tiril Eckhoff
+243,Stefania Belmondo,"Cross-country skiing, women",0.07,29,28,Stefania Belmondo
+244,Annemarie Moser-Pröll,"Alpine skiing, women",0.06,38,38,Annemarie Moser-Pröll
+245,Canelo Alvarez,Boxing,0.06,30,30,Canelo Alvarez
+246,Maurice Richard,"Ice hockey, skaters",0.04,37,41,Maurice Richard
+247,Ali Farag,"Squash, men",0.02,10,10,Ali Farag
+248,Mohamed El Shorbagy,"Squash, men",0.02,10,10,Mohamed El Shorbagy
+249,Nick Matthew,"Squash, men",0.02,10,10,Nick Matthew
+250,Ramy Ashour,"Squash, men",0.02,10,10,Ramy Ashour
+251,Aksel Lund Svindal,"Alpine skiing, men",0.01,35,35,Aksel Lund Svindal
+252,Benjamin Raich,"Alpine skiing, men",0.01,35,35,Benjamin Raich
+253,Tuukka Rask,"Ice hockey, goalkeepers",0.01,23,25,Tuukka Rask
+254,Thierry Omeyer,Handball,-0.0,31,29,Thierry Omeyer
+255,Paul Coffey,"Ice hockey, defencemen",-0.0,19,19,Paul Coffey
+256,Larry Bird,Basketball,-0.01,71,75,Larry Bird
+257,Kenenisa Bekele,"Athletics, men",-0.01,51,51,Kenenisa Bekele
+258,Mo Farah,"Athletics, men",-0.01,51,51,Mo Farah
+259,Quentin Fillon Maillet,"Biathlon, men",-0.01,32,32,Quentin Fillon Maillet
+260,Ben Hogan,"Golf, men",-0.02,33,33,Ben Hogan
+261,Gary Player,"Golf, men",-0.02,33,33,Gary Player
+262,Len Hutton,"Cricket, Test batting",-0.03,16,15,Len Hutton
+263,Michelle Martin,"Squash, women",-0.03,7,7,Michelle Martin
+264,Nour El Sherbini,"Squash, women",-0.03,7,7,Nour El Sherbini
+265,Nouran Gohar,"Squash, women",-0.03,7,7,Nouran Gohar
+266,"Spassky, Boris V.",Chess,-0.04,75,77,Boris Spassky
+267,Magdalena Forsberg,"Biathlon, women",-0.04,32,33,Magdalena Forsberg
+268,Akinori Nakayama,"Gymnastics, men",-0.04,30,30,Akinori Nakayama
+269,Boris Shakhlin,"Gymnastics, men",-0.04,30,30,Boris Shakhlin
+270,Vreni Schneider,"Alpine skiing, women",-0.05,37,38,Vreni Schneider
+271,Yana Klochkova,"Swimming, women",-0.06,35,34,Yana Klochkova
+272,Matt Hughes,"MMA, men",-0.07,22,27,Matt Hughes (fighter)
+273,Phil Mickelson,"Golf, men",-0.09,32,33,Phil Mickelson
+274,Driulis González,"Judo, women",-0.09,23,23,Driulis González
+275,Lucie Décosse,"Judo, women",-0.09,23,23,Lucie Décosse
+276,Noriko Anno,"Judo, women",-0.09,23,23,Noriko Anno
+277,Tong Wen,"Judo, women",-0.09,23,23,Tong Wen
+278,Felice Gimondi,"Road cycling, men",-0.1,38,45,Felice Gimondi
+279,Brodie Retallick,"Rugby union, men",-0.1,16,17,Brodie Retallick
+280,Adrian Lewis,"Darts, men",-0.1,11,11,Adrian Lewis
+281,John Lowe,"Darts, men",-0.1,11,11,John Lowe (darts player)
+282,Raymond van Barneveld,"Darts, men",-0.1,11,11,Raymond van Barneveld
+283,Jessie Diggins,"Cross-country skiing, women",-0.11,28,28,Jessie Diggins
+284,Adam Peaty,"Swimming, men",-0.12,38,38,Adam Peaty
+285,Sun Yang,"Swimming, men",-0.12,38,38,Sun Yang
+286,Julio Cesar Chavez,Boxing,-0.14,27,30,Julio Cesar Chavez
+287,Cecilia Rognoni,"Field hockey, women",-0.14,18,18,Cecilia Rognoni
+288,Ellen Hoog,"Field hockey, women",-0.14,18,18,Ellen Hoog
+289,Takanohana Koji,Sumo,-0.14,16,22,Takanohana Kōji
+290,Jenni Hiirikoski,"Ice hockey, women",-0.15,14,14,Jenni Hiirikoski
+291,Bjorn Borg,"Tennis, men",-0.16,77,75,Bjorn Borg
+292,Liu Guoliang,"Table tennis, men",-0.16,23,28,Liu Guoliang
+293,Graeme Pollock,"Cricket, Test batting",-0.16,15,15,Graeme Pollock
+294,Petter Northug,"Cross-country skiing, men",-0.17,28,28,Petter Northug
+295,Luis Suárez,Football,-0.18,105,101,Luis Suárez (Uruguayan footballer)
+296,Aleksey Nemov,"Gymnastics, men",-0.18,29,30,Aleksey Nemov
+297,Alexei Nemov,"Gymnastics, men",-0.18,29,30,Alexei Nemov
+298,Aitana Bonmatí,"Football, women",-0.2,47,49,Aitana Bonmatí
+299,Caeleb Dressel,"Swimming, men",-0.2,37,38,Caeleb Dressel
+300,Bernard Hopkins,Boxing,-0.21,26,30,Bernard Hopkins
+301,Kathy Whitworth,"Golf, women",-0.21,12,11,Kathy Whitworth
+302,Ilias Iliadis,"Judo, men",-0.22,30,33,Ilias Iliadis (judoka)
+303,Hardik Singh,"Field hockey, men",-0.22,15,15,Hardik Singh
+304,Stephan Veen,"Field hockey, men",-0.22,15,15,Stephan Veen
+305,Pete Sampras,"Tennis, men",-0.24,75,75,Pete Sampras
+306,Summer McIntosh,"Swimming, women",-0.24,34,34,Summer McIntosh
+307,Sven Fischer,"Biathlon, men",-0.24,30,32,Sven Fischer
+308,Lee Trevino,"Golf, men",-0.25,30,33,Lee Trevino
+309,Kye Sun-hui,"Judo, women",-0.25,22,23,Kye Sun-hui
+310,Masae Ueno,"Judo, women",-0.25,22,23,Masae Ueno
+311,Marco Odermatt,"Alpine skiing, men",-0.28,33,35,Marco Odermatt
+312,Arpad Šterbik,Handball,-0.28,29,29,Arpad Šterbik
+313,Faith Kipyegon,"Athletics, women",-0.29,40,44,Faith Kipyegon
+314,Luca Valdesi,"Karate, men",-0.29,7,7,Luca Valdesi
+315,Petra Majdič,"Cross-country skiing, women",-0.3,27,28,Petra Majdič
+316,Yelena Välbe,"Cross-country skiing, women",-0.3,27,28,Yelena Välbe
+317,Everton Weekes,"Cricket, Test batting",-0.3,14,15,Everton Weekes
+318,Steve Young,"American football, quarterbacks",-0.31,21,33,Steve Young
+319,Zlatan Ibrahimović,Football,-0.32,101,101,Zlatan Ibrahimović
+320,Takashi Ono,"Gymnastics, men",-0.32,28,30,Takashi Ono (gymnast)
+321,Gunde Svan,"Cross-country skiing, men",-0.32,27,28,Gunde Svan
+322,Elisa Longo Borghini,"Road cycling, women",-0.32,24,28,Elisa Longo Borghini
+323,Judith Arndt,"Road cycling, women",-0.32,24,28,Judith Arndt
+324,Lotte Kopecky,"Road cycling, women",-0.32,24,28,Lotte Kopecky
+325,Noora Räty,"Ice hockey, women",-0.34,13,14,Noora Räty
+326,Mo Salah,Football,-0.35,100,101,Mo Salah
+327,Hicham El Guerrouj,"Athletics, men",-0.35,45,51,Hicham El Guerrouj
+328,Rebeca Andrade,"Gymnastics, women",-0.35,36,43,Rebeca Andrade
+329,Andre Ward,Boxing,-0.36,24,30,Andre Ward
+330,A'ja Wilson,"Basketball, women",-0.38,26,26,A'ja Wilson
+331,Sylvia Fowles,"Basketball, women",-0.38,26,26,Sylvia Fowles
+332,Boris Becker,"Tennis, men",-0.39,71,75,Boris Becker
+333,Kaisa Mäkäräinen,"Biathlon, women",-0.39,29,33,Kaisa Mäkäräinen
+334,Betsy King,"Golf, women",-0.4,11,11,Betsy King
+335,Juli Inkster,"Golf, women",-0.4,11,11,Juli Inkster
+336,Louise Suggs,"Golf, women",-0.4,11,11,Louise Suggs
+337,Pat Bradley,"Golf, women",-0.4,11,11,Pat Bradley (golfer)
+338,Rachael Grinham,"Squash, women",-0.4,6,7,Rachael Grinham
+339,Sarah Fitz-Gerald,"Squash, women",-0.4,6,7,Sarah Fitz-Gerald
+340,Michael Johnson,"Athletics, men",-0.41,44,51,Michael Johnson (sprinter)
+341,Maartje Paumen,"Field hockey, women",-0.41,17,18,Maartje Paumen
+342,Robert Lewandowski,Football,-0.42,98,101,Robert Lewandowski
+343,Filip Jícha,Handball,-0.43,28,29,Filip Jícha
+344,Mathias Gidsel,Handball,-0.43,28,29,Mathias Gidsel
+345,Niklas Landin Jacobsen,Handball,-0.43,28,29,Niklas Landin Jacobsen
+346,Alexis Arguello,Boxing,-0.43,23,30,Alexis Argüello
+347,Kitanoumi Toshimitsu,Sumo,-0.43,14,22,Kitanoumi Toshimitsu
+348,Aleksandr Popov,"Swimming, men",-0.44,34,38,Aleksandr Popov (swimmer)
+349,Alexander Popov,"Swimming, men",-0.44,34,38,Aleksandr Popov (swimmer)
+350,Hamid Sourian,"Wrestling, men",-0.45,23,30,Hamid Sourian
+351,Herbert Sutcliffe,"Cricket, Test batting",-0.45,13,15,Herbert Sutcliffe
+352,Viktor Chukarin,"Gymnastics, men",-0.46,27,30,Viktor Chukarin
+353,Abby Wambach,"Football, women",-0.47,45,49,Abby Wambach
+354,Carli Lloyd,"Football, women",-0.47,45,49,Carli Lloyd
+355,Amr Shabana,"Squash, men",-0.47,9,10,Amr Shabana
+356,David Palmer,"Squash, men",-0.47,9,10,David Palmer (squash player)
+357,Grégory Gaultier,"Squash, men",-0.47,9,10,Grégory Gaultier
+358,Raphaël Poirée,"Biathlon, men",-0.49,28,32,Raphaël Poirée
+359,Ed Belfour,"Ice hockey, goalkeepers",-0.49,20,25,Ed Belfour
+360,Tim Thomas,"Ice hockey, goalkeepers",-0.49,20,25,"Tim Thomas (ice hockey, born 1974)"
+361,Vladimir Kramnik,Chess,-0.5,68,77,Vladimir Kramnik
+362,Chris Evert,"Tennis, women",-0.51,66,77,Chris Evert
+363,Justine Henin,"Tennis, women",-0.51,66,77,Justine Henin
+364,Gro Hammerseng-Edin,"Handball, women",-0.51,22,25,Gro Hammerseng-Edin
+365,Ahlam Youssef,"Karate, women",-0.51,5,5,Ahlam Youssef
+366,Atsuko Wakai,"Karate, women",-0.51,5,5,Atsuko Wakai
+367,Ed Walsh,"Baseball, pitchers",-0.52,11,19,Ed Walsh
+368,Lefty Grove,"Baseball, pitchers",-0.52,11,19,Lefty Grove
+369,Jay Stacy,"Field hockey, men",-0.54,14,15,Jay Stacy
+370,John-John Dohmen,"Field hockey, men",-0.54,14,15,John-John Dohmen
+371,John McEnroe,"Tennis, men",-0.55,67,75,John McEnroe
+372,Kim St-Pierre,"Ice hockey, women",-0.55,12,14,Kim St-Pierre
+373,Domagoj Duvnjak,Handball,-0.59,27,29,Domagoj Duvnjak
+374,Doug Harvey,"Ice hockey, defencemen",-0.6,16,19,Doug Harvey (ice hockey)
+375,Eddie Shore,"Ice hockey, defencemen",-0.6,16,19,Eddie Shore
+376,Red Kelly,"Ice hockey, defencemen",-0.6,16,19,Red Kelly
+377,Wally Hammond,"Cricket, Test batting",-0.61,12,15,Wally Hammond
+378,Janet Evans,"Swimming, women",-0.62,32,34,Janet Evans
+379,Krisztina Egerszegi,"Swimming, women",-0.62,32,34,Krisztina Egerszegi
+380,Frank Ullrich,"Biathlon, men",-0.62,27,32,Frank Ullrich
+381,Dennis Priestley,"Darts, men",-0.62,9,11,Dennis Priestley
+382,Martin Adams,"Darts, men",-0.62,9,11,Martin Adams
+383,Breanna Stewart,"Basketball, women",-0.63,25,26,Breanna Stewart
+384,Maya Moore,"Basketball, women",-0.63,25,26,Maya Moore
+385,Sheryl Swoopes,"Basketball, women",-0.63,25,26,Sheryl Swoopes
+386,Harry Kane,Football,-0.64,92,101,Harry Kane
+387,Naohisa Takato,"Judo, men",-0.64,28,33,Naohisa Takato
+388,Martin Johnsrud Sundby,"Cross-country skiing, men",-0.64,25,28,Martin Johnsrud Sundby
+389,Connor McDavid,"Ice hockey, skaters",-0.66,30,41,Connor McDavid
+390,Valerie Adams,"Athletics, women",-0.68,37,44,Valerie Adams
+391,Vivian Cheruiyot,"Athletics, women",-0.68,37,44,Vivian Cheruiyot
+392,Giannis Antetokounmpo,Basketball,-0.7,59,75,Giannis Antetokounmpo
+393,Hakeem Olajuwon,Basketball,-0.7,59,75,Hakeem Olajuwon
+394,Virpi Sarasvuo,"Cross-country skiing, women",-0.7,25,28,Virpi Sarasvuo
+395,Gurjit Kaur,"Field hockey, women",-0.7,16,18,Gurjit Kaur
+396,Xan de Waard,"Field hockey, women",-0.7,16,18,Xan de Waard
+397,Monica Seles,"Tennis, women",-0.76,63,77,Monica Seles
+398,Hanni Wenzel,"Alpine skiing, women",-0.76,31,38,Hanni Wenzel
+399,Liv Grete Skjelbreid,"Biathlon, women",-0.77,26,33,Liv Grete Skjelbreid
+400,Uschi Disl,"Biathlon, women",-0.77,26,33,Uschi Disl
+401,Eduarda Amorim,"Handball, women",-0.77,21,25,Eduarda Amorim
+402,Angela Ruggiero,"Ice hockey, women",-0.77,11,14,Angela Ruggiero
+403,Sean Kelly,"Road cycling, men",-0.78,30,45,Sean Kelly (cyclist)
+404,Rogers Hornsby,"Baseball, batters",-0.78,17,32,Rogers Hornsby
+405,Angela Lee,"MMA, women",-0.79,12,23,Angela Lee
+406,Clyde Walcott,"Cricket, Test batting",-0.79,11,15,Clyde Walcott
+407,George Headley,"Cricket, Test batting",-0.79,11,15,George Headley
+408,Alexandra Recchia,"Karate, women",-0.8,4,5,Alexandra Recchia
+409,Elisa Au,"Karate, women",-0.8,4,5,Elisa Au
+410,Valentin Yordanov,"Wrestling, men",-0.81,20,30,Valentin Yordanov
+411,Gail Devers,"Athletics, women",-0.82,36,44,Gail Devers
+412,Kornelia Ender,"Swimming, women",-0.82,31,34,Kornelia Ender
+413,Vladimir Smirnov,"Cross-country skiing, men",-0.82,24,28,Vladimir Smirnov (skier)
+414,Denis Potvin,"Ice hockey, defencemen",-0.82,15,19,Denis Potvin
+415,José Manuel Egea,"Karate, men",-0.83,5,7,José Manuel Egea
+416,Michaël Milon,"Karate, men",-0.83,5,7,Michaël Milon
+417,Fabien Galthié,"Rugby union, men",-0.84,13,17,Fabien Galthié
+418,Pieter-Steph du Toit,"Rugby union, men",-0.84,13,17,Pieter-Steph du Toit
+419,Anastasia Dobromyslova,"Darts, women",-0.84,5,5,Anastasia Dobromyslova
+420,Beau Greaves,"Darts, women",-0.84,5,5,Beau Greaves
+421,Francis Hoenselaar,"Darts, women",-0.84,5,5,Francis Hoenselaar
+422,Laura Massaro,"Squash, women",-0.84,5,7,Laura Massaro
+423,Lisa Ashton,"Darts, women",-0.84,5,5,Lisa Ashton
+424,Susan Devoy,"Squash, women",-0.84,5,7,Susan Devoy
+425,Vicki Cardwell,"Squash, women",-0.84,5,7,Vicki Cardwell
+426,Juan Fangio,Formula 1,-0.86,71,92,Juan Fangio
+427,Niki Lauda,Formula 1,-0.86,71,92,Niki Lauda
+428,Jimmy Connors,"Tennis, men",-0.86,60,75,Jimmy Connors
+429,Tadahiro Nomura,"Judo, men",-0.86,27,33,Tadahiro Nomura
+430,Mickey Wright,"Golf, women",-0.86,9,11,Mickey Wright
+431,Alfredo Binda,"Road cycling, men",-0.88,29,45,Alfredo Binda
+432,Aaron Peirsol,"Swimming, men",-0.89,29,38,Aaron Peirsol
+433,Jean Beliveau,"Ice hockey, skaters",-0.89,28,41,Jean Beliveau
+434,Sturla Holm Lægreid,"Biathlon, men",-0.89,25,32,Sturla Holm Lægreid
+435,Sam Snead,"Golf, men",-0.89,23,33,Sam Snead
+436,Naoya Inoue,Boxing,-0.89,18,30,Naoya Inoue
+437,Ecaterina Szabo,"Gymnastics, women",-0.92,29,43,Ecaterina Szabo
+438,Veselin Topalov,Chess,-0.93,62,77,Veselin Topalov
+439,Robert Korzeniowski,"Athletics, men",-0.94,36,51,Robert Korzeniowski
+440,Arsen Fadzaev,"Wrestling, men",-0.94,19,30,Arsen Fadzaev
+441,Sergei Beloglazov,"Wrestling, men",-0.94,19,30,Sergei Beloglazov
+442,Zhuang Zedong,"Table tennis, men",-0.95,17,28,Zhuang Zedong
+443,Mordecai Brown,"Baseball, pitchers",-0.95,9,19,Mordecai Brown
+444,Roger De Vlaeminck,"Road cycling, men",-0.98,28,45,Roger De Vlaeminck
+445,Sergio Agüero,Football,-0.99,83,101,Sergio Agüero
+446,Federico Pellegrino,"Cross-country skiing, men",-1.0,23,28,Federico Pellegrino
+447,Nick Faldo,"Golf, men",-1.0,22,33,Nick Faldo
+448,Christine Nordhagen,"Wrestling, women",-1.0,13,24,Christine Nordhagen
+449,Ezekiel Kemboi,"Athletics, men",-1.01,35,51,Ezekiel Kemboi
+450,Daniela Silivaș,"Gymnastics, women",-1.02,28,43,Daniela Silivaș
+451,Caroline Harvey,"Ice hockey, women",-1.02,10,14,Caroline Harvey
+452,Inge de Bruijn,"Swimming, women",-1.03,30,34,Inge de Bruijn
+453,Kaylee McKeown,"Swimming, women",-1.03,30,34,Kaylee McKeown
+454,Katja Seizinger,"Alpine skiing, women",-1.03,29,38,Katja Seizinger
+455,Alain Prost,Formula 1,-1.04,68,92,Alain Prost
+456,Rod Laver,"Tennis, men",-1.06,56,75,Rod Laver
+457,Tom Barrasso,"Ice hockey, goalkeepers",-1.06,17,25,Tom Barrasso
+458,Édinson Cavani,Football,-1.07,81,101,Edinson Cavani
+459,Birgit Prinz,"Football, women",-1.07,41,49,Birgit Prinz
+460,Roger Staubach,"American football, quarterbacks",-1.08,14,33,Roger Staubach
+461,David Douillet,"Judo, men",-1.09,26,33,David Douillet
+462,Grant Hackett,"Swimming, men",-1.1,27,38,Grant Hackett
+463,Tamás Darnyi,"Swimming, men",-1.1,27,38,Tamás Darnyi
+464,Ivan Lendl,"Tennis, men",-1.11,55,75,Ivan Lendl
+465,Kevin Garnett,Basketball,-1.11,53,75,Kevin Garnett
+466,Alexis Pinturault,"Alpine skiing, men",-1.11,28,35,Alexis Pinturault
+467,Marc Girardelli,"Alpine skiing, men",-1.11,28,35,Marc Girardelli
+468,Polina Astakhova,"Gymnastics, women",-1.11,27,43,Polina Astakhova
+469,Stina Nilsson,"Cross-country skiing, women",-1.13,23,28,Stina Nilsson
+470,Betsy Rawls,"Golf, women",-1.13,8,11,Betsy Rawls
+471,Jimmie Foxx,"Baseball, batters",-1.15,14,32,Jimmie Foxx
+472,Musashimaru Koyo,Sumo,-1.16,10,22,Musashimaru Kōyō
+473,Wajima Hiroshi,Sumo,-1.16,10,22,Wajima Hiroshi
+474,Ray Ewry,"Athletics, men",-1.17,33,51,Ray Ewry
+475,Marlies Schild,"Alpine skiing, women",-1.17,28,38,Marlies Schild
+476,Lukáš Bauer,"Cross-country skiing, men",-1.18,22,28,Lukáš Bauer
+477,Patrício Pitbull,"MMA, men",-1.18,12,27,Patrício Pitbull
+478,Douglas Brose,"Karate, men",-1.18,4,7,Douglas Brose
+479,Wayne Otto,"Karate, men",-1.18,4,7,Wayne Otto
+480,Guusje van Mourik,"Karate, women",-1.18,3,5,Guusje van Mourik
+481,Pak Yung-sun,"Table tennis, women",-1.19,14,27,Pak Yung-sun
+482,Hoyt Wilhelm,"Baseball, pitchers",-1.21,8,19,Hoyt Wilhelm
+483,Otto Graham,"American football, quarterbacks",-1.22,13,33,Otto Graham
+484,Fabiano Caruana,Chess,-1.24,58,77,Fabiano Caruana
+485,Arthur Van Doren,"Field hockey, men",-1.25,12,15,Arthur Van Doren
+486,Jiang Jialiang,"Table tennis, men",-1.27,15,28,Jiang Jialiang
+487,Guy Lafleur,"Ice hockey, skaters",-1.28,25,41,Guy Lafleur
+488,Iga Swiatek,"Tennis, women",-1.29,57,77,Iga Swiatek
+489,Margaret Court,"Tennis, women",-1.29,57,77,Margaret Court
+490,Dan Brouthers,"Baseball, batters",-1.29,13,32,Dan Brouthers
+491,Shoeless Joe Jackson,"Baseball, batters",-1.29,13,32,Shoeless Joe Jackson
+492,Renate Götschl,"Alpine skiing, women",-1.32,27,38,Renate Götschl
+493,Pierre Pilote,"Ice hockey, defencemen",-1.32,13,19,Pierre Pilote
+494,Nadine Krause,"Handball, women",-1.33,19,25,Nadine Krause
+495,Felice Albers,"Field hockey, women",-1.33,14,18,Felice Albers
+496,Tom Watson,"Golf, men",-1.35,19,33,Tom Watson (golfer)
+497,Donnie Nietes,Boxing,-1.35,14,30,Donnie Nietes
+498,Ricardo Lopez,Boxing,-1.35,14,30,Ricardo López (boxer)
+499,Jackie Stewart,Formula 1,-1.36,63,92,Jackie Stewart
+500,Bente Skari,"Cross-country skiing, women",-1.36,22,28,Bente Skari
+501,Edita Pučinskaitė,"Road cycling, women",-1.37,19,28,Edita Pučinskaitė
+502,Valery Rezantsev,"Wrestling, men",-1.38,16,30,Valery Rezantsev
+503,Phil Esposito,"Ice hockey, skaters",-1.41,24,41,Phil Esposito
+504,Yayoi Urano,"Wrestling, women",-1.41,11,24,Yayoi Urano
+505,Ken Barrington,"Cricket, Test batting",-1.44,8,15,Ken Barrington
+506,Anton Heida,"Gymnastics, men",-1.45,21,30,Anton Heida
+507,Georges Miez,"Gymnastics, men",-1.45,21,30,Georges Miez
+508,Pirmin Zurbriggen,"Alpine skiing, men",-1.49,26,35,Pirmin Zurbriggen
+509,Xiong Jing Nan,"MMA, women",-1.5,8,23,Xiong Jing Nan
+510,Rich Gossage,"Baseball, pitchers",-1.5,7,19,Rich Gossage
+511,Karin Janz,"Gymnastics, women",-1.54,23,43,Karin Janz
+512,David Robinson,Basketball,-1.56,47,75,David Robinson
+513,Wim Ruska,"Judo, men",-1.58,24,33,Wim Ruska
+514,Aerin Frankel,"Ice hockey, women",-1.59,8,14,Aerin Frankel
+515,Cao Yanhua,"Table tennis, women",-1.62,12,27,Cao Yanhua
+516,Kimiyo Matsuzaki,"Table tennis, women",-1.62,12,27,Kimiyo Matsuzaki
+517,Alexandra do Nascimento,"Handball, women",-1.63,18,25,Alexandra do Nascimento
+518,Shoko Yoshimura,"Wrestling, women",-1.64,10,24,Shoko Yoshimura
+519,George Eyser,"Gymnastics, men",-1.65,20,30,George Eyser
+520,Florian Kunz,"Field hockey, men",-1.65,11,15,Florian Kunz
+521,Kitanofuji Katsuaki,Sumo,-1.65,8,22,Kitanofuji Katsuaki
+522,"Korchnoi, Viktor",Chess,-1.66,53,77,"Korchnoi, Viktor"
+523,Geoff Hunt,"Squash, men",-1.66,7,10,Geoff Hunt
+524,Costante Girardengo,"Road cycling, men",-1.68,22,45,Costante Girardengo
+525,Frank-Peter Roetsch,"Biathlon, men",-1.69,20,32,Frank-Peter Roetsch
+526,Fran Tarkenton,"American football, quarterbacks",-1.71,10,33,Fran Tarkenton
+527,Cynthia Cooper-Dyke,"Basketball, women",-1.72,21,26,Cynthia Cooper-Dyke
+528,Ilima-Lei Macfarlane,"MMA, women",-1.73,7,23,Ilima-Lei Macfarlane
+529,Jim Gottfridsson,Handball,-1.85,20,29,Jim Gottfridsson
+530,Guo Yuehua,"Table tennis, men",-1.85,12,28,Guo Yuehua
+531,Fabiana Luperini,"Road cycling, women",-1.87,17,28,Fabiana Luperini
+532,Lieke Martens,"Football, women",-1.89,36,49,Lieke Martens
+533,Liu Hong,"Athletics, women",-1.9,29,44,Liu Hong (race walker)
+534,Leo Santa Cruz,Boxing,-1.97,10,30,Léo Santa Cruz
+535,John Vanbiesbrouck,"Ice hockey, goalkeepers",-2.02,13,25,John Vanbiesbrouck
+536,Olena Zubrilova,"Biathlon, women",-2.07,18,33,Olena Zubrilova
+537,Ardie Savea,"Rugby union, men",-2.14,9,17,Ardie Savea
+538,Glen Durrant,"Darts, men",-2.14,5,11,Glen Durrant
+539,Ingrid Berghmans,"Judo, women",-2.44,12,23,Ingrid Berghmans
+540,Bibiano Fernandes,"MMA, men",-2.45,6,27,Bibiano Fernandes

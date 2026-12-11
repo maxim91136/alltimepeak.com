@@ -1,0 +1,4 @@
+sport,leader_performance,X_performance,leader_honours,X_honours,ratio_leader,top3_X_performance,top3_X_honours,honours_top10_in_performance_top10,honours_winners,mean_ratio,verdict
+"Football, men",Lionel Messi,2.99,Lionel Messi,2.66,1.125,2.12,1.33,3,5,0.982,no correction
+Basketball,Michael Jordan,2.47,Michael Jordan,2.76,0.897,2.1,2.05,6,29,0.982,no correction
+"Ice hockey, forwards",Wayne Gretzky,3.0,Wayne Gretzky,3.24,0.925,2.06,1.89,4,64,0.982,no correction

@@ -1,0 +1,5 @@
+World Cup peak by position (RULES v1.81 point 4), read 2026-12-08.
+- openfootball/worldcup.json, commit 80111f3af1dc58cadda66ac90f139cd440ad1dd4, CC0 1.0: <year>/worldcup-full.json (line-ups, substitutions, goals, cards) 1930-2026; 2026/worldcup.squads.json.
+- openfootball/worldcup, commit 25260b1d629c74ade80b5724b0b7e21cd1104458, CC0 1.0: more/<year>_squads.txt (squad lists with position GK/DF/MF/FW and date of birth).
+- martj42/international_results, commit ca84241bb3eed854a1956a2fab442fe4daad40dd, CC0 1.0: results.csv (every men's international since 1872), former_names.csv.
+- jfjelstul/worldcup, commit 35a8667f518b07469182ae16d35574dd0e7a00fb, CC BY-SA 4.0, © 2023 Joshua C. Fjelstul, Ph.D., https://www.github.com/jfjelstul/worldcup: player_appearances.csv (positions per match 1970-2022), used only to check the squad positions. Unmodified copy.

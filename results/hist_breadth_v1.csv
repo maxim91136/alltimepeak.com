@@ -1,0 +1,132 @@
+century,id,name,name_de,born,died,sex,cont,fields,pillars,window_n,share_behind,unranked,field_list
+-700,Q17892,Sappho,Sappho,-650,-569,f,,3,2,17,100.0,yes,literature:1 mathematics:1 physics_astronomy:1
+-500,Q859,Plato,Platon,-428,-348,m,Q46,4,2,28,100.0,yes,mathematics:1 physics_astronomy:23 law_economy_society:1 philosophy_theology:1
+-400,Q868,Aristotle,Aristoteles,-383,-321,m,,3,2,28,94.44,yes,physics_astronomy:1 history_languages:1 philosophy_theology:2
+-400,Q160362,Theophrastus,Theophrastos von Eresos,-370,-286,m,Q46,3,2,26,98.0,yes,biology:2 law_economy_society:1 philosophy_theology:2
+-300,Q8739,Archimedes,Archimedes,-286,-211,m,Q46,5,3,20,100.0,yes,visual_arts:1 mathematics:5 physics_astronomy:1 biology:1 engineering:1
+-200,Q1541,Cicero,Marcus Tullius Cicero,-106,-42,m,Q27527,3,2,13,95.83,yes,physics_astronomy:2 law_economy_society:3 philosophy_theology:6
+-100,Q1048,Julius Caesar,Gaius Iulius Caesar,-99,-43,m,Q27527,3,2,15,96.43,yes,mathematics:3 medicine:1 law_economy_society:2
+100,Q34943,Ptolemy,Claudius Ptolemäus,100,170,m,Q27527,5,3,25,100.0,yes,music:1 mathematics:2 physics_astronomy:3 earth_geography:1 philosophy_theology:1
+200,Q142999,Eusebius of Caesarea,Eusebius von Caesarea,265,340,m,Q27527,3,2,24,100.0,yes,physics_astronomy:1 earth_geography:1 philosophy_theology:1
+400,Q192365,Cassiodorus,Cassiodor,487,583,m,Q46,3,2,29,100.0,yes,visual_arts:1 history_languages:1 philosophy_theology:1
+700,Q160424,Paul the Deacon,Paulus Diaconus,720,799,m,Q46,4,2,41,100.0,,music:4 literature:1 history_languages:1 philosophy_theology:2
+700,Q534814,Theodulf of Orléans,Theodulf von Orléans,750,821,m,Q46,3,3,47,95.65,,literature:1 architecture:1 philosophy_theology:2
+700,Q154332,Alcuin,Alkuin,740,804,m,Q46,3,2,46,95.56,,mathematics:1 history_languages:2 philosophy_theology:2
+700,Q222227,Kūkai,Kūkai,774,835,m,Q48,3,2,45,97.73,,visual_arts:2 history_languages:1 philosophy_theology:7
+900,Q306658,Abbo of Fleury,Abbo von Fleury,945,1004,m,Q46,3,2,75,99.32,,mathematics:1 physics_astronomy:2 history_languages:1
+1000,Q70991,Hildegard of Bingen,Hildegard von Bingen,1098,1179,f,Q46,4,3,124,100.0,,music:1 visual_arts:1 medicine:2 philosophy_theology:2
+1000,Q124745907,Hasan-i Sabbah,Hasan-i Sabbah,1037,1124,m,Q15 Q46 Q48,3,3,90,97.75,,literature:1 physics_astronomy:1 philosophy_theology:1
+1000,Q2080920,Petrus Alphonsi,Petrus Alfonsi,1062,1140,m,Q46,3,3,106,98.1,,literature:1 physics_astronomy:1 philosophy_theology:1
+1100,Q3327671,Master Mateo,Maestro Mateo,1140,1217,m,Q46,3,3,173,97.97,,visual_arts:1 architecture:1 earth_geography:1
+1100,Q39837,Averroes,Averroës,1126,1198,m,,3,2,159,97.78,,physics_astronomy:1 law_economy_society:1 philosophy_theology:1
+1100,Q127398,Moshe ben Maimon,Maimonides,1135,1204,m,,3,2,169,97.92,,physics_astronomy:1 law_economy_society:1 philosophy_theology:1
+1100,Q256541,Robert Grosseteste,Robert Grosseteste,1168,1253,m,Q46,3,2,189,98.14,,mathematics:1 physics_astronomy:3 philosophy_theology:3
+1200,Q60059,Albertus Magnus,Albertus Magnus,1200,1280,m,Q46,3,2,232,98.05,,chemistry:1 biology:2 philosophy_theology:1
+1200,Q538267,William of Moerbeke,Wilhelm von Moerbeke,1215,1286,m,,3,2,216,98.14,,physics_astronomy:1 law_economy_society:1 philosophy_theology:1
+1200,Q171677,Roger Bacon,Roger Bacon,1220,1292,m,Q46,3,2,219,98.39,,biology:1 history_languages:1 philosophy_theology:3
+1200,Q918599,Rutebeuf,Rutebeuf,1230,1285,m,Q46,3,2,219,98.39,,literature:20 history_languages:1 law_economy_society:1
+1200,Q355903,Siger of Brabant,Siger von Brabant,1235,1284,m,Q46,3,2,211,98.1,,mathematics:1 physics_astronomy:1 philosophy_theology:3
+1200,Q380647,Giles of Rome,Aegidius Romanus,1243,1316,m,Q46,3,2,222,97.96,,biology:1 law_economy_society:1 philosophy_theology:12
+1200,Q12202948,Taqi al-Din al-Subki,Taqī-ad-Dīn ʿAlī Ibn-ʿAbd-al-Kāfī as- Subkī,1284,1355,m,Q15 Q48,3,2,260,98.46,,physics_astronomy:1 law_economy_society:1 philosophy_theology:2
+1200,Q311766,Philippe de Vitry,Philippe de Vitry,1291,1361,m,Q46,3,2,261,98.85,,music:1 literature:2 philosophy_theology:1
+1300,Q310777,Nicole Oresme,Nikolaus von Oresme,1320,1382,m,Q46,6,2,280,100.0,,mathematics:7 physics_astronomy:3 biology:1 history_languages:2 law_economy_society:1 philosophy_theology:4
+1300,Q37562,Donatello,Donatello,1386,1466,m,Q46,3,3,420,98.69,,visual_arts:12 physics_astronomy:1 architecture:1
+1300,Q192488,Paolo Uccello,Paolo Uccello,1397,1475,m,,3,3,467,98.71,,visual_arts:23 physics_astronomy:1 architecture:2
+1300,Q318580,Pierre d'Ailly,Pierre d’Ailly,1350,1420,m,Q46,3,2,357,98.6,,literature:2 history_languages:1 philosophy_theology:2
+1300,Q314488,Leonardo Bruni,Leonardo Bruni,1369,1444,m,Q46,3,2,368,98.64,,literature:1 law_economy_society:2 philosophy_theology:1
+1300,Q19629001,Sidi Boushaki,Sidi Boushaki,1394,1453,m,,3,2,447,98.65,,architecture:1 history_languages:4 law_economy_society:2
+1300,Q309736,Michelozzo,Michelozzo di Bartolommeo,1396,1472,m,Q46,3,2,463,98.7,,visual_arts:2 architecture:4 engineering:1
+1400,Q762,Leonardo da Vinci,Leonardo da Vinci,1452,1519,m,Q46,5,3,744,100.0,,visual_arts:32 mathematics:2 physics_astronomy:2 medicine:1 engineering:2
+1400,Q619,Nicolaus Copernicus,Nikolaus Kopernikus,1473,1543,m,Q46,4,2,791,99.81,,visual_arts:1 mathematics:2 physics_astronomy:1 chemistry:1
+1400,Q182046,Leon Battista Alberti,Leon Battista Alberti,1404,1472,m,Q46,3,3,515,98.54,,literature:1 mathematics:1 architecture:6
+1400,Q428771,Robert Henryson,Robert Henryson,1425,1506,m,Q46,3,3,625,98.72,,literature:1 medicine:1 law_economy_society:1
+1400,Q675619,Benedetto da Maiano,Benedetto da Maiano,1442,1497,m,Q46,3,3,705,98.93,,visual_arts:5 architecture:1 earth_geography:1
+1400,Q164823,Girolamo Savonarola,Girolamo Savonarola,1452,1498,m,Q46,3,3,744,99.26,,literature:1 mathematics:1 philosophy_theology:3
+1400,Q5592,Michelangelo,Michelangelo,1475,1564,m,Q46,3,3,807,99.26,,visual_arts:17 architecture:2 earth_geography:1
+1400,Q449961,Filarete,Filarete,1400,1469,m,Q46,3,2,529,98.86,,visual_arts:1 architecture:2 engineering:1
+1400,Q5860458,Fernando de Córdoba,Fernandus de Cordoba,1422,1480,m,,3,2,606,98.84,,physics_astronomy:1 biology:1 philosophy_theology:4
+1500,Q128027,Giorgio Vasari,Giorgio Vasari,1511,1574,m,Q46,4,4,804,99.94,,visual_arts:10 architecture:1 earth_geography:1 philosophy_theology:1
+1500,Q9191,René Descartes,René Descartes,1596,1650,m,Q46,4,3,1428,99.93,,mathematics:6 physics_astronomy:2 engineering:1 philosophy_theology:2
+1500,Q177692,Andrea Palladio,Andrea Palladio,1508,1580,m,Q46,3,3,818,99.57,,visual_arts:1 architecture:7 earth_geography:1
+1500,Q6353,Gerardus Mercator,Gerhard Mercator,1512,1594,m,Q46,3,3,810,99.57,,visual_arts:5 mathematics:3 philosophy_theology:1
+1500,Q9440,Paolo Veronese,Paolo Veronese,1528,1588,m,Q46,3,3,849,99.71,,visual_arts:39 physics_astronomy:1 architecture:1
+1500,Q536951,Jacob van Campen,Jacob van Campen,1596,1657,m,Q46,3,3,1428,99.54,,visual_arts:3 architecture:4 earth_geography:1
+1500,Q8963,Johannes Kepler,Johannes Kepler,1572,1630,m,Q46,3,2,1216,99.67,,mathematics:4 physics_astronomy:6 engineering:1
+1500,Q150679,Anthony van Dyck,Anthonis van Dyck,1599,1641,m,Q46,3,2,1437,99.55,,visual_arts:10 mathematics:1 biology:1
+1600,Q1290,Blaise Pascal,Blaise Pascal,1623,1662,m,Q46,4,3,1519,99.93,,mathematics:5 physics_astronomy:4 engineering:1 philosophy_theology:2
+1600,Q9047,Gottfried Wilhelm Leibniz,Gottfried Wilhelm Leibniz,1646,1716,m,Q46,4,3,1503,99.93,,mathematics:9 physics_astronomy:1 engineering:1 philosophy_theology:4
+1600,Q2871505,Augustin-Charles d'Aviler,Augustin-Charles Aviler,1653,1700,m,Q46,3,3,1477,99.63,,visual_arts:1 architecture:1 history_languages:1
+1600,Q77214,Andreas Gryphius,Andreas Gryphius,1616,1664,m,Q46,3,2,1494,99.53,,literature:2 history_languages:1 philosophy_theology:2
+1600,Q687,Molière,Molière,1622,1673,m,Q46,3,2,1516,99.54,,music:4 literature:8 medicine:1
+1600,Q46830,Robert Hooke,Robert Hooke,1635,1703,m,Q46,3,2,1532,99.54,,mathematics:1 physics_astronomy:4 architecture:3
+1600,Q82049,George Berkeley,George Berkeley,1685,1753,m,Q46,3,2,1444,99.72,,mathematics:1 physics_astronomy:1 philosophy_theology:1
+1600,Q9068,Voltaire,Voltaire,1694,1778,m,Q46,3,2,1503,99.8,,literature:4 history_languages:1 philosophy_theology:1
+1700,Q502,Stendhal,Stendhal,1783,1842,m,Q46,4,3,4492,99.98,,literature:2 physics_astronomy:1 law_economy_society:1 philosophy_theology:1
+1700,Q7200,Alexander Pushkin,Alexander Sergejewitsch Puschkin,1799,1837,m,Q49 Q5401,3,3,5805,99.75,,literature:7 mathematics:1 law_economy_society:1
+1700,Q153232,Jean Le Rond d'Alembert,Jean-Baptiste Le Rond d’Alembert,1717,1783,m,Q46,3,2,1811,99.89,,mathematics:9 physics_astronomy:4 philosophy_theology:2
+1700,Q732729,Nicolas-Edme Rétif,Nicolas Edme Restif de la Bretonne,1734,1806,m,Q46,3,2,2083,99.81,,literature:3 history_languages:1 philosophy_theology:1
+1700,Q181685,Nicolas Carnot,Nicolas Léonard Sadi Carnot,1796,1832,m,Q46,3,2,5503,99.74,,mathematics:1 physics_astronomy:2 engineering:1
+1800,Q207544,L. Frank Baum,Lyman Frank Baum,1856,1919,m,Q49,6,2,12348,100.0,,music:4 theatre_film:6 visual_arts:1 literature:32 law_economy_society:1 philosophy_theology:2
+1800,Q102289,Buckminster Fuller,Richard Buckminster Fuller,1895,1983,m,Q49,5,4,11954,99.98,,literature:1 mathematics:1 architecture:3 earth_geography:1 history_languages:1
+1800,Q33760,Bertrand Russell,Bertrand Russell,1872,1970,m,Q46,5,2,13134,99.99,,mathematics:2 physics_astronomy:1 history_languages:1 law_economy_society:1 philosophy_theology:5
+1800,Q556696,José Miguel Barandiarán,Jose Miguel Barandiaran,1889,1991,m,Q46,4,3,12495,99.94,,chemistry:1 earth_geography:1 engineering:1 philosophy_theology:1
+1800,Q84412,Wilhelm Reich,Wilhelm Reich,1897,1957,m,Q46 Q49,4,3,11783,99.93,,biology:1 medicine:2 engineering:1 philosophy_theology:2
+1800,Q1035,Charles Darwin,Charles Darwin,1809,1882,m,Q46,4,2,6838,99.96,,mathematics:1 physics_astronomy:1 biology:1 philosophy_theology:1
+1800,Q18169087,Carlo A-Valle,Carlo A-Valle,1815,1873,m,Q46,4,2,7625,99.96,,literature:2 history_languages:2 law_economy_society:1 philosophy_theology:1
+1800,Q1356829,Ernesto Schiaparelli,Ernesto Schiaparelli,1856,1928,m,Q46,4,2,12348,99.94,,physics_astronomy:29 chemistry:78 earth_geography:1 engineering:1206
+1800,Q356960,Mori Ōgai,Mori Ōgai,1862,1922,m,Q48,4,2,12906,99.95,,music:2 theatre_film:1 literature:1 medicine:1
+1800,Q37030,Thomas Mann,Thomas Mann,1875,1955,m,Q46 Q49,4,2,13089,99.95,,literature:5 history_languages:1 law_economy_society:2 philosophy_theology:1
+1800,Q937,Albert Einstein,Albert Einstein,1879,1955,m,Q46 Q49,4,2,12996,99.95,,mathematics:7 physics_astronomy:12 chemistry:1 engineering:2
+1800,Q535,Victor Hugo,Victor Hugo,1802,1885,m,Q46,3,3,6102,99.75,,literature:5 architecture:1 history_languages:1
+1800,Q20882,Gustave Eiffel,Gustave Eiffel,1832,1923,m,Q46,3,3,9651,99.74,,visual_arts:1 mathematics:1 architecture:4
+1800,Q182589,William Morris,William Morris,1834,1896,m,Q46,3,3,9864,99.74,,physics_astronomy:1 architecture:1 law_economy_society:1
+1800,Q504,Émile Zola,Émile Zola,1840,1902,m,Q46,3,3,10583,99.74,,literature:1 physics_astronomy:1 law_economy_society:1
+1800,Q25328,Antoni Gaudí,Antoni Gaudí,1852,1926,m,Q46,3,3,11881,99.73,,visual_arts:1 chemistry:1 architecture:14
+1800,Q1500,José Rizal,José Rizal,1861,1896,m,Q48,3,3,12826,99.75,,literature:1 mathematics:1 law_economy_society:1
+1800,Q1544,Tony Garnier,Tony Garnier,1869,1948,m,Q46,3,3,13071,99.74,,visual_arts:1 architecture:8 earth_geography:1
+1800,Q172684,Aleister Crowley,Aleister Crowley,1875,1947,m,Q46,3,3,13089,99.74,,literature:1 architecture:1 philosophy_theology:2
+1800,Q1122412,Giannino Castiglioni,Giannino Castiglioni,1884,1971,m,Q46,3,3,12812,99.73,,visual_arts:3 physics_astronomy:1 architecture:5
+1800,Q9204,C. S. Lewis,C. S. Lewis,1898,1963,m,Q46,3,3,11675,99.73,,literature:3 physics_astronomy:1 philosophy_theology:2
+1800,Q200564,James Clark Ross,James Clark Ross,1800,1862,m,Q46,3,2,5921,99.76,,biology:1 earth_geography:5 engineering:1
+1800,Q38337,Alexandre Dumas,Alexandre Dumas der Ältere,1802,1870,m,Q46,3,2,6102,99.75,,literature:9 history_languages:1 law_economy_society:1
+1800,Q207380,Isambard Kingdom Brunel,Isambard Kingdom Brunel,1806,1859,m,Q46,3,2,6511,99.72,,architecture:2 earth_geography:1 engineering:2
+1800,Q9061,Karl Marx,Karl Marx,1818,1883,m,Q46,3,2,7990,99.75,,physics_astronomy:1 law_economy_society:2 philosophy_theology:1
+1800,Q60024,Hermann von Helmholtz,Hermann von Helmholtz,1821,1894,m,Q46,3,2,8358,99.76,,mathematics:8 physics_astronomy:2 engineering:1
+1800,Q122701,"William Thomson, 1st Baron Kelvin","William Thomson, 1. Baron Kelvin",1824,1907,m,Q46,3,2,8725,99.75,,mathematics:6 physics_astronomy:3 engineering:3
+1800,Q499022,Emmanuel Frémiet,Emmanuel Frémiet,1824,1910,m,Q46,3,2,8725,99.75,,visual_arts:43 architecture:4 engineering:1
+1800,Q7243,Leo Tolstoy,Lew Nikolajewitsch Tolstoi,1828,1910,m,Q49 Q5401,3,2,9178,99.73,,literature:5 law_economy_society:2 philosophy_theology:3
+1800,Q551597,Jules Vallès,Jules Vallès,1832,1885,m,Q46,3,2,9651,99.74,,literature:1 history_languages:1 law_economy_society:1
+1800,Q16581,Josef Stefan,Josef Stefan,1835,1893,m,Q46,3,2,9996,99.73,,mathematics:1 physics_astronomy:2 engineering:1
+1800,Q892719,Joaquín Rucoba,Joaquín Rucoba,1844,1919,m,Q46,3,2,10996,99.74,,chemistry:1 architecture:2 earth_geography:1
+1800,Q99836778,Francisco Antônio de Almeida Júnior,Francisco Antônio de Almeida Júnior,1851,1928,m,Q18,3,2,11771,99.72,,theatre_film:1 visual_arts:1 engineering:1
+1800,Q6992366,Shem-Tov Gefen,Shem-Tov Gefen,1856,1927,m,,3,2,12348,99.74,,mathematics:1 physics_astronomy:1 philosophy_theology:1
+1800,Q183372,Alfred North Whitehead,Alfred North Whitehead,1861,1947,m,Q46,3,2,12826,99.75,,mathematics:1 physics_astronomy:1 philosophy_theology:1
+1800,Q26933793,Clément van Bogaert,Clément van Bogaert,1865,1937,m,,3,2,13035,99.75,,physics_astronomy:1 architecture:1 earth_geography:1
+1800,Q25320,Paul Langevin,Paul Langevin,1872,1946,m,Q46,3,2,13134,99.74,,mathematics:3 physics_astronomy:2 engineering:1
+1800,Q57145,Karl Schwarzschild,Karl Schwarzschild,1873,1916,m,Q46,3,2,13122,99.74,,mathematics:2 physics_astronomy:2 engineering:1
+1800,Q76683,Ludwig Prandtl,Ludwig Prandtl,1875,1953,m,Q46,3,2,13089,99.74,,mathematics:4 physics_astronomy:2 engineering:1
+1800,Q484141,Muhammad Iqbal,Muhammad Iqbal,1877,1938,m,Q48,3,2,13050,99.74,,literature:3 law_economy_society:1 philosophy_theology:1
+1800,Q5128708,Claude Batley,Claude Batley,1879,1956,m,Q48,3,2,12996,99.74,,chemistry:1 architecture:1 earth_geography:1
+1800,Q214622,Nikos Kazantzakis,Nikos Kazantzakis,1883,1957,m,Q46,3,2,12846,99.74,,literature:3 law_economy_society:1 philosophy_theology:1
+1800,Q77024,Lion Feuchtwanger,Lion Feuchtwanger,1884,1958,m,Q46 Q49,3,2,12812,99.73,,literature:1 history_languages:1 philosophy_theology:1
+1800,Q81685,François Mauriac,François Mauriac,1885,1970,m,Q46,3,2,12759,99.74,,music:1 literature:1 philosophy_theology:1
+1800,Q81447,Aldous Huxley,Aldous Huxley,1894,1963,m,Q46,3,2,12052,99.74,,literature:10 history_languages:1 philosophy_theology:2
+1800,Q298703,E. E. Cummings,E. E. Cummings,1894,1962,m,Q49,3,2,12052,99.74,,literature:2 history_languages:1 law_economy_society:1
+1800,Q12179615,Asad Rustum,Asad Rustum,1897,1965,m,Q15 Q46 Q48,3,2,11783,99.74,,visual_arts:1 law_economy_society:1 philosophy_theology:2
+1800,Q38757,Bertolt Brecht,Bertolt Brecht,1898,1956,m,Q46,3,2,11675,99.73,,music:1 literature:4 history_languages:1
+1800,Q60030,Herbert Marcuse,Herbert Marcuse,1898,1979,m,Q46 Q49,3,2,11675,99.73,,biology:1 law_economy_society:1 philosophy_theology:1
+1900,Q410,Carl Sagan,Carl Sagan,1934,1996,m,Q49,5,2,6670,99.99,,theatre_film:1 literature:1 mathematics:1 physics_astronomy:3 chemistry:1
+1900,Q581285,César Manrique,César Manrique,1919,1992,m,Q46,4,3,8843,99.93,,visual_arts:1 architecture:6 earth_geography:2 engineering:1
+1900,Q8753,Enrico Fermi,Enrico Fermi,1901,1954,m,Q46 Q49,4,2,11304,99.93,,mathematics:4 physics_astronomy:3 chemistry:1 engineering:1
+1900,Q42747,Heinrich Böll,Heinrich Böll,1917,1985,m,Q46,4,2,9143,99.93,,literature:1 history_languages:11 law_economy_society:5 philosophy_theology:2
+1900,Q34981,Isaac Asimov,Isaac Asimov,1920,1992,m,Q49 Q5401,3,3,8681,99.72,,literature:7 engineering:1 philosophy_theology:1
+1900,Q4224759,Spartak Knteghtsyan,Spartak Knteghtsyan,1924,1996,m,Q46 Q48,3,3,8127,99.72,,visual_arts:1 architecture:1 earth_geography:1
+1900,Q4070503,Ara Harutyunyan,Ara Harutyunyan,1928,1999,m,Q46 Q48,3,3,7542,99.73,,visual_arts:4 architecture:10 earth_geography:1
+1900,Q214969,Willard Van Orman Quine,Willard Van Orman Quine,1908,2000,m,Q49,3,2,10436,99.74,,mathematics:2 physics_astronomy:1 philosophy_theology:2
+1900,Q234357,Stanisław Ulam,Stanisław Marcin Ulam,1909,1984,m,Q46 Q49,3,2,10320,99.73,,mathematics:13 physics_astronomy:1 engineering:1
+1900,Q201580,Seichō Matsumoto,Seichō Matsumoto,1909,1992,m,Q48,3,2,10320,99.73,,theatre_film:1 literature:2 law_economy_society:1
+1900,Q7251,Alan Turing,Alan Turing,1912,1954,m,Q46,3,2,9900,99.73,,mathematics:10 physics_astronomy:3 engineering:2
+1900,Q34670,Albert Camus,Albert Camus,1913,1960,m,Q46,3,2,9741,99.74,,literature:3 law_economy_society:1 philosophy_theology:1
+1900,Q240253,Theodore Sturgeon,Theodore Sturgeon,1918,1985,m,Q49,3,2,8992,99.72,,visual_arts:1 literature:2 mathematics:1
+1900,Q39246,Richard Feynman,Richard Feynman,1918,1988,m,Q49,3,2,8992,99.72,,visual_arts:1 mathematics:2 physics_astronomy:2
+1900,Q208101,Joseph Heller,Joseph Heller,1923,1999,m,Q49,3,2,8260,99.72,,visual_arts:1 literature:3 law_economy_society:1

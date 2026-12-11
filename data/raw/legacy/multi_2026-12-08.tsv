@@ -1,0 +1,488 @@
+# Legacy in many languages (RULES v1.80), read 2026-12-08: Wikidata item (CC0) from the English article (Special:ItemByTitle) or by hand (data/raw/legacy/qid_by_hand_2026-12-08.txt); editions = Wikipedia sitelinks; born = P569; links_<xx> = distinct main-namespace articles linking directly or through a redirect (Special:WhatLinksHere, links only), 0 where the wiki has no article. Wikipedia CC BY-SA 4.0.
+# Active editors used as weights: en=249509 fr=34997 es=34899 de=32853 it=23882 ja=22803 ru=16653 zh=12994 pl=8876 fa=8474
+field	player	article	qid	editions	born	status	links_en	links_fr	links_es	links_de	links_it	links_ja	links_ru	links_zh	links_pl	links_fa
+Boxing	Floyd Mayweather Jr	Floyd Mayweather Jr.	Q318204	62	1977	ok	679	486	125	197	99	209	233	22	346	25
+Boxing	Canelo Alvarez	Canelo Álvarez	Q2117769	30	1990	ok	399	176	79	143	60	181	236	6	146	5
+Boxing	Donnie Nietes	Donnie Nietes	Q376677	14	1982	ok	79	79	4	14	6	42	14	0	98	0
+Boxing	Manny Pacquiao	Manny Pacquiao	Q486359	66	1978	ok	1385	467	107	186	131	233	258	28	397	20
+Boxing	Alexis Arguello	Alexis Argüello	Q467944	23	1952	ok	143	395	42	43	28	49	33	0	182	3
+Boxing	Julio Cesar Chavez	Julio César Chávez	Q471461	27	1962	ok	343	404	86	140	63	68	185	0	235	4
+Boxing	Oscar De La Hoya	Oscar De La Hoya	Q293534	40	1973	ok	602	466	88	212	111	179	209	25	386	31
+Boxing	Oleksandr Usyk	Oleksandr Usyk	Q938027	44	1987	ok	415	152	39	201	131	87	312	22	152	26
+Boxing	Roy Jones Jr	Roy Jones Jr.	Q955619	38	1969	ok	505	435	54	177	97	110	217	11	224	6
+Boxing	Leo Santa Cruz	Léo Santa Cruz	Q401800	10	1988	ok	80	85	12	19	6	51	22	0	86	0
+Tennis, men	Novak Djokovic	Novak Djokovic	Q5812	136	1987	ok	2980	1407	682	940	1339	534	859	809	838	318
+Tennis, men	Roger Federer	Roger Federer	Q1426	141	1981	ok	3470	1974	668	1120	1420	597	876	827	892	333
+Tennis, men	Bjorn Borg	Björn Borg	Q104506	77	1956	ok	1503	691	203	282	685	204	253	189	244	121
+Tennis, men	Pete Sampras	Pete Sampras	Q9446	75	1971	ok	1788	869	271	415	716	252	340	321	281	192
+Tennis, men	Rafael Nadal	Rafael Nadal	Q10132	136	1986	ok	3069	1546	776	941	1374	598	808	1154	927	415
+Tennis, men	Ivan Lendl	Ivan Lendl	Q182736	55	1960	ok	1877	829	243	398	962	202	281	221	250	148
+Tennis, men	Jimmy Connors	Jimmy Connors	Q53393	60	1952	ok	2130	800	198	353	1115	266	267	325	334	139
+Tennis, men	John McEnroe	John McEnroe	Q16474	67	1959	ok	2711	888	291	518	1174	356	430	447	499	129
+Tennis, men	Boris Becker	Boris Becker	Q76334	71	1967	ok	2024	904	251	766	841	237	353	333	396	239
+Tennis, men	Rod Laver	Rod Laver	Q105550	56	1938	ok	2509	607	145	283	1007	364	236	444	417	173
+Tennis, women	Steffi Graf	Steffi Graf	Q11662	85	1969	ok	2099	999	230	812	788	324	342	581	473	135
+Tennis, women	Chris Evert	Chris Evert	Q14286	66	1954	ok	2188	1045	192	616	1025	277	322	263	421	113
+Tennis, women	Martina Navratilova	Martina Navratilova	Q54545	80	1956	ok	3434	1730	346	1140	1821	438	539	705	780	116
+Tennis, women	Serena Williams	Serena Williams	Q11459	106	1981	ok	4582	1411	502	980	1314	790	861	1103	1017	234
+Tennis, women	Margaret Court	Margaret Court	Q202342	58	1942	ok	2253	985	133	347	996	469	192	294	401	143
+Tennis, women	Justine Henin	Justine Henin	Q11682	66	1982	ok	1675	767	161	422	502	255	393	273	394	169
+Tennis, women	Monica Seles	Monica Seles	Q173633	63	1973	ok	1540	804	182	461	585	233	285	233	328	86
+Tennis, women	Iga Swiatek	Iga Świątek	Q26840238	58	2001	ok	1655	590	237	407	571	194	352	356	588	132
+Tennis, women	Venus Williams	Venus Williams	Q11578	84	1980	ok	2958	1270	409	934	1307	528	720	581	951	136
+Tennis, women	Martina Hingis	Martina Hingis	Q134720	77	1980	ok	3215	1199	333	747	1134	494	615	490	832	100
+Cricket, Test batting	Don Bradman	Don Bradman	Q313591	56	1908	ok	960	76	15	52	18	20	16	13	10	15
+Cricket, Test batting	Everton Weekes	Everton Weekes	Q515790	14	1925	ok	270	20	0	22	0	0	0	0	0	0
+Cricket, Test batting	Herbert Sutcliffe	Herbert Sutcliffe	Q95847	13	1894	ok	324	9	0	0	0	1	0	0	0	6
+Cricket, Test batting	Clyde Walcott	Clyde Walcott	Q462487	11	1926	ok	247	15	0	26	0	0	2	0	0	0
+Cricket, Test batting	Jack Hobbs	Jack Hobbs	Q967556	19	1882	ok	411	33	0	31	0	10	0	0	0	9
+Cricket, Test batting	Ken Barrington	Ken Barrington	Q6387292	8	1930	ok	308	0	0	0	0	0	0	0	0	0
+Cricket, Test batting	George Headley	George Headley	Q462550	11	1909	ok	265	17	0	18	0	1	0	0	0	0
+Cricket, Test batting	Graeme Pollock	Graeme Pollock	Q984333	15	1944	ok	246	10	0	19	0	0	0	0	0	0
+Cricket, Test batting	Garfield Sobers	Garfield Sobers	Q981485	23	1936	ok	658	34	11	21	0	11	0	0	0	5
+Cricket, Test batting	Len Hutton	Len Hutton	Q969666	16	1916	ok	481	12	0	0	0	2	3	0	0	0
+Baseball, batters	Babe Ruth	Babe Ruth	Q213812	65	1895	ok	2541	270	178	149	457	960	140	709	205	18
+Baseball, batters	Ted Williams	Ted Williams	Q172478	30	1918	ok	1431	134	80	47	368	538	126	517	288	4
+Baseball, batters	Barry Bonds	Barry Bonds	Q314712	37	1964	ok	1597	186	80	63	95	623	122	412	209	0
+Baseball, batters	Lou Gehrig	Lou Gehrig	Q357444	36	1903	ok	1491	139	89	75	411	577	92	620	221	0
+Baseball, batters	Rogers Hornsby	Rogers Hornsby	Q262945	17	1896	ok	1159	73	38	26	336	590	35	387	162	0
+Baseball, batters	Dan Brouthers	Dan Brouthers	Q284797	13	1858	ok	716	19	1	10	304	249	0	346	0	0
+Baseball, batters	Shoeless Joe Jackson	Shoeless Joe Jackson	Q955322	13	1887	ok	357	33	21	18	25	151	0	45	0	0
+Baseball, batters	Ty Cobb	Ty Cobb	Q552828	35	1886	ok	1331	120	61	57	349	467	51	413	181	4
+Baseball, batters	Mickey Mantle	Mickey Mantle	Q345004	32	1931	ok	1478	118	88	44	405	592	126	705	303	7
+Baseball, batters	Jimmie Foxx	Jimmie Foxx	Q1329352	14	1907	ok	1008	66	29	26	373	459	0	588	212	0
+Baseball, pitchers	Clayton Kershaw	Clayton Kershaw	Q520665	20	1988	ok	1220	152	49	72	112	529	89	351	141	0
+Baseball, pitchers	Pedro Martinez	Pedro Martínez	Q726918	19	1971	ok	1610	120	72	57	354	611	73	457	214	0
+Baseball, pitchers	Walter Johnson	Walter Johnson	Q722059	19	1887	ok	1076	76	33	21	329	414	46	351	166	0
+Baseball, pitchers	Hoyt Wilhelm	Hoyt Wilhelm	Q326963	8	1922	ok	835	26	0	16	0	316	0	0	0	0
+Baseball, pitchers	Ed Walsh	Ed Walsh	Q1282549	11	1881	ok	778	15	7	13	324	274	0	292	0	0
+Baseball, pitchers	Mordecai Brown	Mordecai Brown	Q933048	9	1876	ok	724	12	8	17	333	281	0	295	0	0
+Baseball, pitchers	Lefty Grove	Lefty Grove	Q751263	11	1900	ok	1098	52	16	15	344	537	0	521	203	0
+Baseball, pitchers	Rich Gossage	Goose Gossage	Q869147	7	1951	ok	732	34	0	0	360	227	0	336	0	0
+Baseball, pitchers	Sandy Koufax	Sandy Koufax	Q440256	26	1935	ok	1624	114	48	76	375	632	189	617	314	0
+Baseball, pitchers	Roger Clemens	Roger Clemens	Q473208	25	1962	ok	1606	136	71	70	107	726	114	393	188	3
+Wrestling, men	Aleksandr Karelin	Aleksandr Karelin	Q187247	54	1967	ok	395	73	46	84	29	73	486	334	112	43
+Wrestling, men	Mijaín López	Mijaín López	Q462790	43	1982	ok	204	66	30	94	63	44	85	56	113	53
+Wrestling, men	Aleksandr Medved	Aleksandr Medved	Q435761	30	1937	ok	325	86	26	110	76	0	258	40	80	81
+Wrestling, men	Buvaisar Saitiev	Buvaisar Saitiev	Q313452	40	1975	ok	232	54	20	85	43	25	155	348	95	57
+Wrestling, men	Sergei Beloglazov	Sergei Beloglazov	Q39298	19	1956	ok	236	35	20	65	33	0	75	24	71	39
+Wrestling, men	Valentin Yordanov	Valentin Yordanov	Q968061	20	1960	ok	151	33	26	57	22	0	54	13	121	33
+Wrestling, men	Arsen Fadzaev	Arsen Fadzaev	Q704427	19	1962	ok	185	42	18	77	31	0	120	0	68	43
+Wrestling, men	Abdulrashid Sadulaev	Abdulrashid Sadulaev	Q16148663	33	1996	ok	393	84	22	101	82	33	162	59	65	103
+Wrestling, men	Valery Rezantsev	Valery Rezantsev	Q1974256	16	1946	ok	76	27	14	57	25	0	73	0	55	26
+Wrestling, men	Hamid Sourian	Hamid Sourian	Q562562	23	1985	ok	231	34	2	74	49	17	53	0	56	187
+Wrestling, women	Saori Yoshida	Saori Yoshida	Q230985	29	1982	ok	222	80	21	82	51	1286	67	87	91	39
+Wrestling, women	Kaori Icho	Kaori Icho	Q233460	31	1984	ok	225	51	20	79	45	825	63	72	83	35
+Wrestling, women	Hitomi Obara	Hitomi Obara	Q263677	25	1981	ok	139	28	10	54	16	66	33	20	48	17
+Wrestling, women	Yayoi Urano	Yayoi Urano	Q535111	12	1969	ok	108	0	7	16	0	18	10	2	10	5
+Wrestling, women	Christine Nordhagen	Christine Nordhagen	Q432457	13	1971	ok	109	15	8	37	0	10	13	0	21	12
+Wrestling, women	Adeline Gray	Adeline Gray	Q355164	24	1991	ok	155	28	12	57	27	0	29	18	63	22
+Wrestling, women	Risako Kawai	Risako Kinjo	Q17129302	27	1994	ok	173	27	13	44	28	122	35	32	51	23
+Wrestling, women	Yui Susaki	Yui Susaki	Q30230912	21	1999	ok	120	65	11	38	30	70	35	30	36	29
+Wrestling, women	Shoko Yoshimura	Shoko Yoshimura	Q11413294	11	1968	ok	20	0	10	15	0	25	15	4	15	6
+Wrestling, women	Xiue Zhong		Q16620191	6	1974	ok	0	0	0	0	0	0	12	0	11	4
+Alpine skiing, men	Ingemar Stenmark	Ingemar Stenmark	Q530	48	1956	ok	576	198	22	209	238	57	79	42	353	5
+Alpine skiing, men	Marcel Hirscher	Marcel Hirscher	Q2072	39	1989	ok	511	358	23	326	254	36	101	43	387	5
+Alpine skiing, men	Hermann Maier	Hermann Maier	Q1956	47	1972	ok	498	244	19	280	206	67	83	32	268	23
+Alpine skiing, men	Marco Odermatt	Marco Odermatt	Q23707652	33	1997	ok	322	286	12	190	188	30	88	38	236	0
+Alpine skiing, men	Alberto Tomba	Alberto Tomba	Q1950	37	1966	ok	580	223	32	204	440	90	83	48	259	13
+Alpine skiing, men	Marc Girardelli	Marc Girardelli	Q2031	28	1963	ok	440	200	15	177	209	33	54	0	208	2
+Alpine skiing, men	Pirmin Zurbriggen	Pirmin Zurbriggen	Q12074	26	1963	ok	400	275	11	198	205	35	73	25	193	3
+Alpine skiing, men	Benjamin Raich	Benjamin Raich	Q1945	35	1978	ok	481	307	21	315	264	43	98	42	324	1
+Alpine skiing, men	Aksel Lund Svindal	Aksel Lund Svindal	Q50670	35	1982	ok	432	242	28	219	230	42	100	45	327	2
+Alpine skiing, men	Alexis Pinturault	Alexis Pinturault	Q597031	28	1991	ok	338	283	21	194	205	0	78	19	277	2
+Alpine skiing, women	Mikaela Shiffrin	Mikaela Shiffrin	Q139075	47	1995	ok	504	268	32	238	239	38	174	88	361	9
+Alpine skiing, women	Annemarie Moser-Pröll	Annemarie Moser-Pröll	Q9586	38	1953	ok	346	200	14	234	180	23	91	23	180	3
+Alpine skiing, women	Lindsey Vonn	Lindsey Vonn	Q10068	58	1984	ok	645	377	39	257	227	64	196	432	316	100
+Alpine skiing, women	Vreni Schneider	Vreni Schneider	Q1958	37	1964	ok	321	333	13	188	178	26	79	34	233	7
+Alpine skiing, women	Lara Gut-Behrami	Lara Gut-Behrami	Q30293	46	1991	ok	357	302	26	182	192	29	118	35	235	1
+Alpine skiing, women	Renate Götschl	Renate Götschl	Q78573	27	1975	ok	340	238	16	231	217	0	71	0	240	1
+Alpine skiing, women	Hanni Wenzel	Hanni Wenzel	Q41697	31	1956	ok	327	181	18	175	172	32	88	44	191	3
+Alpine skiing, women	Anja Pärson	Anja Pärson	Q1933	45	1981	ok	422	247	21	221	231	32	108	27	330	1
+Alpine skiing, women	Katja Seizinger	Katja Seizinger	Q9577	29	1972	ok	260	126	12	207	142	26	85	31	189	4
+Alpine skiing, women	Marlies Schild	Marlies Schild	Q78574	28	1981	ok	279	200	20	186	194	0	38	6	205	1
+Cross-country skiing, men	Johannes Høsflot Klæbo	Johannes Høsflot Klæbo	Q19376368	41	1996	ok	667	313	25	291	248	24	345	124	727	5
+Cross-country skiing, men	Bjørn Dæhlie	Bjørn Dæhlie	Q217505	47	1967	ok	562	242	23	276	223	36	274	97	494	5
+Cross-country skiing, men	Petter Northug	Petter Northug	Q180749	28	1986	ok	418	253	21	308	211	0	249	36	543	1
+Cross-country skiing, men	Gunde Svan	Gunde Svan	Q357142	27	1962	ok	540	225	18	263	202	21	213	96	431	4
+Cross-country skiing, men	Vladimir Smirnov	Vladimir Smirnov (skier)	Q560383	24	1964	ok	390	108	14	144	92	27	122	0	359	5
+Cross-country skiing, men	Martin Johnsrud Sundby	Martin Johnsrud Sundby	Q519394	25	1984	ok	365	249	16	280	216	13	258	83	439	2
+Cross-country skiing, men	Alexander Bolshunov	Alexander Bolshunov	Q28833098	31	1996	ok	282	184	13	179	147	0	253	102	333	4
+Cross-country skiing, men	Dario Cologna	Dario Cologna	Q361875	32	1986	ok	467	328	13	234	123	27	155	41	693	4
+Cross-country skiing, men	Lukáš Bauer	Lukáš Bauer	Q453299	22	1977	ok	167	97	14	152	82	0	97	2	247	0
+Cross-country skiing, men	Federico Pellegrino	Federico Pellegrino	Q867947	23	1990	ok	336	99	18	108	102	0	88	23	504	1
+Cross-country skiing, women	Marit Bjørgen	Marit Bjørgen	Q216256	44	1980	ok	601	251	38	268	202	40	283	90	782	7
+Cross-country skiing, women	Therese Johaug	Therese Johaug	Q234401	34	1988	ok	554	208	26	233	173	32	205	72	737	2
+Cross-country skiing, women	Justyna Kowalczyk-Tekieli	Justyna Kowalczyk-Tekieli	Q234366	33	1983	ok	352	139	14	190	106	25	196	28	748	3
+Cross-country skiing, women	Yelena Välbe	Yelena Välbe	Q238238	27	1968	ok	412	139	18	172	135	22	165	0	423	2
+Cross-country skiing, women	Bente Skari	Bente Skari	Q236617	22	1972	ok	311	72	17	107	81	20	67	12	378	1
+Cross-country skiing, women	Jessie Diggins	Jessie Diggins	Q100074	28	1991	ok	551	143	17	171	129	0	158	40	485	2
+Cross-country skiing, women	Virpi Sarasvuo	Virpi Sarasvuo	Q232654	25	1976	ok	237	130	11	162	113	15	131	1	239	0
+Cross-country skiing, women	Petra Majdič	Petra Majdič	Q231305	27	1979	ok	112	48	6	74	33	11	37	4	132	0
+Cross-country skiing, women	Stefania Belmondo	Stefania Belmondo	Q239966	29	1969	ok	515	90	22	119	259	70	60	14	410	6
+Cross-country skiing, women	Stina Nilsson	Stina Nilsson	Q2977362	23	1993	ok	193	123	12	196	110	0	126	15	323	2
+Biathlon, men	Ole Einar Bjørndalen	Ole Einar Bjørndalen	Q189408	57	1974	ok	758	353	41	390	228	40	484	74	683	8
+Biathlon, men	Johannes Thingnes Bø	Johannes Thingnes Bø	Q1334428	36	1993	ok	691	273	21	350	153	16	374	74	605	3
+Biathlon, men	Martin Fourcade	Martin Fourcade	Q359348	43	1988	ok	701	416	28	299	146	31	443	53	641	4
+Biathlon, men	Raphaël Poirée	Raphaël Poirée	Q212435	28	1974	ok	192	213	17	248	73	0	177	0	262	1
+Biathlon, men	Emil Hegle Svendsen	Emil Hegle Svendsen	Q315034	36	1985	ok	650	261	25	292	169	33	353	65	574	3
+Biathlon, men	Sven Fischer	Sven Fischer	Q277473	30	1971	ok	249	197	25	251	123	20	200	43	227	2
+Biathlon, men	Sturla Holm Lægreid	Sturla Holm Lægreid	Q87207990	25	1997	ok	302	220	10	297	112	0	239	49	312	0
+Biathlon, men	Quentin Fillon Maillet	Quentin Fillon Maillet	Q15841371	32	1992	ok	627	272	17	317	142	0	340	79	552	1
+Biathlon, men	Frank Ullrich	Frank Ullrich	Q62639	27	1958	ok	729	170	13	328	54	0	141	12	174	3
+Biathlon, men	Frank-Peter Roetsch	Frank-Peter Roetsch	Q680181	20	1964	ok	188	163	11	301	60	0	134	23	180	2
+Biathlon, women	Magdalena Forsberg	Magdalena Forsberg	Q240731	32	1967	ok	134	117	13	151	77	13	105	2	183	0
+Biathlon, women	Uschi Disl	Uschi Disl	Q58842	26	1970	ok	194	176	20	306	93	0	169	22	211	3
+Biathlon, women	Darya Domracheva	Darya Domracheva	Q209193	46	1986	ok	520	150	22	242	151	27	335	59	471	5
+Biathlon, women	Magdalena Neuner	Magdalena Neuner	Q76455	43	1987	ok	458	173	14	409	97	15	212	19	427	3
+Biathlon, women	Tiril Eckhoff	Tiril Eckhoff	Q120747	33	1990	ok	515	195	16	231	107	0	304	32	475	2
+Biathlon, women	Tora Berger	Tora Berger	Q234390	37	1981	ok	513	188	23	229	131	0	259	30	471	1
+Biathlon, women	Kaisa Mäkäräinen	Kaisa Mäkäräinen	Q240663	29	1983	ok	541	97	20	159	102	0	249	0	449	1
+Biathlon, women	Liv Grete Skjelbreid	Liv Grete Skjelbreid	Q236675	26	1974	ok	153	143	12	160	71	0	142	0	192	0
+Biathlon, women	Olena Zubrilova	Olena Zubrilova	Q269249	18	1973	ok	98	88	15	188	38	0	113	0	126	0
+Biathlon, women	Laura Dahlmeier	Laura Dahlmeier	Q4980869	46	1993	ok	290	191	11	293	93	0	239	22	270	1
+Road cycling, men	Eddy Merckx	Eddy Merckx	Q103756	67	1945	ok	2520	1211	358	1179	1081	417	418	69	460	450
+Road cycling, men	Tadej Pogačar	Tadej Pogačar	Q26904312	59	1998	ok	1798	1121	365	1064	679	254	350	37	468	9
+Road cycling, men	Fausto Coppi	Fausto Coppi	Q219912	53	1919	ok	1529	669	157	815	1006	247	259	4	257	318
+Road cycling, men	Bernard Hinault	Bernard Hinault	Q109255	45	1954	ok	1537	878	193	781	595	337	290	56	276	352
+Road cycling, men	Alfredo Binda	Alfredo Binda	Q318051	29	1902	ok	965	384	83	397	638	181	170	3	162	197
+Road cycling, men	Gino Bartali	Gino Bartali	Q155010	46	1914	ok	1360	477	137	543	907	181	170	37	155	235
+Road cycling, men	Costante Girardengo	Costante Girardengo	Q470583	22	1893	ok	770	232	76	294	534	97	95	0	87	170
+Road cycling, men	Roger De Vlaeminck	Roger De Vlaeminck	Q378334	28	1947	ok	1410	452	194	732	563	117	109	3	115	283
+Road cycling, men	Felice Gimondi	Felice Gimondi	Q313526	38	1942	ok	1529	538	166	599	834	281	277	0	257	296
+Road cycling, men	Sean Kelly	Sean Kelly (cyclist)	Q156707	30	1956	ok	1514	464	204	627	465	176	151	0	156	267
+Chess	Garry Kasparov	Garry Kasparov	Q28614	94	1963	ok	1187	672	272	503	450	113	643	222	228	156
+Chess	Magnus Carlsen	Magnus Carlsen	Q106807	98	1990	ok	667	420	128	356	348	46	431	77	175	97
+Chess	Anatoly Karpov	Anatoly Karpov	Q131674	77	1951	ok	602	493	185	430	382	48	2590	636	207	92
+Chess	Fischer, Robert James	Bobby Fischer	Q41314	96	1943	ok	1180	469	174	410	380	87	300	76	235	136
+Chess	Viswanathan Anand	Viswanathan Anand	Q45747	93	1969	ok	1449	417	107	362	326	43	315	67	248	151
+Chess	Vladimir Kramnik	Vladimir Kramnik	Q161092	68	1975	ok	461	399	96	290	296	42	320	76	144	82
+Chess	Korchnoi, Viktor	Viktor Korchnoi	Q212889	53	1931	ok	377	264	89	300	138	16	305	12	187	14
+Chess	Veselin Topalov	Veselin Topalov	Q172798	62	1975	ok	439	329	79	226	285	37	199	53	166	38
+Chess	Fabiano Caruana	Fabiano Caruana	Q367277	58	1992	ok	462	188	45	276	256	2	298	20	197	19
+Chess	Spassky, Boris V.	Boris Spassky	Q177310	75	1937	ok	522	472	121	347	215	61	310	60	191	77
+Football	Lionel Messi	Lionel Messi	Q615	198	1987	ok	3213	1609	1268	798	1387	1131	1383	828	821	999
+Football	Robert Lewandowski	Robert Lewandowski	Q151269	98	1988	ok	1748	876	286	690	980	546	842	478	992	553
+Football	Cristiano Ronaldo	Cristiano Ronaldo	Q11571	186	1985	ok	3182	1582	807	1082	1504	1152	1457	1072	1046	1054
+Football	Kylian Mbappé	Kylian Mbappé	Q21621995	119	1998	ok	1304	1299	313	529	698	535	705	456	576	394
+Football	Luis Suárez	Luis Suárez (Uruguayan footballer)	Q26517	105	1987	ok	1590	865	318	513	838	630	896	415	491	557
+Football	Harry Kane	Harry Kane	Q969725	92	1993	ok	1498	820	250	758	863	562	799	591	554	459
+Football	Mo Salah	Mohamed Salah	Q1354960	100	1992	ok	1194	645	189	432	705	377	670	329	319	340
+Football	Zlatan Ibrahimović	Zlatan Ibrahimović	Q46896	101	1981	ok	1512	805	285	588	845	531	792	438	522	476
+Football	Édinson Cavani	Edinson Cavani	Q167790	81	1987	ok	1047	600	283	277	734	323	520	309	353	380
+Football	Sergio Agüero	Sergio Agüero	Q119562	83	1988	ok	997	568	341	280	628	441	548	350	293	318
+Judo, men	Teddy Riner	Teddy Riner	Q353514	40	1989	ok	312	426	40	130	110	200	123	63	182	28
+Judo, men	Hifumi Abe	Hifumi Abe	Q17685861	39	1997	ok	139	71	15	81	48	205	52	51	123	14
+Judo, men	David Douillet	David Douillet	Q725694	26	1969	ok	189	450	22	84	44	88	60	17	160	9
+Judo, men	Shohei Ono	Shohei Ono	Q11439577	33	1992	ok	133	93	14	74	42	206	60	39	124	11
+Judo, men	Naohisa Takato	Naohisa Takato	Q14666407	28	1993	ok	123	64	12	76	41	183	55	34	124	11
+Judo, men	Yasuhiro Yamashita	Yasuhiro Yamashita	Q272469	35	1957	ok	140	67	13	55	22	419	37	47	104	3
+Judo, men	Tadahiro Nomura	Tadahiro Nomura	Q433754	27	1974	ok	107	69	12	64	33	827	62	22	112	11
+Judo, men	Lukáš Krpálek	Lukáš Krpálek	Q2261105	33	1990	ok	312	123	25	132	74	143	102	52	51	15
+Judo, men	Wim Ruska	Wim Ruska	Q1375290	24	1940	ok	166	59	17	57	38	107	50	0	80	7
+Judo, men	Ilias Iliadis	Ilias Iliadis (judoka)	Q379543	30	1986	ok	298	112	21	86	49	84	75	23	62	13
+Judo, women	Ryoko Tani	Ryoko Tani	Q240051	28	1975	ok	155	119	25	75	49	1493	68	45	131	19
+Judo, women	Tong Wen	Tong Wen	Q241934	23	1983	ok	111	69	14	56	36	84	33	93	104	11
+Judo, women	Clarisse Agbegnenou	Clarisse Agbegnenou	Q2975621	35	1992	ok	217	357	32	102	84	119	86	47	153	19
+Judo, women	Uta Abe	Uta Abe	Q55281936	33	2000	ok	105	66	14	64	40	246	42	34	116	11
+Judo, women	Ingrid Berghmans	Ingrid Berghmans	Q467769	12	1961	ok	261	122	17	58	0	62	0	0	0	0
+Judo, women	Kye Sun-hui	Kye Sun-hui	Q1321996	22	1979	ok	145	74	16	72	31	96	67	16	33	15
+Judo, women	Noriko Anno	Noriko Anno	Q3176370	23	1976	ok	130	46	10	52	21	160	22	13	105	9
+Judo, women	Masae Ueno	Masae Ueno	Q242512	22	1979	ok	102	44	12	43	26	110	37	18	116	10
+Judo, women	Driulis González	Driulis González	Q929865	23	1973	ok	166	92	23	78	31	85	73	18	99	13
+Judo, women	Lucie Décosse	Lucie Décosse	Q240002	23	1981	ok	202	130	18	91	42	99	52	17	147	9
+MMA, men	Jon Jones	Jon Jones	Q285450	39	1987	ok	450	88	95	40	154	106	166	12	118	10
+MMA, men	Demetrious Johnson	Demetrious Johnson	Q2698272	24	1986	ok	324	28	61	13	52	71	45	7	114	1
+MMA, men	Georges St-Pierre	Georges St-Pierre	Q356271	37	1981	ok	442	103	95	34	104	115	124	26	128	4
+MMA, men	Anderson Silva	Anderson Silva	Q356871	31	1975	ok	459	75	98	34	122	131	144	15	147	6
+MMA, men	Bibiano Fernandes	Bibiano Fernandes	Q2061459	6	1980	ok	77	0	0	0	12	40	0	0	8	1
+MMA, men	José Aldo	José Aldo	Q512119	26	1986	ok	362	49	80	15	95	97	235	9	115	5
+MMA, men	Patrício Pitbull	Patrício Pitbull	Q7145945	12	1987	ok	98	8	20	0	24	42	53	0	16	3
+MMA, men	Alexander Volkanovski	Alexander Volkanovski	Q30123133	27	1988	ok	303	30	51	0	55	56	222	34	110	3
+MMA, men	Matt Hughes	Matt Hughes (fighter)	Q455763	22	1973	ok	344	39	61	13	58	88	79	0	114	2
+MMA, men	Israel Adesanya	Israel Adesanya	Q27050195	32	1989	ok	326	41	46	18	64	62	215	7	116	3
+MMA, women	Cris Cyborg	Cris Cyborg	Q264979	23	1985	ok	314	15	36	17	39	48	47	0	47	2
+MMA, women	Amanda Nunes	Amanda Nunes	Q4739716	28	1988	ok	313	38	64	20	46	61	218	4	26	7
+MMA, women	Valentina Shevchenko	Valentina Shevchenko	Q4522047	24	1988	ok	300	28	70	18	45	52	205	0	24	3
+MMA, women	Ronda Rousey	Ronda Rousey	Q242201	52	1987	ok	1257	399	179	89	200	145	270	74	261	73
+MMA, women	Joanna Jędrzejczyk	Joanna Jędrzejczyk	Q14436702	21	1987	ok	272	31	45	16	41	45	180	6	59	1
+MMA, women	Xiong Jing Nan	Xiong Jingnan	Q62642602	8	1988	ok	33	5	4	0	7	0	0	1	4	0
+MMA, women	Zhang Weili	Zhang Weili	Q61949317	21	1989	ok	411	18	30	10	28	34	174	163	23	1
+MMA, women	Angela Lee	Angela Lee	Q21621798	12	1996	ok	203	2	11	0	9	8	0	3	5	1
+MMA, women	Rose Namajunas	Rose Namajunas	Q16226725	24	1992	ok	111	23	49	14	42	45	201	10	26	1
+MMA, women	Ilima-Lei Macfarlane	Ilima-Lei Macfarlane	Q29565895	7	1990	ok	29	0	7	0	0	11	6	0	0	0
+Golf, men	Jack Nicklaus	Jack Nicklaus	Q9424	42	1940	ok	1574	246	83	258	49	251	92	108	121	4
+Golf, men	Tiger Woods	Tiger Woods	Q10993	88	1975	ok	2123	452	161	332	129	411	182	249	218	57
+Golf, men	Ben Hogan	Ben Hogan	Q365626	33	1912	ok	762	196	29	215	31	145	57	74	74	3
+Golf, men	Gary Player	Gary Player	Q469721	33	1935	ok	1064	212	47	231	29	159	16	40	75	21
+Golf, men	Tom Watson	Tom Watson (golfer)	Q532111	19	1949	ok	783	192	29	209	33	140	0	13	0	0
+Golf, men	Arnold Palmer	Arnold Palmer	Q9434	44	1929	ok	1375	221	62	236	36	220	89	94	95	12
+Golf, men	Sam Snead	Sam Snead	Q945056	23	1912	ok	654	169	36	161	0	116	6	13	0	3
+Golf, men	Lee Trevino	Lee Trevino	Q950128	30	1939	ok	931	179	31	167	23	133	105	118	0	0
+Golf, men	Nick Faldo	Nick Faldo	Q531520	22	1957	ok	783	176	33	190	38	113	0	64	0	0
+Golf, men	Phil Mickelson	Phil Mickelson	Q325374	32	1970	ok	1035	256	61	184	57	146	13	27	12	4
+Golf, women	Mickey Wright	Mickey Wright	Q3311905	9	1935	ok	344	42	0	0	0	104	0	0	0	0
+Golf, women	Annika Sörenstam	Annika Sörenstam	Q232711	40	1970	ok	675	102	21	120	15	188	70	112	100	3
+Golf, women	Betsy Rawls	Betsy Rawls	Q4898318	8	1928	ok	289	39	0	0	0	90	0	0	0	0
+Golf, women	Inbee Park	Inbee Park	Q2690977	19	1988	ok	352	54	10	46	21	151	11	304	0	5
+Golf, women	Juli Inkster	Juli Inkster	Q3097662	11	1960	ok	758	50	11	0	0	91	0	0	0	0
+Golf, women	Karrie Webb	Karrie Webb	Q271024	16	1974	ok	392	55	17	40	0	146	0	0	0	0
+Golf, women	Betsy King	Betsy King	Q782206	11	1955	ok	283	42	7	0	0	98	0	0	0	0
+Golf, women	Kathy Whitworth	Kathy Whitworth	Q2266429	12	1939	ok	350	46	6	0	7	102	0	3	0	0
+Golf, women	Louise Suggs	Louise Suggs	Q2740262	11	1923	ok	274	53	4	0	0	95	0	0	0	0
+Golf, women	Pat Bradley	Pat Bradley (golfer)	Q3111925	11	1951	ok	266	33	7	0	0	98	0	0	0	0
+Darts, men	Phil Taylor	Phil Taylor (darts player)	Q550313	22	1960	ok	646	21	18	512	31	60	62	0	33	0
+Darts, men	Eric Bristow	Eric Bristow	Q675591	16	1957	ok	258	0	0	142	28	29	15	0	13	0
+Darts, men	Raymond van Barneveld	Raymond van Barneveld	Q1968959	11	1967	ok	682	22	0	570	0	46	69	0	29	0
+Darts, men	John Lowe	John Lowe (darts player)	Q1353526	11	1945	ok	214	2	0	156	0	30	19	0	12	0
+Darts, men	Michael van Gerwen	Michael van Gerwen	Q1319437	17	1989	ok	772	32	15	756	37	31	55	0	44	0
+Darts, men	John Part	John Part	Q325153	12	1966	ok	373	15	0	274	22	32	37	0	0	0
+Darts, men	Glen Durrant	Glen Durrant	Q5567701	5	1970	ok	267	0	0	177	0	0	0	0	0	0
+Darts, men	Martin Adams	Martin Adams	Q1851387	9	1956	ok	280	0	0	170	0	0	16	0	12	0
+Darts, men	Adrian Lewis	Adrian Lewis	Q373397	11	1985	ok	510	20	0	449	0	0	54	0	17	0
+Darts, men	Dennis Priestley	Dennis Priestley	Q343227	9	1950	ok	286	0	0	205	0	26	24	0	0	0
+Squash, men	Jahangir Khan	Jahangir Khan	Q741690	18	1963	ok	274	339	0	86	6	9	2	1	0	0
+Squash, men	Jansher Khan	Jansher Khan	Q174595	11	1969	ok	175	318	1	96	4	0	0	0	0	0
+Squash, men	Geoff Hunt	Geoff Hunt	Q471139	7	1947	ok	159	295	0	53	0	0	0	0	0	0
+Squash, men	David Palmer	David Palmer (squash player)	Q1067643	9	1976	ok	209	372	0	248	9	0	0	1	0	0
+Squash, men	Nick Matthew	Nick Matthew	Q571095	10	1980	ok	294	453	0	287	0	0	0	0	0	0
+Squash, men	Ali Farag	Ali Farag	Q16234549	10	1992	ok	212	438	0	212	9	0	0	0	0	0
+Squash, men	Amr Shabana	Amr Shabana	Q477498	9	1979	ok	204	410	0	245	5	0	0	0	0	0
+Squash, men	Grégory Gaultier	Grégory Gaultier	Q908632	9	1982	ok	300	485	0	326	0	0	0	0	0	0
+Squash, men	Mohamed El Shorbagy	Mohamed El Shorbagy	Q895762	10	1991	ok	295	549	0	330	8	0	0	1	0	0
+Squash, men	Ramy Ashour	Ramy Ashour	Q979323	10	1987	ok	217	388	0	204	6	0	0	1	0	0
+Squash, women	Nicol David	Nicol David	Q867189	22	1983	ok	379	441	0	295	5	12	0	27	0	5
+Squash, women	Nour El Sherbini	Nour El Sherbini	Q4355286	7	1995	ok	254	397	0	213	0	0	0	0	0	0
+Squash, women	Susan Devoy	Susan Devoy	Q2913290	5	1964	ok	157	267	0	55	0	0	0	0	0	0
+Squash, women	Michelle Martin	Michelle Martin	Q2145289	7	1967	ok	134	251	0	80	0	0	0	0	0	0
+Squash, women	Sarah Fitz-Gerald	Sarah Fitz-Gerald	Q2476134	6	1968	ok	156	289	0	117	0	0	0	2	0	0
+Squash, women	Rachael Grinham	Rachael Grinham	Q2913292	6	1977	ok	259	413	0	326	0	0	0	8	0	0
+Squash, women	Vicki Cardwell	Vicki Cardwell	Q7455970	5	1955	ok	124	242	0	62	0	0	0	0	0	0
+Squash, women	Heather McKay	Heather McKay	Q538855	10	1941	ok	139	330	0	36	0	0	0	0	0	0
+Squash, women	Nouran Gohar	Nouran Gohar	Q16240132	7	1997	ok	209	366	0	197	0	0	0	0	0	0
+Squash, women	Laura Massaro	Laura Massaro	Q3660836	5	1983	ok	258	370	0	237	0	0	0	0	0	0
+Sumo	Hakuhō Shō	Hakuhō Shō	Q448054	25	1985	ok	217	32	40	35	17	1322	49	117	4	0
+Sumo	Taihō Kōki	Taihō Kōki	Q319055	30	1940	ok	167	17	35	21	10	1166	23	129	5	1
+Sumo	Chiyonofuji Mitsugu	Chiyonofuji Mitsugu	Q311728	27	1955	ok	167	18	26	24	11	1435	25	126	0	5
+Sumo	Asashoryu Akinori	Asashōryū Akinori	Q334601	22	1980	ok	187	31	37	26	17	1158	31	114	7	5
+Sumo	Kitanoumi Toshimitsu	Kitanoumi Toshimitsu	Q664604	14	1953	ok	116	16	27	15	7	1032	19	73	0	9
+Sumo	Takanohana Koji	Takanohana Kōji	Q541078	16	1972	ok	182	16	34	25	6	1345	27	110	7	1
+Sumo	Wajima Hiroshi	Wajima Hiroshi	Q323616	10	1948	ok	88	0	12	15	7	1016	10	63	0	2
+Sumo	Musashimaru Koyo	Musashimaru Kōyō	Q707347	10	1971	ok	100	4	17	13	9	485	15	57	0	2
+Sumo	Akebono Tarō	Akebono Tarō	Q41152	26	1969	ok	584	230	73	31	38	1462	41	75	19	4
+Sumo	Kitanofuji Katsuaki	Kitanofuji Katsuaki	Q334527	8	1942	ok	63	0	14	8	0	481	0	64	0	2
+Table tennis, men	Ma Long	Ma Long	Q459114	42	1988	ok	664	213	36	206	85	147	146	649	80	176
+Table tennis, men	Fan Zhendong	Fan Zhendong	Q14594723	29	1997	ok	503	178	24	188	75	126	73	490	38	148
+Table tennis, men	Jan-Ove Waldner	Jan-Ove Waldner	Q345360	37	1965	ok	392	122	22	193	54	91	85	278	66	148
+Table tennis, men	Wang Liqin	Wang Liqin	Q314592	28	1978	ok	563	168	17	104	76	204	59	595	60	213
+Table tennis, men	Zhang Jike	Zhang Jike	Q197218	32	1988	ok	543	141	23	128	70	103	73	618	68	168
+Table tennis, men	Zhuang Zedong	Zhuang Zedong	Q198153	17	1940	ok	232	91	4	60	0	65	0	427	42	152
+Table tennis, men	Guo Yuehua	Guo Yuehua	Q1370489	12	1956	ok	307	101	2	58	45	68	0	471	41	187
+Table tennis, men	Jiang Jialiang	Jiang Jialiang	Q1392003	15	1964	ok	275	76	2	78	34	49	0	432	41	138
+Table tennis, men	Kong Linghui	Kong Linghui	Q445682	27	1975	ok	519	125	10	99	58	87	55	588	52	166
+Table tennis, men	Liu Guoliang	Liu Guoliang	Q555173	23	1976	ok	546	151	15	89	64	107	52	629	50	212
+Table tennis, women	Deng Yaping	Deng Yaping	Q270661	27	1973	ok	379	102	12	81	31	81	45	451	47	174
+Table tennis, women	Ding Ning	Ding Ning	Q242496	30	1990	ok	565	140	20	156	48	119	64	711	62	162
+Table tennis, women	Wang Nan	Wang Nan (table tennis)	Q230693	24	1978	ok	564	146	16	95	53	108	58	556	52	216
+Table tennis, women	Zhang Yining	Zhang Yining	Q197335	29	1981	ok	490	120	15	99	42	184	54	498	53	175
+Table tennis, women	Cao Yanhua	Cao Yanhua	Q275281	12	1962	ok	302	98	1	53	0	0	0	299	35	198
+Table tennis, women	Chen Meng	Chen Meng	Q13360632	29	1994	ok	431	142	18	137	40	90	51	483	0	147
+Table tennis, women	Kimiyo Matsuzaki	Kimiyo Matsuzaki	Q458649	12	1938	ok	311	91	1	50	0	124	0	220	33	197
+Table tennis, women	Li Xiaoxia	Li Xiaoxia	Q254995	28	1988	ok	543	129	16	107	45	88	56	529	62	173
+Table tennis, women	Pak Yung-sun	Pak Yung-sun	Q513352	14	1956	ok	144	42	1	46	0	10	0	130	31	85
+Table tennis, women	Sun Yingsha	Sun Yingsha	Q32772779	23	2000	ok	598	180	19	177	41	132	49	580	0	6
+Karate, men	Rafael Aghayev	Rafael Aghayev	Q958114	18	1985	ok	84	47	19	47	37	0	24	14	0	9
+Karate, men	Ryo Kiyuna	Ryo Kiyuna	Q64574038	18	1990	ok	52	23	9	28	19	46	0	11	7	12
+Karate, men	Steven Da Costa	Steven Da Costa	Q22921600	16	1997	ok	67	42	14	34	34	0	0	15	0	3
+Karate, men	Douglas Brose	Douglas Brose	Q3037989	4	1985	ok	69	12	10	0	0	0	0	0	0	0
+Karate, men	José Manuel Egea	José Manuel Egea	Q1709399	5	1964	ok	14	10	5	7	0	0	0	0	0	0
+Karate, men	Luca Valdesi	Luca Valdesi	Q1400279	7	1976	ok	36	29	9	25	29	0	0	0	0	0
+Karate, men	Luigi Busà	Luigi Busà	Q3266396	14	1987	ok	69	46	0	42	53	0	0	11	0	3
+Karate, men	Michaël Milon	Michaël Milon	Q3308687	5	1972	ok	8	26	0	0	13	0	0	0	0	0
+Karate, men	Tsuguo Sakamoto					no item										
+Karate, men	Wayne Otto	Wayne Otto	Q2553098	4	1966	ok	17	0	0	13	0	0	0	0	0	0
+Karate, women	Atsuko Wakai	Atsuko Wakai	Q2869852	5	1971	ok	31	24	6	0	0	48	0	0	0	0
+Karate, women	Guusje van Mourik	Guusje van Mourik	Q2728907	3	1955	ok	13	12	0	0	0	0	0	0	0	0
+Karate, women	Yuki Mimura					no item										
+Karate, women	Elisa Au	Elisa Au	Q3051062	4	1981	ok	15	9	0	0	0	4	0	0	0	0
+Karate, women	Irina Zaretska	Irina Zaretska	Q24250158	18	1996	ok	81	33	17	34	24	0	31	15	0	4
+Karate, women	Jovana Preković	Jovana Preković	Q47541575	19	1996	ok	95	18	8	24	21	0	3	13	9	2
+Karate, women	Mie Nakayama		Q59143001	1	1950	ok	0	18	0	0	0	0	0	0	0	0
+Karate, women	Sandra Sánchez	Sandra Sánchez	Q24034966	21	1981	ok	71	37	32	35	24	9	9	9	0	4
+Karate, women	Ahlam Youssef	Ahlam Youssef	Q109653503	5	1999	ok	25	0	0	0	0	0	0	0	0	0
+Karate, women	Alexandra Recchia	Alexandra Recchia	Q2833306	4	1988	ok	52	30	0	0	0	0	0	0	0	2
+Road cycling, women	Annemiek van Vleuten	Annemiek van Vleuten	Q289826	33	1982	ok	594	850	171	346	273	22	160	23	179	5
+Road cycling, women	Demi Vollering	Demi Vollering	Q54436538	28	1996	ok	367	473	116	293	227	0	73	16	133	4
+Road cycling, women	Anna van der Breggen	Anna van der Breggen	Q563737	32	1990	ok	548	731	150	304	259	0	145	30	170	13
+Road cycling, women	Lotte Kopecky	Lotte Kopecky	Q18126401	24	1995	ok	830	799	141	363	280	0	92	28	242	4
+Road cycling, women	Marianne Vos	Marianne Vos	Q6242	35	1987	ok	850	1109	227	519	455	77	238	33	278	14
+Road cycling, women	Elisa Longo Borghini	Elisa Longo Borghini	Q462480	24	1991	ok	485	644	179	354	367	0	98	20	139	3
+Road cycling, women	Fabiana Luperini	Fabiana Luperini	Q433892	17	1974	ok	113	176	24	83	144	0	93	0	19	0
+Road cycling, women	Lizzie Deignan	Lizzie Deignan	Q254811	28	1988	ok	541	547	116	294	152	31	108	10	206	2
+Road cycling, women	Edita Pučinskaitė	Edita Pučinskaitė	Q117508	19	1975	ok	220	229	0	120	136	0	134	0	74	0
+Road cycling, women	Judith Arndt	Judith Arndt	Q61161	24	1976	ok	378	386	79	290	186	52	180	7	161	5
+Ice hockey, forwards	Wayne Gretzky	Wayne Gretzky	Q209518	64	1961	ok	1690	997	91	650	174	151	878	155	285	14
+Ice hockey, forwards	Gordie Howe	Gordie Howe	Q358519	42	1928	ok	691	396	24	329	51	61	174	10	89	2
+Ice hockey, forwards	Mario Lemieux	Mario Lemieux	Q316249	49	1965	ok	801	808	26	558	114	67	392	22	164	26
+Ice hockey, forwards	Sidney Crosby	Sidney Crosby	Q311280	42	1987	ok	813	730	23	456	156	53	489	41	237	41
+Ice hockey, forwards	Connor McDavid	Connor McDavid	Q2806736	30	1997	ok	491	364	16	365	78	25	373	8	88	0
+Ice hockey, forwards	Jean Beliveau	Jean Béliveau	Q505479	28	1931	ok	317	354	2	289	26	32	168	0	53	0
+Ice hockey, forwards	Phil Esposito	Phil Esposito	Q456779	24	1942	ok	524	391	11	275	36	36	206	0	102	0
+Ice hockey, forwards	Maurice Richard	Maurice Richard	Q325138	37	1921	ok	489	459	15	241	38	46	142	0	101	1
+Ice hockey, forwards	Jaromir Jagr	Jaromír Jágr	Q295345	41	1972	ok	518	465	0	356	123	47	453	82	198	26
+Ice hockey, forwards	Guy Lafleur	Guy Lafleur	Q553249	25	1951	ok	384	489	9	324	76	32	244	0	127	1
+Ice hockey, defencemen	Bobby Orr	Bobby Orr	Q348017	37	1948	ok	792	482	19	404	57	44	362	72	162	0
+Ice hockey, defencemen	Paul Coffey	Paul Coffey	Q920926	19	1961	ok	264	250	11	143	43	20	162	0	17	0
+Ice hockey, defencemen	Red Kelly	Red Kelly	Q706565	16	1927	ok	212	335	0	258	15	18	173	0	17	0
+Ice hockey, defencemen	Doug Harvey	Doug Harvey (ice hockey)	Q1251751	16	1924	ok	162	235	0	145	16	12	109	7	0	0
+Ice hockey, defencemen	Pierre Pilote	Pierre Pilote	Q473306	13	1931	ok	84	152	1	91	10	0	71	0	13	0
+Ice hockey, defencemen	Eddie Shore	Eddie Shore	Q282174	16	1902	ok	167	249	5	108	22	20	98	0	0	0
+Ice hockey, defencemen	Nicklas Lidstrom	Nicklas Lidström	Q434200	25	1970	ok	308	318	7	229	89	19	254	59	74	25
+Ice hockey, defencemen	Denis Potvin	Denis Potvin	Q176314	15	1953	ok	248	311	0	259	65	12	220	0	0	0
+Ice hockey, defencemen	Raymond Bourque	Ray Bourque	Q715566	22	1960	ok	297	538	8	316	56	23	265	22	21	0
+Ice hockey, defencemen	Erik Karlsson	Erik Karlsson	Q929159	20	1990	ok	210	219	4	137	40	0	223	29	59	1
+Ice hockey, goalkeepers	Dominik Hasek	Dominik Hašek	Q312695	36	1965	ok	333	359	18	290	66	41	337	72	83	24
+Ice hockey, goalkeepers	Patrick Roy	Patrick Roy	Q357502	28	1965	ok	397	447	0	326	74	31	278	20	29	0
+Ice hockey, goalkeepers	Tim Thomas	Tim Thomas (ice hockey, born 1974)	Q471466	20	1974	ok	226	276	0	184	33	0	221	21	35	0
+Ice hockey, goalkeepers	Ed Belfour	Ed Belfour	Q928110	20	1965	ok	242	306	0	261	38	0	199	0	24	23
+Ice hockey, goalkeepers	Tuukka Rask	Tuukka Rask	Q960553	23	1987	ok	201	237	0	147	33	0	155	24	26	2
+Ice hockey, goalkeepers	Carey Price	Carey Price	Q720963	26	1987	ok	374	454	0	281	40	0	246	20	122	26
+Ice hockey, goalkeepers	Martin Brodeur	Martin Brodeur	Q357465	30	1972	ok	425	436	12	283	73	17	299	59	66	44
+Ice hockey, goalkeepers	John Vanbiesbrouck	John Vanbiesbrouck	Q734620	13	1963	ok	244	113	0	115	27	0	101	0	7	0
+Ice hockey, goalkeepers	Tom Barrasso	Tom Barrasso	Q608435	17	1965	ok	173	327	0	237	37	0	169	0	10	0
+Ice hockey, goalkeepers	Roberto Luongo	Roberto Luongo	Q471499	25	1979	ok	340	284	5	169	41	0	202	45	74	40
+Basketball	Michael Jordan	Michael Jordan	Q41421	116	1963	ok	3180	1208	552	490	1223	696	800	697	854	176
+Basketball	LeBron James	LeBron James	Q36159	102	1984	ok	2626	961	390	486	804	849	956	834	877	137
+Basketball	Kareem Abdul-Jabbar	Kareem Abdul-Jabbar	Q179051	80	1947	ok	2194	902	344	284	1027	465	645	580	660	174
+Basketball	Shaquille O'Neal	Shaquille O'Neal	Q169452	77	1972	ok	3034	1019	400	392	1344	586	636	511	758	139
+Basketball	Magic Johnson	Magic Johnson	Q134183	75	1959	ok	2307	881	349	297	964	503	486	442	558	117
+Basketball	Hakeem Olajuwon	Hakeem Olajuwon	Q273256	59	1963	ok	1425	724	175	195	990	354	407	337	565	62
+Basketball	Larry Bird	Larry Bird	Q190152	71	1956	ok	1683	854	239	280	890	450	531	468	629	100
+Basketball	Kevin Garnett	Kevin Garnett	Q189240	53	1976	ok	1284	765	166	224	810	299	383	395	498	60
+Basketball	David Robinson	David Robinson	Q211876	47	1965	ok	1633	719	154	250	1049	424	542	489	713	76
+Basketball	Giannis Antetokounmpo	Giannis Antetokounmpo	Q8991894	59	1994	ok	761	521	122	242	388	303	414	317	310	50
+American football, quarterbacks	Peyton Manning	Peyton Manning	Q7539	42	1976	ok	2890	615	79	345	1154	484	199	132	181	7
+American football, quarterbacks	Steve Young	Steve Young	Q740086	21	1961	ok	1468	333	37	158	861	292	52	27	0	0
+American football, quarterbacks	Patrick Mahomes	Patrick Mahomes	Q19667998	33	1995	ok	1430	336	41	216	567	314	130	131	128	0
+American football, quarterbacks	Johnny Unitas	Johnny Unitas	Q716029	33	1933	ok	1219	265	21	193	721	301	41	1	0	0
+American football, quarterbacks	Tom Brady	Tom Brady	Q313381	56	1977	ok	2900	643	124	428	923	442	195	226	155	31
+American football, quarterbacks	Joe Montana	Joe Montana	Q348011	34	1956	ok	1632	373	65	237	797	374	144	130	124	4
+American football, quarterbacks	Drew Brees	Drew Brees	Q38952	26	1979	ok	2243	381	46	190	830	247	140	132	0	0
+American football, quarterbacks	Otto Graham	Otto Graham	Q960594	13	1921	ok	1382	212	16	136	707	300	32	0	0	0
+American football, quarterbacks	Fran Tarkenton	Fran Tarkenton	Q1285539	10	1940	ok	1064	233	16	84	608	233	0	0	0	0
+American football, quarterbacks	Roger Staubach	Roger Staubach	Q736932	14	1942	ok	1383	299	19	267	674	314	0	0	0	0
+Formula 1	Michael Schumacher	Michael Schumacher	Q9671	145	1969	ok	1758	1200	380	1026	1090	1046	1546	834	699	190
+Formula 1	Lewis Hamilton	Lewis Hamilton	Q9673	98	1985	ok	2231	1135	323	813	1086	1068	1577	869	868	374
+Formula 1	Juan Fangio	Juan Manuel Fangio	Q2069	71	1911	ok	1134	549	294	406	606	441	896	176	276	166
+Formula 1	Max Verstappen	Max Verstappen	Q2239218	96	1997	ok	1005	595	191	536	610	589	1324	539	561	208
+Formula 1	Alain Prost	Alain Prost	Q10494	68	1955	ok	1367	947	219	582	876	932	1340	256	489	233
+Formula 1	Ayrton Senna	Ayrton Senna	Q10490	92	1960	ok	1676	764	305	570	785	1223	1226	235	425	175
+Formula 1	Sebastian Vettel	Sebastian Vettel	Q42311	89	1987	ok	1486	742	243	729	898	799	1291	599	659	237
+Formula 1	Jackie Stewart	Jackie Stewart	Q3188	63	1939	ok	1230	565	160	394	407	440	850	228	390	144
+Formula 1	Fernando Alonso	Fernando Alonso	Q10514	104	1981	ok	2050	1141	417	818	1205	1235	1378	1058	850	335
+Formula 1	Niki Lauda	Niki Lauda	Q78489	71	1949	ok	1495	539	181	715	806	856	1194	264	462	243
+Athletics, men	Usain Bolt	Usain Bolt	Q1189	119	1986	ok	1316	573	115	425	425	379	374	285	584	187
+Athletics, men	Carl Lewis	Carl Lewis	Q131237	73	1961	ok	1655	595	104	396	438	361	459	663	718	173
+Athletics, men	Mo Farah	Mo Farah	Q1671	51	1983	ok	962	317	65	279	290	89	145	124	492	66
+Athletics, men	Michael Johnson	Michael Johnson (sprinter)	Q190924	44	1967	ok	1375	491	55	388	432	219	393	305	610	154
+Athletics, men	Kenenisa Bekele	Kenenisa Bekele	Q9119	51	1982	ok	751	306	50	272	271	112	164	106	353	49
+Athletics, men	Ray Ewry	Ray Ewry	Q52674	33	1873	ok	204	44	13	85	56	28	86	13	107	11
+Athletics, men	Robert Korzeniowski	Robert Korzeniowski	Q310415	36	1968	ok	455	197	29	151	169	58	182	98	600	35
+Athletics, men	Ezekiel Kemboi	Ezekiel Kemboi	Q1677	35	1982	ok	288	135	24	97	129	51	70	38	177	29
+Athletics, men	Hicham El Guerrouj	Hicham El Guerrouj	Q83905	45	1974	ok	579	354	49	185	272	92	159	445	326	56
+Athletics, men	Paavo Nurmi	Paavo Nurmi	Q101942	67	1897	ok	474	254	55	230	283	171	209	111	282	83
+Athletics, women	Faith Kipyegon	Faith Kipyegon	Q3064656	40	1994	ok	465	171	32	140	157	62	79	80	280	19
+Athletics, women	Shelly-Ann Fraser-Pryce	Shelly-Ann Fraser-Pryce	Q5793	57	1986	ok	648	426	51	296	275	150	188	171	455	48
+Athletics, women	Tirunesh Dibaba	Tirunesh Dibaba	Q6003	49	1985	ok	411	209	47	179	166	76	94	84	179	28
+Athletics, women	Jackie Joyner-Kersee	Jackie Joyner-Kersee	Q209390	52	1962	ok	1567	227	47	196	190	67	266	152	552	43
+Athletics, women	Anita Włodarczyk	Anita Włodarczyk	Q6399	44	1985	ok	321	141	26	119	98	32	141	68	425	15
+Athletics, women	Valerie Adams	Valerie Adams	Q6357	37	1984	ok	1383	199	36	136	161	71	94	49	282	26
+Athletics, women	Gail Devers	Gail Devers	Q217354	36	1966	ok	998	316	48	270	227	104	150	124	430	93
+Athletics, women	Allyson Felix	Allyson Felix	Q5799	51	1985	ok	1414	570	57	452	462	158	333	205	643	148
+Athletics, women	Vivian Cheruiyot	Vivian Cheruiyot	Q5998	37	1983	ok	450	196	31	173	137	73	64	53	225	26
+Athletics, women	Liu Hong	Liu Hong (race walker)	Q290973	29	1987	ok	372	86	13	70	68	36	59	232	104	11
+Swimming, men	Michael Phelps	Michael Phelps	Q39562	101	1985	ok	1737	537	136	437	652	256	522	516	555	303
+Swimming, men	Sun Yang	Sun Yang	Q309986	38	1991	ok	573	151	27	138	234	74	114	475	174	88
+Swimming, men	Caeleb Dressel	Caeleb Dressel	Q21005673	37	1996	ok	1055	243	20	238	492	106	271	247	373	123
+Swimming, men	Ryan Lochte	Ryan Lochte	Q201517	47	1984	ok	1294	324	53	255	550	128	257	185	286	147
+Swimming, men	Aaron Peirsol	Aaron Peirsol	Q302510	29	1983	ok	644	188	30	177	290	79	123	139	185	103
+Swimming, men	Léon Marchand	Léon Marchand	Q63246909	44	2002	ok	583	384	13	163	226	50	72	90	182	71
+Swimming, men	Grant Hackett	Grant Hackett	Q318982	27	1980	ok	718	124	28	218	302	66	147	139	164	149
+Swimming, men	Alexander Popov	Aleksandr Popov (swimmer)	Q294676	34	1971	ok	498	241	41	151	371	63	170	63	126	65
+Swimming, men	Ian Thorpe	Ian Thorpe	Q185044	55	1982	ok	1144	304	33	271	489	140	173	212	246	187
+Swimming, men	Adam Peaty	Adam Ramsay-Peaty	Q17465546	38	1994	ok	520	190	25	115	331	66	82	111	134	25
+Swimming, women	Katie Ledecky	Katie Ledecky	Q137374	51	1997	ok	1416	295	37	198	398	103	255	191	391	95
+Swimming, women	Sarah Sjöström	Sarah Sjöström	Q235315	43	1993	ok	830	339	43	216	551	68	161	111	194	30
+Swimming, women	Katinka Hosszú	Katinka Hosszú	Q667655	40	1989	ok	1069	269	39	228	460	58	128	119	314	45
+Swimming, women	Summer McIntosh	Summer McIntosh	Q107323240	34	2006	ok	605	268	10	116	246	48	80	83	148	4
+Swimming, women	Kaylee McKeown	Kaylee McKeown	Q33835139	30	2001	ok	465	164	12	189	248	68	109	154	157	7
+Swimming, women	Inge de Bruijn	Inge de Bruijn	Q229491	30	1973	ok	511	214	28	161	278	56	121	65	160	72
+Swimming, women	Federica Pellegrini	Federica Pellegrini	Q234758	36	1988	ok	551	268	63	195	645	58	134	73	142	32
+Swimming, women	Yana Klochkova	Yana Klochkova	Q230947	35	1982	ok	400	163	31	139	214	42	110	48	85	24
+Swimming, women	Kornelia Ender	Kornelia Ender	Q165516	31	1958	ok	605	332	22	265	422	89	128	144	269	144
+Swimming, women	Krisztina Egerszegi	Krisztina Egerszegi	Q229015	32	1974	ok	304	154	23	176	201	45	72	50	106	44
+Gymnastics, men	Vitaly Scherbo	Vitaly Scherbo	Q299095	41	1972	ok	593	414	50	139	240	66	281	179	58	212
+Gymnastics, men	Kōhei Uchimura	Kōhei Uchimura	Q316664	32	1989	ok	374	351	44	88	278	576	134	138	37	107
+Gymnastics, men	Boris Shakhlin	Boris Shakhlin	Q312645	30	1932	ok	534	404	34	147	249	66	230	142	60	192
+Gymnastics, men	Nikolai Andrianov	Nikolai Andrianov	Q219309	41	1952	ok	493	409	36	151	218	63	191	104	48	156
+Gymnastics, men	Akinori Nakayama	Akinori Nakayama	Q360661	30	1943	ok	383	328	18	105	246	89	184	121	21	180
+Gymnastics, men	Dmitry Bilozerchev	Dmitry Bilozerchev	Q719555	24	1966	ok	430	390	25	77	208	31	118	0	32	155
+Gymnastics, men	Alexei Nemov	Alexei Nemov	Q375537	29	1976	ok	453	410	55	103	231	63	188	120	32	163
+Gymnastics, men	Marian Drăgulescu	Marian Drăgulescu	Q722504	19	1980	ok	269	322	34	42	89	0	71	56	19	70
+Gymnastics, men	Alexander Dityatin	Alexander Dityatin	Q342345	27	1957	ok	395	408	24	93	215	43	128	102	22	146
+Gymnastics, men	Viktor Chukarin	Viktor Chukarin	Q360658	27	1921	ok	464	325	24	122	221	0	180	105	65	159
+Gymnastics, women	Simone Biles	Simone Biles	Q7520267	65	1997	ok	1158	623	93	209	219	116	364	299	320	230
+Gymnastics, women	Larisa Latynina	Larisa Latynina	Q22102	65	1934	ok	448	403	54	158	218	73	369	112	56	157
+Gymnastics, women	Svetlana Khorkina	Svetlana Khorkina	Q233830	32	1979	ok	293	402	65	127	119	59	178	82	32	104
+Gymnastics, women	Věra Čáslavská	Věra Čáslavská	Q229503	45	1942	ok	404	393	47	148	195	88	183	98	78	127
+Gymnastics, women	Daniela Silivaș	Daniela Silivaș	Q237283	28	1972	ok	387	384	37	115	176	62	110	95	0	138
+Gymnastics, women	Ludmilla Tourischeva	Ludmilla Tourischeva	Q231516	42	1952	ok	357	389	39	112	174	57	121	69	42	102
+Gymnastics, women	Shannon Miller	Shannon Miller	Q257672	25	1977	ok	398	330	47	112	190	0	109	88	0	128
+Gymnastics, women	Maxi Gnauck	Maxi Gnauck	Q288957	23	1964	ok	303	380	35	131	154	47	92	70	62	125
+Gymnastics, women	Nadia Comăneci	Nadia Comăneci	Q33228	81	1961	ok	698	499	82	151	202	310	170	152	193	132
+Gymnastics, women	Nellie Kim	Nellie Kim	Q234785	43	1957	ok	315	391	42	104	155	51	119	69	45	116
+Boxing	Floyd Mayweather Jr.	Floyd Mayweather Jr.	Q318204	62	1977	ok	679	486	125	197	99	209	233	22	346	25
+Boxing	Canelo Álvarez	Canelo Álvarez	Q2117769	30	1990	ok	399	176	79	143	60	181	236	6	146	5
+Boxing	Bernard Hopkins	Bernard Hopkins	Q531804	26	1965	ok	351	383	38	153	52	92	194	4	206	6
+Boxing	Julio César Chávez	Julio César Chávez	Q471461	27	1962	ok	343	404	86	140	63	68	185	0	235	4
+Boxing	Naoya Inoue	Naoya Inoue	Q11372978	18	1993	ok	280	99	14	30	34	1525	206	37	87	1
+Boxing	Andre Ward	Andre Ward	Q493263	24	1984	ok	303	411	19	170	82	64	192	22	173	26
+Boxing	Alexis Argüello	Alexis Argüello	Q467944	23	1952	ok	143	395	42	43	28	49	33	0	182	3
+Boxing	Roy Jones Jr.	Roy Jones Jr.	Q955619	38	1969	ok	505	435	54	177	97	110	217	11	224	6
+Alpine skiing, men	Jean-Claude Killy	Jean-Claude Killy	Q11485	42	1943	ok	521	425	23	255	238	45	103	67	234	8
+Alpine skiing, men	Gustav Thöni	Gustav Thöni	Q1955	27	1951	ok	522	211	13	172	385	35	55	21	152	2
+Cross-country skiing, men	Torgny Mogren	Torgny Mogren	Q740601	18	1963	ok	280	195	10	244	186	0	182	68	254	0
+Cross-country skiing, men	Thomas Alsgaard	Thomas Alsgaard	Q382452	23	1972	ok	469	200	20	240	185	23	190	74	468	4
+Cross-country skiing, women	Larisa Lazutina	Larisa Lazutina	Q235747	27	1965	ok	433	155	21	191	150	32	199	0	427	4
+Cross-country skiing, women	Manuela Di Centa	Manuela Di Centa	Q268801	23	1963	ok	496	70	17	121	257	30	56	13	309	2
+Cross-country skiing, women	Marja-Liisa Kirvesniemi	Marja-Liisa Kirvesniemi	Q234498	27	1955	ok	454	156	18	182	111	29	103	22	339	6
+Biathlon, men	Eirik Kvalfoss	Eirik Kvalfoss	Q740549	20	1959	ok	124	93	11	131	55	0	80	13	130	1
+Biathlon, men	Vladimir Drachev	Vladimir Drachev	Q729257	17	1966	ok	152	143	14	239	59	0	163	0	187	1
+Biathlon, women	Elena Golovina	Elena Golovina	Q449654	13	1961	ok	109	109	9	93	51	0	106	0	122	0
+Biathlon, women	Sanna Grønlid	Sanna Grønlid	Q271233	13	1959	ok	67	58	5	66	43	0	0	0	71	0
+Weightlifting, men	Lasha Talakhadze	Lasha Talakhadze	Q3218304	34	1993	ok	140	58	23	49	87	13	53	37	43	51
+Weightlifting, men	Halil Mutlu	Halil Mutlu	Q353064	30	1973	ok	301	40	23	64	202	0	62	32	63	48
+Weightlifting, men	Lü Xiaojun	Lü Xiaojun	Q556641	26	1984	ok	330	58	12	53	103	0	48	215	57	49
+Weightlifting, men	Naim Süleymanoğlu	Naim Süleymanoğlu	Q311259	38	1967	ok	259	45	31	70	171	15	70	26	64	49
+Weightlifting, men	John Davis	John Davis (weightlifter)	Q1188721	19	1921	ok	176	32	13	69	144	0	0	0	43	36
+Weightlifting, men	Tommy Kono	Tommy Kono	Q1354766	22	1930	ok	233	50	12	106	199	0	56	0	73	64
+Weightlifting, men	Vasily Alekseyev	Vasily Alekseyev	Q225193	33	1942	ok	113	47	26	54	89	0	96	16	41	28
+Weightlifting, men	Shi Zhiyong					no item										
+Weightlifting, men	Arkady Vorobyov	Arkady Vorobyov	Q672149	21	1924	ok	263	21	20	60	175	0	70	19	52	31
+Weightlifting, men	Yurik Vardanyan	Yurik Vardanyan	Q1398518	24	1956	ok	214	26	16	63	208	0	72	0	46	300
+Weightlifting, women	Deng Wei	Deng Wei (weightlifter)	Q5256929	15	1993	ok	257	22	6	30	60	0	30	183	30	26
+Weightlifting, women	Kuo Hsing-chun	Kuo Hsing-chun	Q6445214	30	1993	ok	129	39	17	46	56	0	46	90	36	32
+Weightlifting, women	Jang Mi-ran	Jang Mi-ran	Q254720	21	1983	ok	100	23	11	35	36	0	34	31	33	22
+Weightlifting, women	Wang Mingjuan	Wang Mingjuan	Q236721	21	1985	ok	75	26	6	22	39	9	19	33	21	15
+Weightlifting, women	Tatiana Kashirina	Tatiana Kashirina	Q464721	19	1991	ok	85	23	18	35	52	0	39	18	32	29
+Weightlifting, women	Chen Yanqing	Chen Yanqing	Q241706	24	1979	ok	252	20	5	27	51	0	25	184	23	17
+Weightlifting, women	Li Wenwen	Li Wenwen	Q61917676	21	2000	ok	83	24	8	22	45	0	22	45	23	18
+Weightlifting, women	Chen Xiaomin	Chen Xiaomin	Q275142	11	1977	ok	85	14	4	21	55	0	0	27	18	10
+Weightlifting, women	Jiang Huihua	Jiang Huihua	Q21621595	9	1998	ok	56	0	6	16	31	0	8	13	0	10
+Weightlifting, women	Li Hongling					no item										
+Ice hockey, forwards	Bobby Hull	Bobby Hull	Q456688	35	1939	ok	451	359	14	307	43	43	191	4	70	0
+Weightlifting, men	Kakhi Kakhiashvili	Kakhi Kakhiashvili	Q415453	24	1969	ok	241	32	18	70	112	0	57	0	53	39
+Boxing	Juan Carlos Gómez	Juan Carlos Gómez	Q1356640	9	1973	ok	47	19	0	40	0	15	29	0	23	0
+Boxing	Pernell Whitaker	Pernell Whitaker	Q724819	22	1964	ok	316	438	26	165	83	56	153	0	296	28
+Boxing	Ricardo López	Ricardo López (boxer)	Q1396412	14	1966	ok	74	352	14	19	10	57	19	0	90	1
+Tennis, women	Maria Sharapova	Maria Sharapova	Q11666	99	1987	ok	2015	845	299	547	763	348	685	347	482	131

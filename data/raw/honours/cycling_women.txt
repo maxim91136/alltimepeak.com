@@ -1,0 +1,161 @@
+# cycling_women (RULES v1.70), English Wikipedia (CC BY-SA 4.0), read 2026-12-06. year|honour|player
+1958|W|Elsy Jacobs
+1959|W|Yvonne Reynders
+1960|W|Beryl Burton
+1961|W|Yvonne Reynders
+1962|W|Marie-Rose Gaillard
+1963|W|Yvonne Reynders
+1964|W|Emīlija Sonka
+1965|W|Elisabeth Eicholz
+1966|W|Yvonne Reynders
+1967|W|Beryl Burton
+1968|W|Keetie van Oosten-Hage
+1969|W|Audrey McElmury
+1970|W|Anna Konkina
+1971|W|Anna Konkina
+1972|W|Geneviève Gambillon
+1973|W|Nicolle Van Den Broeck
+1974|W|Geneviève Gambillon
+1975|W|Tineke Fopma
+1976|W|Keetie van Oosten-Hage
+1977|W|Josiane Bost
+1978|W|Beate Habetz
+1979|W|Petra de Bruin
+1980|W|Beth Heiden
+1981|W|Ute Enzenauer
+1982|W|Mandy Jones
+1983|W|Marianne Berglund
+1985|W|Jeannie Longo
+1986|W|Jeannie Longo
+1987|W|Jeannie Longo
+1988|G|Maria Canins
+1989|G|Roberta Bonanomi
+1989|W|Jeannie Longo
+1990|G|Catherine Marsal
+1990|W|Catherine Marsal
+1991|W|Leontien van Moorsel
+1993|G|Lenka Ilavská
+1993|W|Leontien van Moorsel
+1994|G|Michela Fanini
+1994|W|Monica Valvik
+1995|G|Fabiana Luperini
+1995|W|Jeannie Longo
+1996|G|Fabiana Luperini
+1996|W|Barbara Heeb
+1997|G|Fabiana Luperini
+1997|W|Alessandra Cappellotto
+1998|G|Fabiana Luperini
+1998|W|Diana Žiliūtė
+1999|G|Joane Somarriba
+1999|M|Sara Felloni
+1999|W|Edita Pučinskaitė
+2000|G|Joane Somarriba
+2000|M|Diana Žiliūtė
+2000|W|Zinaida Stahurskaya
+2001|G|Nicole Brändli
+2001|M|Susanne Ljungskog
+2001|W|Rasa Polikevičiūtė
+2002|G|Svetlana Bubnenkova
+2002|M|Mirjam Melchers
+2002|W|Susanne Ljungskog
+2003|G|Nicole Brändli
+2003|M|Zulfiya Zabirova
+2003|W|Susanne Ljungskog
+2004|G|Nicole Cooke
+2004|M|Zulfiya Zabirova
+2004|M|Zulfiya Zabirova
+2004|W|Judith Arndt
+2005|G|Nicole Brändli
+2005|M|Mirjam Melchers
+2005|M|Trixi Worrack
+2005|W|Regina Schleicher
+2006|G|Edita Pučinskaitė
+2006|M|Mirjam Melchers
+2006|W|Marianne Vos
+2007|G|Edita Pučinskaitė
+2007|M|Nicole Cooke
+2007|W|Marta Bastianelli
+2008|G|Fabiana Luperini
+2008|M|Judith Arndt
+2008|W|Nicole Cooke
+2009|G|Claudia Lichtenberg
+2009|M|Ina-Yoko Teutenberg
+2009|W|Tatiana Guderzo
+2010|G|Mara Abbott
+2010|M|Grace Verbeke
+2010|W|Giorgia Bronzini
+2011|G|Marianne Vos
+2011|M|Annemiek van Vleuten
+2011|W|Giorgia Bronzini
+2012|G|Marianne Vos
+2012|M|Judith Arndt
+2012|W|Marianne Vos
+2013|G|Mara Abbott
+2013|M|Marianne Vos
+2013|W|Marianne Vos
+2014|G|Marianne Vos
+2014|M|Ellen van Dijk
+2014|W|Pauline Ferrand-Prévot
+2015|G|Anna van der Breggen
+2015|M|Elisa Longo Borghini
+2015|W|Lizzie Deignan
+2016|G|Megan Guarnier
+2016|M|Lizzie Deignan
+2016|W|Amalie Dideriksen
+2017|G|Anna van der Breggen
+2017|M|Anna van der Breggen
+2017|M|Coryn Labecki
+2017|W|Chantal van den Broek-Blaak
+2018|G|Annemiek van Vleuten
+2018|M|Anna van der Breggen
+2018|M|Anna van der Breggen
+2018|W|Anna van der Breggen
+2019|G|Annemiek van Vleuten
+2019|M|Annemiek van Vleuten
+2019|M|Marta Bastianelli
+2019|W|Annemiek van Vleuten
+2020|G|Anna van der Breggen
+2020|M|Chantal van den Broek-Blaak
+2020|M|Lizzie Deignan
+2020|W|Anna van der Breggen
+2021|G|Anna van der Breggen
+2021|M|Annemiek van Vleuten
+2021|M|Demi Vollering
+2021|M|Lizzie Deignan
+2021|W|Elisa Balsamo
+2022|G|Annemiek van Vleuten
+2022|G|Annemiek van Vleuten
+2022|M|Annemiek van Vleuten
+2022|M|Elisa Longo Borghini
+2022|M|Lotte Kopecky
+2022|W|Annemiek van Vleuten
+2023|G|Annemiek van Vleuten
+2023|G|Annemiek van Vleuten
+2023|G|Demi Vollering
+2023|M|Alison Jackson
+2023|M|Demi Vollering
+2023|M|Lotte Kopecky
+2023|W|Lotte Kopecky
+2024|G|Demi Vollering
+2024|G|Elisa Longo Borghini
+2024|G|Katarzyna Niewiadoma-Phinney
+2024|M|Elisa Longo Borghini
+2024|M|Grace Brown
+2024|M|Lotte Kopecky
+2024|W|Lotte Kopecky
+2025|G|Demi Vollering
+2025|G|Elisa Longo Borghini
+2025|G|Pauline Ferrand-Prévot
+2025|M|Kimberley Le Court
+2025|M|Lorena Wiebes
+2025|M|Lotte Kopecky
+2025|M|Pauline Ferrand-Prévot
+2025|W|Magdeleine Vallieres
+2026|G|Demi Vollering
+2026|G|Demi Vollering
+2026|G|Paula Blasi
+2026|M|Demi Vollering
+2026|M|Demi Vollering
+2026|M|Franziska Koch
+2026|M|Lotte Kopecky
+2026|W|Demi Vollering

@@ -1,0 +1,62 @@
+# Countries missing among the 50 best of the basketball field after model 1.4a (RAPTOR list), read 2026-12-09 from Wikidata (CC0):
+# English Wikipedia title (with ' (basketball)' tried first) -> item (Special:ItemByTitle), occupation P106 must hold basketball player Q3665646; P1532, else P27 if exactly one.
+Basketball|David Robinson|United States|Q211876 P1532
+Basketball|Nikola Jokic|Serbia|Q17281073 P1532
+Basketball|Draymond Green|United States|Q2614593 P1532
+Basketball|Manu Ginobili|Argentina|Q213132 P1532
+Basketball|Maurice Cheeks|United States|Q964593 P1532
+Basketball|Kawhi Leonard|United States|Q926248 P27
+Basketball|Paul George|United States|Q973121 P1532
+Basketball|Marques Johnson|United States|Q1887670 P27
+Basketball|Tracy McGrady|United States|Q202295 P1532
+Basketball|Gus Williams|United States|Q369593 P1532
+Basketball|Mookie Blaylock|United States|Q952463 P1532
+Basketball|Ray Allen|United States|Q208623 P1532
+Basketball|Shawn Marion|United States|Q311869 P1532
+Basketball|Sidney Moncrief|United States|Q177928 P1532
+Basketball|Rudy Gobert|France|Q3446792 P1532
+Basketball|Damian Lillard|United States|Q622308 P1532
+Basketball|Ben Wallace|United States|Q295364 P1532
+Basketball|Steve Nash|Canada|Q192955 P1532
+Basketball|Chauncey Billups|United States|Q298531 P1532
+# Chess (model 1.4a, names as shown first-last): same lookup, '(chess player)' tried second, occupation P106 must hold chess player Q10873124.
+Chess|Emanuel Lasker|German Empire|Q57095 P1532
+Chess|Alexander Alekhine|France|Q131374 P1532
+Chess|Wilhelm Steinitz|Austria–Hungary|Q102648 P1532
+Chess|Mikhail Botvinnik|Soviet Union|Q178865 P1532
+Chess|José Capablanca|Spain|Q160702 P1532
+Chess|Johannes Zukertort|England|Q60182 P1532
+Chess|Robert Fischer||not found
+Chess|Louis Paulsen|United States|Q60377 P1532
+Chess|Paul Morphy|United States|Q105589 P1532
+Chess|Siegbert Tarrasch|Germany|Q76558 P1532
+Chess|Vassily Smyslov|Russia|Q104148 P1532
+Chess|Tigran Petrosian|Soviet Union|Q180636 P1532
+Chess|Samuel Reshevsky|United States|Q311737 P1532
+Chess|Howard Staunton|England|Q311631 P1532
+Chess|Reuben Fine|United States|Q352418 P1532
+Chess|Viktor Korchnoi|Switzerland|Q212889 P1532
+Chess|Adolf Anderssen|Kingdom of Prussia|Q57155 P1532
+Chess|Gustav Neumann|Kingdom of Prussia|Q62176 P1532
+Chess|Joseph Blackburne|England|Q352459 P1532
+Chess|Géza Maróczy|Hungary|Q305054 P1532
+Chess|Paul Keres|Estonia|Q207727 P1532
+Chess|Ignatz Kolisch||Q281046 P27 2 values
+Chess|Mikhail Tal|Latvia|Q102664 P1532
+Chess|Mikhail Chigorin|Russian Empire|Q298286 P1532
+Chess|Szymon Winawer|Poland|Q376206 P1532
+Chess|Daniel Harrwitz|Kingdom of Prussia|Q62035 P1532
+Chess|Boris Spassky|Russia|Q177310 P1532
+Chess|James Mason|United States|Q960336 P1532
+Chess|Aron Nimzowitsch|Denmark|Q295114 P1532
+Chess|David Bronstein|Russia|Q312908 P1532
+Chess|Johann Löwenthal|England|Q93683 P1532
+Chess|Harry Pillsbury|United States|Q326580 P1532
+Chess|Akiba Rubinstein|Poland|Q318597 P1532
+Chess|William Potter||not found
+Chess|Machgielis Euwe|Netherlands|Q173714 P1532
+Chess|Milan Vidmar Sr||not found
+Chess|Carl Schlechter|Austria|Q320017 P27
+Chess|Isaac Kashdan|United States|Q958892 P1532
+Chess|George Mackenzie||not found
+Chess|Dawid Janowsky||not found

@@ -1,0 +1,53 @@
+# Sumo top-division champions: country of the 50 best, for breadth (RULES v1.78). From the English Wikipedia articles' categories
+# ('Sumo wrestlers from <prefecture>' = Japan; 'Mongolian sumo wrestlers' = Mongolia; American/Hawaiian = United States; Ukrainian = Ukraine), read 2026-12-07.
+# rikishi|country|article|revision
+Hakuhō Shō|Mongolia|Hakuhō Shō|1380789571
+Taihō Kōki|Japan|Taihō Kōki|1380789421
+Chiyonofuji Mitsugu|Japan|Chiyonofuji Mitsugu|1384321039
+Asashoryu Akinori|Mongolia|Asashōryū Akinori|1387105469
+Kitanoumi Toshimitsu|Japan|Kitanoumi Toshimitsu|1380789426
+Takanohana Koji|Japan|Takanohana Kōji|1385302633
+Wajima Hiroshi|Japan|Wajima Hiroshi|1380789609
+Musashimaru Koyo|United States|Musashimaru Kōyō|1380790363
+Akebono Tarō|United States|Akebono Tarō|1389595019
+Kitanofuji Katsuaki|Japan|Kitanofuji Katsuaki|1380789582
+Terunofuji Haruo|Mongolia|Terunofuji Haruo|1380791020
+Harumafuji Kōhei|Mongolia|Harumafuji Kōhei|1380789680
+Wakanohana Kanji I|Japan|Wakanohana Kanji I|1380789820
+Hokutoumi Nobuyoshi|Japan|Hokutoumi Nobuyoshi|1380789600
+Ōnosato Daiki|Japan|Ōnosato Daiki|1388268233
+Kakuryū Rikisaburō|Mongolia|Kakuryū Rikisaburō|1380789952
+Sadanoyama Shinmatsu|Japan|Sadanoyama Shinmatsu|1380789841
+Tamanoumi Masahiro|Japan|Tamanoumi Masahiro|1380789795
+Kaiō Hiroyuki|Japan|Kaiō Hiroyuki|1389980612
+Kashiwado Tsuyoshi|Japan|Kashiwado Tsuyoshi|1380789831
+Kotozakura Masakatsu I|Japan|Kotozakura Masakatsu I|1384638873
+Wakanohana Masaru|Japan|Wakanohana Masaru|1380789434
+Asahifuji Seiya|Japan|Asahifuji Seiya|1385896111
+Takakeishō Mitsunobu|Japan|Takakeishō Takanobu|1380791107
+Takanosato Toshihide|Japan|Takanosato Toshihide|1381055424
+Wakanohana Kanji II|Japan|Wakanohana Kanji II|1380789850
+Aonishiki Arata|Ukraine|Aonishiki Arata|1389066626
+Asashio Tarō III|Japan|Asashio Tarō III|1380789826
+Chiyotaikai Ryūji|Japan|Chiyotaikai Ryūji|1389980478
+Kirishima Tetsuo|Mongolia|Kirishima Tetsuo|1388192770
+Konishiki Yasokichi|United States|Konishiki Yasokichi|1388594977
+Mienoumi Tsuyoshi|Japan|Mienoumi Tsuyoshi|1385869070
+Mitakeumi Hisashi|Japan|Mitakeumi Hisashi|1387090283
+Tochiazuma Daisuke|Japan|Tochiazuma Daisuke|1382866188
+Tochinoumi Teruyoshi|Japan|Tochinoumi Teruyoshi|1380789835
+Hokutenyu Katsuhiko|Japan|Hokuten'yū Katsuhiko|1384514749
+Hōshōryū Tomokatsu|Mongolia|Hōshōryū Tomokatsu|1387774632
+Kaiketsu Masateru|Japan|Kaiketsu Masateru|1380789652
+Kisenosato Yutaka|Japan|Kisenosato Yutaka|1380789858
+Kotokaze Kōki|Japan|Kotokaze Kōki|1380790046
+Kotonishiki Hideyuki|Japan|Kotonishiki Katsuhiro|1380789602
+Onokuni Yasushi|Japan|Ōnokuni Yasushi|1380789595
+Takanohana Kenshi|Japan|Takanohana Kenshi|1380789487
+Takanonami Sadahiro|Japan|Takanonami Sadahiro|1380789873
+Tamawashi Ichirō|Mongolia|Tamawashi Ichirō|1387071425
+Wakashimazu Mutsuo|Japan|Wakashimazu Mutsuo|1380790039
+Wakatakakage Atsushi|Japan|Wakatakakage Atsushi|1387077284
+Abi Masatora|Japan|Abi Masatora|1387068785
+Asanoyama Hideki|Japan|Asanoyama Hiroki|1387104383
+Asashio Tarō IV|Japan|Asashio Tarō IV|1380790041

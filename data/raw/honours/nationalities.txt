@@ -1,0 +1,128 @@
+# Nationalities of the honours winners (RULES v1.49), English Wikipedia (CC BY-SA 4.0), read 2026-12-06 via the MediaWiki API:
+# flag beside the name in the award tables of "FIH Player of the Year Awards" rev 1386210628, "The Best FIFA Women's Player" rev 1386218749,
+# "FIFA World Player of the Year" rev 1386185360, "FIFA Women's World Cup awards" rev 1389591969,
+# "List of IIHF Women's World Championship Directorate award winners" rev 1386283745; country column of "World Rugby Player of the Year" rev 1389555396.
+# England and Wales (rugby, football) are kept as the teams they played for.
+# player|country
+Stephan Veen|Netherlands
+Jay Stacy|Australia
+Florian Kunz|Germany
+Michael Green|Germany
+Teun de Nooijer|Netherlands
+Jamie Dwyer|Australia
+Pol Amat|Spain
+Robert van der Horst|Netherlands
+Moritz Fürste|Germany
+Tobias Hauke|Germany
+Mark Knowles|Australia
+Tom Boon|Belgium
+John-John Dohmen|Belgium
+Arthur Van Doren|Belgium
+Manpreet Singh|India
+Harmanpreet Singh|India
+Hardik Singh|India
+Tomás Domene|Argentina
+Alyson Annan|Australia
+Natascha Keller|Germany
+Luciana Aymar|Argentina
+Cecilia Rognoni|Argentina
+Mijntje Donners|Netherlands
+Minke Booij|Netherlands
+Naomi van As|Netherlands
+Maartje Paumen|Netherlands
+Eva de Goede|Netherlands
+Ellen Hoog|Netherlands
+Lidewij Welten|Netherlands
+Delfina Merino|Argentina
+Xan de Waard|Netherlands
+Gurjit Kaur|India
+Felice Albers|Netherlands
+Yibbi Jansen|Netherlands
+Sofía Cairó|Argentina
+Marta|Brazil
+Carli Lloyd|United States
+Lucy Bronze|England
+Alexia Putellas|Spain
+Aitana Bonmatí|Spain
+Lieke Martens|Netherlands
+Megan Rapinoe|United States
+Birgit Prinz|Germany
+Mia Hamm|United States
+Homare Sawa|Japan
+Abby Wambach|United States
+Nadine Angerer|Germany
+Nadine Keßler|Germany
+Sun Wen|China
+Célia Šašić|Germany
+Hinata Miyazawa|Japan
+Carin Jennings|United States
+Michelle Akers|United States
+Hege Riise|Norway
+Ann Kristin Aarønes|Norway
+Sissi|Brazil
+Kelly Dyer|United States
+Dawn McGuire|Canada
+Riikka Nieminen|Finland
+Annica Åhlén|Sweden
+Geraldine Heaney|Canada
+Cammi Granato|United States
+Erin Whitten|United States
+Sami Jo Small|Canada
+Kirsi Hänninen|Finland
+Jenny Potter|United States
+Angela Ruggiero|United States
+Katja Riipi|Finland
+Kim St-Pierre|Canada
+Karyn Bye|United States
+Jennifer Botterill|Canada
+Jayna Hefford|Canada
+Chanda Gunn|United States
+Noora Räty|Finland
+Molly Engstrom|United States
+Hayley Wickenheiser|Canada
+Natalie Darwitz|United States
+Charline Labonté|Canada
+Jenni Hiirikoski|Finland
+Meaghan Mikkelson|Canada
+Monique Lamoureux-Kolls|United States
+Florence Schelling|Switzerland
+Kelli Stack|United States
+Nadezhda Alexandrova|Russia
+Marie-Philip Poulin|Canada
+Nana Fujimoto|Japan
+Hilary Knight|United States
+Emerance Maschmeyer|Canada
+Brianna Decker|United States
+Kendall Coyne Schofield|United States
+Anni Keisala|Finland
+Lee Stecklein|United States
+Mélodie Daoust|Canada
+Nicole Hensley|United States
+Daniela Pejšová|Czech Republic
+Taylor Heise|United States
+Ann-Renée Desbiens|Canada
+Caroline Harvey|United States
+Sarah Fillier|Canada
+Sandra Abstreiter|Germany
+Renata Fast|Canada
+Alex Carpenter|United States
+Aerin Frankel|United States
+Keith Wood|Ireland
+Fabien Galthié|France
+Jonny Wilkinson|England
+Schalk Burger|South Africa
+Dan Carter|New Zealand
+Richie McCaw|New Zealand
+Bryan Habana|South Africa
+Shane Williams|Wales
+Thierry Dusautoir|France
+Kieran Read|New Zealand
+Brodie Retallick|New Zealand
+Beauden Barrett|New Zealand
+Johnny Sexton|Ireland
+Pieter-Steph du Toit|South Africa
+Antoine Dupont|France
+Josh van der Flier|Ireland
+Ardie Savea|New Zealand
+Malcolm Marx|South Africa
+Jordie Barrett|New Zealand

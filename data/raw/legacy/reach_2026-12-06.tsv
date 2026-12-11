@@ -1,0 +1,559 @@
+# Reach (RULES v1.57): Wikipedia language editions per athlete (1 + interlanguage links of the English article), read 2026-12-06 via the English
+# Wikipedia API in the browser (the server address was rate-limited). match = name (article found under the list name, redirects followed) |
+# suffix (sport disambiguation) | hand (written by hand, named here) | none (no English article: a gap). Wikipedia CC BY-SA 4.0.
+field	player	article	qid	match	editions	human
+Swimming, men	Michael Phelps	Michael Phelps	Q39562	name	101	yes
+Cricket, Test batting	Don Bradman	Don Bradman	Q313591	name	56	yes
+Swimming, women	Katie Ledecky	Katie Ledecky	Q137374	name	51	yes
+Road cycling, men	Eddy Merckx	Eddy Merckx	Q103756	name	67	yes
+Cross-country skiing, women	Marit Bjørgen	Marit Bjørgen	Q216256	name	44	yes
+Wrestling, women	Saori Yoshida	Saori Yoshida	Q230985	name	29	yes
+Gymnastics, women	Věra Čáslavská	Věra Čáslavská	Q229503	name	45	yes
+Biathlon, men	Ole Einar Bjørndalen	Ole Einar Bjørndalen	Q189408	name	57	yes
+Tennis, women	Steffi Graf	Steffi Graf	Q11662	name	84	yes
+MMA, men	Jon Jones	Jon Jones	Q285450	name	39	yes
+Gymnastics, men	Nikolay Andrianov	Nikolay Andrianov	Q219309	name	41	yes
+Gymnastics, men	Boris Shakhlin	Boris Shakhlin	Q312645	name	30	yes
+Wrestling, men	Aleksandr Karelin	Aleksandr Karelin	Q187247	name	54	yes
+Chess	Garry Kasparov	Garry Kasparov	Q28614	name	94	yes
+Tennis, men	Novak Djokovic	Novak Djokovic	Q5812	name	136	yes
+Judo, men	Teddy Riner	Teddy Riner	Q353514	name	40	yes
+MMA, women	Cris Cyborg	Cris Cyborg	Q264979	name	23	yes
+Baseball, batters	Babe Ruth	Babe Ruth	Q213812	name	65	yes
+Wrestling, women	Kaori Icho	Kaori Icho	Q233460	name	31	yes
+Tennis, men	Roger Federer	Roger Federer	Q1426	name	141	yes
+Tennis, women	Serena Williams	Serena Williams	Q11459	name	106	yes
+Athletics, men	Usain Bolt	Usain Bolt	Q1189	name	119	yes
+Gymnastics, women	Larisa Latynina	Larisa Latynina	Q22102	name	65	yes
+Cross-country skiing, men	Johannes Høsflot Klæbo	Johannes Høsflot Klæbo	Q19376368	name	41	yes
+Athletics, men	Carl Lewis	Carl Lewis	Q131237	name	73	yes
+Tennis, women	Chris Evert	Chris Evert	Q14286	name	66	yes
+Athletics, women	Tirunesh Dibaba	Tirunesh Dibaba	Q6003	name	49	yes
+Biathlon, men	Martin Fourcade	Martin Fourcade	Q359348	name	43	yes
+Baseball, batters	Ted Williams	Ted Williams	Q172478	name	30	yes
+Biathlon, men	Johannes Thingnes Bø	Johannes Thingnes Bø	Q1334428	name	36	yes
+Alpine skiing, men	Ingemar Stenmark	Ingemar Stenmark	Q530	name	48	yes
+Tennis, women	Martina Navratilova	Martina Navratilova	Q54545	name	80	yes
+Judo, women	Ryoko Tani	Ryoko Tani	Q240051	name	28	yes
+MMA, women	Amanda Nunes	Amanda Nunes	Q4739716	name	28	yes
+MMA, women	Valentina Shevchenko	Valentina Shevchenko	Q4522047	name	24	yes
+Alpine skiing, women	Mikaela Shiffrin	Mikaela Shiffrin	Q139075	name	47	yes
+MMA, men	Demetrious Johnson	Demetrious Johnson	Q2698272	name	24	yes
+Cross-country skiing, women	Therese Johaug	Therese Johaug	Q234401	name	34	yes
+Biathlon, women	Magdalena Forsberg	Magdalena Forsberg	Q240731	name	32	yes
+Cross-country skiing, men	Bjørn Dæhlie	Bjørn Dæhlie	Q217505	name	47	yes
+Boxing	Canelo Alvarez	Canelo Alvarez	Q2117769	name	30	yes
+Boxing	Floyd Mayweather Jr	Floyd Mayweather Jr	Q318204	name	62	yes
+Baseball, pitchers	Pedro Martinez	Pedro Martinez	Q726918	name	19	yes
+Boxing	Naoya Inoue	Naoya Inoue	Q11372978	name	18	yes
+Gymnastics, women	Nadia Comăneci	Nadia Comăneci	Q33228	name	81	yes
+Chess	Anatoly Karpov	Anatoly Karpov	Q131674	name	77	yes
+Wrestling, men	Mijaín López	Mijaín López	Q462790	name	43	yes
+MMA, men	Georges St-Pierre	Georges St-Pierre	Q356271	name	37	yes
+Tennis, men	Pete Sampras	Pete Sampras	Q9446	name	75	yes
+Judo, women	Tong Wen	Tong Wen	Q241934	name	23	yes
+Athletics, women	Shelly-Ann Fraser-Pryce	Shelly-Ann Fraser-Pryce	Q5793	name	57	yes
+Gymnastics, men	Viktor Chukarin	Viktor Chukarin	Q360658	name	27	yes
+Gymnastics, men	Sawao Kato	Sawao Kato	Q312684	name	39	yes
+Gymnastics, men	Vitali Shcherba	Vitaly Scherbo	Q299095	hand	41	yes
+Chess	Magnus Carlsen	Magnus Carlsen	Q106807	name	98	yes
+Road cycling, men	Bernard Hinault	Bernard Hinault	Q109255	name	45	yes
+Athletics, women	Anita Włodarczyk	Anita Włodarczyk	Q6399	name	44	yes
+Athletics, men	Ray Ewry	Ray Ewry	Q52674	name	33	yes
+Baseball, pitchers	Walter Johnson	Walter Johnson	Q722059	name	19	yes
+Biathlon, women	Magdalena Neuner	Magdalena Neuner	Q76455	name	43	yes
+Tennis, men	Bjorn Borg	Bjorn Borg	Q104506	name	77	yes
+Tennis, men	Rafael Nadal	Rafael Nadal	Q10132	name	135	yes
+Alpine skiing, men	Marcel Hirscher	Marcel Hirscher	Q2072	name	39	yes
+Tennis, women	Margaret Court	Margaret Court	Q202342	name	57	yes
+Judo, men	Tadahiro Nomura	Tadahiro Nomura	Q433754	name	27	yes
+Road cycling, men	Tadej Pogačar	Tadej Pogačar	Q26904312	name	59	yes
+Swimming, women	Sarah Sjöström	Sarah Sjöström	Q235315	name	43	yes
+Boxing	Joe Louis	Joe Louis	Q273206	name	55	yes
+Alpine skiing, women	Lindsey Vonn	Lindsey Vonn	Q10068	name	58	yes
+Alpine skiing, women	Vreni Schneider	Vreni Schneider	Q1958	name	37	yes
+Alpine skiing, men	Alberto Tomba	Alberto Tomba	Q1950	name	37	yes
+Judo, women	Uta Abe	Uta Abe	Q55281936	name	33	yes
+Judo, women	Clarisse Agbegnenou	Clarisse Agbegnenou	Q2975621	name	35	yes
+Athletics, men	Mo Farah	Mo Farah	Q1671	name	51	yes
+Gymnastics, women	Ágnes Keleti	Ágnes Keleti	Q233572	name	44	yes
+Swimming, men	Sun Yang	Sun Yang	Q309986	name	38	yes
+Chess	Fischer, Robert James	Bobby Fischer	Q41314	hand	96	yes
+MMA, men	Anderson Silva	Anderson Silva	Q356871	name	31	yes
+Road cycling, men	Fausto Coppi	Fausto Coppi	Q219912	name	53	yes
+Alpine skiing, women	Annemarie Moser-Pröll	Annemarie Moser-Pröll	Q9586	name	38	yes
+Tennis, men	Ivan Lendl	Ivan Lendl	Q182736	name	55	yes
+Baseball, batters	Barry Bonds	Barry Bonds	Q314712	name	37	yes
+MMA, women	Ronda Rousey	Ronda Rousey	Q242201	name	52	yes
+Judo, men	Hifumi Abe	Hifumi Abe	Q17685861	name	39	yes
+Judo, men	David Douillet	David Douillet	Q725694	name	26	yes
+Baseball, pitchers	Clayton Kershaw	Clayton Kershaw	Q520665	name	20	yes
+Biathlon, women	Uschi Disl	Uschi Disl	Q58842	name	26	yes
+Wrestling, women	Risako Kawai	Risako Kawai	Q17129302	name	27	yes
+Biathlon, women	Darya Domracheva	Darya Domracheva	Q209193	name	46	yes
+Cross-country skiing, men	Dario Cologna	Dario Cologna	Q361875	name	32	yes
+Swimming, women	Krisztina Egerszegi	Krisztina Egerszegi	Q229015	name	32	yes
+Wrestling, men	Aleksandr Medved	Aleksandr Medved	Q435761	name	30	yes
+Swimming, men	Caeleb Dressel	Caeleb Dressel	Q21005673	name	37	yes
+Baseball, pitchers	Ed Walsh	Ed Walsh	Q1282549	name	11	yes
+Swimming, women	Katinka Hosszú	Katinka Hosszú	Q667655	name	40	yes
+Baseball, batters	Lou Gehrig	Lou Gehrig	Q357444	name	36	yes
+Swimming, women	Inge de Bruijn	Inge de Bruijn	Q229491	name	30	yes
+Athletics, men	Michael Johnson	Michael Johnson (sprinter)	Q190924	suffix	44	yes
+Alpine skiing, men	Hermann Maier	Hermann Maier	Q1956	name	47	yes
+Judo, men	Shohei Ono	Shohei Ono	Q11439577	name	33	yes
+MMA, men	Bibiano Fernandes	Bibiano Fernandes	Q2061459	name	6	yes
+Judo, women	Ingrid Berghmans	Ingrid Berghmans	Q467769	name	12	yes
+Cross-country skiing, women	Justyna Kowalczyk-Tekieli	Justyna Kowalczyk-Tekieli	Q234366	name	33	yes
+Athletics, women	Jackie Joyner-Kersee	Jackie Joyner-Kersee	Q209390	name	52	yes
+Athletics, women	Faith Kipyegon	Faith Kipyegon	Q3064656	name	40	yes
+Swimming, men	Ryan Lochte	Ryan Lochte	Q201517	name	47	yes
+Wrestling, women	Hitomi Obara	Hitomi Obara	Q263677	name	25	yes
+Swimming, women	Yana Klochkova	Yana Klochkova	Q230947	name	35	yes
+Baseball, batters	Rogers Hornsby	Rogers Hornsby	Q262945	name	17	yes
+Biathlon, men	Emil Hegle Svendsen	Emil Hegle Svendsen	Q315034	name	36	yes
+Swimming, men	Aaron Peirsol	Aaron Peirsol	Q302510	name	29	yes
+Alpine skiing, men	Marco Odermatt	Marco Odermatt	Q23707652	name	33	yes
+Boxing	Roy Jones Jr	Roy Jones Jr	Q955619	name	38	yes
+Alpine skiing, women	Katja Seizinger	Katja Seizinger	Q9577	name	29	yes
+Cross-country skiing, women	Yelena Välbe	Yelena Välbe	Q238238	name	27	yes
+MMA, men	José Aldo	José Aldo	Q512119	name	26	yes
+MMA, men	Patrício Pitbull	Patrício Pitbull	Q7145945	name	12	yes
+Baseball, pitchers	Mordecai Brown	Mordecai Brown	Q933048	name	9	yes
+Judo, men	Naohisa Takato	Naohisa Takato	Q14666407	name	28	yes
+Judo, men	Yasuhiro Yamashita	Yasuhiro Yamashita	Q272469	name	35	yes
+Boxing	Bernard Hopkins	Bernard Hopkins	Q531804	name	26	yes
+MMA, women	Joanna Jędrzejczyk	Joanna Jędrzejczyk	Q14436702	name	21	yes
+MMA, women	Xiong Jing Nan	Xiong Jing Nan	Q62642602	name	8	yes
+MMA, women	Zhang Weili	Zhang Weili	Q61949317	name	21	yes
+Cricket, Test batting	Ken Barrington	Ken Barrington	Q6387292	name	8	yes
+Cricket, Test batting	Graeme Pollock	Graeme Pollock	Q984333	name	15	yes
+Swimming, women	Janet Evans	Janet Evans	Q49286	name	32	yes
+Judo, men	Lukáš Krpálek	Lukáš Krpálek	Q2261105	name	33	yes
+Judo, men	Wim Ruska	Wim Ruska	Q1375290	name	24	yes
+Cross-country skiing, men	Petter Northug	Petter Northug	Q180749	name	28	yes
+Cricket, Test batting	George Headley	George Headley	Q462550	name	11	yes
+Cross-country skiing, women	Bente Skari	Bente Skari	Q236617	name	22	yes
+Cricket, Test batting	Wally Hammond	Wally Hammond	Q983746	name	12	yes
+Cricket, Test batting	Herbert Sutcliffe	Herbert Sutcliffe	Q95847	name	13	yes
+Swimming, men	Aleksandr Popov	Aleksandr Popov (swimmer)	Q294676	suffix	34	yes
+Baseball, batters	Dan Brouthers	Dan Brouthers	Q284797	name	13	yes
+Athletics, men	Kenenisa Bekele	Kenenisa Bekele	Q9119	name	51	yes
+Biathlon, men	Raphaël Poirée	Raphaël Poirée	Q212435	name	28	yes
+Chess	Vladimir Kramnik	Vladimir Kramnik	Q161092	name	68	yes
+Cricket, Test batting	Garfield Sobers	Garfield Sobers	Q981485	name	23	yes
+Baseball, pitchers	Hoyt Wilhelm	Hoyt Wilhelm	Q326963	name	8	yes
+Gymnastics, women	Simone Biles	Simone Biles	Q7520267	name	65	yes
+Gymnastics, women	Nelli Kim	Nelli Kim	Q234785	name	43	yes
+Gymnastics, women	Daniela Silivaș	Daniela Silivaș	Q237283	name	28	yes
+Gymnastics, women	Ecaterina Szabo	Ecaterina Szabo	Q235750	name	29	yes
+Cricket, Test batting	Kumar Sangakkara	Kumar Sangakkara	Q737645	name	27	yes
+Baseball, pitchers	Lefty Grove	Lefty Grove	Q751263	name	11	yes
+Athletics, men	Paavo Nurmi	Paavo Nurmi	Q101942	name	67	yes
+Biathlon, women	Tiril Eckhoff	Tiril Eckhoff	Q120747	name	33	yes
+Road cycling, men	Alfredo Binda	Alfredo Binda	Q318051	name	29	yes
+Cross-country skiing, men	Gunde Svan	Gunde Svan	Q357142	name	27	yes
+Cricket, Test batting	Jack Hobbs	Jack Hobbs	Q967556	name	19	yes
+Chess	Viswanathan Anand	Viswanathan Anand	Q45747	name	93	yes
+Cricket, Test batting	Everton Weekes	Everton Weekes	Q515790	name	14	yes
+Tennis, men	Jimmy Connors	Jimmy Connors	Q53393	name	60	yes
+Swimming, men	Tamás Darnyi	Tamás Darnyi	Q314401	name	27	yes
+Swimming, men	Ian Thorpe	Ian Thorpe	Q185044	name	55	yes
+Baseball, batters	Ty Cobb	Ty Cobb	Q552828	name	35	yes
+Baseball, batters	Mickey Mantle	Mickey Mantle	Q345004	name	32	yes
+Wrestling, women	Yayoi Urano	Yayoi Urano	Q535111	name	11	yes
+Judo, men	Ilias Iliadis	Ilias Iliadis (judoka)	Q379543	suffix	30	yes
+Wrestling, women	Yui Susaki	Yui Susaki	Q30230912	name	21	yes
+Swimming, men	Grant Hackett	Grant Hackett	Q318982	name	27	yes
+Cross-country skiing, men	Vladimir Smirnov	Vladimir Smirnov (skier)	Q560383	suffix	24	yes
+Cross-country skiing, men	Martin Johnsrud Sundby	Martin Johnsrud Sundby	Q519394	name	25	yes
+Swimming, women	Summer McIntosh	Summer McIntosh	Q107323240	name	34	yes
+Gymnastics, men	Anton Heida	Anton Heida	Q180207	name	21	yes
+Gymnastics, men	Akinori Nakayama	Akinori Nakayama	Q360661	name	30	yes
+Baseball, batters	Shoeless Joe Jackson	Shoeless Joe Jackson	Q955322	name	13	yes
+Cross-country skiing, men	Alexander Bolshunov	Alexander Bolshunov	Q28833098	name	31	yes
+Baseball, batters	Jimmie Foxx	Jimmie Foxx	Q1329352	name	14	yes
+MMA, men	Matt Hughes	Matt Hughes (fighter)	Q455763	suffix	22	yes
+MMA, men	Alexander Volkanovski	Alexander Volkanovski	Q30123133	name	27	yes
+Athletics, men	Robert Korzeniowski	Robert Korzeniowski	Q310415	name	36	yes
+Biathlon, women	Tora Berger	Tora Berger	Q234390	name	37	yes
+Alpine skiing, men	Marc Girardelli	Marc Girardelli	Q2031	name	28	yes
+Tennis, women	Justine Henin	Justine Henin	Q11682	name	66	yes
+Boxing	Julio Cesar Chavez	Julio Cesar Chavez	Q471461	name	27	yes
+Cross-country skiing, women	Jessie Diggins	Jessie Diggins	Q100074	name	28	yes
+Wrestling, women	Christine Nordhagen	Christine Nordhagen	Q432457	name	13	yes
+Judo, women	Masae Ueno	Masae Ueno	Q242512	name	22	yes
+Judo, women	Noriko Anno	Noriko Anno	Q3176370	name	23	yes
+Judo, women	Kye Sun-hui	Kye Sun-hui	Q1321996	name	22	yes
+Road cycling, men	Gino Bartali	Gino Bartali	Q155010	name	46	yes
+Swimming, men	Adam Peaty	Adam Peaty	Q17465546	name	38	yes
+Biathlon, men	Sven Fischer	Sven Fischer	Q277473	name	30	yes
+Wrestling, women	Adeline Gray	Adeline Gray	Q355164	name	24	yes
+Biathlon, women	Laura Dahlmeier	Laura Dahlmeier	Q4980869	name	46	yes
+Biathlon, women	Kaisa Mäkäräinen	Kaisa Mäkäräinen	Q240663	name	29	yes
+Swimming, women	Federica Pellegrini	Federica Pellegrini	Q234758	name	36	yes
+Alpine skiing, women	Lara Gut-Behrami	Lara Gut-Behrami	Q30293	name	46	yes
+Cross-country skiing, women	Stefania Belmondo	Stefania Belmondo	Q239966	name	29	yes
+Wrestling, men	Valery Rezantsev	Valery Rezantsev	Q1974256	name	16	yes
+Biathlon, men	Quentin Fillon Maillet	Quentin Fillon Maillet	Q15841371	name	32	yes
+Cross-country skiing, women	Virpi Sarasvuo	Virpi Sarasvuo	Q232654	name	25	yes
+Swimming, women	Kornelia Ender	Kornelia Ender	Q165516	name	31	yes
+Wrestling, women	Shoko Yoshimura	Shoko Yoshimura	Q11413294	name	10	yes
+Wrestling, women	Xiue Zhong			none		
+Baseball, pitchers	Roger Clemens	Roger Clemens	Q473208	name	25	yes
+Tennis, men	John McEnroe	John McEnroe	Q16474	name	67	yes
+Wrestling, men	Buvaisar Saitiev	Buvaisar Saitiev	Q313452	name	40	yes
+Alpine skiing, women	Renate Götschl	Renate Götschl	Q78573	name	27	yes
+Cross-country skiing, women	Petra Majdič	Petra Majdič	Q231305	name	27	yes
+MMA, women	Angela Lee	Angela Lee	Q21621798	name	12	yes
+Biathlon, men	Frank-Peter Roetsch	Frank-Peter Roetsch	Q680181	name	20	yes
+Cross-country skiing, women	Stina Nilsson	Stina Nilsson	Q2977362	name	23	yes
+Alpine skiing, women	Hanni Wenzel	Hanni Wenzel	Q41697	name	31	yes
+Cross-country skiing, men	Lukáš Bauer	Lukáš Bauer	Q453299	name	22	yes
+Cross-country skiing, men	Federico Pellegrino	Federico Pellegrino	Q867947	name	23	yes
+Road cycling, men	Costante Girardengo	Costante Girardengo	Q470583	name	22	yes
+Road cycling, men	Roger De Vlaeminck	Roger De Vlaeminck	Q378334	name	28	yes
+Road cycling, men	Felice Gimondi	Felice Gimondi	Q313526	name	38	yes
+Boxing	Sugar Ray Robinson	Sugar Ray Robinson	Q316706	name	43	yes
+Baseball, pitchers	Rich Gossage	Rich Gossage	Q869147	name	7	yes
+Alpine skiing, men	Pirmin Zurbriggen	Pirmin Zurbriggen	Q12074	name	26	yes
+Alpine skiing, women	Anja Pärson	Anja Pärson	Q1933	name	45	yes
+Alpine skiing, men	Benjamin Raich	Benjamin Raich	Q1945	name	35	yes
+Alpine skiing, men	Aksel Lund Svindal	Aksel Lund Svindal	Q50670	name	35	yes
+Road cycling, men	Sean Kelly	Sean Kelly (cyclist)	Q156707	suffix	30	yes
+MMA, women	Rose Namajunas	Rose Namajunas	Q16226725	name	24	yes
+Biathlon, men	Sturla Holm Lægreid	Sturla Holm Lægreid	Q87207990	name	25	yes
+Baseball, pitchers	Sandy Koufax	Sandy Koufax	Q440256	name	26	yes
+Athletics, men	Hicham El Guerrouj	Hicham El Guerrouj	Q83905	name	45	yes
+Athletics, men	Ezekiel Kemboi	Ezekiel Kemboi	Q1677	name	35	yes
+Wrestling, men	Sergei Beloglazov	Sergei Beloglazov	Q39298	name	19	yes
+Wrestling, men	Arsen Fadzaev	Arsen Fadzaev	Q704427	name	19	yes
+Wrestling, men	Abdulrashid Sadulaev	Abdulrashid Sadulaev	Q16148663	name	33	yes
+Wrestling, men	Valentin Yordanov	Valentin Yordanov	Q968061	name	20	yes
+Alpine skiing, women	Marlies Schild	Marlies Schild	Q78574	name	28	yes
+MMA, women	Ilima-Lei Macfarlane	Ilima-Lei Macfarlane	Q29565895	name	7	yes
+Biathlon, men	Frank Ullrich	Frank Ullrich	Q62639	name	27	yes
+Boxing	Andre Ward	Andre Ward	Q493263	name	24	yes
+Athletics, women	Valerie Adams	Valerie Adams	Q6357	name	37	yes
+Athletics, women	Gail Devers	Gail Devers	Q217354	name	36	yes
+Gymnastics, women	Polina Astakhova	Polina Astakhova	Q241995	name	27	yes
+Gymnastics, women	Karin Janz	Karin Janz	Q64786	name	23	yes
+Judo, women	Lucie Décosse	Lucie Décosse	Q240002	name	23	yes
+Judo, women	Driulis González	Driulis González	Q929865	name	23	yes
+Boxing	Ricardo Lopez	Ricardo López (boxer)	Q1396412	suffix	14	yes
+Alpine skiing, men	Alexis Pinturault	Alexis Pinturault	Q597031	name	28	yes
+Biathlon, women	Liv Grete Skjelbreid	Liv Grete Skjelbreid	Q236675	name	26	yes
+Tennis, women	Monica Seles	Monica Seles	Q173633	name	63	yes
+MMA, men	Israel Adesanya	Israel Adesanya	Q27050195	name	32	yes
+Wrestling, men	Hamid Sourian	Hamid Sourian	Q562562	name	23	yes
+Biathlon, women	Olena Zubrilova	Olena Zubrilova	Q269249	name	18	yes
+Chess	Fabiano Caruana	Fabiano Caruana	Q367277	name	58	yes
+Chess	Veselin Topalov	Veselin Topalov	Q172798	name	62	yes
+Chess	Korchnoi, Viktor	Korchnoi, Viktor	Q212889	name	53	yes
+Tennis, men	Boris Becker	Boris Becker	Q76334	name	71	yes
+Tennis, women	Iga Swiatek	Iga Swiatek	Q26840238	name	57	yes
+Chess	Spassky, Boris V.	Boris Spassky	Q177310	hand	75	yes
+Gymnastics, men	George Eyser	George Eyser	Q556883	name	20	yes
+Gymnastics, men	Aleksey Nemov	Aleksey Nemov	Q375537	name	29	yes
+Gymnastics, men	Takashi Ono	Takashi Ono (gymnast)	Q372171	suffix	28	yes
+Athletics, women	Vivian Cheruiyot	Vivian Cheruiyot	Q5998	name	37	yes
+Athletics, women	Allyson Felix	Allyson Felix	Q5799	name	51	yes
+Athletics, women	Liu Hong	Liu Hong (race walker)	Q290973	suffix	29	yes
+Tennis, men	Rod Laver	Rod Laver	Q105550	name	56	yes
+Tennis, women	Venus Williams	Venus Williams	Q11578	name	84	yes
+Tennis, women	Martina Hingis	Martina Hingis	Q134720	name	77	yes
+Football	Lionel Messi	Lionel Messi	Q615	name	197	yes
+Field hockey, men	Jamie Dwyer	Jamie Dwyer	Q551528	name	19	yes
+Football, women	Marta	Marta (footballer)	Q228616	suffix	59	yes
+Field hockey, women	Luciana Aymar	Luciana Aymar	Q271360	name	32	yes
+Ice hockey, women	Jenni Hiirikoski	Jenni Hiirikoski	Q3038362	name	14	yes
+Handball	Mathias Gidsel	Mathias Gidsel	Q104840470	name	28	yes
+Ice hockey, goalkeepers	Dominik Hasek	Dominik Hasek	Q312695	name	36	yes
+Formula 1	Michael Schumacher	Michael Schumacher	Q9671	name	145	yes
+Ice hockey, defencemen	Bobby Orr	Bobby Orr	Q348017	name	37	yes
+Ice hockey, skaters	Wayne Gretzky	Wayne Gretzky	Q209518	name	64	yes
+Rugby union, men	Dan Carter	Dan Carter	Q726199	name	23	yes
+Rugby union, men	Richie McCaw	Richie McCaw	Q726148	name	24	yes
+Basketball	Michael Jordan	Michael Jordan	Q41421	name	115	yes
+Handball	Mikkel Hansen	Mikkel Hansen	Q365077	name	45	yes
+American football, quarterbacks	Peyton Manning	Peyton Manning	Q7539	name	42	yes
+Football	Robert Lewandowski	Robert Lewandowski	Q151269	name	98	yes
+Handball	Nikola Karabatić	Nikola Karabatić	Q157809	name	44	yes
+Ice hockey, goalkeepers	Patrick Roy	Patrick Roy	Q357502	name	28	yes
+Formula 1	Lewis Hamilton	Lewis Hamilton	Q9673	name	98	yes
+Ice hockey, women	Noora Räty	Noora Räty	Q455479	name	13	yes
+Formula 1	Juan Fangio	Juan Fangio	Q2069	name	71	yes
+Ice hockey, skaters	Gordie Howe	Gordie Howe	Q358519	name	42	yes
+Field hockey, men	Teun de Nooijer	Teun de Nooijer	Q556436	name	19	yes
+Field hockey, men	Harmanpreet Singh	Harmanpreet Singh	Q26132281	name	21	yes
+Football	Cristiano Ronaldo	Cristiano Ronaldo	Q11571	name	185	yes
+Football, women	Birgit Prinz	Birgit Prinz	Q109868	name	41	yes
+Formula 1	Max Verstappen	Max Verstappen	Q2239218	name	96	yes
+Ice hockey, defencemen	Paul Coffey	Paul Coffey	Q920926	name	19	yes
+Basketball	LeBron James	LeBron James	Q36159	name	101	yes
+Handball	Ivano Balić	Ivano Balić	Q310526	name	39	yes
+Basketball	Kareem Abdul-Jabbar	Kareem Abdul-Jabbar	Q179051	name	80	yes
+Football, women	Aitana Bonmatí	Aitana Bonmatí	Q27995553	name	47	yes
+Basketball	Shaquille O'Neal	Shaquille O'Neal	Q169452	name	77	yes
+Ice hockey, women	Angela Ruggiero	Angela Ruggiero	Q974553	name	11	yes
+Rugby union, men	Beauden Barrett	Beauden Barrett	Q4877438	name	17	yes
+Rugby union, men	Pieter-Steph du Toit	Pieter-Steph du Toit	Q7192749	name	13	yes
+Ice hockey, skaters	Mario Lemieux	Mario Lemieux	Q316249	name	49	yes
+Formula 1	Alain Prost	Alain Prost	Q10494	name	68	yes
+American football, quarterbacks	Tom Brady	Tom Brady	Q313381	name	56	yes
+Football	Kylian Mbappé	Kylian Mbappé	Q21621995	name	119	yes
+Basketball	Magic Johnson	Magic Johnson	Q134183	name	75	yes
+Ice hockey, defencemen	Red Kelly	Red Kelly	Q706565	name	16	yes
+Ice hockey, defencemen	Doug Harvey	Doug Harvey (ice hockey)	Q1251751	suffix	16	yes
+Ice hockey, goalkeepers	Tim Thomas	Tim Thomas (ice hockey, born 1974)	Q471466	hand	20	yes
+Field hockey, men	Arthur Van Doren	Arthur Van Doren	Q16225493	name	12	yes
+Field hockey, men	Stephan Veen	Stephan Veen	Q2617975	name	15	yes
+Football, women	Carli Lloyd	Carli Lloyd	Q445344	name	45	yes
+Ice hockey, women	Caroline Harvey	Caroline Harvey	Q108331022	name	10	yes
+Ice hockey, women	Hilary Knight	Hilary Knight	Q3135566	name	22	yes
+Basketball	Hakeem Olajuwon	Hakeem Olajuwon	Q273256	name	59	yes
+American football, quarterbacks	Steve Young	Steve Young	Q740086	name	21	yes
+Ice hockey, defencemen	Pierre Pilote	Pierre Pilote	Q473306	name	13	yes
+Football	Luis Suárez	Luis Suárez (Uruguayan footballer)	Q26517	hand	105	yes
+American football, quarterbacks	Patrick Mahomes	Patrick Mahomes	Q19667998	name	33	yes
+Ice hockey, skaters	Sidney Crosby	Sidney Crosby	Q311280	name	42	yes
+Formula 1	Ayrton Senna	Ayrton Senna	Q10490	name	92	yes
+Field hockey, women	Alyson Annan	Alyson Annan	Q275287	name	19	yes
+Field hockey, women	Eva de Goede	Eva de Goede	Q555153	name	19	yes
+Field hockey, women	Maartje Paumen	Maartje Paumen	Q288429	name	17	yes
+Field hockey, women	Xan de Waard	Xan de Waard	Q17351539	name	16	yes
+American football, quarterbacks	Drew Brees	Drew Brees	Q38952	name	26	yes
+Ice hockey, defencemen	Eddie Shore	Eddie Shore	Q282174	name	16	yes
+Ice hockey, goalkeepers	Ed Belfour	Ed Belfour	Q928110	name	20	yes
+Ice hockey, skaters	Connor McDavid	Connor McDavid	Q2806736	name	30	yes
+Ice hockey, goalkeepers	Tuukka Rask	Tuukka Rask	Q960553	name	23	yes
+American football, quarterbacks	Johnny Unitas	Johnny Unitas	Q716029	name	33	yes
+Football	Harry Kane	Harry Kane	Q969725	name	92	yes
+Ice hockey, skaters	Phil Esposito	Phil Esposito	Q456779	name	24	yes
+Ice hockey, goalkeepers	Carey Price	Carey Price	Q720963	name	26	yes
+Basketball	Larry Bird	Larry Bird	Q190152	name	71	yes
+Ice hockey, goalkeepers	Martin Brodeur	Martin Brodeur	Q357465	name	30	yes
+Football	Mo Salah	Mo Salah	Q1354960	name	100	yes
+Football, women	Mia Hamm	Mia Hamm	Q222086	name	55	yes
+Football, women	Alexia Putellas	Alexia Putellas	Q4721366	name	52	yes
+Football, women	Megan Rapinoe	Megan Rapinoe	Q260725	name	62	yes
+Football, women	Homare Sawa	Homare Sawa	Q230865	name	49	yes
+Ice hockey, defencemen	Nicklas Lidstrom	Nicklas Lidstrom	Q434200	name	25	yes
+Ice hockey, goalkeepers	John Vanbiesbrouck	John Vanbiesbrouck	Q734620	name	13	yes
+Ice hockey, defencemen	Denis Potvin	Denis Potvin	Q176314	name	15	yes
+Ice hockey, skaters	Jean Beliveau	Jean Beliveau	Q505479	name	28	yes
+American football, quarterbacks	Joe Montana	Joe Montana	Q348011	name	34	yes
+Ice hockey, skaters	Guy Lafleur	Guy Lafleur	Q553249	name	25	yes
+Ice hockey, defencemen	Raymond Bourque	Raymond Bourque	Q715566	name	22	yes
+Formula 1	Sebastian Vettel	Sebastian Vettel	Q42311	name	89	yes
+Ice hockey, goalkeepers	Tom Barrasso	Tom Barrasso	Q608435	name	17	yes
+Field hockey, women	Felice Albers	Felice Albers	Q65920983	name	14	yes
+Field hockey, women	Ellen Hoog	Ellen Hoog	Q433155	name	18	yes
+Field hockey, women	Gurjit Kaur	Gurjit Kaur	Q51543443	name	16	yes
+Field hockey, women	Delfina Merino	Delfina Merino	Q2380635	name	21	yes
+Field hockey, women	Cecilia Rognoni	Cecilia Rognoni	Q3306639	name	18	yes
+Ice hockey, skaters	Jaromir Jagr	Jaromir Jagr	Q295345	name	41	yes
+Ice hockey, goalkeepers	Roberto Luongo	Roberto Luongo	Q471499	name	25	yes
+Ice hockey, women	Aerin Frankel	Aerin Frankel	Q104771204	name	8	yes
+Ice hockey, women	Jayna Hefford	Jayna Hefford	Q444223	name	19	yes
+Ice hockey, women	Marie-Philip Poulin	Marie-Philip Poulin	Q2073655	name	23	yes
+Ice hockey, women	Kim St-Pierre	Kim St-Pierre	Q2666315	name	12	yes
+Ice hockey, women	Hayley Wickenheiser	Hayley Wickenheiser	Q235029	name	28	yes
+Handball	Niklas Landin Jacobsen	Niklas Landin Jacobsen	Q430658	name	28	yes
+Handball	Filip Jícha	Filip Jícha	Q382073	name	28	yes
+Football	Zlatan Ibrahimović	Zlatan Ibrahimović	Q46896	name	101	yes
+Ice hockey, defencemen	Erik Karlsson	Erik Karlsson	Q929159	name	20	yes
+Ice hockey, skaters	Maurice Richard	Maurice Richard	Q325138	name	37	yes
+Handball	Domagoj Duvnjak	Domagoj Duvnjak	Q595531	name	27	yes
+Handball	Thierry Omeyer	Thierry Omeyer	Q134709	name	31	yes
+Rugby union, men	Antoine Dupont	Antoine Dupont	Q20666534	name	21	yes
+Rugby union, men	Fabien Galthié	Fabien Galthié	Q2334843	name	13	yes
+Rugby union, men	Bryan Habana	Bryan Habana	Q335197	name	18	yes
+Rugby union, men	Brodie Retallick	Brodie Retallick	Q4973036	name	16	yes
+Rugby union, men	Ardie Savea	Ardie Savea	Q4788055	name	9	yes
+Rugby union, men	Johnny Sexton	Johnny Sexton	Q1400144	name	17	yes
+Field hockey, men	John-John Dohmen	John-John Dohmen	Q1887730	name	14	yes
+Field hockey, men	Florian Kunz	Florian Kunz	Q98645	name	11	yes
+Field hockey, men	Hardik Singh	Hardik Singh	Q65557879	name	15	yes
+Field hockey, men	Manpreet Singh	Manpreet Singh (field hockey)	Q15620976	suffix	21	yes
+Field hockey, men	Jay Stacy	Jay Stacy	Q3289991	name	14	yes
+Football	Édinson Cavani	Edinson Cavani	Q167790	hand	81	yes
+Handball	Jim Gottfridsson	Jim Gottfridsson	Q5765727	name	20	yes
+Basketball	Kevin Garnett	Kevin Garnett	Q189240	name	53	yes
+American football, quarterbacks	Otto Graham	Otto Graham	Q960594	name	13	yes
+Football, women	Lieke Martens	Lieke Martens	Q948874	name	36	yes
+Football, women	Abby Wambach	Abby Wambach	Q233112	name	45	yes
+Formula 1	Jackie Stewart	Jackie Stewart	Q3188	name	63	yes
+Basketball	David Robinson	David Robinson	Q211876	name	47	yes
+Handball	Arpad Šterbik	Arpad Šterbik	Q443465	name	29	yes
+American football, quarterbacks	Fran Tarkenton	Fran Tarkenton	Q1285539	name	10	yes
+American football, quarterbacks	Roger Staubach	Roger Staubach	Q736932	name	14	yes
+Football	Sergio Agüero	Sergio Agüero	Q119562	name	83	yes
+Formula 1	Fernando Alonso	Fernando Alonso	Q10514	name	104	yes
+Formula 1	Niki Lauda	Niki Lauda	Q78489	name	71	yes
+Basketball	Giannis Antetokounmpo	Giannis Antetokounmpo	Q8991894	name	59	yes
+# Rows below: fields of RULES v1.62, read 2026-12-06 server-side via the MediaWiki API (scripts/legacy_fetch_more.py); same measures.
+Darts, men	Phil Taylor	Phil Taylor (darts player)	Q550313	suffix	22	yes
+Table tennis, men	Ma Long	Ma Long	Q459114	name	42	yes
+Golf, women	Mickey Wright	Mickey Wright	Q3311905	name	9	yes
+Darts, women	Trina Gulliver	Trina Gulliver	Q445039	name	8	yes
+Golf, men	Jack Nicklaus	Jack Nicklaus	Q9424	name	42	yes
+Sumo	Hakuhō Shō	Hakuhō Shō	Q448054	name	25	yes
+# Rows below read in the browser (English Wikipedia API, same measures). Mikuru Suzuki: article under her later name (Mikuru Muramatsu); links 0 because links go to the redirect -> Impact gap.
+Squash, men	Jahangir Khan	Jahangir Khan	Q741690	name	17	yes
+Table tennis, women	Deng Yaping	Deng Yaping	Q270661	name	27	yes
+Squash, men	Jansher Khan	Jansher Khan	Q174595	name	11	yes
+Squash, women	Nicol David	Nicol David	Q867189	name	21	yes
+Golf, men	Tiger Woods	Tiger Woods	Q10993	name	88	yes
+Squash, women	Nour El Sherbini	Nour El Sherbini	Q4355286	name	7	yes
+Squash, women	Susan Devoy	Susan Devoy	Q2913290	name	5	yes
+Golf, women	Annika Sörenstam	Annika Sörenstam	Q232711	name	40	yes
+Table tennis, women	Ding Ning	Ding Ning	Q242496	name	30	yes
+Table tennis, women	Wang Nan	Wang Nan (table tennis)	Q230693	suffix	24	yes
+Table tennis, women	Zhang Yining	Zhang Yining	Q197335	name	29	yes
+Sumo	Taihō Kōki	Taihō Kōki	Q319055	name	30	yes
+Sumo	Chiyonofuji Mitsugu	Chiyonofuji Mitsugu	Q311728	name	27	yes
+Squash, men	Geoff Hunt	Geoff Hunt	Q471139	name	7	yes
+Squash, women	Michelle Martin	Michelle Martin	Q2145289	name	7	yes
+Table tennis, men	Fan Zhendong	Fan Zhendong	Q14594723	name	29	yes
+Table tennis, men	Jan-Ove Waldner	Jan-Ove Waldner	Q345360	name	37	yes
+Table tennis, men	Wang Liqin	Wang Liqin	Q314592	name	28	yes
+Table tennis, men	Zhang Jike	Zhang Jike	Q197218	name	32	yes
+Table tennis, men	Zhuang Zedong	Zhuang Zedong	Q198153	name	17	yes
+Sumo	Asashoryu Akinori	Asashōryū Akinori	Q334601	name	22	yes
+Darts, women	Lisa Ashton	Lisa Ashton	Q6557788	name	5	yes
+Darts, men	Eric Bristow	Eric Bristow	Q675591	name	16	yes
+Golf, women	Betsy Rawls	Betsy Rawls	Q4898318	name	8	yes
+Sumo	Kitanoumi Toshimitsu	Kitanoumi Toshimitsu	Q664604	name	14	yes
+Golf, men	Ben Hogan	Ben Hogan	Q365626	name	33	yes
+Golf, men	Gary Player	Gary Player	Q469721	name	33	yes
+Darts, men	Raymond van Barneveld	Raymond van Barneveld	Q1968959	name	11	yes
+Sumo	Takanohana Koji	Takanohana Kōji	Q541078	name	16	yes
+Squash, women	Sarah Fitz-Gerald	Sarah Fitz-Gerald	Q2476134	name	6	yes
+Darts, women	Anastasia Dobromyslova	Anastasia Dobromyslova	Q440180	name	5	yes
+Darts, women	Beau Greaves	Beau Greaves	Q69754002	name	5	yes
+Golf, women	Inbee Park	Inbee Park	Q2690977	name	19	yes
+Golf, women	Juli Inkster	Juli Inkster	Q3097662	name	11	yes
+Golf, women	Karrie Webb	Karrie Webb	Q271024	name	16	yes
+Golf, men	Tom Watson	Tom Watson (golfer)	Q532111	suffix	19	yes
+Darts, men	John Lowe	John Lowe (darts player)	Q1353526	suffix	11	yes
+Darts, men	Michael van Gerwen	Michael van Gerwen	Q1319437	name	17	yes
+Squash, men	David Palmer	David Palmer (squash player)	Q1067643	suffix	9	yes
+Squash, men	Nick Matthew	Nick Matthew	Q571095	name	10	yes
+Darts, men	John Part	John Part	Q325153	name	12	yes
+Darts, men	Glen Durrant	Glen Durrant	Q5567701	name	5	yes
+Darts, men	Martin Adams	Martin Adams	Q1851387	name	9	yes
+Darts, women	Mikuru Suzuki	Mikuru Muramatsu	Q59660294	name	8	yes
+Golf, men	Arnold Palmer	Arnold Palmer	Q9434	name	44	yes
+Golf, men	Sam Snead	Sam Snead	Q945056	name	23	yes
+Squash, men	Ali Farag	Ali Farag	Q16234549	name	10	yes
+Darts, men	Adrian Lewis	Adrian Lewis	Q373397	name	11	yes
+Darts, men	Dennis Priestley	Dennis Priestley	Q343227	name	9	yes
+Squash, women	Rachael Grinham	Rachael Grinham	Q2913292	name	6	yes
+Squash, women	Vicki Cardwell	Vicki Cardwell	Q7455970	name	5	yes
+Golf, women	Betsy King	Betsy King	Q782206	name	11	yes
+Golf, women	Kathy Whitworth	Kathy Whitworth	Q2266429	name	12	yes
+Golf, women	Louise Suggs	Louise Suggs	Q2740262	name	11	yes
+Golf, women	Pat Bradley	Pat Bradley (golfer)	Q3111925	name	11	yes
+Squash, men	Amr Shabana	Amr Shabana	Q477498	name	9	yes
+Squash, men	Grégory Gaultier	Grégory Gaultier	Q908632	name	9	yes
+Squash, men	Mohamed El Shorbagy	Mohamed El Shorbagy	Q895762	name	10	yes
+Squash, men	Ramy Ashour	Ramy Ashour	Q979323	name	10	yes
+Table tennis, women	Cao Yanhua	Cao Yanhua	Q275281	name	12	yes
+Table tennis, women	Chen Meng	Chen Meng	Q13360632	name	29	yes
+Table tennis, women	Kimiyo Matsuzaki	Kimiyo Matsuzaki	Q458649	name	12	yes
+Table tennis, women	Li Xiaoxia	Li Xiaoxia	Q254995	name	28	yes
+Table tennis, women	Pak Yung-sun	Pak Yung-sun	Q513352	name	14	yes
+Table tennis, women	Sun Yingsha	Sun Yingsha	Q32772779	name	23	yes
+Golf, men	Lee Trevino	Lee Trevino	Q950128	name	30	yes
+Golf, men	Nick Faldo	Nick Faldo	Q531520	name	22	yes
+Golf, men	Phil Mickelson	Phil Mickelson	Q325374	name	32	yes
+Sumo	Wajima Hiroshi	Wajima Hiroshi	Q323616	name	10	yes
+Darts, women	Deta Hedman	Deta Hedman	Q510805	name	10	yes
+Darts, women	Francis Hoenselaar	Francis Hoenselaar	Q1940252	name	5	yes
+Table tennis, men	Guo Yuehua	Guo Yuehua	Q1370489	name	12	yes
+Table tennis, men	Jiang Jialiang	Jiang Jialiang	Q1392003	name	15	yes
+Table tennis, men	Kong Linghui	Kong Linghui	Q445682	name	27	yes
+Table tennis, men	Liu Guoliang	Liu Guoliang	Q555173	name	23	yes
+Squash, women	Heather McKay	Heather McKay	Q538855	name	10	yes
+Squash, women	Nouran Gohar	Nouran Gohar	Q16240132	name	7	yes
+Sumo	Musashimaru Koyo	Musashimaru Kōyō	Q707347	name	10	yes
+Sumo	Akebono Tarō	Akebono Tarō	Q41152	name	26	yes
+Sumo	Kitanofuji Katsuaki	Kitanofuji Katsuaki	Q334527	name	8	yes
+Squash, women	Laura Massaro	Laura Massaro	Q3660836	name	5	yes
+# Rows below: fields of RULES v1.62, read 2026-12-06 server-side via the MediaWiki API (scripts/legacy_fetch_more.py); same measures.
+Karate, men	Rafael Aghayev	Rafael Aghayev	Q958114	name	18	yes
+Karate, men	Ryo Kiyuna	Ryo Kiyuna	Q64574038	name	18	yes
+Karate, women	Atsuko Wakai	Atsuko Wakai	Q2869852	name	5	yes
+Karate, women	Guusje van Mourik	Guusje van Mourik	Q2728907	name	3	yes
+Karate, women	Yuki Mimura			none		
+Karate, men	Steven Da Costa	Steven Da Costa	Q22921600	name	16	yes
+Karate, women	Elisa Au	Elisa Au	Q3051062	name	4	yes
+Karate, women	Irina Zaretska	Irina Zaretska	Q24250158	name	18	yes
+Karate, women	Jovana Preković	Jovana Preković	Q47541575	name	19	yes
+Karate, women	Mie Nakayama			none		
+Karate, women	Sandra Sánchez	Sandra Sánchez	Q24034966	name	21	yes
+Karate, men	Douglas Brose	Douglas Brose	Q3037989	name	4	yes
+Karate, men	José Manuel Egea	José Manuel Egea	Q1709399	name	5	yes
+Karate, men	Luca Valdesi	Luca Valdesi	Q1400279	name	7	yes
+Karate, men	Luigi Busà	Luigi Busà	Q3266396	name	14	yes
+Karate, men	Michaël Milon	Michaël Milon	Q3308687	name	5	yes
+Karate, men	Tsuguo Sakamoto			none		
+Karate, men	Wayne Otto	Wayne Otto	Q2553098	name	4	yes
+Karate, women	Ahlam Youssef	Ahlam Youssef	Q109653503	name	5	yes
+Karate, women	Alexandra Recchia	Alexandra Recchia	Q2833306	name	4	yes
+# Rows below: fields of RULES v1.62, read 2026-12-06 server-side via the MediaWiki API (scripts/legacy_fetch_more.py); same measures.
+Basketball, women	A'ja Wilson	A'ja Wilson	Q21623331	name	26	yes
+Handball, women	Cristina Neagu	Cristina Neagu	Q2730379	name	31	yes
+Handball, women	Henny Reistad	Henny Reistad	Q53847369	name	25	yes
+Road cycling, women	Annemiek van Vleuten	Annemiek van Vleuten	Q289826	name	33	yes
+Road cycling, women	Demi Vollering	Demi Vollering	Q54436538	name	28	yes
+Road cycling, women	Anna van der Breggen	Anna van der Breggen	Q563737	name	32	yes
+Basketball, women	Lisa Leslie	Lisa Leslie	Q257980	name	32	yes
+Basketball, women	Breanna Stewart	Breanna Stewart	Q2654539	name	25	yes
+# Rows below: fields of RULES v1.62, read 2026-12-06 server-side via the MediaWiki API (scripts/legacy_fetch_more.py); same measures.
+Basketball, women	Cynthia Cooper-Dyke	Cynthia Cooper-Dyke	Q271409	name	21	yes
+# Rows below: fields of RULES v1.70, read 2026-12-06 via wikitext, REST language links and the search page (scripts/legacy_fetch_rest.py); same measures, no Wikidata id.
+Road cycling, women	Lotte Kopecky	Lotte Kopecky		name	24	yes
+Road cycling, women	Marianne Vos	Marianne Vos		name	35	yes
+Basketball, women	Lauren Jackson	Lauren Jackson		name	32	yes
+Handball, women	Gro Hammerseng-Edin	Gro Hammerseng-Edin		name	22	yes
+Handball, women	Anna Vyakhireva	Anna Vyakhireva		name	25	yes
+Handball, women	Nora Mørk	Nora Mørk		name	31	yes
+Road cycling, women	Elisa Longo Borghini	Elisa Longo Borghini		name	24	yes
+Road cycling, women	Fabiana Luperini	Fabiana Luperini		name	17	yes
+Basketball, women	Sheryl Swoopes	Sheryl Swoopes		name	25	yes
+Handball, women	Eduarda Amorim	Eduarda Amorim		name	21	yes
+Handball, women	Nadine Krause	Nadine Krause		name	19	yes
+Handball, women	Stine Oftedal Dahmke	Stine Oftedal Dahmke		name	28	yes
+Basketball, women	Candace Parker	Candace Parker		name	31	yes
+Handball, women	Alexandra do Nascimento	Alexandra do Nascimento		name	18	yes
+Handball, women	Linn-Kristin Riegelhuth Koren	Linn-Kristin Riegelhuth Koren		name	25	yes
+Road cycling, women	Lizzie Deignan	Lizzie Deignan		name	28	yes
+Basketball, women	Diana Taurasi	Diana Taurasi		name	37	yes
+Basketball, women	Maya Moore	Maya Moore		name	25	yes
+Basketball, women	Sylvia Fowles	Sylvia Fowles		name	26	yes
+Road cycling, women	Edita Pučinskaitė	Edita Pučinskaitė		name	19	yes
+Road cycling, women	Judith Arndt	Judith Arndt		name	24	yes
+# Added 2026-12-07 (audit for model 1.0): athletes who entered the lists with RULES v1.78 (Wikipedia medal lists, boxing Elo) and had not been read; same API, read in the browser.
+Boxing	Alexis Arguello	Alexis Argüello		audit	23	yes
+Boxing	Donnie Nietes	Donnie Nietes		audit	14	yes
+Boxing	Leo Santa Cruz	Léo Santa Cruz		audit	10	yes
+Boxing	Manny Pacquiao	Manny Pacquiao		audit	66	yes
+Boxing	Oleksandr Usyk	Oleksandr Usyk		audit	44	yes
+Boxing	Oscar De La Hoya	Oscar De La Hoya		audit	40	yes
+Cricket, Test batting	Clyde Walcott	Clyde Walcott		audit	11	yes
+Cricket, Test batting	Len Hutton	Len Hutton		audit	16	yes
+Gymnastics, men	Alexei Nemov	Alexei Nemov		audit	29	yes
+Gymnastics, men	Georges Miez	Georges Miez		audit	21	yes
+Gymnastics, men	Nikolai Andrianov	Nikolai Andrianov		audit	41	yes
+Gymnastics, men	Vitaly Scherbo	Vitaly Scherbo		audit	41	yes
+Gymnastics, women	Nellie Kim	Nellie Kim		audit	43	yes
+Gymnastics, women	Rebeca Andrade	Rebeca Andrade		audit	36	yes
+Swimming, men	Alexander Popov	Aleksandr Popov (swimmer)		audit	34	yes
+Swimming, men	Léon Marchand	Léon Marchand		audit	44	yes
+Swimming, women	Kaylee McKeown	Kaylee McKeown		audit	30	yes
+Karate, men	Tsuguo Sakamoto			none		
+Karate, women	Mie Nakayama			none		
+Karate, women	Yuki Mimura			none		
+Wrestling, women	Xiue Zhong			none		

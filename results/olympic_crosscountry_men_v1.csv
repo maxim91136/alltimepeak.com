@@ -1,0 +1,145 @@
+rank,player,noc,gold,silver,bronze
+1,Bjørn Dæhlie,Norway,6,3,0
+2,Johannes Høsflot Klæbo,Norway,6,0,1
+3,Dario Cologna,Switzerland,4,0,0
+4,Sixten Jernberg,Sweden,3,3,1
+5,Nikolay Zimyatov,Soviet Union,3,0,0
+6,Thomas Alsgaard,Norway,3,0,0
+7,Thorleif Haug,Norway,3,0,0
+8,Veikko Hakulinen,Finland,2,2,1
+9,Johan Grøttumsbråten,Norway,2,1,2
+10,Eero Mäntyranta,Finland,2,1,1
+11,Gunde Svan,Sweden,2,1,1
+12,Vegard Ulvang,Norway,2,1,1
+13,Andrus Veerpalu,Estonia,2,1,0
+14,Iivo Niskanen,Finland,2,0,1
+15,Elis Wiklund,Sweden,2,0,0
+16,Hallgeir Brenden,Norway,2,0,0
+17,Martin Lundström,Sweden,2,0,0
+18,Per-Erik Hedlund,Sweden,2,0,0
+19,Thomas Wassberg,Sweden,2,0,0
+20,Vladimir Smirnov,Kazakhstan,1,3,2
+21,Frode Estil,Norway,1,2,0
+22,Harald Grønningen,Norway,1,2,0
+23,Mika Myllylä,Finland,1,1,2
+24,Alexander Bolshunov,Olympic Athletes from Russia,1,1,1
+25,Simen Hegstad Krüger,Norway,1,1,1
+26,Vyacheslav Vedenin,Soviet Union,1,1,1
+27,Alexander Bolshunov,Russian Olympic Committee athletes,1,1,0
+28,Marcus Hellner,Sweden,1,1,0
+29,Pål Tyldum,Norway,1,1,0
+30,Yevgeny Dementyev,Russia,1,1,0
+31,Christian Hoffmann,Austria,1,0,1
+32,Ivar Formo,Norway,1,0,1
+33,Petter Northug,Norway,1,0,1
+34,Veli Saarinen,Finland,1,0,1
+35,Alexander Legkov,Russia,1,0,0
+36,Alexey Prokurorov,Soviet Union,1,0,0
+37,Björn Lind,Sweden,1,0,0
+38,Erik Larsson,Sweden,1,0,0
+39,Franco Nones,Italy,1,0,0
+40,Giorgio Di Centa,Italy,1,0,0
+41,Håkon Brusveen,Norway,1,0,0
+42,Kalevi Hämäläinen,Finland,1,0,0
+43,Mikhail Devyatyarov,Soviet Union,1,0,0
+44,Mikhail Ivanov,Russia,1,0,0
+45,Nikita Kryukov,Russia,1,0,0
+46,Nikolay Bazhukov,Soviet Union,1,0,0
+47,Nils Karlsson,Sweden,1,0,0
+48,Ola Vigen Hattestad,Norway,1,0,0
+49,Ole Ellefsæter,Norway,1,0,0
+50,Sergey Savelyev,Soviet Union,1,0,0
+51,Sven Utterström,Sweden,1,0,0
+52,Sven-Åke Lundbäck,Sweden,1,0,0
+53,Tor Arne Hetland,Norway,1,0,0
+54,Axel Wikström,Sweden,0,3,0
+55,Federico Pellegrino,Italy,0,2,0
+56,Gustaf Jonsson,Sweden,0,2,0
+57,Juha Mieto,Finland,0,2,0
+58,Mathis Desloges,France,0,2,0
+59,Maurilio De Zolt,Italy,0,2,0
+60,Nils Östensson,Sweden,0,2,0
+61,Ole Hegge,Norway,0,2,0
+62,Thoralf Strømstad,Norway,0,2,0
+63,Johan Olsson,Sweden,0,1,2
+64,Aki Karvonen,Finland,0,1,1
+65,Alexander Zavyalov,Soviet Union,0,1,1
+66,Denis Spitsov,Olympic Athletes from Russia,0,1,1
+67,Lukáš Bauer,Czech Republic,0,1,1
+68,Marco Albarello,Italy,0,1,1
+69,Martin Johnsrud Sundby,Norway,0,1,1
+70,Martin Løwstrøm Nyenget,Norway,0,1,1
+71,Mikhail Botvinov,Austria,0,1,1
+72,Pietro Piller Cottrer,Italy,0,1,1
+73,Rolf Rämgård,Sweden,0,1,1
+74,Tobias Angerer,Germany,0,1,1
+75,Alexander Panzhinskiy,Russia,0,1,0
+76,Assar Rönnlund,Sweden,0,1,0
+77,Axel Teichmann,Germany,0,1,0
+78,Ben Ogden,United States,0,1,0
+79,Bill Koch,United States,0,1,0
+80,Eero Kolehmainen,Finland,0,1,0
+81,Erling Jevne,Norway,0,1,0
+82,Fyodor Simashev,Soviet Union,0,1,0
+83,Gert-Dietmar Klause,East Germany,0,1,0
+84,Harald Eriksson,Sweden,0,1,0
+85,Ivan Yakimushkin,Russian Olympic Committee athletes,0,1,0
+86,Magne Myrmo,Norway,0,1,0
+87,Markus Gandler,Austria,0,1,0
+88,Maxim Vylegzhanin,Russia,0,1,0
+89,Niklas Jonsson,Sweden,0,1,0
+90,Odd Martinsen,Norway,0,1,0
+91,Oddbjørn Hagen,Norway,0,1,0
+92,Peter Schlickenrieder,Germany,0,1,0
+93,Pål Gunnar Mikkelsplass,Norway,0,1,0
+94,Roddy Darragon,France,0,1,0
+95,Tapio Mäkelä,Finland,0,1,0
+96,Teodor Peterson,Sweden,0,1,0
+97,Vasily Rochev,Soviet Union,0,1,0
+98,Väinö Liikkanen,Finland,0,1,0
+99,Yevgeny Belyayev,Soviet Union,0,1,0
+100,Giorgio Vanzetta,Italy,0,0,2
+101,Gunnar Eriksson,Sweden,0,0,2
+102,Nils-Joel Englund,Sweden,0,0,2
+103,Pavel Kolchin,Soviet Union,0,0,2
+104,Reidar Ødegaard,Norway,0,0,2
+105,Silvio Fauner,Italy,0,0,2
+106,Volger Andersson,Sweden,0,0,2
+107,Alexander Terentyev,Russian Olympic Committee athletes,0,0,1
+108,Andi Grünenfelder,Switzerland,0,0,1
+109,Andrey Larkov,Olympic Athletes from Russia,0,0,1
+110,Arne Rustadstuen,Norway,0,0,1
+111,Arto Koivisto,Finland,0,0,1
+112,Arto Tiainen,Finland,0,0,1
+113,Benjamin Vanninen,Finland,0,0,1
+114,Benny Södergren,Sweden,0,0,1
+115,Christer Majbäck,Sweden,0,0,1
+116,Cristian Zorzi,Italy,0,0,1
+117,Daniel Rickardsson,Sweden,0,0,1
+118,Einar Hedegart,Norway,0,0,1
+119,Emil Iversen,Norway,0,0,1
+120,Emil Jönsson,Sweden,0,0,1
+121,Fyodor Terentyev,Soviet Union,0,0,1
+122,Gunnar Larsson,Sweden,0,0,1
+123,Hans Christer Holund,Norway,0,0,1
+124,Harri Kirvesniemi,Finland,0,0,1
+125,Igor Voronchikhin,Soviet Union,0,0,1
+126,Ilia Chernousov,Russia,0,0,1
+127,Ivan Garanin,Soviet Union,0,0,1
+128,Ivan Lebanov,Bulgaria,0,0,1
+129,Jaak Mae,Estonia,0,0,1
+130,Johs Harviken,Norway,0,0,1
+131,Josef Haas,Switzerland,0,0,1
+132,Kristen Skjeldal,Norway,0,0,1
+133,Magnar Estenstad,Norway,0,0,1
+134,Nikolay Anikin,Soviet Union,0,0,1
+135,Odd-Bjørn Hjelmeset,Norway,0,0,1
+136,Oskar Opstad Vike,Norway,0,0,1
+137,Ove Aunli,Norway,0,0,1
+138,Paavo Lonkila,Finland,0,0,1
+139,Pekka Niemi,Finland,0,0,1
+140,Per Elofsson,Sweden,0,0,1
+141,Sture Sivertsen,Norway,0,0,1
+142,Tapani Niku,Finland,0,0,1
+143,Terje Langli,Norway,0,0,1
+144,Thobias Fredriksson,Sweden,0,0,1

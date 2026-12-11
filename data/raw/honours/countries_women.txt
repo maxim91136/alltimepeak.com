@@ -1,0 +1,334 @@
+# Flag beside the athlete in the pages below (RULES v1.70).
+# "European Women's Handball Championship" rev 1386104775; "FIBA Women's Basketball World Cup Most Valuable Player" rev 1383041533; "Giro d'Italia Women" rev 1382462479; "Handball at the 1976 Summer Olympics – Women's tournament" rev 1299625293; "Handball at the 1980 Summer Olympics – Women's tournament" rev 1383582835; "Handball at the 1984 Summer Olympics – Women's tournament" rev 1332177351; "Handball at the 1988 Summer Olympics – Women's tournament" rev 1348845873; "Handball at the 1992 Summer Olympics – Women's tournament" rev 1339177678; "Handball at the 1996 Summer Olympics – Women's tournament" rev 1369935069; "Handball at the 2000 Summer Olympics – Women's tournament" rev 1373581630; "Handball at the 2004 Summer Olympics – Women's tournament" rev 1328436345; "Handball at the 2008 Summer Olympics – Women's tournament" rev 1285458948; "Handball at the 2012 Summer Olympics – Women's tournament" rev 1266960324; "Handball at the 2016 Summer Olympics – Women's tournament" rev 1328567762; "Handball at the 2020 Summer Olympics – Women's tournament" rev 1389072824; "Handball at the 2024 Summer Olympics – Women's tournament" rev 1303738606; "IHF World Player of the Year" rev 1378442726; "IHF World Women's Handball Championship" rev 1380278060; "La Vuelta Femenina" rev 1383831886; "Liège–Bastogne–Liège Femmes" rev 1352109751; "Milan–San Remo Women" rev 1361647728; "Paris–Roubaix Femmes" rev 1383839200; "Tour de France Femmes" rev 1388263622; "Tour of Flanders (women's race)" rev 1383844786; "UCI Road World Championships – Women's road race" rev 1381147205; "WNBA Finals Most Valuable Player" rev 1383170367; "WNBA Most Valuable Player" rev 1379247480
+# player|flag
+A'ja Wilson|USA
+Aino Puronen|URS
+Aleksandra Koliaseva|URS
+Alessandra Cappellotto|ITA
+Alexandra Lacrabère|FRA
+Alexandra do Nascimento|BRA
+Alison Jackson|CAN
+Alison Sydor|CAN
+Alla Jakovleva|URS
+Allison Pineau|FRA
+Amalie Dideriksen|DEN
+Amanda Spratt|AUS
+Amber Neben|USA
+Amy Pieters|NED
+Amália Sterbinszky|HUN
+Ana Paula Belo|BRA
+Ana Starck-Stănișel|ROU
+Andrea Lekić|SRB
+Angela Malestein|NED
+Anita Görbicz|HUN
+Anita Kulcsár|HUN
+Anita Valen|NOR
+Anja Andersen|DEN
+Anja Hammerseng-Edin|NOR
+Anna Konkina|URS
+Anna Kristensen|DEN
+Anna Millward|AUS
+Anna Vyakhireva|RUS
+Anna van der Breggen|NED
+Anne-Marie Nielsen|DEN
+Annemiek van Vleuten|NED
+Antonia Niedermaier|GER
+Ashleigh Moolman|RSA
+Audrey McElmury|USA
+Ausra Fridrikas|AUT
+Baiba Caune|URS
+Barbara Heeb|SUI
+Beate Habetz|FRG
+Bernadette Swinnerton|GBR
+Beryl Burton|GBR
+Beth Heiden|USA
+Betty Lennox|USA
+Beáta Siti|HUN
+Biserka Višnjić|YUG
+Bojana Radulović|HUN
+Bożena Karkut|POL
+Breanna Stewart|USA
+Camilla Andersen|DEN
+Candace Parker|USA
+Cappie Pondexter|USA
+Carin Strömberg|SWE
+Carmen Amariei|ROU
+Catherine Marsal|FRA
+Cecilie Leganger|NOR
+Cecilie Uttrup Ludwig|DEN
+Chantal Beltman|NED
+Chantal van den Broek-Blaak|NED
+Chelsea Gray|USA
+Chicago Sky|USA
+Chloe Dygert|USA
+Christiane Soeder|AUT
+Christine Gehlhoff|GDR
+Claudia Lichtenberg|GER
+Connie Carpenter|USA
+Connie Meyer|NED
+Coryn Labecki|USA
+Cristina Neagu|ROU
+Cycling Canada|GER
+Cynthia Cooper-Dyke|USA
+DSB Bank–LTO|BEL
+Daniela Veronesi|SMR
+Daria Dmitrieva|RUS
+Deanna Nolan|USA
+Demi Vollering|NED
+Detroit Shock|USA
+Diana Taurasi|USA
+Diana Žiliūtė|LTU
+Dione Housheer|NED
+EF Education–Tibco–SVB|CAN
+Edita Pučinskaitė|LTU
+Eduarda Amorim|BRA
+Elena Baranova|RUS
+Elena Delle Donne|USA
+Elisa Balsamo|ITA
+Elisa Longo Borghini|ITA
+Elisabeth Eicholz|GDR
+Elisabeth Kleinhaus|GDR
+Elizabeth Hepple|AUS
+Elizabeth Tadich|AUS
+Ellen van Dijk|NED
+Elsy Jacobs|LUX
+Emma Friis|DEN
+Emma Johansson|SWE
+Emma Meesseman|BEL
+Emma Pooley|GBR
+Emīlija Sonka|URS
+Erzsébet Kocsis|HUN
+Estavana Polman|NED
+Estelle Nze Minko|FRA
+Eva Lorenzo|ITA
+Evelyn Stevens|USA
+Fabiana Luperini|ITA
+Forward-center|USA
+Franziska Heinz|GER
+Franziska Koch|GER
+Gaia Realini|ITA
+Galina Yudina|URS
+Garmin–Cervélo (women)|GBR
+Gauss RDZ Ormu|NED
+Geneviève Gambillon|FRA
+Gerda Sierens|BEL
+Giorgia Bronzini|ITA
+Grace Brown|AUS
+Grace Verbeke|BEL
+Gracie Elvin|AUS
+GreenEdge–AIS|GER
+Grit Jurack|GER
+Gro Hammerseng-Edin|NOR
+Grâce Zaadi|FRA
+Hana Horáková|CZE
+Hanka Kupfernagel|GER
+Heidi Løke|NOR
+Heleen Hage|NED
+Henny Reistad|NOR
+Hideyo Taramizu|JPN
+Hitec Products UCK|NED
+Hitomi Matsushita|JPN
+Hong Jeong-ho|KOR
+Houston Comets|USA
+Ilda Bengue|ANG
+Imelda Chiappa|ITA
+Ina-Yoko Teutenberg|GER
+Indiana Fever|USA
+Indira Kastratović|MKD
+Inga Thompson|USA
+Isabel Guialo|ANG
+Isabelle Gulldén|SWE
+Italian Cycling Federation|NED
+Jamina Roberts|SWE
+Jana Kuťková|TCH
+Janelle Parks|USA
+Jasna Kolar-Merdan|YUG
+Jeanne Golay|USA
+Jeannie Longo|FRA
+Jen De Smet|BEL
+Joane Somarriba|ESP
+Jolien D'Hoore|BEL
+Jonquel Jones|BHS
+Josiane Bost|FRA
+Jovanka Radičević|MNE
+Joëlle Numainville|CAN
+Judith Arndt|GER
+Juliette Labous|FRA
+Kahleah Copper|USA
+Kari Brattset Dale|NOR
+Karin Mortensen|DEN
+Kasia Niewiadoma-Phinney|POL
+Katarina Bulatović|MNE
+Katarina Krpež Šlezak|SRB
+Katarzyna Niewiadoma-Phinney|POL
+Kathy Watt|AUS
+Katie Smith|USA
+Katja Nyberg|NOR
+Katrin Engel|AUT
+Katrin Garfoot|AUS
+Katrin Klujber|HUN
+Katrine Lunde|NOR
+Keetie van Oosten-Hage|NED
+Kim Hyun-mee|KOR
+Kimberley Le Court|MUS
+Kirsten Wild|NED
+Kjersti Grini|NOR
+Kristin Armstrong|USA
+Kristina Jørgensen|DEN
+Kristina Richter|GDR
+Kristine Lunde-Borgersen|NOR
+Larysa Karlova|URS
+Las Vegas Aces|USA
+Laura Bissoli|ITA
+Laura Charameda|USA
+Lauren Jackson|AUS
+Lee Sang-eun|KOR
+Lenka Ilavská|SVK
+Leontien van Moorsel|NED
+Liane Lippert|GER
+Lim O-kyeong|KOR
+Linda Jackson|CAN
+Linn-Kristin Riegelhuth Koren|NOR
+Linnea Torstensson|SWE
+Lisa Brennauer|GER
+Lisa Leslie|USA
+Lizzie Deignan|GBR
+Loes Gunnewijk|NED
+Lois Abbingh|NED
+Lorena Wiebes|NED
+Los Angeles Sparks|USA
+Lotta Lepistö|FIN
+Lotte Kopecky|BEL
+Luisa Seghezzi|ITA
+Luzia Zberg|SUI
+Lyubov Zadorojnala|URS
+Lyudmila Bodniyeva|RUS
+Lyudmila Postnova|RUS
+Lyudmyla Panchuk|URS
+Madeleine Lindberg|SWE
+Magdalena Mikloș|ROU
+Magdeleine Vallieres|CAN
+Mandy Jones|GBR
+Mara Abbott|USA
+Margarita Victoria García|ESP
+Maria Bosi|ROU
+Maria Canins|ITA
+Maria de Sales|BRA
+Marianna Nagy|HUN
+Marianne Berglund|SWE
+Marianne Vos|NED
+Marie Mateju|CZE
+Marie-Rose Gaillard|BEL
+Marie-Therese Naessens|BEL
+Marion Tietz|GDR
+Mariya Loukchina|URS
+Markéta Jeřábková|CZE
+Marlen Reusser|SUI
+Marta Bastianelli|ITA
+Marta Cavalli|ITA
+María Isabel Moreno|ESP
+Mavi Garcia|ESP
+Maya Moore|USA
+Megan Guarnier|USA
+Mia Hermansson-Högdahl|SWE
+Michela Fanini|ITA
+Milena Foltýnová-Gschiessl|CZE
+Minnesota Lynx|USA
+Minnie Brinkhof|NED
+Mirjam Melchers|NED
+Monia Baccaille|ITA
+Monica Valvik|NOR
+Morena Tartagni|ITA
+Nadine Krause|GER
+Nataliya Derepasko|UKR
+Natalya Morskova|URS
+Nathalie Hagman|SWE
+Nederland Bloeit|NED
+Neve Bradbury|AUS
+Niamh Fisher-Black|NZL
+Nicole Brändli|SUI
+Nicole Cooke|GBR
+Nicolle Van Den Broeck|BEL
+Nina Trofimova|URS
+Nneka Ogwumike|USA
+Noemi Cantele|ITA
+Nora Mørk|NOR
+Nycke Groot|NED
+Oenone Wood|AUS
+Olha Zubaryeva|URS
+Orica–AIS|NED
+Patsy Maegerman|BEL
+Paula Blasi|SPA
+Pauletta Foppa|FRA
+Pauline Ferrand-Prévot|FRA
+Pavla Bartáková|CZE
+Penny Taylor|AUS
+Petra Rossner|GDR
+Petra de Bruin|NED
+Phoenix Mercury|USA
+Priska Doppmann|SUI
+Puck Pieterse|NED
+Rachel Neylan|AUS
+Raisa Obodovskaia|URS
+Rasa Polikevičiūtė|LTU
+Rebecca Twigg|USA
+Regina Schleicher|GER
+Roberta Bonanomi|ITA
+Rosa Sels|BEL
+Rossella Ratto|ITA
+Roswitha Krause|GDR
+Ruth Riley|USA
+Ruthie Matthes|USA
+Sabine Röther|GDR
+Sacramento Monarchs|USA
+Sandra Schumacher|FRG
+Sandra Toft|DEN
+Sara Felloni|ITA
+Sarah Gigante|AUS
+Seattle Storm|USA
+Seimone Augustus|USA
+Sheryl Swoopes|USA
+Shirin van Anrooij|NED
+Silvia Persico|ITA
+Simona Gogîrlă|ROU
+Solange Koulinka|CGO
+Stine Oftedal Dahmke|NOR
+Susann Müller|GER
+Susanne Ljungskog|SWE
+Svetlana Bubnenkova|RUS
+Svetlana Kitić|YUG
+Svetlana Vydrina|URS
+Swingman|USA
+Sylvia Fowles|USA
+Tamara Horacek|FRA
+Tamara Novikova|URS
+Tamika Catchings|USA
+Tanja Logwin|AUT
+Tatiana Antoshina|RUS
+Tatiana Guderzo|ITA
+Tea Vikstedt-Nyman|FIN
+Terumi Kurata|JPN
+Tetyana Kocherhina|URS
+Tina Charles|USA
+Tineke Fopma|NED
+Trine Haltvik|NOR
+Trixi Worrack|GER
+Tuulikki Jahre|SWE
+USA Cycling|GER
+Ute Enzenauer|FRG
+Valentina Polkhanova|RUS
+Valentina Rebrovskala|URS
+Valérie Nicolas|FRA
+Vera Gorbatcheva|URS
+Veronica Kristiansen|NOR
+Véronique Pecqueux-Rolland|FRA
+Washington Mystics|BEL
+Yekaterina Ilyina|RUS
+Yolanda Griffith|USA
+Yvonne Reynders|BEL
+Zhai Chao|CHN
+Zheng Haixia|CHN
+Zinaida Stahurskaya|BLR
+Zinaida Turchyna|URS
+Zulfiya Zabirova|RUS
+Ágnes Farkas|HUN

@@ -1,0 +1,48 @@
+# AllTimePeak.com
+
+Who pulled furthest away from the rest? AllTimePeak.com measures it with open, documented rules instead of opinion, in separate areas:
+
+- **Sport** (`/sport/`): in every field, how far an athlete stood ahead of the competition of their time (dominance, best spell, career length, titles). It names who stood furthest ahead of their contemporaries within one discipline, not a "greatest of all time"; there is no verdict across sports. The page's tagline ("a take on the GOAT question") describes the question, not a title.
+- **Economy** (`/economy/`): each country's share of the world economy since 1960, its peak and where it stands today.
+
+Every number has a source and a date, every rule is written down before anything is computed, and whatever open data cannot measure fairly stays a named gap. Results are models, not proof.
+
+## What is in this repository
+
+| Path | Content |
+|---|---|
+| `RULES.md` | The rules for both areas (sport: model 1.x; economy: section Economy, E1.x). Versioned; fixed before computing. |
+| `STATUS.md` | Current pages and results, generated from the result files. |
+| `HYPOTHESES.md`, `PILOT.md` | Questions the work started from and the pilot set. |
+| `data/` | Source register (`SOURCES.md`), metric definitions (`METRICS.md`) and the data used. |
+| `scripts/` | Reproducible runs, one per sport or analysis. |
+| `results/` | Result tables and reports, each tied to a rules version. |
+| `profiles/`, `docs/` | Athlete profiles, plans and decisions. |
+| `site/` | The static site (no tracking, no cookies): start page `/`, `/sport/`, `/economy/`, legal pages. |
+| `tests/` | Unit tests for the model and the result files. |
+
+## Build
+
+```
+PYTHONHASHSEED=0 python3 scripts/rebuild_all.py     # everything, about 25 minutes
+python3 scripts/economy_peak.py && python3 scripts/build_economy.py   # economy only
+python3 scripts/build_site.py && python3 scripts/build_hub.py         # pages only
+```
+
+## Run the tests
+
+```
+python3 -m unittest discover -s tests
+```
+
+## Principles
+
+- Rules first, then computing. Changes to the rules need a new version, a date and a reason.
+- Every number needs a source and a date. A gap is better than a guess.
+- Only what was recorded is measured; whoever dominated before or outside the records is missing.
+- No photos, logos, faces or quotes of athletes.
+- Data only from sources whose licence allows a public page; unclear licence = out (e.g. Chessmetrics, OlimpBase, NBA.com values, Olympedia, open-boxing).
+
+## Licence
+
+**Two licences:** the programs and scripts are under MIT ([`LICENSE`](LICENSE)). Texts, the method and our own data, including the computed results, are under CC BY 4.0 ([`LICENSE-TEXT.md`](LICENSE-TEXT.md)), credit "AllTimePeak.com, Dreier Labs". Third-party data keeps the terms of its source: results from tennis and Formula 1 data are non-commercial only (CC BY-NC-SA 4.0), results from Wikipedia, Fjelstul and Baseball Databank share alike. Images are not free. The full table is in [`LIZENZ.md`](LIZENZ.md).

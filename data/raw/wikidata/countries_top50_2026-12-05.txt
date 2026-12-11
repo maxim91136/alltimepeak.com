@@ -1,0 +1,405 @@
+# Country of the 50 best of seven fields without a country in their data (RULES v1.21a), from Wikidata (CC0), read 2026-12-05
+# via the Wikidata API in Chrome (wbsearchentities by English name, then wbgetentities; occupation P106 must match the sport).
+# Occupations: football Q937857, tennis Q10833314, basketball Q3665646, chess Q10873124, boxing Q11338576, American football Q19204627, handball Q12840545.
+# Country: P1532 (country for sport) where set, else P27 (citizenship) if exactly one. Empty = no single match (ambiguous / nomatch / several).
+# field|name as in our list|country label|via
+football|Lionel Messi|Argentina|P1532
+football|Robert Lewandowski|Poland|P1532
+football|Kylian Mbappé||ambiguous
+football|Cristiano Ronaldo||ambiguous
+football|Gerd Müller||ambiguous
+football|Harry Kane|England|P1532
+football|Zlatan Ibrahimović|Sweden|P1532
+football|Luis Suárez||ambiguous
+football|Thierry Henry|France|P1532
+football|Mo Salah||ambiguous
+football|Alan Shearer|England|P1532
+football|Pauleta||ambiguous
+football|Édinson Cavani|Uruguay|P1532
+football|Ulf Kirsten|Germany|P1532
+football|Karim Benzema|France|P1532
+football|Karl-Heinz Rummenigge|Germany|P1532
+football|Lautaro Martínez|Argentina|P1532
+football|Erling Haaland|Norway|P1532
+football|Roy Makaay|Netherlands|P1532
+football|Ciro Immobile|Italy|P1532
+football|Ruud van Nistelrooy|Netherlands|P1532
+football|Antonio Di Natale|Italy|P1532
+football|Jupp Heynckes|Germany|P1532
+football|Sergio Agüero||ambiguous
+football|David Trezeguet|France|P1532
+football|Ronaldo||ambiguous
+football|Sonny Anderson|Brazil|P1532
+football|Carlos Tévez|Argentina|P1532
+football|Kevin De Bruyne|Belgium|P1532
+football|Samuel Eto'o|Cameroon|P1532
+football|Roland Wohlfarth|Germany|P1532
+football|Robin van Persie|Netherlands|P1532
+football|Luca Toni|Italy|P1532
+football|Gabriel Batistuta|Argentina|P1532
+football|Gonzalo Higuaín|Argentina|P1532
+football|Dieter Müller|Germany|P1532
+football|Rudi Völler|Germany|P1532
+football|Pierre-Emerick Aubameyang|France|P1532
+football|Andriy Shevchenko|Ukraine|P1532
+football|Giuseppe Signori|Italy|P1532
+football|Jimmy Floyd Hasselbaink|Netherlands|P1532
+football|Edin Džeko|Bosnia and Herzegovina|P1532
+football|Didier Drogba|Ivory Coast|P1532
+football|Giovane Élber|Brazil|P1532
+football|Thomas Müller|Germany|P1532
+football|Mario Gómez||ambiguous
+football|Christian Vieri|Italy|P1532
+football|Romelu Lukaku|Belgium|P1532
+football|Jean-Pierre Papin|France|P1532
+football|Neymar||ambiguous
+tennis_m|Novak Djokovic|Serbia|P1532
+tennis_m|Roger Federer|Switzerland|P1532
+tennis_m|Bjorn Borg|Sweden|P1532
+tennis_m|Pete Sampras|United States|P27
+tennis_m|Rafael Nadal|Spain|P1532
+tennis_m|Ivan Lendl|Czechoslovakia|P1532
+tennis_m|Jimmy Connors|United States|P1532
+tennis_m|John McEnroe|United States|P1532
+tennis_m|Boris Becker|Germany|P1532
+tennis_m|Rod Laver|Australia|P1532
+tennis_m|Stefan Edberg|Sweden|P1532
+tennis_m|Andre Agassi|United States|P27
+tennis_m|Jannik Sinner|Italy|P1532
+tennis_m|Carlos Alcaraz|Spain|P1532
+tennis_m|Andy Murray|United Kingdom|P1532
+tennis_m|Mats Wilander|Sweden|P1532
+tennis_m|Lleyton Hewitt|Australia|P27
+tennis_m|Ilie Nastase|Romania|P1532
+tennis_m|Guillermo Vilas|Argentina|P1532
+tennis_m|Ken Rosewall|Australia|P1532
+tennis_m|Juan Martin del Potro|Argentina|P1532
+tennis_m|John Newcombe|Australia|P1532
+tennis_m|Arthur Ashe|United States|P1532
+tennis_m|Daniil Medvedev|Russia|P1532
+tennis_m|Vitas Gerulaitis|United States|P1532
+tennis_m|Andy Roddick|United States|P27
+tennis_m|Alexander Zverev||ambiguous
+tennis_m|Goran Ivanisevic|Croatia|P1532
+tennis_m|Stan Smith|United States|P1532
+tennis_m|Jim Courier|United States|P27
+tennis_m|Kei Nishikori|Japan|P1532
+tennis_m|David Ferrer|Spain|P1532
+tennis_m|Michael Stich|Germany|P1532
+tennis_m|Patrick Rafter|Australia|P27
+tennis_m|Michael Chang|United States|P27
+tennis_m|Stan Wawrinka|Switzerland|P1532
+tennis_m|Gene Mayer|United States|P1532
+tennis_m|Yannick Noah|France|P1532
+tennis_m|Marat Safin|Russia|P1532
+tennis_m|Tom Okker|Kingdom of the Netherlands|P27
+tennis_m|Robin Soderling|Sweden|P1532
+tennis_m|Brian Gottfried|United States|P1532
+tennis_m|Manuel Orantes|Spain|P1532
+tennis_m|Eddie Dibbs|United States|P1532
+tennis_m|Tomas Berdych|Czech Republic|P1532
+tennis_m|Jo-Wilfried Tsonga|France|P1532
+tennis_m|David Nalbandian|Argentina|P1532
+tennis_m|Jose Luis Clerc|Argentina|P1532
+tennis_m|Andres Gomez|Ecuador|P27
+tennis_m|Stefanos Tsitsipas|Greece|P1532
+tennis_w|Steffi Graf|Germany|P1532
+tennis_w|Chris Evert|United States|P1532
+tennis_w|Martina Navratilova|Czechoslovakia|P1532
+tennis_w|Serena Williams|United States|P1532
+tennis_w|Margaret Court|Australia|P1532
+tennis_w|Justine Henin|Belgium|P1532
+tennis_w|Monica Seles|Socialist Federal Republic of Yugoslavia|P1532
+tennis_w|Iga Swiatek|Poland|P1532
+tennis_w|Venus Williams|United States|P1532
+tennis_w|Martina Hingis|Switzerland|P1532
+tennis_w|Billie Jean King|United States|P1532
+tennis_w|Tracy Austin|United States|P1532
+tennis_w|Kim Clijsters|Belgium|P1532
+tennis_w|Maria Sharapova|Russia|P1532
+tennis_w|Lindsay Davenport|United States|P1532
+tennis_w|Evonne Goolagong|Australia|P1532
+tennis_w|Arantxa Sanchez Vicario|Spain|P1532
+tennis_w|Aryna Sabalenka|Belarus|P1532
+tennis_w|Gabriela Sabatini|Argentina|P1532
+tennis_w|Victoria Azarenka|Belarus|P1532
+tennis_w|Hana Mandlikova|Czechoslovakia|P1532
+tennis_w|Amelie Mauresmo|France|P1532
+tennis_w|Jennifer Capriati|United States|P1532
+tennis_w|Simona Halep|Romania|P1532
+tennis_w|Virginia Wade|United Kingdom|P1532
+tennis_w|Jana Novotna|Czechoslovakia|P1532
+tennis_w|Pam Shriver|United States|P1532
+tennis_w|Nancy Richey|United States|P1532
+tennis_w|Conchita Martinez||ambiguous
+tennis_w|Andrea Jaeger|United States|P1532
+tennis_w|Coco Gauff|United States|P1532
+tennis_w|Naomi Osaka|Japan|P1532
+tennis_w|Manuela Maleeva Fragniere|Switzerland|P1532
+tennis_w|Mary Pierce|France|P1532
+tennis_w|Helena Sukova|Czech Republic|P1532
+tennis_w|Kerry Reid|Australia|P1532
+tennis_w|Petra Kvitova|Czech Republic|P1532
+tennis_w|Mary Joe Fernandez|United States|P1532
+tennis_w|Caroline Wozniacki|Denmark|P1532
+tennis_w|Na Li||nomatch
+tennis_w|Elena Rybakina|Russia|P1532
+tennis_w|Wendy Turnbull|Australia|P27
+tennis_w|Rosie Casals|United States|P1532
+tennis_w|Claudia Kohde Kilsch|Germany|P1532
+tennis_w|Anke Huber|Germany|P1532
+tennis_w|Zina Garrison|United States|P1532
+tennis_w|Elena Dementieva|Russia|P1532
+tennis_w|Svetlana Kuznetsova|Russia|P1532
+tennis_w|Angelique Kerber|Germany|P1532
+tennis_w|Jelena Jankovic|Serbia|P1532
+basketball|LeBron James||ambiguous
+basketball|Kareem Abdul-Jabbar||ambiguous
+basketball|Michael Jordan||ambiguous
+basketball|Shaquille O'Neal||ambiguous
+basketball|Oscar Robertson|United States|P1532
+basketball|Magic Johnson|United States|P1532
+basketball|Bob Cousy|United States|P1532
+basketball|Giannis Antetokounmpo|Greece|P1532
+basketball|Larry Bird|United States|P1532
+basketball|Wilt Chamberlain|United States|P27
+basketball|David Robinson||several
+basketball|Hakeem Olajuwon|United States|P1532
+basketball|Luka Dončić|Slovenia|P1532
+basketball|George Mikan|United States|P1532
+basketball|Kevin Garnett|United States|P1532
+basketball|James Harden||ambiguous
+basketball|Bill Russell|United States|P1532
+basketball|Kevin Durant|United States|P1532
+basketball|Dwyane Wade|United States|P1532
+basketball|Nikola Jokić||ambiguous
+basketball|Dolph Schayes|United States|P1532
+basketball|Russell Westbrook|United States|P1532
+basketball|Julius Erving|United States|P27
+basketball|Charles Barkley||ambiguous
+basketball|Rick Barry|United States|P27
+basketball|Scottie Pippen||ambiguous
+basketball|Shai Gilgeous-Alexander|Canada|P1532
+basketball|Neil Johnston|United States|P27
+basketball|Elgin Baylor|United States|P1532
+basketball|John Havlicek|United States|P1532
+basketball|Tim Duncan||ambiguous
+basketball|Chris Webber||ambiguous
+basketball|Chris Paul||ambiguous
+basketball|Elvin Hayes|United States|P1532
+basketball|Stephen Curry|United States|P1532
+basketball|Jerry Lucas||ambiguous
+basketball|Karl Malone|United States|P1532
+basketball|Bob Pettit|United States|P27
+basketball|Anthony Davis|United States|P1532
+basketball|George Gervin||ambiguous
+basketball|Kobe Bryant|United States|P1532
+basketball|Jerry West||ambiguous
+basketball|Dwight Howard|United States|P1532
+basketball|Patrick Ewing||ambiguous
+basketball|Paul Arizin|United States|P1532
+basketball|Nate Archibald|United States|P27
+basketball|Walt Frazier||ambiguous
+basketball|Jason Kidd|United States|P1532
+basketball|Isiah Thomas|United States|P1532
+basketball|Tom Gola|United States|P1532
+chess|Kasparov, Garry K|Soviet Union|P1532
+chess|Lasker, Emanuel|German Empire|P1532
+chess|Alekhine, Alexander A|France|P1532
+chess|Fischer, Robert J||nomatch
+chess|Botvinnik, Mikhail M|Soviet Union|P1532
+chess|Karpov, Anatoly E|Russia|P1532
+chess|Capablanca, José R|Spain|P1532
+chess|Steinitz, Wilhelm|Austria–Hungary|P1532
+chess|Kramnik, Vladimir|Russia|P1532
+chess|Zukertort, Johannes H|England|P1532
+chess|Morphy, Paul C|United States|P1532
+chess|Smyslov, Vassily V|Russia|P1532
+chess|Anand, Viswanathan|India|P1532
+chess|Paulsen, Louis|United States|P1532
+chess|Tarrasch, Siegbert|Germany|P1532
+chess|Petrosian, Tigran V|Soviet Union|P1532
+chess|Korchnoi, Viktor L|Switzerland|P1532
+chess|Staunton, Howard|England|P1532
+chess|Fine, Reuben|United States|P1532
+chess|Reshevsky, Samuel H|United States|P1532
+chess|Tal, Mikhail|Latvia|P1532
+chess|Neumann, Gustav R|Kingdom of Prussia|P1532
+chess|Maróczy, Géza|Hungary|P1532
+chess|Spassky, Boris V|Russia|P1532
+chess|Keres, Paul|Estonia|P1532
+chess|Ivanchuk, Vassily|Ukraine|P1532
+chess|Kolisch, Ignatz||several
+chess|Bronstein, David I|Russia|P1532
+chess|Rubinstein, Akiba K|Poland|P1532
+chess|Nimzowitsch, Aron|Denmark|P1532
+chess|Anderssen, Adolf|Kingdom of Prussia|P1532
+chess|Vidmar, Milan Sr||ambiguous
+chess|Chigorin, Mikhail I|Russian Empire|P1532
+chess|Shirov, Alexei|Soviet Union|P1532
+chess|Pillsbury, Harry N|United States|P1532
+chess|Polugaevsky, Lev A|Soviet Union|P1532
+chess|Harrwitz, Daniel|Kingdom of Prussia|P1532
+chess|Kashdan, Isaac|United States|P1532
+chess|Blackburne, Joseph H|England|P1532
+chess|Marshall, Frank J|United States|P1532
+chess|Timman, Jan H|Netherlands|P1532
+chess|Mason, James|United States|P1532
+chess|Boleslavsky, Isaak E|Soviet Union|P1532
+chess|Löwenthal, Johann J|England|P1532
+chess|Winawer, Szymon A|Poland|P1532
+chess|Beliavsky, Alexander G|Soviet Union|P1532
+chess|Euwe, Machgielis|Netherlands|P1532
+chess|Portisch, Lajos|Hungary|P1532
+chess|Schlechter, Carl|Austria|P27
+chess|Gelfand, Boris|Byelorussian Soviet Socialist Republic|P1532
+boxing|Naoya Inoue|Japan|P1532
+boxing|Canelo Alvarez|Mexico|P1532
+boxing|Floyd Mayweather Jr|United States|P1532
+boxing|Joe Louis|United States|P1532
+boxing|Roy Jones Jr|United States|P1532
+boxing|Bernard Hopkins|United States|P1532
+boxing|Julio Cesar Chavez||ambiguous
+boxing|Sugar Ray Robinson|United States|P1532
+boxing|Ricardo Lopez|Mexico|P1532
+boxing|Andre Ward|United States|P1532
+boxing|Oleksandr Usyk|Ukraine|P1532
+boxing|Carlos Monzon|Argentina|P1532
+boxing|Muhammad Ali|United States|P1532
+boxing|Oscar De La Hoya|United States|P1532
+boxing|Manny Pacquiao|Philippines|P1532
+boxing|Joe Calzaghe|United Kingdom|P1532
+boxing|Wladimir Klitschko|Ukraine|P1532
+boxing|Evander Holyfield|United States|P1532
+boxing|Vasyl Lomachenko|Ukraine|P1532
+boxing|Archie Moore|United States|P1532
+boxing|Terence Crawford|United States|P1532
+boxing|Pernell Whitaker|United States|P1532
+boxing|Juan Francisco Estrada|Mexico|P1532
+boxing|Marvin Hagler|United States|P1532
+boxing|Kostya Tszyu|Australia|P1532
+boxing|Lennox Lewis|Canada|P1532
+boxing|Sugar Ray Leonard|United States|P1532
+boxing|Michael Spinks|United States|P1532
+boxing|Marco Antonio Barrera|Mexico|P1532
+boxing|Aaron Pryor|United States|P1532
+boxing|Naseem Hamed|United Kingdom|P1532
+boxing|Alexis Arguello|Nicaragua|P1532
+boxing|Mickey Walker|United States|P1532
+boxing|Thomas Hearns|United States|P1532
+boxing|Guillermo Rigondeaux|Cuba|P1532
+boxing|Battling Battalino|United States|P1532
+boxing|Larry Holmes|United States|P1532
+boxing|Carlos Ortiz|Puerto Rico|P1532
+boxing|Jose Napoles|Cuba|P1532
+boxing|Masamori Tokuyama||several
+boxing|Barney Ross|United States|P1532
+boxing|Pongsaklek Wonjongkam|Thailand|P1532
+boxing|Juan Carlos Gomez|Cuba|P1532
+boxing|Miguel Canto|Mexico|P1532
+boxing|Terry Norris|United States|P1532
+boxing|Rocky Marciano|United States|P1532
+boxing|Marcel Thil|France|P1532
+boxing|Donnie Nietes|Philippines|P1532
+boxing|Nonito Donaire|United States|P1532
+boxing|Felix Trinidad||ambiguous
+handball|Mathias Gidsel|Denmark|P1532
+handball|Mikkel Hansen|Denmark|P1532
+handball|Nikola Karabatić|France|P1532
+handball|Ivano Balić|Croatia|P1532
+handball|Talant Dujshebaev|Soviet Union|P1532
+handball|Jackson Richardson|France|P1532
+handball|Yoon Kyung-shin|South Korea|P27
+handball|Niklas Landin Jacobsen|Denmark|P1532
+handball|Filip Jícha|Czech Republic|P27
+handball|Daniel Stephan|Germany|P27
+handball|Domagoj Duvnjak|Croatia|P1532
+handball|Magnus Wislander|Sweden|P27
+handball|Thierry Omeyer|France|P1532
+handball|Kang Jae-won|South Korea|P27
+handball|Stefan Lövgren|Sweden|P27
+handball|Jim Gottfridsson|Sweden|P1532
+handball|Arpad Šterbik|Federal Republic of Yugoslavia|P1532
+handball|Bertrand Gille|France|P1532
+handball|Daniel Narcisse|France|P1532
+handball|Dragan Škrbić||several
+handball|Henning Fritz|East Germany|P1532
+handball|Rafael Guijosa|Spain|P1532
+handball|Stéphane Stoecklin|France|P27
+handball|Sławomir Szmal|Poland|P27
+handball|Veselin Vujović||several
+handball|Kiril Lazarov|North Macedonia|P1532
+handball|Bernhard Kempa|Germany|P1532
+handball|Christian Schwarzer|Germany|P27
+handball|Igor Vori|Croatia|P1532
+handball|Magnus Andersson|Sweden|P27
+handball|Momir Ilić|Serbia and Montenegro|P1532
+handball|Nedim Remili|France|P1532
+handball|Raúl Entrerríos|Spain|P1532
+handball|Jerzy Klempel|Poland|P27
+handball|Ștefan Birtalan|Romania|P27
+handball|Aleksandr Tuchkin|Soviet Union|P1532
+handball|Anders Eggert|Kingdom of Denmark|P27
+handball|Bent Larsen|Kingdom of Denmark|P27
+handball|Björn Jilsén|Sweden|P27
+handball|Carlos Pérez||nomatch
+handball|Dragan Gajić|Slovenia|P1532
+handball|Eduard Koksharov|Russia|P1532
+handball|Frankis Marzo||several
+handball|Guðjón Valur Sigurðsson|Iceland|P1532
+handball|Hans Theilig|Germany|P27
+handball|Hans-Werner Obermark||nomatch
+handball|Herbert Lübking|Germany|P27
+handball|Ioan Moser|Romania|P27
+handball|Jan Filip||nomatch
+handball|Joan Cañellas|Spain|P1532
+nfl|Peyton Manning|United States|P1532
+nfl|Steve Young||ambiguous
+nfl|Johnny Unitas|United States|P1532
+nfl|Joe Montana|United States|P27
+nfl|Roger Staubach|United States|P1532
+nfl|Patrick Mahomes|United States|P1532
+nfl|Drew Brees|United States|P27
+nfl|Tom Brady|United States|P27
+nfl|Dan Marino|United States|P1532
+nfl|Dan Fouts|United States|P27
+nfl|Otto Graham|United States|P1532
+nfl|Josh Allen||ambiguous
+nfl|Ken Anderson|United States|P1532
+nfl|Aaron Rodgers|United States|P27
+nfl|Y.A. Tittle|United States|P1532
+nfl|Brett Favre|United States|P1532
+nfl|Lamar Jackson||ambiguous
+nfl|Fran Tarkenton|United States|P27
+nfl|Kurt Warner|United States|P27
+nfl|Tobin Rote|United States|P1532
+nfl|Bert Jones|United States|P1532
+nfl|Warren Moon|United States|P1532
+nfl|Len Dawson|United States|P27
+nfl|Sonny Jurgensen|United States|P27
+nfl|Rich Gannon|United States|P1532
+nfl|Norm Van Brocklin|United States|P27
+nfl|Bobby Layne|United States|P1532
+nfl|Roman Gabriel|United States|P1532
+nfl|Greg Landry|United States|P27
+nfl|John Brodie|United States|P1532
+nfl|John Elway|United States|P27
+nfl|Bart Starr|United States|P1532
+nfl|Jeff Garcia|United States|P1532
+nfl|Archie Manning|United States|P27
+nfl|Daunte Culpepper|United States|P27
+nfl|Brian Sipe|United States|P27
+nfl|Donovan McNabb|United States|P1532
+nfl|Boomer Esiason|United States|P1532
+nfl|Milt Plum|United States|P27
+nfl|Randall Cunningham|United States|P27
+nfl|Billy Wade|United States|P27
+nfl|Carson Palmer|United States|P27
+nfl|Troy Aikman|United States|P1532
+nfl|Steve McNair|United States|P27
+nfl|George Blanda|United States|P27
+nfl|Daryle Lamonica|United States|P27
+nfl|Joe Theismann|United States|P1532
+nfl|Matt Ryan|United States|P27
+nfl|Vinny Testaverde|United States|P27
+nfl|Michael Vick|United States|P1532

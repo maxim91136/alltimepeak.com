@@ -1,0 +1,31 @@
+# Field hockey, women (RULES v1.36): "FIH Player of the Year Awards" rev 1386210628, Female Player of the Year. 2020–21 written as 2021.
+# English Wikipedia (CC BY-SA 4.0), read 2026-12-05 via the MediaWiki API. Winners only (first name listed for the year).
+# year|honour|player
+1998|POY|Alyson Annan
+1999|POY|Natascha Keller
+2000|POY|Alyson Annan
+2001|POY|Luciana Aymar
+2002|POY|Cecilia Rognoni
+2003|POY|Mijntje Donners
+2004|POY|Luciana Aymar
+2005|POY|Luciana Aymar
+2006|POY|Minke Booij
+2007|POY|Luciana Aymar
+2008|POY|Luciana Aymar
+2009|POY|Luciana Aymar
+2010|POY|Luciana Aymar
+2011|POY|Maartje Paumen
+2012|POY|Maartje Paumen
+2013|POY|Luciana Aymar
+2014|POY|Ellen Hoog
+2015|POY|Lidewij Welten
+2016|POY|Naomi van As
+2017|POY|Delfina Merino
+2018|POY|Eva de Goede
+2019|POY|Eva de Goede
+2021|POY|Gurjit Kaur
+2022|POY|Felice Albers
+2023|POY|Xan de Waard
+2024|POY|Yibbi Jansen
+2025|POY|Xan de Waard
+2026|POY|Sofía Cairó

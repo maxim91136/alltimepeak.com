@@ -1,0 +1,54 @@
+sport_field,members,members_federation,members_as_of,members_definition,heads,heads_definition,heads_source,heads_as_of,read
+Boxing,180,World Boxing,2026-05-27,"full, associate and endorsed members",,,,,2026-12-06
+"Tennis, men",214,ITF,2026,member national associations,,,,,2026-12-06
+"Tennis, women",214,ITF,2026,member national associations,,,,,2026-12-06
+"Cricket, Test batting",111,ICC,2026-07,12 full + 99 associate,,,,,2026-12-06
+"Baseball, batters",140,WBSC,2026,countries and territories with a member federation,,,,,2026-12-06
+"Baseball, pitchers",140,WBSC,2026,countries and territories with a member federation,,,,,2026-12-06
+"Wrestling, men",190,UWW,2026-01,countries and territories (246 federations),,,,,2026-12-06
+"Wrestling, women",190,UWW,2026-01,countries and territories (246 federations),,,,,2026-12-06
+"Alpine skiing, men",137,FIS,2023,member national ski associations,,,,,2026-12-06
+"Alpine skiing, women",137,FIS,2023,member national ski associations,,,,,2026-12-06
+"Cross-country skiing, men",137,FIS,2023,member national ski associations,,,,,2026-12-06
+"Cross-country skiing, women",137,FIS,2023,member national ski associations,,,,,2026-12-06
+"Biathlon, men",64,IBU,2026-03,member nations,,,,,2026-12-06
+"Biathlon, women",64,IBU,2026-03,member nations,,,,,2026-12-06
+"Road cycling, men",197,UCI,2026,national federations,1000000,"licensed competitors, all disciplines",UCI,2026,2026-12-06
+Chess,201,FIDE,2023-12-21,member federations,1643067,players in the FIDE rating database,FIDE,2026,2026-12-06
+Football,211,FIFA,2023,member associations,38000000,registered players,FIFA Big Count,2006,2026-12-06
+Handball,209,IHF,2026,member federations,27000000,players in member federations,IHF,2016,2026-12-06
+"Football, women",211,FIFA,2023,member associations,16600000,women and girls playing organised football,FIFA Women's Football Member Associations Survey Report,2023,2026-12-06
+"Field hockey, men",140,FIH,2026,national associations,,,,,2026-12-06
+"Field hockey, women",140,FIH,2026,national associations,,,,,2026-12-06
+"Rugby union, men",132,World Rugby,2023,national member unions,1900000,active registered players,World Rugby participation data,2023,2026-12-06
+"Ice hockey, women",84,IIHF,2026-01,61 full + 23 associate,1779911,registered players,IIHF Survey of Players,2024,2026-12-06
+"Ice hockey, forwards",84,IIHF,2026-01,61 full + 23 associate,1779911,registered players,IIHF Survey of Players,2024,2026-12-06
+"Ice hockey, defencemen",84,IIHF,2026-01,61 full + 23 associate,1779911,registered players,IIHF Survey of Players,2024,2026-12-06
+"Ice hockey, goalkeepers",84,IIHF,2026-01,61 full + 23 associate,1779911,registered players,IIHF Survey of Players,2024,2026-12-06
+Basketball,212,FIBA,2026,national federations,,,,,2026-12-06
+"American football, quarterbacks",78,IFAF,2025-08,members,,,,,2026-12-06
+Formula 1,149,FIA,2025,countries with member organisations (sport and mobility),,,,,2026-12-06
+"Athletics, men",214,World Athletics,2026,member federations,,,,,2026-12-06
+"Athletics, women",214,World Athletics,2026,member federations,,,,,2026-12-06
+"Swimming, men",209,World Aquatics,2019,member federations (FINA General Survey 2019),30882984,"registered athletes, swimming",FINA General Survey,2019,2026-12-06
+"Swimming, women",209,World Aquatics,2019,member federations (FINA General Survey 2019),30882984,"registered athletes, swimming",FINA General Survey,2019,2026-12-06
+"Gymnastics, men",167,FIG,2026-01,member federations,,,,,2026-12-06
+"Gymnastics, women",167,FIG,2026-01,member federations,,,,,2026-12-06
+"MMA, men",132,IMMAF,2025-12,"national member federations (amateur world federation, as World Boxing for boxing)",,,,,2026-12-06
+"MMA, women",132,IMMAF,2025-12,"national member federations (amateur world federation, as World Boxing for boxing)",,,,,2026-12-06
+"Judo, men",207,IJF,2026,"national associations as listed by ASOIF",,,,,2026-12-06
+"Judo, women",207,IJF,2026,"national associations as listed by ASOIF",,,,,2026-12-06
+"Golf, men",154,IGF,2026-01,"national federation members (Olympedia, as of January 2026)",,,,,2026-12-06
+"Golf, women",154,IGF,2026-01,"national federation members (Olympedia, as of January 2026)",,,,,2026-12-06
+"Darts, men",80,WDF,2026,"national full members (Wikipedia, World Darts Federation)",,,,,2026-12-06
+"Darts, women",80,WDF,2026,"national full members (Wikipedia, World Darts Federation)",,,,,2026-12-06
+"Squash, men",122,World Squash,2021,"member federations (Wikipedia, as of 2021)",,,,,2026-12-06
+"Squash, women",122,World Squash,2021,"member federations (Wikipedia, as of 2021)",,,,,2026-12-06
+Sumo,84,IFS,2026-01,"members (Olympedia, as of January 2026)",,,,,2026-12-06
+"Table tennis, men",227,ITTF,2026,"member associations (ittf.com)",,,,,2026-12-06
+"Table tennis, women",227,ITTF,2026,"member associations (ittf.com)",,,,,2026-12-06
+"Karate, men",201,WKF,2026-01,"member federations (Olympedia, as of January 2026)",,,,,2026-12-06
+"Karate, women",201,WKF,2026-01,"member federations (Olympedia, as of January 2026)",,,,,2026-12-06
+"Road cycling, women",197,UCI,2026,national federations,1000000,"licensed competitors, all disciplines",UCI,2026,2026-12-06
+"Handball, women",209,IHF,2026,member federations,27000000,players in member federations,IHF,2016,2026-12-06
+"Basketball, women",212,FIBA,2026,national federations,,,,,2026-12-06

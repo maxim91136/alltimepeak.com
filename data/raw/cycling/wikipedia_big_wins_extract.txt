@@ -1,0 +1,48 @@
+# Men's road cycling big wins, from Wikipedia (CC BY-SA 4.0), read 2026-12-05 via the MediaWiki API, joined by name (accents ignored).
+# Grand Tours: "List of Grand Tour general classification winners" rev 1374831947, 298 wins. Monuments: "Cycling monument" rev 1389147627,
+# year table, 582 wins. World Championships: "UCI Road World Championships – Men's road race" rev 1377099457, 93 wins.
+# Extracted: riders with 6+ big wins, plus riders with 3+ Grand Tours (variant list).
+# rider|country|grand_tours|monuments|world_championships|big_wins
+Eddy Merckx|Belgium|11|19|3|33
+Tadej Pogačar|Slovenia|6|13|2|21
+Fausto Coppi|Italy|7|9|1|17
+Bernard Hinault|France|10|5|1|16
+Alfredo Binda|Italy|5|6|3|14
+Gino Bartali|Italy|5|7|0|12
+Costante Girardengo|Italy|2|9|0|11
+Roger De Vlaeminck|Belgium|0|11|0|11
+Felice Gimondi|Italy|5|4|1|10
+Sean Kelly|Ireland|1|9|0|10
+Rik Van Looy|Belgium|0|8|2|10
+Jacques Anquetil|France|8|1|0|9
+Mathieu van der Poel|Netherlands|0|8|1|9
+Louison Bobet|France|3|4|1|8
+Francesco Moser|Italy|1|6|1|8
+Rik Van Steenbergen|Belgium|0|5|3|8
+Tom Boonen|Belgium|0|7|1|8
+Miguel Induráin|Spain|7|0|0|7
+Alberto Contador|Spain|7|0|0|7
+Chris Froome|Great Britain|7|0|0|7
+Vincenzo Nibali|Italy|4|3|0|7
+Henri Pélissier|France|1|6|0|7
+Moreno Argentin|Italy|0|6|1|7
+Johan Museeuw|Belgium|0|6|1|7
+Paolo Bettini|Italy|0|5|2|7
+Fabian Cancellara|Switzerland|0|7|0|7
+Primož Roglič|Slovenia|5|1|0|6
+Tony Rominger|Switzerland|4|2|0|6
+Giovanni Brunero|Italy|3|3|0|6
+Fiorenzo Magni|Italy|3|3|0|6
+Gaetano Belloni|Italy|1|5|0|6
+Alejandro Valverde|Spain|1|4|1|6
+Fred De Bruyne|Belgium|0|6|0|6
+Óscar Freire|Spain|0|3|3|6
+Philippe Gilbert|Belgium|0|5|1|6
+Roberto Heras|Spain|4|0|0|4
+Jonas Vingegaard|Denmark|4|0|0|4
+Carlo Galetti|Italy|3|0|0|3
+Greg LeMond|United States|3|0|2|5
+Philippe Thys|Belgium|3|1|0|4
+Charly Gaul|Luxembourg|3|0|0|3
+Laurent Fignon|France|3|2|0|5
+Pedro Delgado|Spain|3|0|0|3

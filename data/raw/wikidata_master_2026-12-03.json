@@ -1,0 +1,114 @@
+[
+ {
+  "article": "Wayne_Gretzky",
+  "qid": "Q209518",
+  "label": "Wayne Gretzky",
+  "birth": "1961-01-26",
+  "death": "",
+  "sport_country": "Canada"
+ },
+ {
+  "article": "Muhammad_Ali",
+  "qid": "Q36107",
+  "label": "Muhammad Ali",
+  "birth": "1942-01-17",
+  "death": "2016-06-03",
+  "sport_country": "United States"
+ },
+ {
+  "article": "LeBron_James",
+  "qid": "Q36159",
+  "label": "LeBron James",
+  "birth": "1984-12-30",
+  "death": "",
+  "sport_country": "United States"
+ },
+ {
+  "article": "Michael_Schumacher",
+  "qid": "Q9671",
+  "label": "Michael Schumacher",
+  "birth": "1969-01-03",
+  "death": "",
+  "sport_country": "Luxembourg; Germany"
+ },
+ {
+  "article": "Pelé",
+  "qid": "Q12897",
+  "label": "Pelé",
+  "birth": "1940-10-23",
+  "death": "2022-12-29",
+  "sport_country": "Brazil"
+ },
+ {
+  "article": "Steffi_Graf",
+  "qid": "Q11662",
+  "label": "Steffi Graf",
+  "birth": "1969-06-14",
+  "death": "",
+  "sport_country": "Germany"
+ },
+ {
+  "article": "Rod_Laver",
+  "qid": "Q105550",
+  "label": "Rod Laver",
+  "birth": "1938-08-09",
+  "death": "",
+  "sport_country": "Australia"
+ },
+ {
+  "article": "Lionel_Messi",
+  "qid": "Q615",
+  "label": "Lionel Messi",
+  "birth": "1987-06-24",
+  "death": "",
+  "sport_country": "Argentina"
+ },
+ {
+  "article": "Diego_Maradona",
+  "qid": "Q17515",
+  "label": "Diego Maradona",
+  "birth": "1960-10-30",
+  "death": "2020-11-25",
+  "sport_country": "Argentina"
+ },
+ {
+  "article": "Usain_Bolt",
+  "qid": "Q1189",
+  "label": "Usain Bolt",
+  "birth": "1986-08-21",
+  "death": "",
+  "sport_country": "Jamaica"
+ },
+ {
+  "article": "Lev_Yashin",
+  "qid": "Q167828",
+  "label": "Lev Yashin",
+  "birth": "1929-10-22",
+  "death": "1990-03-20",
+  "sport_country": "Soviet Union"
+ },
+ {
+  "article": "Lewis_Hamilton",
+  "qid": "Q9673",
+  "label": "Lewis Hamilton",
+  "birth": "1985-01-07",
+  "death": "",
+  "sport_country": ""
+ },
+ {
+  "article": "Novak_Djokovic",
+  "qid": "Q5812",
+  "label": "",
+  "birth": "1987-05-22",
+  "death": "",
+  "sport_country": "Serbia"
+ },
+ {
+  "article": "Michael_Jordan",
+  "qid": "Q41421",
+  "label": "",
+  "birth": "1963-02-17",
+  "death": "",
+  "sport_country": "United States"
+ }
+]

@@ -1,0 +1,4415 @@
+{
+"_source": "Wikidata P800 (notable work), CC0. Fetched 2026-12-11 via query.wikidata.org for every person shown on /history/. Per person the 3 works with the most Wikipedia language versions (sitelinks) that carry an en, de or mul label. Row: [work id, en, de, mul, sitelinks]. Added 2026-12-11 for persons newly shown after H1.6 (Landau, Cassini; Steno has no P800).",
+"works": {
+"Q5432": [
+[
+"Q1091086",
+"The Third of May 1808",
+"Die Erschießung der Aufständischen",
+"",
+45
+],
+[
+"Q152867",
+"La maja desnuda",
+"Die nackte Maja",
+"La maja desnuda",
+45
+],
+[
+"Q2735507",
+"The Clothed Maja",
+"Die Bekleidete Maja",
+"",
+28
+]
+],
+"Q68631": [
+[
+"Q568847",
+"The Descent from the Cross",
+"Kreuzabnahme",
+"",
+27
+],
+[
+"Q285392",
+"Mérode Altarpiece",
+"Mérode-Triptychon",
+"",
+19
+],
+[
+"Q286096",
+"Saint Luke Drawing the Virgin",
+"Lukas-Madonna",
+"",
+18
+]
+],
+"Q318580": [
+[
+"Q656742",
+"",
+"",
+"Dictionary of Scientific Biography (1970-1980)",
+9
+],
+[
+"Q3148938",
+"Imago mundi",
+"Imago mundi",
+"",
+4
+],
+[
+"Q133163588",
+"Le jardin de la sainte ame",
+"",
+"",
+0
+]
+],
+"Q5592": [
+[
+"Q12512",
+"St. Peter's Basilica",
+"Petersdom",
+"",
+133
+],
+[
+"Q179900",
+"David",
+"David",
+"",
+82
+],
+[
+"Q235242",
+"Pietà",
+"Römische Pietà",
+"",
+57
+]
+],
+"Q1048": [
+[
+"Q106199",
+"Commentarii de Bello Gallico",
+"De bello Gallico",
+"Commentarii de bello Gallico",
+64
+],
+[
+"Q544948",
+"Commentarii de Bello Civili",
+"De bello civili",
+"",
+36
+]
+],
+"Q42747": [
+[
+"Q841315",
+"The Lost Honour of Katharina Blum",
+"Die verlorene Ehre der Katharina Blum",
+"Die verlorene Ehre der Katharina Blum",
+29
+],
+[
+"Q514002",
+"The Clown",
+"Ansichten eines Clowns",
+"",
+21
+],
+[
+"Q1551030",
+"Group Portrait with Lady",
+"Gruppenbild mit Dame",
+"",
+12
+]
+],
+"Q34981": [
+[
+"Q1564644",
+"Foundation series",
+"Foundation-Zyklus",
+"Foundation series",
+44
+],
+[
+"Q393018",
+"I, Robot",
+"Ich, der Robot",
+"I, Robot",
+44
+],
+[
+"Q389750",
+"The Gods Themselves",
+"Lunatico oder Die nächste Welt",
+"The Gods Themselves",
+26
+]
+],
+"Q33760": [
+[
+"Q163335",
+"Principia Mathematica",
+"Principia Mathematica",
+"Principia Mathematica",
+36
+],
+[
+"Q133740",
+"A History of Western Philosophy",
+"Philosophie des Abendlandes",
+"",
+27
+],
+[
+"Q3393210",
+"The Problems of Philosophy",
+"Probleme der Philosophie",
+"",
+20
+]
+],
+"Q182046": [
+[
+"Q51175",
+"Basilica of Santa Maria Novella",
+"Santa Maria Novella",
+"",
+39
+],
+[
+"Q1581882",
+"Basilica of Sant'Andrea",
+"Sant’Andrea",
+"",
+25
+],
+[
+"Q1268593",
+"Tempio Malatestiano",
+"Tempio Malatestiano",
+"Tempio Malatestiano",
+24
+]
+],
+"Q76641": [
+[
+"Q23638",
+"Klein bottle",
+"Kleinsche Flasche",
+"",
+48
+],
+[
+"Q550593",
+"Klein four-group",
+"Kleinsche Vierergruppe",
+"",
+32
+],
+[
+"Q315296",
+"Erlangen program",
+"Erlanger Programm",
+"",
+22
+]
+],
+"Q46830": [
+[
+"Q170282",
+"Hooke's law",
+"hookesches Gesetz",
+"Deddf Hooke",
+71
+],
+[
+"Q2469465",
+"Micrographia",
+"Micrographia",
+"",
+22
+],
+[
+"Q3530462",
+"Montagu House",
+"Montagu House",
+"",
+12
+]
+],
+"Q5669": [
+[
+"Q151047",
+"The Birth of Venus",
+"Die Geburt der Venus",
+"",
+57
+],
+[
+"Q549847",
+"Primavera",
+"Primavera",
+"Primavera",
+42
+],
+[
+"Q488825",
+"Adoration of the Magi",
+"Anbetung der Heiligen drei Könige",
+"",
+25
+]
+],
+"Q5580": [
+[
+"Q748518",
+"The Rhinoceros",
+"Rhinocerus",
+"Rhinocerus",
+34
+],
+[
+"Q2546309",
+"Self-Portrait with Fur-Trimmed Robe",
+"Selbstbildnis im Pelzrock",
+"",
+29
+],
+[
+"Q1362177",
+"Melencolia I",
+"Melencolia I",
+"",
+28
+]
+],
+"Q762": [
+[
+"Q12418",
+"Mona Lisa",
+"Mona Lisa",
+"",
+147
+],
+[
+"Q128910",
+"The Last Supper",
+"Das Abendmahl",
+"",
+89
+],
+[
+"Q154326",
+"Annunciation",
+"Verkündigung des Herrn",
+"",
+79
+]
+],
+"Q70991": [
+[
+"Q3045605",
+"Scivias",
+"Scivias",
+"",
+10
+],
+[
+"Q3049558",
+"Liber divinorum operum",
+"Liber divinorum operum",
+"Liber divinorum operum",
+8
+],
+[
+"Q4353821",
+"Ordo Virtutum",
+"Ordo Virtutum",
+"",
+7
+]
+],
+"Q581285": [
+[
+"Q1799639",
+"Jardín de Cactus",
+"Jardín de Cactus",
+"Jardín de Cactus",
+10
+],
+[
+"Q447952",
+"Jameos del Agua",
+"Jameos del Agua",
+"",
+9
+],
+[
+"Q287592",
+"Mirador del Río",
+"Mirador del Río",
+"",
+7
+]
+],
+"Q77214": [
+[
+"Q1736032",
+"Katharina von Georgien",
+"Catharina von Georgien",
+"",
+5
+],
+[
+"Q2457042",
+"Tears of the Fatherland",
+"Tränen des Vaterlandes",
+"",
+4
+],
+[
+"Q1366446",
+"All is Vanity",
+"Es ist alles eitel",
+"",
+2
+]
+],
+"Q154332": [
+[
+"Q1741561",
+"Propositiones ad acuendos juvenes",
+"Propositiones ad acuendos juvenes",
+"",
+9
+],
+[
+"Q4713383",
+"Alcuin's sequence",
+"",
+"",
+6
+],
+[
+"Q65045243",
+"Quaestiones in Genesim",
+"",
+"Quaestiones in Genesim",
+3
+]
+],
+"Q222227": [
+[
+"Q11080193",
+"Bunkyō Hifuron",
+"Wenjing Mifu Lun",
+"",
+5
+],
+[
+"Q3018200",
+"Sangō Shiiki",
+"",
+"",
+5
+],
+[
+"Q3518144",
+"Tenrei Banshō Meigi",
+"",
+"",
+5
+]
+],
+"Q410": [
+[
+"Q866368",
+"Cosmos: A Personal Voyage",
+"Unser Kosmos",
+"",
+38
+],
+[
+"Q1194705",
+"Cosmos",
+"Cosmos",
+"",
+23
+],
+[
+"Q741013",
+"Contact",
+"Contact",
+"Contact",
+21
+]
+],
+"Q536951": [
+[
+"Q1056152",
+"Royal Palace of Amsterdam",
+"Paleis op de Dam",
+"",
+37
+],
+[
+"Q1889721",
+"Noordeinde Palace",
+"Paleis Noordeinde",
+"Paleis Noordeinde",
+18
+],
+[
+"Q2781104",
+"Marekerk",
+"Marekerk",
+"",
+7
+]
+],
+"Q47480": [
+[
+"Q272621",
+"Dirac equation",
+"Dirac-Gleichung",
+"",
+54
+],
+[
+"Q209675",
+"Dirac delta function",
+"Delta-Distribution",
+"",
+49
+],
+[
+"Q274072",
+"Fermi–Dirac statistics",
+"Fermi-Dirac-Statistik",
+"",
+47
+]
+],
+"Q6722": [
+[
+"Q173356",
+"Gauss's law",
+"Gaußsches Gesetz",
+"",
+79
+],
+[
+"Q133871",
+"normal distribution",
+"Normalverteilung",
+"",
+76
+],
+[
+"Q1195250",
+"Gauss's law for magnetism",
+"Gaußsches Gesetz für Magnetfelder",
+"",
+30
+]
+],
+"Q160424": [
+[
+"Q660642",
+"History of the Lombards",
+"Historia gentis Langobardorum",
+"",
+27
+],
+[
+"Q2030819",
+"Origo Gentis Langobardorum",
+"Origo Gentis Langobardorum",
+"",
+22
+],
+[
+"Q4159614",
+"Gesta episcoporum Mettensium",
+"Taten der Bischöfe von Metz",
+"",
+3
+]
+],
+"Q160362": [
+[
+"Q17156420",
+"History of Plants",
+"Historia plantarum",
+"",
+20
+],
+[
+"Q3231273",
+"Characters",
+"",
+"",
+11
+],
+[
+"Q16536650",
+"On the causes of plants",
+"De causis plantarum",
+"",
+5
+]
+],
+"Q153232": [
+[
+"Q447",
+"Encyclopédie",
+"Encyclopédie ou Dictionnaire raisonné des sciences, des arts et des métiers",
+"",
+66
+],
+[
+"Q165638",
+"ratio test",
+"Quotientenkriterium",
+"",
+33
+],
+[
+"Q753007",
+"D'Alembert's principle",
+"D’Alembertsches Prinzip",
+"",
+33
+]
+],
+"Q1541": [
+[
+"Q370414",
+"De Natura Deorum",
+"De natura deorum",
+"",
+30
+],
+[
+"Q1180721",
+"De Officiis",
+"De officiis",
+"",
+28
+],
+[
+"Q675210",
+"Laelius de Amicitia",
+"Laelius de amicitia",
+"",
+27
+]
+],
+"Q8763": [
+[
+"Q2044496",
+"Liber Abaci",
+"Liber abbaci",
+"liber albacete",
+27
+]
+],
+"Q127398": [
+[
+"Q201029",
+"Mishneh Torah",
+"Mischne Tora",
+"",
+27
+],
+[
+"Q1140185",
+"The Guide for the Perplexed",
+"Führer der Unschlüssigen",
+"",
+25
+],
+[
+"Q1192661",
+"Epistle to Yemen",
+"Der Brief in den Jemen",
+"",
+10
+]
+],
+"Q1035": [
+[
+"Q20124",
+"On the Origin of Species",
+"Über die Entstehung der Arten",
+"On the Origin of Species",
+86
+],
+[
+"Q1165434",
+"The Descent of Man, and Selection in Relation to Sex",
+"Die Abstammung des Menschen und die geschlechtliche Zuchtwahl",
+"",
+30
+],
+[
+"Q1768515",
+"The Voyage of the Beagle",
+"Journal and remarks",
+"",
+25
+]
+],
+"Q732729": [
+[
+"Q19819285",
+"La découverte australe par un homme-volant",
+"La découverte australe par un homme-volant",
+"",
+4
+],
+[
+"Q3202134",
+"Anti-Justine",
+"L'Anti-Justine",
+"",
+4
+],
+[
+"Q141106099",
+"Le Paysan perverti",
+"",
+"Le Paysan perverti",
+2
+]
+],
+"Q687": [
+[
+"Q205875",
+"Tartuffe",
+"Tartuffe",
+"",
+57
+],
+[
+"Q389933",
+"The Miser",
+"Der Geizige",
+"",
+52
+],
+[
+"Q588161",
+"The Imaginary Invalid",
+"Der eingebildete Kranke",
+"",
+40
+]
+],
+"Q937": [
+[
+"Q944",
+"quantum mechanics",
+"Quantenmechanik",
+"",
+176
+],
+[
+"Q43514",
+"theory of relativity",
+"Relativitätstheorie",
+"",
+146
+],
+[
+"Q11452",
+"general relativity",
+"allgemeine Relativitätstheorie",
+"",
+132
+]
+],
+"Q1290": [
+[
+"Q190760",
+"Pascal's law",
+"Pascalsches Gesetz",
+"",
+62
+],
+[
+"Q873501",
+"Pascal's calculator",
+"Pascaline",
+"",
+42
+],
+[
+"Q830200",
+"Pascal's Wager",
+"Pascalsche Wette",
+"",
+41
+]
+],
+"Q348024": [
+[
+"Q642198",
+"The Annunciation, with Saint Emidius",
+"Maria Verkündigung mit dem Emygdius von Ascoli Piceno",
+"",
+16
+],
+[
+"Q3605544",
+"Adoration of the Shepherds",
+"Anbetung der Hirten",
+"",
+6
+],
+[
+"Q57834440",
+"Pala di San Pietro di Muralto",
+"Pala di San Pietro di Muralto",
+"",
+5
+]
+],
+"Q102289": [
+[
+"Q581192",
+"Dymaxion map",
+"Dymaxion-Weltkarte",
+"",
+20
+],
+[
+"Q864789",
+"Montreal Biosphère",
+"Biosphère",
+"",
+16
+],
+[
+"Q2497291",
+"Dymaxion house",
+"",
+"",
+10
+]
+],
+"Q891058": [
+[
+"Q1756828",
+"Cayley–Dickson construction",
+"Verdopplungsverfahren",
+"",
+17
+],
+[
+"Q2993313",
+"Dickson's conjecture",
+"",
+"",
+8
+],
+[
+"Q5273815",
+"Dickson polynomials",
+"",
+"",
+4
+]
+],
+"Q207544": [
+[
+"Q130295",
+"The Wonderful Wizard of Oz",
+"Der Zauberer von Oz",
+"",
+67
+],
+[
+"Q1659447",
+"The Marvelous Land of Oz",
+"Im Reich des Zauberers Oz",
+"",
+24
+],
+[
+"Q634885",
+"Ozma of Oz",
+"Ozma von Oz",
+"",
+18
+]
+],
+"Q192365": [
+[
+"Q5140213",
+"Codex Grandior",
+"",
+"",
+5
+],
+[
+"Q17004612",
+"Historia ecclesiastica tripartita",
+"Historia tripartita",
+"Historia tripartita",
+3
+],
+[
+"Q19740281",
+"Variae",
+"Variae",
+"",
+3
+]
+],
+"Q6149476": [
+[
+"Q17322988",
+"Portrait of Bernardus de Bosch I (1709-1786), Poet, Art Patron and husband of Margaretha van Leuvenigh in Amsterdam",
+"",
+"",
+0
+],
+[
+"Q17322997",
+"Portrait of Margaretha van Leuvenigh, Wife of Bernardus de Bosch",
+"",
+"",
+0
+],
+[
+"Q17323937",
+"Portrait of Margaretha Trip, Wife of Hendrik van de Poll",
+"Porträt von Margaretha Trip, Ehefrau von Hendrik van de Poll",
+"Margaretha Trip",
+0
+]
+],
+"Q9068": [
+[
+"Q215894",
+"Candide",
+"Candide oder der Optimismus",
+"",
+66
+],
+[
+"Q140057",
+"Zadig or Destiny",
+"Zadig",
+"",
+24
+],
+[
+"Q1431518",
+"Mahomet",
+"Mahomet der Prophet",
+"",
+21
+]
+],
+"Q213612": [
+[
+"Q2881603",
+"The Windmill at Wijk bij Duurstede",
+"Die Mühle von Wijk",
+"",
+14
+],
+[
+"Q5824293",
+"The Jewish Cemetery",
+"Judenfriedhof",
+"",
+9
+],
+[
+"Q20683330",
+"The Ray of Light",
+"Der Lichtstrahl",
+"Le Coup de soleil",
+6
+]
+],
+"Q333380": [
+[
+"Q4445300",
+"Judgement of Cambyses",
+"Das Urteil des Cambyses",
+"",
+12
+],
+[
+"Q23898",
+"Triptych of the Sedano family",
+"Triptychon der Familie Sedano",
+"",
+7
+],
+[
+"Q3395798",
+"Cervara Polyptych",
+"Cervara Polyptychon",
+"",
+6
+]
+],
+"Q8963": [
+[
+"Q1066757",
+"Harmonices Mundi",
+"Harmonice mundi",
+"",
+26
+],
+[
+"Q779311",
+"Astronomia nova",
+"",
+"",
+25
+],
+[
+"Q611853",
+"Rudolphine Tables",
+"Rudolfinische Tafeln",
+"",
+23
+]
+],
+"Q77078": [
+[
+"Q5997",
+"fine-structure constant",
+"Feinstrukturkonstante",
+"",
+46
+],
+[
+"Q360686",
+"Bohr-Sommerfeld atom model",
+"Bohr-sommerfeldsches Atommodell",
+"",
+12
+],
+[
+"Q6047623",
+"Sommerfeld number",
+"Sommerfeld-Zahl",
+"",
+6
+]
+],
+"Q39599": [
+[
+"Q17055395",
+"Horologium Oscillatorium",
+"Horologium Oscillatorium",
+"",
+11
+],
+[
+"Q18281141",
+"Treatise on Light",
+"",
+"",
+6
+],
+[
+"Q124414243",
+"Cosmotheoros",
+"",
+"Cosmotheoros",
+2
+]
+],
+"Q868": [
+[
+"Q264714",
+"Poetics",
+"Poetik",
+"",
+58
+],
+[
+"Q474537",
+"Nicomachean Ethics",
+"Nikomachische Ethik",
+"",
+55
+],
+[
+"Q69539",
+"Politics",
+"Politiká",
+"",
+51
+]
+],
+"Q935": [
+[
+"Q205921",
+"Philosophiæ Naturalis Principia Mathematica",
+"Philosophiae Naturalis Principia Mathematica",
+"",
+80
+],
+[
+"Q74263",
+"Opticks, or a Treatise of the Reflections, Refractions, Inflections and Colours of Light",
+"Opticks",
+"",
+34
+],
+[
+"Q3074567",
+"Method of Fluxions",
+"Method of Fluxions",
+"",
+16
+]
+],
+"Q17455": [
+[
+"Q189088",
+"von Neumann architecture",
+"Von-Neumann-Architektur",
+"",
+59
+],
+[
+"Q1970172",
+"von Neumann algebra",
+"Von-Neumann-Algebra",
+"",
+16
+],
+[
+"Q278770",
+"Von Neumann–Bernays–Gödel set theory",
+"Neumann-Bernays-Gödel-Mengenlehre",
+"",
+16
+]
+],
+"Q102490": [
+[
+"Q79757",
+"barometer",
+"Barometer",
+"",
+94
+],
+[
+"Q723694",
+"Gabriel's Horn",
+"Gabriels Horn",
+"",
+35
+],
+[
+"Q728969",
+"Torricelli's law",
+"Ausflussgeschwindigkeit",
+"",
+31
+]
+],
+"Q81716": [
+[
+"Q83152",
+"Coulomb's law",
+"coulombsches Gesetz",
+"",
+86
+],
+[
+"Q9855158",
+"Coulomb's constant",
+"Coulomb-Konstante",
+"",
+25
+],
+[
+"Q475790",
+"Coulomb blockade",
+"Einzelelektronentransistor",
+"",
+19
+]
+],
+"Q301": [
+[
+"Q94802",
+"The Burial of the Count of Orgaz",
+"Begräbnis des Grafen von Orgaz",
+"",
+29
+],
+[
+"Q883994",
+"View of Toledo",
+"Ansicht von Toledo",
+"",
+28
+],
+[
+"Q1220013",
+"Opening of the Fifth Seal",
+"Die Öffnung des fünften Siegels",
+"",
+20
+]
+],
+"Q9021": [
+[
+"Q122894",
+"Planck constant",
+"Planck-Konstante",
+"",
+85
+],
+[
+"Q212986",
+"Planck's law",
+"Plancksches Strahlungsgesetz",
+"",
+48
+]
+],
+"Q859": [
+[
+"Q123397",
+"The Republic",
+"Politeia",
+"",
+103
+],
+[
+"Q273668",
+"Apology",
+"Apologie",
+"",
+62
+],
+[
+"Q267634",
+"Crito",
+"Kriton",
+"",
+51
+]
+],
+"Q75655": [
+[
+"Q132469",
+"Fermat's Last Theorem",
+"Großer Fermatscher Satz",
+"",
+84
+],
+[
+"Q188295",
+"Fermat's little theorem",
+"kleiner fermatscher Satz",
+"",
+60
+],
+[
+"Q331041",
+"Fermat's principle",
+"Fermatsches Prinzip",
+"",
+45
+]
+],
+"Q7200": [
+[
+"Q50948",
+"Eugene Onegin",
+"Eugen Onegin",
+"",
+71
+],
+[
+"Q144569",
+"The Captain's Daughter",
+"Die Hauptmannstochter",
+"",
+44
+],
+[
+"Q2353039",
+"Ruslan and Ludmila",
+"Ruslan und Ludmilla",
+"",
+39
+]
+],
+"Q8739": [
+[
+"Q181404",
+"Archimedes' principle",
+"archimedisches Prinzip",
+"",
+82
+],
+[
+"Q189155",
+"Archimedes' screw",
+"Archimedische Schraube",
+"",
+67
+],
+[
+"Q28967",
+"Archimedean spiral",
+"Archimedische Spirale",
+"",
+48
+]
+],
+"Q9047": [
+[
+"Q150008",
+"integral calculus",
+"Integralrechnung",
+"",
+43
+],
+[
+"Q1211539",
+"Monadology",
+"Monadologie",
+"",
+28
+],
+[
+"Q1069516",
+"Leibniz's notation",
+"",
+"",
+20
+]
+],
+"Q34943": [
+[
+"Q155952",
+"Almagest",
+"Almagest",
+"",
+63
+],
+[
+"Q459547",
+"Ptolemy's theorem",
+"Satz von Ptolemäus",
+"",
+43
+],
+[
+"Q1194350",
+"Geography",
+"Geographike Hyphegesis",
+"",
+37
+]
+],
+"Q82049": [
+[
+"Q3267928",
+"A Treatise Concerning the Principles of Human Knowledge",
+"Eine Abhandlung über die Prinzipien der menschlichen Erkenntnis",
+"",
+14
+],
+[
+"Q3110883",
+"Three Dialogues between Hylas and Philonous",
+"",
+"",
+9
+],
+[
+"Q3223788",
+"The Analyst",
+"",
+"",
+6
+]
+],
+"Q43393": [
+[
+"Q175974",
+"Boyle's law",
+"Gesetz von Boyle-Mariotte",
+"",
+78
+],
+[
+"Q60161",
+"The Sceptical Chymist",
+"",
+"",
+20
+],
+[
+"Q42193437",
+"New Experiments Physico-Mechanicall, Touching the Spring of the Air and its Effects",
+"",
+"",
+0
+]
+],
+"Q57246": [
+[
+"Q464794",
+"Minkowski spacetime",
+"Minkowski-Raum",
+"",
+50
+],
+[
+"Q177596",
+"Minkowski diagram",
+"Minkowski-Diagramm",
+"",
+27
+],
+[
+"Q755092",
+"Minkowski inequality",
+"Minkowski-Ungleichung",
+"",
+27
+]
+],
+"Q44481": [
+[
+"Q199691",
+"Laplace transform",
+"Laplace-Transformierte",
+"",
+69
+],
+[
+"Q339444",
+"Laplace's equation",
+"Laplace-Gleichung",
+"",
+50
+],
+[
+"Q203484",
+"Laplace operator",
+"Laplace-Operator",
+"",
+46
+]
+],
+"Q47551": [
+[
+"Q727875",
+"Venus of Urbino",
+"Venus von Urbino",
+"",
+40
+],
+[
+"Q1123378",
+"Equestrian Portrait of Charles V",
+"Kaiser Karl V. nach der Schlacht bei Mühlberg",
+"",
+23
+],
+[
+"Q23922",
+"Woman with a Mirror",
+"Die Frau im Spiegel",
+"",
+18
+]
+],
+"Q122366": [
+[
+"Q181328",
+"Bernoulli's principle",
+"Strömung nach Bernoulli und Venturi",
+"",
+72
+],
+[
+"Q874375",
+"St. Petersburg paradox",
+"Sankt-Petersburg-Paradoxon",
+"",
+27
+],
+[
+"Q16928507",
+"Hydrodynamica",
+"Hydrodynamica",
+"",
+5
+]
+],
+"Q37463": [
+[
+"Q11448",
+"radioactivity",
+"Radioaktivität",
+"",
+99
+],
+[
+"Q183759",
+"piezoelectricity",
+"Piezoelektrizität",
+"",
+58
+]
+],
+"Q7604": [
+[
+"Q190573",
+"gamma function",
+"Gammafunktion",
+"",
+70
+],
+[
+"Q184871",
+"Euler's formula",
+"eulersche Formel",
+"",
+69
+],
+[
+"Q204819",
+"Euler's identity",
+"eulersche Identität",
+"",
+55
+]
+],
+"Q9440": [
+[
+"Q185255",
+"The Wedding at Cana",
+"Die Hochzeit zu Kana",
+"",
+32
+],
+[
+"Q1071495",
+"Villa Barbaro",
+"Villa Barbaro",
+"",
+19
+],
+[
+"Q16543332",
+"Lament over the Dead Christ",
+"Beweinung des toten Christus",
+"",
+4
+]
+],
+"Q122392": [
+[
+"Q185547",
+"binomial distribution",
+"Binomialverteilung",
+"",
+58
+],
+[
+"Q724944",
+"logarithmic spiral",
+"logarithmische Spirale",
+"",
+45
+],
+[
+"Q391371",
+"Bernoulli distribution",
+"Bernoulli-Verteilung",
+"",
+41
+]
+],
+"Q188663": [
+[
+"Q186875",
+"Mersenne prime",
+"Mersenne-Primzahl",
+"",
+59
+],
+[
+"Q6820536",
+"Mersenne's laws",
+"",
+"",
+6
+],
+[
+"Q18857163",
+"Harmonie universelle",
+"Harmonie universelle",
+"",
+5
+]
+],
+"Q42299": [
+[
+"Q205966",
+"Riemann hypothesis",
+"Riemannsche Vermutung",
+"",
+67
+],
+[
+"Q187235",
+"Riemann zeta function",
+"riemannsche Zeta-Funktion",
+"",
+59
+],
+[
+"Q697181",
+"Riemann integral",
+"Riemannsches Integral",
+"",
+46
+]
+],
+"Q181685": [
+[
+"Q188910",
+"Carnot cycle",
+"Carnot-Kreisprozess",
+"",
+53
+],
+[
+"Q1335241",
+"Carnot heat engine",
+"",
+"",
+22
+],
+[
+"Q2347139",
+"Carnot's theorem",
+"Theorem von Carnot",
+"",
+22
+]
+],
+"Q190772": [
+[
+"Q190453",
+"Poisson's ratio",
+"Poissonzahl",
+"",
+58
+],
+[
+"Q205692",
+"Poisson distribution",
+"Poisson-Verteilung",
+"",
+55
+],
+[
+"Q827688",
+"Poisson's equation",
+"Poisson-Gleichung",
+"",
+35
+]
+],
+"Q8814": [
+[
+"Q217847",
+"cauchy sequence",
+"Cauchy-Folge",
+"",
+52
+],
+[
+"Q190546",
+"Cauchy–Schwarz inequality",
+"Cauchy-Schwarzsche Ungleichung",
+"",
+51
+],
+[
+"Q622741",
+"Cauchy–Riemann equations",
+"Cauchy-Riemannsche partielle Differentialgleichungen",
+"",
+35
+]
+],
+"Q502": [
+[
+"Q192649",
+"The Red and the Black",
+"Rot und Schwarz",
+"",
+52
+],
+[
+"Q1165714",
+"The Charterhouse of Parma",
+"Die Kartause von Parma",
+"",
+33
+],
+[
+"Q2533282",
+"On Love",
+"Über die Liebe",
+"",
+14
+]
+],
+"Q41390": [
+[
+"Q200787",
+"Gödel's incompleteness theorems",
+"Gödelscher Unvollständigkeitssatz",
+"",
+59
+],
+[
+"Q1451046",
+"Gödel numbering",
+"Gödelnummer",
+"",
+21
+],
+[
+"Q902052",
+"Gödel's completeness theorem",
+"Gödelscher Vollständigkeitssatz",
+"",
+19
+]
+],
+"Q5599": [
+[
+"Q2653851",
+"The Elevation of the Cross",
+"Die Aufrichtung des Kreuzes",
+"",
+24
+],
+[
+"Q644936",
+"The Rape of the Daughters of Leucippus",
+"Der Raub der Töchter des Leukippos",
+"",
+21
+],
+[
+"Q2268524",
+"The Three Graces",
+"Die drei Grazien",
+"",
+18
+]
+],
+"Q81082": [
+[
+"Q203586",
+"Poincaré conjecture",
+"Poincaré-Vermutung",
+"",
+49
+],
+[
+"Q1066449",
+"Poincaré group",
+"Poincaré-Gruppe",
+"",
+27
+],
+[
+"Q226014",
+"Poincaré recurrence theorem",
+"Wiederkehrsatz",
+"",
+19
+]
+],
+"Q3327671": [
+[
+"Q205136",
+"Santiago de Compostela Cathedral",
+"Kathedrale von Santiago de Compostela",
+"",
+66
+],
+[
+"Q3397898",
+"Glory's Portico",
+"",
+"",
+20
+],
+[
+"Q20533485",
+"Choir of Master Mateo",
+"",
+"",
+3
+]
+],
+"Q309736": [
+[
+"Q911047",
+"Palazzo Medici Riccardi",
+"Palazzo Medici Riccardi",
+"",
+30
+],
+[
+"Q2287001",
+"Santissima Annunziata",
+"Santissima Annunziata",
+"",
+24
+],
+[
+"Q206365",
+"Villa Medici",
+"Villa Medici von Fiesole",
+"",
+14
+]
+],
+"Q244152": [
+[
+"Q208391",
+"Snell's law",
+"Snelliussches Brechungsgesetz",
+"",
+57
+],
+[
+"Q4332595",
+"Snell's window",
+"",
+"",
+13
+]
+],
+"Q9191": [
+[
+"Q731224",
+"Discourse on the Method",
+"Discours de la méthode",
+"",
+43
+],
+[
+"Q210113",
+"La Géométrie",
+"La Géométrie",
+"",
+22
+],
+[
+"Q1180645",
+"The Description of the Human Body",
+"De homine",
+"",
+3
+]
+],
+"Q307": [
+[
+"Q219207",
+"Galilean transformation",
+"Galilei-Transformation",
+"",
+42
+],
+[
+"Q1132975",
+"equations for a falling body",
+"",
+"",
+11
+]
+],
+"Q5598": [
+[
+"Q219831",
+"The Night Watch",
+"Die Nachtwache",
+"",
+59
+],
+[
+"Q766782",
+"The Jewish Bride",
+"Die Judenbraut",
+"",
+33
+],
+[
+"Q1167932",
+"Belshazzar's Feast",
+"Das Gastmahl des Belsazar",
+"",
+26
+]
+],
+"Q5586": [
+[
+"Q252485",
+"The Great Wave off Kanagawa",
+"Die große Welle vor Kanagawa",
+"",
+63
+],
+[
+"Q227494",
+"Thirty-six Views of Mount Fuji",
+"36 Ansichten des Berges Fuji",
+"",
+44
+],
+[
+"Q2717022",
+"The Dream of the Fisherman's Wife",
+"",
+"",
+34
+]
+],
+"Q5664": [
+[
+"Q249973",
+"Niccoline Chapel",
+"Cappella Niccolina",
+"",
+18
+],
+[
+"Q2378567",
+"Annunciation",
+"Verkündigung",
+"",
+14
+],
+[
+"Q1215809",
+"San Marco Altarpiece",
+"Altarbild von San Marco",
+"",
+12
+]
+],
+"Q11104": [
+[
+"Q264562",
+"Book of Optics",
+"Schatz der Optik",
+"",
+19
+],
+[
+"Q42195565",
+"Doubts Concerning Ptolemy",
+"",
+"",
+0
+]
+],
+"Q8753": [
+[
+"Q33580",
+"Fermi paradox",
+"Fermi-Paradoxon",
+"",
+72
+],
+[
+"Q274072",
+"Fermi–Dirac statistics",
+"Fermi-Dirac-Statistik",
+"",
+47
+],
+[
+"Q1073295",
+"Fermi's golden rule",
+"Fermis Goldene Regel",
+"",
+20
+]
+],
+"Q164384": [
+[
+"Q275565",
+"Kármán line",
+"Kármán-Linie",
+"",
+61
+],
+[
+"Q1044416",
+"Kármán vortex street",
+"Kármánsche Wirbelstraße",
+"",
+22
+]
+],
+"Q8755": [
+[
+"Q1882442",
+"MacLaurin series",
+"maclaurinsche Reihe",
+"",
+23
+],
+[
+"Q282023",
+"Euler–Maclaurin formula",
+"Euler-Maclaurin-Formel",
+"",
+23
+],
+[
+"Q1155313",
+"integral test for convergence",
+"Integralkriterium",
+"",
+20
+]
+],
+"Q177692": [
+[
+"Q338330",
+"Gallerie dell'Accademia",
+"Gallerie dell'Accademia",
+"",
+42
+],
+[
+"Q505574",
+"Villa Almerico Capra (La Rotonda)",
+"Villa Almerico Capra (La Rotonda)",
+"",
+39
+],
+[
+"Q713558",
+"Church of San Giorgio Maggiore",
+"San Giorgio Maggiore",
+"",
+29
+]
+],
+"Q6353": [
+[
+"Q309372",
+"Mercator projection",
+"Mercator-Projektion",
+"",
+56
+],
+[
+"Q6818052",
+"Mercator 1569 world map",
+"Mercator Weltkarte von 1569",
+"",
+5
+],
+[
+"Q111594648",
+"Mercator globe of the Earth (1541)",
+"Mercator-Erdglobus von 1541",
+"",
+2
+]
+],
+"Q214969": [
+[
+"Q374959",
+"Duhem–Quine thesis",
+"Duhem-Quine-These",
+"",
+18
+],
+[
+"Q621409",
+"Quine–McCluskey algorithm",
+"Verfahren nach Quine und McCluskey",
+"",
+17
+],
+[
+"Q107863149",
+"Quine–Putnam indispensability argument",
+"",
+"",
+8
+]
+],
+"Q57245": [
+[
+"Q426491",
+"regular prime",
+"reguläre Primzahl",
+"",
+19
+],
+[
+"Q1548483",
+"Kummer theory",
+"Kummertheorie",
+"",
+9
+],
+[
+"Q6443980",
+"Kummer's theorem",
+"Satz von Kummer",
+"",
+7
+]
+],
+"Q167654": [
+[
+"Q650635",
+"A Militiaman Holding a Berkemeyer, Known as the ‘Merry Drinker’",
+"Ein Schütze einen Berkemeyer haltend, bekannt als „Der fröhliche Trinker\"",
+"",
+19
+],
+[
+"Q965124",
+"Laughing Cavalier",
+"Der lachende Kavalier",
+"",
+17
+],
+[
+"Q3777363",
+"Portrait of a young man with a skull",
+"Junger Mann mit Totenkopf",
+"",
+15
+]
+],
+"Q534814": [
+[
+"Q1417553",
+"Libri Carolini",
+"Libri Carolini",
+"",
+13
+],
+[
+"Q478096",
+"Église de la Très-Sainte-Trinité de Germigny-des-Prés",
+"Kirche von Germigny-des-Prés",
+"",
+10
+],
+[
+"Q121160398",
+"Books of Charlemagne",
+"Werke Karls des Großen gegen die Synode",
+"",
+0
+]
+],
+"Q675619": [
+[
+"Q521619",
+"Palazzo Strozzi",
+"Palazzo Strozzi",
+"",
+32
+],
+[
+"Q3647651",
+"Bust of Filippo Strozzi",
+"Büste Filippo Strozzis",
+"",
+4
+],
+[
+"Q3647655",
+"Bust of Pietro Mellini",
+"Büste von Pietro Mellini",
+"",
+2
+]
+],
+"Q12658": [
+[
+"Q591214",
+"Ostwald process",
+"Ostwald-Verfahren",
+"",
+29
+],
+[
+"Q574236",
+"law of dilution",
+"Ostwaldsches Verdünnungsgesetz",
+"",
+18
+],
+[
+"Q903984",
+"Ostwald ripening",
+"Ostwald-Reifung",
+"",
+15
+]
+],
+"Q207534": [
+[
+"Q737851",
+"Banach–Tarski paradox",
+"Banach-Tarski-Paradoxon",
+"",
+34
+],
+[
+"Q926112",
+"Tarski's circle-squaring problem",
+"",
+"",
+12
+],
+[
+"Q574902",
+"Tarski's undefinability theorem",
+"Tarskis Undefinierbarkeitssatz",
+"",
+11
+]
+],
+"Q153224": [
+[
+"Q974605",
+"probability axioms",
+"Axiome der Wahrscheinlichkeitstheorie",
+"",
+36
+],
+[
+"Q1456811",
+"Kolmogorov complexity",
+"Kolmogorow-Komplexität",
+"",
+25
+],
+[
+"Q575766",
+"Kolmogorov–Smirnov test",
+"Kolmogorow-Smirnow-Test",
+"",
+25
+]
+],
+"Q214544": [
+[
+"Q586686",
+"Cavalieri's principle",
+"Prinzip von Cavalieri",
+"",
+26
+],
+[
+"Q42190373",
+"Geometria Indivisibilibus Continuorum Nova Quadam Ratione Promota",
+"",
+"",
+1
+],
+[
+"Q42188956",
+"Directorium Generale Uranometricum",
+"",
+"",
+0
+]
+],
+"Q65209": [
+[
+"Q587081",
+"Kolmogorov–Arnold–Moser theorem",
+"Kolmogorow-Arnold-Moser-Theorem",
+"",
+10
+],
+[
+"Q6967039",
+"Nash–Moser theorem",
+"",
+"",
+5
+]
+],
+"Q173746": [
+[
+"Q1349651",
+"Erdős–Straus conjecture",
+"Erdős-Straus-Vermutung",
+"",
+19
+],
+[
+"Q1349661",
+"Erdős–Borwein constant",
+"Erdős-Borwein-Konstante",
+"",
+18
+],
+[
+"Q931099",
+"Copeland–Erdős constant",
+"Copeland-Erdős-Zahl",
+"",
+15
+]
+],
+"Q918599": [
+[
+"Q608160",
+"Le miracle de Théophile",
+"",
+"",
+6
+],
+[
+"Q3089383",
+"Frère Denise",
+"",
+"",
+3
+],
+[
+"Q19135959",
+"La complainte d'outremer",
+"",
+"",
+1
+]
+],
+"Q83163": [
+[
+"Q2641368",
+"Landau–Ramanujan constant",
+"Landau-Ramanujan-Konstante",
+"",
+17
+],
+[
+"Q1441456",
+"Ramanujan's sum",
+"Ramanujansumme",
+"",
+14
+],
+[
+"Q2630765",
+"Ramanujan theta function",
+"Ramanujan-Thetafunktion",
+"",
+14
+]
+],
+"Q41402": [
+[
+"Q1760522",
+"Lansdowne Portrait",
+"George Washington (Lansdowne Portrait)",
+"",
+8
+],
+[
+"Q18592357",
+"John Jones of Frankley",
+"",
+"",
+0
+],
+[
+"Q18599051",
+"Mrs. Stephen Peabody",
+"",
+"",
+0
+]
+],
+"Q72599": [
+[
+"Q1064218",
+"Schur decomposition",
+"Schur-Zerlegung",
+"",
+15
+],
+[
+"Q1317813",
+"Schur's inequality",
+"Ungleichung von Schur",
+"",
+15
+],
+[
+"Q1816952",
+"Schur's lemma",
+"Lemma von Schur",
+"",
+15
+]
+],
+"Q186465": [
+[
+"Q60519967",
+"Schwinger effect",
+"Schwinger-Effekt",
+"",
+12
+],
+[
+"Q902575",
+"Lippmann–Schwinger equation",
+"Lippmann-Schwinger-Gleichung",
+"",
+10
+],
+[
+"Q1269302",
+"Schwinger–Dyson equation",
+"Dyson-Schwinger-Gleichungen",
+"",
+9
+]
+],
+"Q205863": [
+[
+"Q764831",
+"The Feast of Saint Nicholas",
+"Fest des hl.Nikolaus",
+"",
+12
+],
+[
+"Q653607",
+"Girl eating oysters",
+"Mädchen mit Austern.",
+"",
+9
+],
+[
+"Q1856045",
+"Wine is a Mocker",
+"Wein ist ein Spötter",
+"",
+7
+]
+],
+"Q76683": [
+[
+"Q815306",
+"Prandtl number",
+"Prandtl-Zahl",
+"",
+32
+],
+[
+"Q1424492",
+"Prandtl–Glauert singularity",
+"Prandtl–Glauert-Singularität",
+"",
+16
+],
+[
+"Q2510107",
+"magnetic Prandtl number",
+"magnetische Prandtl-Zahl",
+"",
+10
+]
+],
+"Q78448": [
+[
+"Q1627604",
+"Hopf fibration",
+"Hopf-Faserung",
+"",
+15
+],
+[
+"Q1627597",
+"Hopf algebra",
+"Hopf-Algebra",
+"",
+14
+],
+[
+"Q864313",
+"Hopf link",
+"Hopf-Verschlingung",
+"",
+13
+]
+],
+"Q449961": [
+[
+"Q1081902",
+"Bergamo Cathedral",
+"Dom zu Bergamo",
+"",
+16
+],
+[
+"Q2104946",
+"Filarete Door",
+"Portal des Filarete",
+"",
+4
+],
+[
+"Q131690481",
+"Faustina I and Antonino Pio medal, Museo Correr",
+"",
+"",
+1
+]
+],
+"Q23696": [
+[
+"Q2112083",
+"Clootcrans",
+"Stevinsches Gedankenexperiment",
+"",
+4
+],
+[
+"Q5244243",
+"De Beghinselen Der Weeghconst",
+"",
+"",
+3
+],
+[
+"Q4414473",
+"De Thiende",
+"",
+"",
+2
+]
+],
+"Q561916": [
+[
+"Q2146810",
+"The Skating Minister",
+"Reverend Robert Walker beim Schlittschuhlaufen",
+"",
+16
+],
+[
+"Q18511769",
+"E. Finley, Esquire",
+"",
+"",
+0
+]
+],
+"Q192488": [
+[
+"Q2265370",
+"The Battle of San Romano",
+"Schlacht von San Romano",
+"",
+19
+],
+[
+"Q2604153",
+"Funerary Monument to Sir John Hawkwood",
+"Reiterstandbild für Sir John Hawkwood",
+"",
+13
+],
+[
+"Q780466",
+"Saint George and the Dragon",
+"Heiliger Georg und der Drachen",
+"",
+10
+]
+],
+"Q538846": [
+[
+"Q2270905",
+"Poincaré–Birkhoff–Witt theorem",
+"Poincaré-Birkhoff-Witt-Satz",
+"",
+8
+],
+[
+"Q4916482",
+"Birkhoff polytope",
+"",
+"",
+5
+],
+[
+"Q17005116",
+"Birkhoff's representation theorem",
+"",
+"",
+3
+]
+],
+"Q33477": [
+[
+"Q29530",
+"Liberty Leading the People",
+"Die Freiheit führt das Volk",
+"",
+67
+],
+[
+"Q2290433",
+"The Massacre at Chios",
+"Massaker von Chios",
+"",
+29
+],
+[
+"Q23912",
+"A Young Tiger Playing with its Mother",
+"Junger Tiger spielt mit seiner Mutter",
+"",
+8
+]
+],
+"Q57283": [
+[
+"Q713084",
+"artinian ring",
+"artinscher Ring",
+"",
+17
+],
+[
+"Q776578",
+"Artin–Wedderburn theorem",
+"Satz von Artin-Wedderburn",
+"",
+16
+],
+[
+"Q2319635",
+"Artin's conjecture on primitive roots",
+"",
+"",
+13
+]
+],
+"Q4070503": [
+[
+"Q2389195",
+"Mother Armenia",
+"Mutter Armenien",
+"",
+38
+],
+[
+"Q3915253",
+"Erebuni Museum",
+"",
+"",
+19
+],
+[
+"Q1519076",
+"Sardarapat Memorial",
+"",
+"",
+16
+]
+],
+"Q2871505": [
+[
+"Q832351",
+"Gate of Peyrou",
+"Porte du Peyrou",
+"",
+15
+],
+[
+"Q2470077",
+"Château des évêques de Montpellier",
+"",
+"",
+3
+]
+],
+"Q60059": [
+[
+"Q2839792",
+"De vegetabilis et plantis libri septem",
+"De vegetabilis et plantis libri septem",
+"",
+3
+],
+[
+"Q5800837",
+"Secreta mulierum",
+"De secretis mulierum",
+"",
+3
+],
+[
+"Q71755022",
+"De homine",
+"De homine (Albertus Magnus)",
+"",
+2
+]
+],
+"Q1344809": [
+[
+"Q3058185",
+"Birnbaum–Orlicz space",
+"Birnbaum-Orlicz-Raum",
+"",
+8
+],
+[
+"Q1621180",
+"Orlicz–Pettis theorem",
+"Satz von Orlicz-Pettis",
+"",
+4
+],
+[
+"Q65083627",
+"Orlicz sequence space",
+"",
+"",
+1
+]
+],
+"Q65199": [
+[
+"Q1353916",
+"Kähler manifold",
+"Kählermannigfaltigkeit",
+"",
+13
+],
+[
+"Q1609490",
+"Kähler differential",
+"Kähler-Differential",
+"",
+6
+],
+[
+"Q3082377",
+"hyperkähler manifold",
+"Hyperkählermannigfaltigkeit",
+"",
+5
+]
+],
+"Q152817": [
+[
+"Q841893",
+"Desargues' theorem",
+"Satz von Desargues",
+"",
+28
+],
+[
+"Q3113838",
+"Desargues graph",
+"",
+"",
+9
+],
+[
+"Q15720456",
+"Desargues configuration",
+"",
+"",
+5
+]
+],
+"Q221043": [
+[
+"Q979440",
+"Annunciation with Saints Maxima and Ansanus",
+"Verkündigung mit den Heiligen Maxima und Ansanus",
+"",
+19
+],
+[
+"Q14790751",
+"Orsini Polyptych",
+"Polyptychon Orsini",
+"",
+8
+],
+[
+"Q3119488",
+"Commemoration of Guidoriccio Da Fogliano at the Siege of Montemassi",
+"Guidoriccio da Fogliano bei der Belagerung von Montemassi",
+"",
+6
+]
+],
+"Q148475": [
+[
+"Q24283",
+"The Bridge at Narni",
+"Brücke von Narni",
+"",
+10
+],
+[
+"Q18177816",
+"The road from Sèvres to Paris",
+"Der Weg nach Sèvres",
+"",
+9
+],
+[
+"Q5442918",
+"Femme Lisant",
+"Lesende Frau",
+"",
+9
+]
+],
+"Q191748": [
+[
+"Q20828882",
+"The fountain of youth",
+"Der Jungbrunnen",
+"",
+14
+],
+[
+"Q3235872",
+"The Three Graces",
+"Drei Grazien",
+"",
+11
+],
+[
+"Q3399390",
+"Portraits of Henry IV of Saxony and Catherine of Mecklenburg",
+"Porträts von Heinrich IV von Sachsen und Katharina von Mecklenburg",
+"",
+5
+]
+],
+"Q4224759": [
+[
+"Q3289683",
+"Marshal Baghramyan",
+"Marschall-Baghramjan-Station",
+"",
+17
+],
+[
+"Q4303720",
+"Moscow Cinema",
+"Moskau-Kino",
+"",
+16
+],
+[
+"Q16364230",
+"Statue The seller of water in Yerevan",
+"",
+"",
+2
+]
+],
+"Q1398957": [
+[
+"Q3333612",
+"Moore method",
+"",
+"",
+2
+]
+],
+"Q155376": [
+[
+"Q3605536",
+"Adoration of the Magi",
+"Anbetung der Könige",
+"",
+11
+],
+[
+"Q3539581",
+"Annunciation Triptych",
+"Verkündigungstriptychon",
+"",
+6
+],
+[
+"Q729197",
+"Bartolini Salimbeni Annunciation",
+"Bartolini Salimbeni-Verkündigung",
+"",
+5
+]
+],
+"Q37562": [
+[
+"Q735085",
+"David",
+"David",
+"",
+31
+],
+[
+"Q1636061",
+"Zuccone",
+"Zuccone oder Prophet Habakkuk",
+"",
+9
+],
+[
+"Q3826930",
+"Saint John the Evangelist",
+"Heiliger Johannes Evangelist",
+"",
+8
+]
+],
+"Q15792": [
+[
+"Q667202",
+"Maestà",
+"Maestà",
+"",
+20
+],
+[
+"Q948745",
+"Rucellai Madonna",
+"Madonna Rucellai",
+"",
+14
+],
+[
+"Q644734",
+"Gualino Madonna",
+"",
+"",
+8
+]
+],
+"Q306658": [
+[
+"Q97379854",
+"De syllogismis hypotheticis",
+"De syllogismis hypotheticis",
+"",
+1
+],
+[
+"Q131623331",
+"Quaestiones grammaticales",
+"",
+"",
+0
+],
+[
+"Q131623383",
+"Passio sancti Edmundi",
+"",
+"",
+0
+]
+],
+"Q150679": [
+[
+"Q3998985",
+"Charles I in Three Positions",
+"Dreifachporträt von Karl I.",
+"",
+14
+],
+[
+"Q3937485",
+"Charles I at the Hunt",
+"Karl I. auf der Jagd",
+"",
+12
+],
+[
+"Q11729456",
+"Jupiter and Antiope",
+"Jupiter und Antiope",
+"",
+7
+]
+],
+"Q1379714": [
+[
+"Q131546499",
+"Nozze gentilizie",
+"",
+"",
+1
+],
+[
+"Q131674332",
+"Coronation of Mary",
+"",
+"",
+1
+],
+[
+"Q131690603",
+"Madonna with Saints",
+"",
+"",
+1
+]
+],
+"Q128027": [
+[
+"Q51252",
+"Uffizi Gallery",
+"Uffizien",
+"",
+74
+],
+[
+"Q1645493",
+"Lives of the Most Excellent Painters, Sculptors, and Architects",
+"Lebensbeschreibungen der ausgezeichnetsten Maler, Bildhauer und Architekten",
+"",
+37
+],
+[
+"Q131674398",
+"The Incredulity of Saint Thomas",
+"",
+"",
+2
+]
+],
+"Q363296": [
+[
+"Q3979967",
+"Sainte Anne metterza et saints",
+"Heilige Anna selbdritt",
+"",
+2
+],
+[
+"Q131690528",
+"Madonna and Child from San Donato, Prato",
+"Madonna mit Kind von San Donato, Prato",
+"",
+1
+],
+[
+"Q131690538",
+"Madonna and Child with Saints",
+"Madonna mit Kind und Heiligen",
+"",
+1
+]
+],
+"Q929809": [
+[
+"Q3698244",
+"Crucifix of the Cathedral of Massa Marittima",
+"Kruzifix der Kathedrale von Massa Marittima",
+"",
+2
+],
+[
+"Q131690558",
+"Madonna and three saints",
+"",
+"",
+1
+]
+],
+"Q346502": [
+[
+"Q18573209",
+"Two Hounds",
+"zwei Jagdhunde",
+"",
+3
+],
+[
+"Q20092785",
+"Saint Jerome Meditating",
+"",
+"",
+3
+],
+[
+"Q131813159",
+"Return of Jacob with His Family",
+"",
+"",
+1
+]
+],
+"Q390098": [
+[
+"Q131937078",
+"Last Supper",
+"",
+"",
+1
+],
+[
+"Q18600087",
+"The Lamentation",
+"Beweinung Christi",
+"",
+1
+]
+],
+"Q366562": [
+[
+"Q3907521",
+"Saint Pancras Polyptych",
+"Hl. Pankratius-Polyptych",
+"",
+3
+],
+[
+"Q118591399",
+"Crucifixion with Saints",
+"Kreuzigung mit Heiligen (Poliptychon)",
+"",
+1
+],
+[
+"Q131543655",
+"Bigallo Triptych",
+"",
+"",
+1
+]
+],
+"Q1357686": [
+[
+"Q118512864",
+"Crucified Christ with Donors",
+"Kreuzigung",
+"",
+1
+],
+[
+"Q126008823",
+"Painted crucifix",
+"Bemaltes Kreuz",
+"",
+1
+],
+[
+"Q132397663",
+"Predella by Ugolino di Nerio",
+"Predella von Ugolino di Nerio",
+"",
+1
+]
+],
+"Q142999": [
+[
+"Q1235854",
+"Church History",
+"Kirchengeschichte",
+"",
+24
+],
+[
+"Q3675944",
+"Chronicon",
+"Chronicon",
+"",
+13
+],
+[
+"Q1134888",
+"Praeparatio evangelica",
+"Praeparatio evangelica",
+"",
+9
+]
+],
+"Q946420": [
+[
+"Q3842527",
+"Madonna and Child with Saints",
+"Madonna mit Kind und Heiligen",
+"",
+2
+],
+[
+"Q131450141",
+"Nativity",
+"",
+"",
+1
+],
+[
+"Q131501608",
+"Assumption of the Virgin and Saints",
+"",
+"",
+1
+]
+],
+"Q428771": [
+[
+"Q3404100",
+"The Testament of Cresseid",
+"",
+"",
+4
+],
+[
+"Q3928538",
+"The Tale of Orpheus and Erudices his Quene",
+"",
+"",
+2
+],
+[
+"Q7752226",
+"The Morall Fabillis of Esope the Phrygian",
+"",
+"",
+2
+]
+],
+"Q159592": [
+[
+"Q1358538",
+"Napier's bones",
+"Napiersche Rechenstäbchen",
+"",
+25
+],
+[
+"Q107644956",
+"Mirifici logarithmorum canonis descriptio",
+"",
+"",
+6
+],
+[
+"Q3428999",
+"Rabdology",
+"",
+"",
+2
+]
+],
+"Q538350": [
+[
+"Q3630741",
+"Self-portrait with the Colosseum",
+"Selbstporträt mit dem Kolosseum",
+"",
+6
+],
+[
+"Q4006177",
+"Man of Sorrows",
+"",
+"",
+4
+],
+[
+"Q17323990",
+"Christ as the Man of Sorrows",
+"",
+"",
+0
+]
+],
+"Q39837": [
+[
+"Q3675181",
+"The Incoherence of the Incoherence",
+"",
+"",
+15
+],
+[
+"Q28222009",
+"On the Harmony of Religions and Philosophy",
+"Die entscheidende Abhandlung",
+"",
+8
+],
+[
+"Q18643682",
+"Colliget",
+"Colliget",
+"",
+7
+]
+],
+"Q377375": [
+[
+"Q3698252",
+"Crucifix",
+"Kruzifix des Meisters von San Francesco",
+"",
+4
+],
+[
+"Q3698240",
+"Crucifix by the Master of San Francesco, Louvre",
+"Kruzifix des Meisters von San Francesco, Louvre",
+"",
+3
+],
+[
+"Q3698249",
+"Crucifix",
+"Kruzifix des Meisters von San Francesco",
+"",
+3
+]
+],
+"Q87620": [
+[
+"Q1067971",
+"De divina proportione",
+"",
+"",
+14
+],
+[
+"Q19321855",
+"Summa de arithmetica",
+"",
+"",
+12
+],
+[
+"Q3704129",
+"De ludo scachorum",
+"",
+"",
+7
+]
+],
+"Q287097": [
+[
+"Q764287",
+"Van der Waerden's theorem",
+"Satz von van der Waerden",
+"",
+10
+],
+[
+"Q7913892",
+"Van der Waerden number",
+"",
+"",
+5
+],
+[
+"Q3878705",
+"Van der Waerden notation",
+"",
+"",
+4
+]
+],
+"Q504949": [
+[
+"Q5561848",
+"The Tailor",
+"Der Schneider",
+"",
+9
+],
+[
+"Q28952741",
+"Portrait of Gian Gerolamo Grumelli (The Gentleman in Pink)",
+"",
+"",
+4
+],
+[
+"Q3937429",
+"Portrait of Pietro Secco Suardo",
+"",
+"",
+3
+]
+],
+"Q311766": [
+[
+"Q133482002",
+"Motets",
+"",
+"",
+0
+],
+[
+"Q133482342",
+"Le chapel des trois fleurs de lis",
+"",
+"",
+0
+],
+[
+"Q133482933",
+"Le dit de franc Gonthier",
+"",
+"",
+0
+]
+],
+"Q355903": [
+[
+"Q136684500",
+"Quaestiones in Metaphysicam",
+"",
+"",
+0
+],
+[
+"Q136684509",
+"Super VI° Metaphysicae",
+"",
+"",
+0
+],
+[
+"Q136684520",
+"Quaestiones in Physicam",
+"",
+"",
+0
+]
+],
+"Q164823": [
+[
+"Q19142017",
+"Trattato sul governo di Firenze",
+"",
+"",
+1
+],
+[
+"Q137529444",
+"De doctrina Aristotelis",
+"",
+"",
+0
+],
+[
+"Q137529639",
+"Sermons",
+"",
+"",
+0
+]
+],
+"Q171677": [
+[
+"Q4373704",
+"Opus Majus",
+"",
+"",
+11
+],
+[
+"Q26879382",
+"Summa Grammatica",
+"Summa Grammatica",
+"",
+1
+],
+[
+"Q137605043",
+"Compendium studii theologiae",
+"",
+"",
+0
+]
+],
+"Q314488": [
+[
+"Q6497811",
+"Laudatio florentinae urbis",
+"Laudatio florentinae urbis",
+"",
+2
+],
+[
+"Q115022617",
+"Isagogicon moralis disciplinae",
+"Isagogicon moralis discipline",
+"",
+0
+],
+[
+"Q125342526",
+"Dialogi ad Petrum Paulum Histrum",
+"Dialogi ad Petrum Paulum Histrum",
+"",
+0
+]
+],
+"Q538267": [
+[
+"Q138948497",
+"Geomancia",
+"",
+"",
+0
+],
+[
+"Q138948534",
+"De caelo",
+"",
+"",
+0
+],
+[
+"Q138948586",
+"Politica",
+"",
+"",
+0
+]
+],
+"Q12202948": [
+[
+"Q22685793",
+"Al-Sayf al-Saqil fi al-Radd ala Ibn Zafil",
+"",
+"",
+5
+],
+[
+"Q28717453",
+"Al-Durra al-Mudiyya fi al-Radd 'ala Ibn Taymiyya",
+"",
+"",
+2
+],
+[
+"Q141759991",
+"Al-Rasa'il al-Subkiyya fi al-Radd 'ala Ibn Taymiyya wa-Tilmidhihi Ibn Qayyim al-Jawziyya",
+"",
+"",
+0
+]
+],
+"Q132537": [
+[
+"Q650051",
+"nuclear bomb",
+"Atombombe",
+"",
+35
+]
+],
+"Q454925": [
+[
+"Q653679",
+"BBGKY hierarchy",
+"",
+"",
+11
+],
+[
+"Q1121027",
+"Krylov–Bogolyubov theorem",
+"",
+"",
+6
+],
+[
+"Q6439640",
+"Krylov–Bogoliubov averaging method",
+"",
+"",
+3
+]
+],
+"Q41585": [
+[
+"Q656645",
+"Hilbert's basis theorem",
+"Hilbertscher Basissatz",
+"",
+18
+],
+[
+"Q44275646",
+"Geometry and the Imagination",
+"",
+"",
+1
+]
+],
+"Q619": [
+[
+"Q845981",
+"De revolutionibus orbium coelestium",
+"De revolutionibus orbium coelestium",
+"",
+39
+],
+[
+"Q675765",
+"Commentariolus",
+"Commentariolus",
+"",
+17
+]
+],
+"Q227897": [
+[
+"Q793674",
+"Bernoulli differential equation",
+"bernoullische Differentialgleichung",
+"",
+31
+],
+[
+"Q4115573",
+"sophomore's dream",
+"Traum der Sophomores",
+"",
+17
+]
+],
+"Q103835": [
+[
+"Q898268",
+"Debye length",
+"Debye-Länge",
+"",
+23
+],
+[
+"Q901281",
+"Debye–Hückel equation",
+"Debye-Hückel-Gleichung",
+"",
+8
+]
+],
+"Q318769": [
+[
+"Q23908",
+"The Doge Alvise IV. Mocenigo on the Bucentaur near the Riva di Sant'Elena",
+"Der Doge Alvise IV. Mocenigo auf dem Bucintoro am Riva di Sant'Elena",
+"",
+5
+],
+[
+"Q111593419",
+"The Parlor of the Nuns at San Zaccaria",
+"Sprechzimmer der Nonnen im Kloster San Zaccaria",
+"",
+1
+],
+[
+"Q17334104",
+"A Regatta on the Grand Canal with the Rialto Bridge in Venice",
+"Regatta am Canal Grande mit der Rialto-Brücke in Venedig",
+"",
+0
+]
+],
+"Q284336": [
+[
+"Q37547",
+"astrophysics",
+"Astrophysik",
+"",
+113
+]
+],
+"Q78085": [
+[
+"Q4841293",
+"Baer group",
+"",
+"",
+3
+],
+[
+"Q65049711",
+"Baer function",
+"",
+"",
+2
+],
+[
+"Q4841299",
+"Baer–Suzuki theorem",
+"",
+"",
+1
+]
+],
+"Q84412": [
+[
+"Q7750557",
+"The Mass Psychology of Fascism",
+"Die Massenpsychologie des Faschismus",
+"",
+7
+],
+[
+"Q5274433",
+"Die Sexualität im Kulturkampf",
+"Die Sexualität im Kulturkampf",
+"",
+4
+],
+[
+"Q6646312",
+"Listen, Little Man!",
+"Rede an den kleinen Mann",
+"",
+4
+]
+],
+"Q124745907": [
+[
+"Q5940757",
+"The Tale of the Three Schoolfellows",
+"",
+"",
+3
+],
+[
+"Q56366023",
+"Haft-Bab-i Baba Sayyidna",
+"",
+"",
+2
+],
+[
+"Q123848399",
+"Dastur al-Munajjimin",
+"",
+"",
+0
+]
+],
+"Q461062": [
+[
+"Q5957229",
+"Al-Fakhri",
+"",
+"",
+2
+]
+],
+"Q57103": [
+[
+"Q6643302",
+"list of things named after Karl Weierstrass",
+"",
+"",
+3
+]
+],
+"Q77361": [
+[
+"Q1189744",
+"Pfaffian",
+"Pfaffsche Determinante",
+"",
+13
+],
+[
+"Q7179765",
+"Pfaffian constraint",
+"",
+"",
+4
+]
+],
+"Q302835": [
+[
+"Q1035674",
+"Tusi couple",
+"Cardanische Kreise",
+"",
+20
+],
+[
+"Q8071845",
+"Zij-i Ilkhani",
+"",
+"",
+13
+],
+[
+"Q7213770",
+"Akhlaq-i Nasiri",
+"",
+"",
+8
+]
+],
+"Q115466": [
+[
+"Q7636352",
+"Sullam al-sama'",
+"",
+"",
+4
+],
+[
+"Q27974349",
+"Risāla al-watar waʾl-jaib",
+"",
+"",
+0
+],
+[
+"Q42192959",
+"Miftah al-hisab",
+"",
+"",
+0
+]
+],
+"Q1370937": [
+[
+"Q937921",
+"Simson line",
+"Simsonsche Gerade",
+"",
+28
+],
+[
+"Q32631704",
+"The Elements of Euclid, viz. the first sixs books, together with eleventh and twelfh",
+"",
+"",
+0
+]
+],
+"Q451667": [
+[
+"Q944241",
+"Newton–Cotes formula",
+"Newton-Cotes-Formel",
+"",
+21
+]
+],
+"Q35900": [
+[
+"Q950135",
+"Solar Hijri calendar",
+"Iranischer Sonnenkalender",
+"",
+50
+],
+[
+"Q1059358",
+"Rubáiyát of Omar Khayyám",
+"",
+"",
+42
+]
+],
+"Q186202": [
+[
+"Q976734",
+"Ceiling fresco in the staircase of the Würzburg Residence",
+"Deckenfresko im Treppenhaus der Würzburger Residenz",
+"",
+3
+]
+],
+"Q544169": [
+[
+"Q1641182",
+"Prutenic Tables",
+"Prutenische Tafeln",
+"",
+15
+]
+],
+"Q433603": [
+[
+"Q7962508",
+"Walking on a Mountain Path in Spring",
+"",
+"",
+2
+]
+],
+"Q2080920": [
+[
+"Q8560311",
+"Disciplina clericalis",
+"Disciplina clericalis",
+"",
+6
+],
+[
+"Q111843233",
+"Liber adversus Iudaeos",
+"",
+"",
+1
+],
+[
+"Q131401056",
+"Prologus in tabulas astronomicas",
+"",
+"",
+0
+]
+],
+"Q336908": [
+[
+"Q9210889",
+"The Avenue at Middelharnis",
+"Allee von Middelharnis",
+"",
+7
+],
+[
+"Q17276182",
+"Landscape near Deventer",
+"",
+"",
+0
+],
+[
+"Q17276243",
+"Cottages in a Forest",
+"",
+"",
+0
+]
+],
+"Q1151481": [
+[
+"Q10938268",
+"at-Taḥṣīl",
+"",
+"",
+2
+]
+],
+"Q256541": [
+[
+"Q12901807",
+"Reules de garder et governer terres",
+"",
+"",
+1
+],
+[
+"Q117280900",
+"Le chasteau d'amour",
+"Le chasteau d'amour",
+"",
+0
+],
+[
+"Q131562349",
+"Summa Linconiensis super octo libris physicorum Aristotelis",
+"",
+"",
+0
+]
+],
+"Q80222": [
+[
+"Q15634298",
+"list of things named after Joseph-Louis Lagrange",
+"",
+"",
+4
+],
+[
+"Q25100963",
+"Mécanique analytique",
+"",
+"",
+4
+]
+],
+"Q15795": [
+[
+"Q16574873",
+"Madonna with child",
+"Madonna di sotto gli organi",
+"",
+2
+]
+],
+"Q17892": [
+[
+"Q21070481",
+"Ode to Aphrodite",
+"Ode an Aphrodite",
+"",
+16
+],
+[
+"Q17079267",
+"Sappho fr. 31 Voigt",
+"",
+"",
+5
+]
+],
+"Q864059": [
+[
+"Q17275804",
+"Portrait of Amélie Elisabeth of Hanau-Münzenberg",
+"Porträt der Amalie Elisabeth von Hanau-Münzenberg",
+"",
+0
+],
+[
+"Q17275805",
+"Portrait of Ernestine Yolande (1594-1663), Princess of Ligne",
+"",
+"",
+0
+],
+[
+"Q17275820",
+"Portrait of an officer, possibly Gaspard de Coligny (1584-1646)",
+"",
+"",
+0
+]
+],
+"Q335022": [
+[
+"Q19939106",
+"Archduke Leopold Wilhelm in his Gallery",
+"Erzherzogs Leopold Wilhelm in seiner Galerie in Brüssel",
+"",
+4
+],
+[
+"Q17275910",
+"The Fat Kitchen",
+"Kücheninterieur",
+"",
+0
+],
+[
+"Q17275911",
+"The Alchemist",
+"Der Alchemist",
+"",
+0
+]
+],
+"Q17040371": [
+[
+"Q17278655",
+"Zhao Youqin's π algorithm",
+"",
+"",
+3
+]
+],
+"Q4795396": [
+[
+"Q17324228",
+"Portrait of Jeremias de Decker, Poet in Amsterdam",
+"",
+"",
+0
+],
+[
+"Q17340195",
+"portrait of Dominicus Baudius (1561-1613)",
+"",
+"",
+0
+],
+[
+"Q17340199",
+"Portrait of Petrus Bertius, Professor at Leiden",
+"",
+"",
+0
+]
+],
+"Q956812": [
+[
+"Q17326684",
+"An Embassy Building in Pera",
+"",
+"",
+0
+],
+[
+"Q17326692",
+"The Grand Vizier Crossing the Atmeydanı (Horse Square)",
+"Der Zug des Großwesirs überquert den Ameydan",
+"",
+0
+],
+[
+"Q17326699",
+"Dervishes Sharing a Meal",
+"",
+"",
+0
+]
+],
+"Q724646": [
+[
+"Q17327376",
+"The players",
+"",
+"",
+0
+],
+[
+"Q18601326",
+"Company with Dancing Dog",
+"",
+"",
+0
+],
+[
+"Q18601711",
+"The Sleeping Officer",
+"",
+"",
+0
+]
+],
+"Q720941": [
+[
+"Q17331442",
+"Portrait of Barthélemy Aneau",
+"",
+"",
+0
+],
+[
+"Q17334144",
+"Portrait of a Man",
+"",
+"",
+0
+]
+],
+"Q2210937": [
+[
+"Q18510550",
+"Crucifixion with the Virgin Mary, St. John the Evangelist, and St. Mary Magdalene",
+"",
+"",
+0
+]
+],
+"Q516941": [
+[
+"Q18545686",
+"Landscape with Figures",
+"",
+"",
+0
+]
+],
+"Q504963": [
+[
+"Q131501756",
+"Polyptych for the Pisa Cathedral",
+"",
+"",
+1
+],
+[
+"Q18572967",
+"Crucifixion",
+"",
+"",
+1
+],
+[
+"Q18573012",
+"St. Peter",
+"Der heilige Petrus",
+"",
+1
+]
+],
+"Q312096": [
+[
+"Q18591108",
+"Unknown sitter",
+"",
+"",
+0
+]
+],
+"Q560872": [
+[
+"Q19125112",
+"Alcuni Opuscoli filosofici",
+"",
+"",
+1
+]
+],
+"Q73014": [
+[
+"Q26257548",
+"Astrodicticum simplex",
+"Astrodicticum simplex",
+"",
+1
+]
+],
+"Q310777": [
+[
+"Q65075128",
+"Livre de Politiques",
+"",
+"",
+1
+],
+[
+"Q126091015",
+"Livre de yconomique",
+"",
+"",
+0
+],
+[
+"Q126091243",
+"Questiones de spera",
+"",
+"",
+0
+]
+],
+"Q76365": [
+[
+"Q42188638",
+"De triangulis omnimodis",
+"",
+"",
+0
+],
+[
+"Q42189458",
+"Ephemerides",
+"",
+"",
+0
+]
+],
+"Q380647": [
+[
+"Q125874187",
+"Sententia de bona fortuna",
+"",
+"",
+0
+],
+[
+"Q125874248",
+"De differentia rhetoricae, ethicae et politicae",
+"",
+"",
+0
+],
+[
+"Q125874267",
+"Defensorium seu correctorium",
+"",
+"",
+0
+]
+],
+"Q19629001": [
+[
+"Q64666984",
+"Poem of Sidi Boushaki",
+"",
+"",
+14
+],
+[
+"Q43033365",
+"Zawiyet Sidi Boushaki",
+"",
+"",
+7
+],
+[
+"Q64586378",
+"Tafsir Sidi Boushaki",
+"",
+"",
+3
+]
+],
+"Q197461": [
+[
+"Q59168132",
+"Autumn colors on the Qiao and Hua mountains",
+"Autumn Colors on the Ch'iao and Hua Mountains",
+"",
+4
+],
+[
+"Q59198712",
+"Horse Herding in Autumn Countryside",
+"",
+"",
+2
+]
+],
+"Q45361363": [
+[
+"Q78843832",
+"The Pure Whiteness of Winter",
+"",
+"",
+0
+]
+],
+"Q18169087": [
+[
+"Q110798236",
+"Inno all'armonia",
+"Inno all'armonia",
+"",
+0
+],
+[
+"Q110798259",
+"Federico Barbarossa",
+"Federico Barbarossa",
+"",
+0
+],
+[
+"Q110798309",
+"Melodie storiche e intime",
+"Melodie storiche e intime",
+"",
+0
+]
+],
+"Q133267": [
+[
+"Q900905",
+"Ginzburg–Landau–Abrikosov–Gor'kov theory",
+"Ginsburg-Landau-Theorie",
+"",
+17
+],
+[
+"Q277967",
+"Landau quantization",
+"Landau-Niveau",
+"",
+15
+],
+[
+"Q675721",
+"Landau damping",
+"Landau-Dämpfung",
+"",
+12
+],
+[
+"Q1965801",
+"Course of Theoretical Physics",
+"Lehrbuch der theoretischen Physik",
+"",
+11
+],
+[
+"Q3258337",
+"Landau distribution",
+"Landauverteilung",
+"",
+11
+]
+],
+"Q14279": [
+[
+"Q728699",
+"Cassini oval",
+"Cassinische Kurve",
+"",
+30
+],
+[
+"Q508315",
+"Cassini Division",
+"Cassinische Teilung",
+"",
+23
+],
+[
+"Q3234583",
+"Cassini's laws",
+"",
+"",
+11
+]
+]
+}
+}

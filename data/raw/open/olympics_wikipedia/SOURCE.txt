@@ -1,0 +1,15 @@
+# Olympic individual medals, English Wikipedia medallist lists (CC BY-SA 4.0), read 2026-12-07 via index.php?action=render; extracted by scripts/olympics_wikipedia.py (RULES v1.78).
+# Replaces the Olympedia-derived olympics_galli dataset (licence unclarified). Medal rows only; relays, team and mixed events left out.
+# page|revision|timestamp
+List of Olympic medalists in Greco-Roman wrestling|1389103091|2026-12-01T21:04:13Z
+List of Olympic medalists in alpine skiing|1389000506|2026-12-01T07:50:04Z
+List of Olympic medalists in athletics (men)|1389076437|2026-12-01T17:50:46Z
+List of Olympic medalists in athletics (women)|1389103048|2026-12-01T21:03:53Z
+List of Olympic medalists in biathlon|1389000524|2026-12-01T07:50:11Z
+List of Olympic medalists in cross-country skiing|1389000545|2026-12-01T07:50:20Z
+List of Olympic medalists in freestyle wrestling|1389076510|2026-12-01T17:51:14Z
+List of Olympic medalists in gymnastics (men)|1389434490|2026-12-03T18:13:22Z
+List of Olympic medalists in gymnastics (women)|1389103094|2026-12-01T21:04:18Z
+List of Olympic medalists in judo|1389103113|2026-12-01T21:04:28Z
+List of Olympic medalists in swimming (men)|1389076580|2026-12-01T17:51:40Z
+List of Olympic medalists in swimming (women)|1389103163|2026-12-01T21:04:47Z

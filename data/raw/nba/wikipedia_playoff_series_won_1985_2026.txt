@@ -1,0 +1,458 @@
+1985;S;Boston Celtics;Cleveland Cavaliers;36-46
+1985;S;Philadelphia 76ers;Washington Bullets;40-42
+1985;S;Detroit Pistons;New Jersey Nets;42-40
+1985;S;Los Angeles Lakers;Phoenix Suns;36-46
+1985;S;Utah Jazz;Houston Rockets;48-34
+1985;S;Boston Celtics;Detroit Pistons;46-36
+1985;S;Philadelphia 76ers;Milwaukee Bucks;59-23
+1985;S;Los Angeles Lakers;Portland Trail Blazers;42-40
+1985;S;Boston Celtics;Philadelphia 76ers;58-24
+1985;S;Los Angeles Lakers;Denver Nuggets;52-30
+1985;S;Los Angeles Lakers;Boston Celtics;63-19
+1986;S;Boston Celtics;Chicago Bulls;30-52
+1986;S;Philadelphia 76ers;Washington Bullets;39-43
+1986;S;Los Angeles Lakers;San Antonio Spurs;35-47
+1986;S;Houston Rockets;Sacramento Kings;37-45
+1986;S;Boston Celtics;Atlanta Hawks;50-32
+1986;S;Los Angeles Lakers;Dallas Mavericks;44-38
+1986;S;Houston Rockets;Denver Nuggets;47-35
+1986;S;Boston Celtics;Milwaukee Bucks;57-25
+1986;S;Houston Rockets;Los Angeles Lakers;62-20
+1986;S;Boston Celtics;Houston Rockets;51-31
+1987;S;Boston Celtics;Chicago Bulls;40-42
+1987;S;Detroit Pistons;Washington Bullets;42-40
+1987;S;Los Angeles Lakers;Denver Nuggets;37-45
+1987;S;Houston Rockets;Portland Trail Blazers;49-33
+1987;S;Boston Celtics;Milwaukee Bucks;50-32
+1987;S;Detroit Pistons;Atlanta Hawks;57-25
+1987;S;Los Angeles Lakers;Golden State Warriors;42-40
+1987;S;Boston Celtics;Detroit Pistons;52-30
+1987;S;Los Angeles Lakers;Seattle SuperSonics;39-43
+1987;S;Los Angeles Lakers;Boston Celtics;59-23
+1988;S;Boston Celtics;New York Knicks;38-44
+1988;S;Detroit Pistons;Washington Bullets;38-44
+1988;S;Chicago Bulls;Cleveland Cavaliers;42-40
+1988;S;Los Angeles Lakers;San Antonio Spurs;31-51
+1988;S;Utah Jazz;Portland Trail Blazers;53-29
+1988;S;Boston Celtics;Atlanta Hawks;50-32
+1988;S;Detroit Pistons;Chicago Bulls;50-32
+1988;S;Los Angeles Lakers;Utah Jazz;47-35
+1988;S;Detroit Pistons;Boston Celtics;57-25
+1988;S;Los Angeles Lakers;Dallas Mavericks;53-29
+1988;S;Los Angeles Lakers;Detroit Pistons;54-28
+1989;S;Detroit Pistons;Boston Celtics;42-40
+1989;S;New York Knicks;Philadelphia 76ers;46-36
+1989;S;Chicago Bulls;Cleveland Cavaliers;57-25
+1989;S;Los Angeles Lakers;Portland Trail Blazers;39-43
+1989;S;Detroit Pistons;Milwaukee Bucks;49-33
+1989;S;Chicago Bulls;New York Knicks;52-30
+1989;S;Los Angeles Lakers;Seattle SuperSonics;47-35
+1989;S;Detroit Pistons;Chicago Bulls;47-35
+1989;S;Los Angeles Lakers;Phoenix Suns;55-27
+1989;S;Detroit Pistons;Los Angeles Lakers;57-25
+1990;S;Detroit Pistons;Indiana Pacers;42-40
+1990;S;Philadelphia 76ers;Cleveland Cavaliers;42-40
+1990;S;Chicago Bulls;Milwaukee Bucks;44-38
+1990;S;New York Knicks;Boston Celtics;52-30
+1990;S;Los Angeles Lakers;Houston Rockets;41-41
+1990;S;San Antonio Spurs;Denver Nuggets;43-39
+1990;S;Detroit Pistons;New York Knicks;45-37
+1990;S;Chicago Bulls;Philadelphia 76ers;53-29
+1990;S;Detroit Pistons;Chicago Bulls;55-27
+1990;S;Detroit Pistons;Portland Trail Blazers;59-23
+1991;S;Chicago Bulls;New York Knicks;39-43
+1991;S;Boston Celtics;Indiana Pacers;41-41
+1991;S;Detroit Pistons;Atlanta Hawks;43-39
+1991;S;Philadelphia 76ers;Milwaukee Bucks;48-34
+1991;S;Los Angeles Lakers;Houston Rockets;52-30
+1991;S;Utah Jazz;Phoenix Suns;55-27
+1991;S;Chicago Bulls;Philadelphia 76ers;44-38
+1991;S;Detroit Pistons;Boston Celtics;56-26
+1991;S;Los Angeles Lakers;Golden State Warriors;44-38
+1991;S;Chicago Bulls;Detroit Pistons;50-32
+1991;S;Los Angeles Lakers;Portland Trail Blazers;63-19
+1991;S;Chicago Bulls;Los Angeles Lakers;58-24
+1992;S;Chicago Bulls;Miami Heat;38-44
+1992;S;Boston Celtics;Indiana Pacers;40-42
+1992;S;New York Knicks;Detroit Pistons;48-34
+1992;S;Utah Jazz;Los Angeles Clippers;45-37
+1992;S;Seattle SuperSonics;Golden State Warriors;55-27
+1992;S;Chicago Bulls;New York Knicks;51-31
+1992;S;Utah Jazz;Seattle SuperSonics;47-35
+1992;S;Chicago Bulls;Cleveland Cavaliers;57-25
+1992;S;Chicago Bulls;Portland Trail Blazers;57-25
+1993;S;New York Knicks;Indiana Pacers;41-41
+1993;S;Chicago Bulls;Atlanta Hawks;43-39
+1993;S;Phoenix Suns;Los Angeles Lakers;39-43
+1993;S;Houston Rockets;Los Angeles Clippers;41-41
+1993;S;Seattle SuperSonics;Utah Jazz;47-35
+1993;S;San Antonio Spurs;Portland Trail Blazers;51-31
+1993;S;New York Knicks;Charlotte Hornets;44-38
+1993;S;Chicago Bulls;Cleveland Cavaliers;54-28
+1993;S;Phoenix Suns;San Antonio Spurs;49-33
+1993;S;Seattle SuperSonics;Houston Rockets;55-27
+1993;S;Chicago Bulls;New York Knicks;60-22
+1993;S;Phoenix Suns;Seattle SuperSonics;55-27
+1993;S;Chicago Bulls;Phoenix Suns;62-20
+1994;S;New York Knicks;New Jersey Nets;45-37
+1994;S;Chicago Bulls;Cleveland Cavaliers;47-35
+1994;S;Houston Rockets;Portland Trail Blazers;47-35
+1994;S;Phoenix Suns;Golden State Warriors;50-32
+1994;S;Utah Jazz;San Antonio Spurs;55-27
+1994;S;New York Knicks;Chicago Bulls;55-27
+1994;S;Houston Rockets;Phoenix Suns;56-26
+1994;S;Utah Jazz;Denver Nuggets;42-40
+1994;S;New York Knicks;Indiana Pacers;47-35
+1994;S;Houston Rockets;Utah Jazz;53-29
+1994;F;Houston Rockets;New York Knicks;57-25
+1995;S;Orlando Magic;Boston Celtics;35-47
+1995;S;New York Knicks;Cleveland Cavaliers;43-39
+1995;S;Chicago Bulls;Charlotte Hornets;50-32
+1995;S;San Antonio Spurs;Denver Nuggets;41-41
+1995;S;Phoenix Suns;Portland Trail Blazers;44-38
+1995;S;Houston Rockets;Utah Jazz;60-22
+1995;S;Orlando Magic;Chicago Bulls;47-35
+1995;S;San Antonio Spurs;Los Angeles Lakers;48-34
+1995;S;Houston Rockets;Phoenix Suns;59-23
+1995;S;Orlando Magic;Indiana Pacers;52-30
+1995;S;Houston Rockets;San Antonio Spurs;62-20
+1995;S;Houston Rockets;Orlando Magic;57-25
+1996;S;Chicago Bulls;Miami Heat;42-40
+1996;S;Orlando Magic;Detroit Pistons;46-36
+1996;S;New York Knicks;Cleveland Cavaliers;47-35
+1996;S;Seattle SuperSonics;Sacramento Kings;39-43
+1996;S;San Antonio Spurs;Phoenix Suns;41-41
+1996;S;Utah Jazz;Portland Trail Blazers;44-38
+1996;S;Houston Rockets;Los Angeles Lakers;53-29
+1996;S;Chicago Bulls;New York Knicks;47-35
+1996;S;Orlando Magic;Atlanta Hawks;46-36
+1996;S;Seattle SuperSonics;Houston Rockets;48-34
+1996;S;Utah Jazz;San Antonio Spurs;59-23
+1996;S;Chicago Bulls;Orlando Magic;60-22
+1996;S;Seattle SuperSonics;Utah Jazz;55-27
+1996;S;Chicago Bulls;Seattle SuperSonics;64-18
+1997;S;Chicago Bulls;Washington Bullets;44-38
+1997;S;New York Knicks;Charlotte Hornets;54-28
+1997;S;Utah Jazz;Los Angeles Clippers;36-46
+1997;S;Seattle SuperSonics;Phoenix Suns;40-42
+1997;S;Houston Rockets;Minnesota Timberwolves;40-42
+1997;S;Los Angeles Lakers;Portland Trail Blazers;49-33
+1997;S;Chicago Bulls;Atlanta Hawks;56-26
+1997;S;Utah Jazz;Los Angeles Lakers;56-26
+1997;S;Houston Rockets;Seattle SuperSonics;57-25
+1997;S;Chicago Bulls;Miami Heat;61-21
+1997;S;Utah Jazz;Houston Rockets;57-25
+1997;S;Chicago Bulls;Utah Jazz;64-18
+1998;S;Chicago Bulls;New Jersey Nets;43-39
+1998;S;New York Knicks;Miami Heat;55-27
+1998;S;Utah Jazz;Houston Rockets;41-41
+1998;S;Seattle SuperSonics;Minnesota Timberwolves;45-37
+1998;S;Los Angeles Lakers;Portland Trail Blazers;46-36
+1998;S;San Antonio Spurs;Phoenix Suns;56-26
+1998;S;Chicago Bulls;Charlotte Hornets;51-31
+1998;S;Utah Jazz;San Antonio Spurs;56-26
+1998;S;Los Angeles Lakers;Seattle SuperSonics;61-21
+1998;S;Chicago Bulls;Indiana Pacers;58-24
+1998;S;Utah Jazz;Los Angeles Lakers;61-21
+1998;S;Chicago Bulls;Utah Jazz;62-20
+1999;S;New York Knicks;Miami Heat;33-17
+1999;S;Philadelphia 76ers;Orlando Magic;33-17
+1999;S;San Antonio Spurs;Minnesota Timberwolves;25-25
+1999;S;Utah Jazz;Sacramento Kings;27-23
+1999;S;Los Angeles Lakers;Houston Rockets;31-19
+1999;S;New York Knicks;Atlanta Hawks;31-19
+1999;S;San Antonio Spurs;Los Angeles Lakers;31-19
+1999;S;New York Knicks;Indiana Pacers;33-17
+1999;S;San Antonio Spurs;Portland Trail Blazers;35-15
+1999;S;San Antonio Spurs;New York Knicks;27-23
+2000;S;New York Knicks;Toronto Raptors;45-37
+2000;S;Philadelphia 76ers;Charlotte Hornets;49-33
+2000;S;Los Angeles Lakers;Sacramento Kings;44-38
+2000;S;Utah Jazz;Seattle SuperSonics;45-37
+2000;S;Portland Trail Blazers;Minnesota Timberwolves;50-32
+2000;S;Phoenix Suns;San Antonio Spurs;53-29
+2000;S;New York Knicks;Miami Heat;52-30
+2000;S;Los Angeles Lakers;Phoenix Suns;53-29
+2000;S;Portland Trail Blazers;Utah Jazz;55-27
+2000;S;Los Angeles Lakers;Portland Trail Blazers;59-23
+2000;S;Los Angeles Lakers;Indiana Pacers;56-26
+2001;S;Philadelphia 76ers;Indiana Pacers;41-41
+2001;S;Charlotte Hornets;Miami Heat;50-32
+2001;S;San Antonio Spurs;Minnesota Timberwolves;47-35
+2001;S;Los Angeles Lakers;Portland Trail Blazers;50-32
+2001;S;Sacramento Kings;Phoenix Suns;51-31
+2001;S;Philadelphia 76ers;Toronto Raptors;47-35
+2001;S;San Antonio Spurs;Dallas Mavericks;53-29
+2001;S;Los Angeles Lakers;Sacramento Kings;55-27
+2001;S;Philadelphia 76ers;Milwaukee Bucks;52-30
+2001;S;Los Angeles Lakers;San Antonio Spurs;58-24
+2001;S;Los Angeles Lakers;Philadelphia 76ers;56-26
+2002;S;New Jersey Nets;Indiana Pacers;42-40
+2002;S;Charlotte Hornets;Orlando Magic;44-38
+2002;S;Sacramento Kings;Utah Jazz;44-38
+2002;S;San Antonio Spurs;Seattle SuperSonics;45-37
+2002;S;Los Angeles Lakers;Portland Trail Blazers;49-33
+2002;S;New Jersey Nets;Charlotte Hornets;44-38
+2002;S;Sacramento Kings;Dallas Mavericks;57-25
+2002;S;Los Angeles Lakers;San Antonio Spurs;58-24
+2002;S;New Jersey Nets;Boston Celtics;49-33
+2002;S;Los Angeles Lakers;Sacramento Kings;61-21
+2002;F;Los Angeles Lakers;New Jersey Nets;52-30
+2003;S;New Jersey Nets;Milwaukee Bucks;42-40
+2003;S;Philadelphia 76ers;New Orleans Hornets;47-35
+2003;S;San Antonio Spurs;Phoenix Suns;44-38
+2003;S;Sacramento Kings;Utah Jazz;47-35
+2003;S;Los Angeles Lakers;Minnesota Timberwolves;51-31
+2003;S;New Jersey Nets;Boston Celtics;44-38
+2003;S;San Antonio Spurs;Los Angeles Lakers;50-32
+2003;S;New Jersey Nets;Detroit Pistons;50-32
+2003;S;San Antonio Spurs;Dallas Mavericks;60-22
+2003;F;San Antonio Spurs;New Jersey Nets;49-33
+2004;S;New Jersey Nets;New York Knicks;39-43
+2004;S;Miami Heat;New Orleans Hornets;41-41
+2004;S;Minnesota Timberwolves;Denver Nuggets;43-39
+2004;S;Los Angeles Lakers;Houston Rockets;45-37
+2004;S;San Antonio Spurs;Memphis Grizzlies;50-32
+2004;S;Sacramento Kings;Dallas Mavericks;52-30
+2004;S;Minnesota Timberwolves;Sacramento Kings;55-27
+2004;S;Los Angeles Lakers;San Antonio Spurs;57-25
+2004;S;Los Angeles Lakers;Minnesota Timberwolves;58-24
+2005;S;Miami Heat;New Jersey Nets;42-40
+2005;S;Detroit Pistons;Philadelphia 76ers;43-39
+2005;S;Washington Wizards;Chicago Bulls;47-35
+2005;S;Phoenix Suns;Memphis Grizzlies;45-37
+2005;S;San Antonio Spurs;Denver Nuggets;49-33
+2005;S;Miami Heat;Washington Wizards;45-37
+2005;S;Detroit Pistons;Indiana Pacers;44-38
+2005;S;Phoenix Suns;Dallas Mavericks;58-24
+2005;S;San Antonio Spurs;Seattle SuperSonics;52-30
+2005;S;Detroit Pistons;Miami Heat;59-23
+2005;S;San Antonio Spurs;Phoenix Suns;62-20
+2005;S;San Antonio Spurs;Detroit Pistons;54-28
+2006;S;Detroit Pistons;Milwaukee Bucks;40-42
+2006;S;Miami Heat;Chicago Bulls;41-41
+2006;S;New Jersey Nets;Indiana Pacers;41-41
+2006;S;Cleveland Cavaliers;Washington Wizards;42-40
+2006;S;San Antonio Spurs;Sacramento Kings;44-38
+2006;S;Phoenix Suns;Los Angeles Lakers;45-37
+2006;S;Los Angeles Clippers;Denver Nuggets;44-38
+2006;S;Detroit Pistons;Cleveland Cavaliers;50-32
+2006;S;Miami Heat;New Jersey Nets;49-33
+2006;S;Phoenix Suns;Los Angeles Clippers;47-35
+2006;S;Miami Heat;Detroit Pistons;64-18
+2006;S;Miami Heat;Dallas Mavericks;60-22
+2007;S;Detroit Pistons;Orlando Magic;40-42
+2007;S;Cleveland Cavaliers;Washington Wizards;41-41
+2007;S;New Jersey Nets;Toronto Raptors;47-35
+2007;S;Golden State Warriors;Dallas Mavericks;67-15
+2007;S;Phoenix Suns;Los Angeles Lakers;42-40
+2007;S;San Antonio Spurs;Denver Nuggets;45-37
+2007;S;Utah Jazz;Houston Rockets;52-30
+2007;S;Detroit Pistons;Chicago Bulls;49-33
+2007;S;Cleveland Cavaliers;New Jersey Nets;41-41
+2007;S;San Antonio Spurs;Phoenix Suns;61-21
+2007;S;Utah Jazz;Golden State Warriors;42-40
+2007;S;Cleveland Cavaliers;Detroit Pistons;53-29
+2007;S;San Antonio Spurs;Utah Jazz;51-31
+2007;S;San Antonio Spurs;Cleveland Cavaliers;50-32
+2008;S;Boston Celtics;Atlanta Hawks;37-45
+2008;S;Detroit Pistons;Philadelphia 76ers;40-42
+2008;S;Orlando Magic;Toronto Raptors;41-41
+2008;S;Cleveland Cavaliers;Washington Wizards;43-39
+2008;S;Los Angeles Lakers;Denver Nuggets;50-32
+2008;S;New Orleans Hornets;Dallas Mavericks;51-31
+2008;S;San Antonio Spurs;Phoenix Suns;55-27
+2008;S;Utah Jazz;Houston Rockets;55-27
+2008;S;Boston Celtics;Cleveland Cavaliers;45-37
+2008;S;Detroit Pistons;Orlando Magic;52-30
+2008;S;Los Angeles Lakers;Utah Jazz;54-28
+2008;S;San Antonio Spurs;New Orleans Hornets;56-26
+2008;S;Boston Celtics;Detroit Pistons;59-23
+2008;S;Los Angeles Lakers;San Antonio Spurs;56-26
+2008;S;Boston Celtics;Los Angeles Lakers;57-25
+2009;S;Cleveland Cavaliers;Detroit Pistons;39-43
+2009;S;Boston Celtics;Chicago Bulls;41-41
+2009;S;Orlando Magic;Philadelphia 76ers;41-41
+2009;S;Atlanta Hawks;Miami Heat;43-39
+2009;S;Los Angeles Lakers;Utah Jazz;48-34
+2009;S;Denver Nuggets;New Orleans Hornets;49-33
+2009;S;Dallas Mavericks;San Antonio Spurs;54-28
+2009;S;Houston Rockets;Portland Trail Blazers;54-28
+2009;S;Cleveland Cavaliers;Atlanta Hawks;47-35
+2009;S;Orlando Magic;Boston Celtics;62-20
+2009;S;Los Angeles Lakers;Houston Rockets;53-29
+2009;S;Denver Nuggets;Dallas Mavericks;50-32
+2009;S;Orlando Magic;Cleveland Cavaliers;66-16
+2009;S;Los Angeles Lakers;Denver Nuggets;54-28
+2009;S;Los Angeles Lakers;Orlando Magic;59-23
+2010;S;Cleveland Cavaliers;Chicago Bulls;41-41
+2010;S;Orlando Magic;Charlotte Bobcats;44-38
+2010;S;Atlanta Hawks;Milwaukee Bucks;46-36
+2010;S;Boston Celtics;Miami Heat;47-35
+2010;S;Los Angeles Lakers;Oklahoma City Thunder;50-32
+2010;S;San Antonio Spurs;Dallas Mavericks;55-27
+2010;S;Phoenix Suns;Portland Trail Blazers;50-32
+2010;S;Utah Jazz;Denver Nuggets;53-29
+2010;S;Boston Celtics;Cleveland Cavaliers;61-21
+2010;S;Orlando Magic;Atlanta Hawks;53-29
+2010;S;Los Angeles Lakers;Utah Jazz;53-29
+2010;S;Phoenix Suns;San Antonio Spurs;50-32
+2010;S;Boston Celtics;Orlando Magic;59-23
+2010;S;Los Angeles Lakers;Phoenix Suns;54-28
+2010;S;Los Angeles Lakers;Boston Celtics;50-32
+2011;S;Miami Heat;Philadelphia 76ers;41-41
+2011;S;Boston Celtics;New York Knicks;42-40
+2011;S;Atlanta Hawks;Orlando Magic;52-30
+2011;S;Los Angeles Lakers;New Orleans Hornets;46-36
+2011;S;Dallas Mavericks;Portland Trail Blazers;48-34
+2011;S;Oklahoma City Thunder;Denver Nuggets;50-32
+2011;S;Miami Heat;Boston Celtics;56-26
+2011;S;Dallas Mavericks;Los Angeles Lakers;57-25
+2011;S;Oklahoma City Thunder;Memphis Grizzlies;46-36
+2011;S;Miami Heat;Chicago Bulls;62-20
+2011;S;Dallas Mavericks;Oklahoma City Thunder;55-27
+2011;S;Dallas Mavericks;Miami Heat;58-24
+2012;S;Philadelphia 76ers;Chicago Bulls;50-16
+2012;S;Miami Heat;New York Knicks;36-30
+2012;S;Boston Celtics;Atlanta Hawks;40-26
+2012;S;San Antonio Spurs;Utah Jazz;36-30
+2012;S;Oklahoma City Thunder;Dallas Mavericks;36-30
+2012;S;Los Angeles Lakers;Denver Nuggets;38-28
+2012;S;Los Angeles Clippers;Memphis Grizzlies;41-25
+2012;S;Miami Heat;Indiana Pacers;42-24
+2012;S;Boston Celtics;Philadelphia 76ers;35-31
+2012;S;San Antonio Spurs;Los Angeles Clippers;40-26
+2012;S;Oklahoma City Thunder;Los Angeles Lakers;41-25
+2012;S;Miami Heat;Boston Celtics;39-27
+2012;S;Oklahoma City Thunder;San Antonio Spurs;50-16
+2012;S;Miami Heat;Oklahoma City Thunder;47-19
+2013;S;Miami Heat;Milwaukee Bucks;38-44
+2013;S;New York Knicks;Boston Celtics;41-40
+2013;S;Chicago Bulls;Brooklyn Nets;49-33
+2013;S;Oklahoma City Thunder;Houston Rockets;45-37
+2013;S;San Antonio Spurs;Los Angeles Lakers;45-37
+2013;S;Golden State Warriors;Denver Nuggets;57-25
+2013;S;Miami Heat;Chicago Bulls;45-37
+2013;S;San Antonio Spurs;Golden State Warriors;47-35
+2013;S;Miami Heat;Indiana Pacers;49-32
+2013;S;San Antonio Spurs;Memphis Grizzlies;56-26
+2013;S;Miami Heat;San Antonio Spurs;58-24
+2014;S;Miami Heat;Charlotte Bobcats;43-39
+2014;S;Brooklyn Nets;Toronto Raptors;48-34
+2014;S;San Antonio Spurs;Dallas Mavericks;49-33
+2014;S;Oklahoma City Thunder;Memphis Grizzlies;50-32
+2014;S;Los Angeles Clippers;Golden State Warriors;51-31
+2014;S;Miami Heat;Brooklyn Nets;44-38
+2014;S;San Antonio Spurs;Portland Trail Blazers;54-28
+2014;S;Oklahoma City Thunder;Los Angeles Clippers;57-25
+2014;S;Miami Heat;Indiana Pacers;56-26
+2014;S;San Antonio Spurs;Oklahoma City Thunder;59-23
+2014;S;San Antonio Spurs;Miami Heat;54-28
+2015;S;Atlanta Hawks;Brooklyn Nets;38-44
+2015;S;Cleveland Cavaliers;Boston Celtics;40-42
+2015;S;Chicago Bulls;Milwaukee Bucks;41-41
+2015;S;Golden State Warriors;New Orleans Pelicans;45-37
+2015;S;Houston Rockets;Dallas Mavericks;50-32
+2015;S;Los Angeles Clippers;San Antonio Spurs;55-27
+2015;S;Atlanta Hawks;Washington Wizards;46-36
+2015;S;Cleveland Cavaliers;Chicago Bulls;50-32
+2015;S;Golden State Warriors;Memphis Grizzlies;55-27
+2015;S;Houston Rockets;Los Angeles Clippers;56-26
+2015;S;Cleveland Cavaliers;Atlanta Hawks;60-22
+2015;S;Golden State Warriors;Houston Rockets;56-26
+2015;S;Golden State Warriors;Cleveland Cavaliers;53-29
+2016;S;Cleveland Cavaliers;Detroit Pistons;44-38
+2016;S;Miami Heat;Charlotte Hornets;48-34
+2016;S;Golden State Warriors;Houston Rockets;41-41
+2016;S;San Antonio Spurs;Memphis Grizzlies;42-40
+2016;S;Oklahoma City Thunder;Dallas Mavericks;42-40
+2016;S;Cleveland Cavaliers;Atlanta Hawks;48-34
+2016;S;Golden State Warriors;Portland Trail Blazers;44-38
+2016;S;Oklahoma City Thunder;San Antonio Spurs;67-15
+2016;S;Cleveland Cavaliers;Toronto Raptors;56-26
+2016;S;Golden State Warriors;Oklahoma City Thunder;55-27
+2016;S;Cleveland Cavaliers;Golden State Warriors;73-9
+2017;S;Cleveland Cavaliers;Indiana Pacers;42-40
+2017;S;Golden State Warriors;Portland Trail Blazers;41-41
+2017;S;San Antonio Spurs;Memphis Grizzlies;43-39
+2017;S;Houston Rockets;Oklahoma City Thunder;47-35
+2017;S;Cleveland Cavaliers;Toronto Raptors;51-31
+2017;S;Golden State Warriors;Utah Jazz;51-31
+2017;S;San Antonio Spurs;Houston Rockets;55-27
+2017;S;Cleveland Cavaliers;Boston Celtics;53-29
+2017;S;Golden State Warriors;San Antonio Spurs;61-21
+2017;S;Golden State Warriors;Cleveland Cavaliers;51-31
+2018;S;Cleveland Cavaliers;Indiana Pacers;48-34
+2018;S;Houston Rockets;Minnesota Timberwolves;47-35
+2018;S;Golden State Warriors;San Antonio Spurs;47-35
+2018;S;New Orleans Pelicans;Portland Trail Blazers;49-33
+2018;S;Cleveland Cavaliers;Toronto Raptors;59-23
+2018;S;Houston Rockets;Utah Jazz;48-34
+2018;S;Golden State Warriors;New Orleans Pelicans;48-34
+2018;S;Cleveland Cavaliers;Boston Celtics;55-27
+2018;S;Golden State Warriors;Houston Rockets;65-17
+2018;S;Golden State Warriors;Cleveland Cavaliers;50-32
+2019;S;Milwaukee Bucks;Detroit Pistons;41-41
+2019;S;Golden State Warriors;Los Angeles Clippers;48-34
+2019;S;Denver Nuggets;San Antonio Spurs;48-34
+2019;S;Houston Rockets;Utah Jazz;50-32
+2019;S;Milwaukee Bucks;Boston Celtics;49-33
+2019;S;Golden State Warriors;Houston Rockets;53-29
+2019;S;Golden State Warriors;Portland Trail Blazers;53-29
+2020;S;Milwaukee Bucks;Orlando Magic;33-40
+2020;S;Miami Heat;Indiana Pacers;45-28
+2020;S;Los Angeles Lakers;Portland Trail Blazers;35-39
+2020;S;Denver Nuggets;Utah Jazz;44-28
+2020;S;Houston Rockets;Oklahoma City Thunder;44-28
+2020;S;Miami Heat;Milwaukee Bucks;56-17
+2020;S;Los Angeles Lakers;Houston Rockets;44-28
+2020;S;Denver Nuggets;Los Angeles Clippers;49-23
+2020;S;Miami Heat;Boston Celtics;48-24
+2020;S;Los Angeles Lakers;Denver Nuggets;46-27
+2020;S;Los Angeles Lakers;Miami Heat;44-29
+2021;S;Philadelphia 76ers;Washington Wizards;34-38
+2021;S;Brooklyn Nets;Boston Celtics;36-36
+2021;S;Milwaukee Bucks;Miami Heat;40-32
+2021;S;Phoenix Suns;Los Angeles Lakers;42-30
+2021;S;Denver Nuggets;Portland Trail Blazers;42-30
+2021;S;Milwaukee Bucks;Brooklyn Nets;48-24
+2021;S;Phoenix Suns;Denver Nuggets;47-25
+2021;S;Milwaukee Bucks;Atlanta Hawks;41-31
+2021;S;Phoenix Suns;Los Angeles Clippers;47-25
+2021;S;Milwaukee Bucks;Phoenix Suns;51-21
+2022;S;Miami Heat;Atlanta Hawks;43-39
+2022;S;Milwaukee Bucks;Chicago Bulls;46-36
+2022;S;Phoenix Suns;New Orleans Pelicans;36-46
+2022;S;Golden State Warriors;Denver Nuggets;48-34
+2022;S;Dallas Mavericks;Utah Jazz;49-33
+2022;S;Miami Heat;Philadelphia 76ers;51-31
+2022;S;Dallas Mavericks;Phoenix Suns;64-18
+2022;S;Golden State Warriors;Memphis Grizzlies;56-26
+2022;S;Golden State Warriors;Dallas Mavericks;52-30
+2022;S;Golden State Warriors;Boston Celtics;51-31
+2023;S;Miami Heat;Milwaukee Bucks;58-24
+2023;S;Philadelphia 76ers;Brooklyn Nets;45-37
+2023;S;Denver Nuggets;Minnesota Timberwolves;42-40
+2023;S;Los Angeles Lakers;Memphis Grizzlies;51-31
+2023;S;Golden State Warriors;Sacramento Kings;48-34
+2023;S;Phoenix Suns;Los Angeles Clippers;44-38
+2023;S;Miami Heat;New York Knicks;47-35
+2023;S;Denver Nuggets;Phoenix Suns;45-37
+2023;S;Los Angeles Lakers;Golden State Warriors;44-38
+2023;S;Miami Heat;Boston Celtics;57-25
+2023;S;Denver Nuggets;Los Angeles Lakers;43-39
+2023;S;Denver Nuggets;Miami Heat;44-38
+2024;S;Oklahoma City Thunder;New Orleans Pelicans;49-33
+2024;S;Denver Nuggets;Los Angeles Lakers;47-35
+2024;S;Dallas Mavericks;Los Angeles Clippers;51-31
+2024;S;Dallas Mavericks;Oklahoma City Thunder;57-25
+2024;S;Dallas Mavericks;Minnesota Timberwolves;56-26
+2025;S;Oklahoma City Thunder;Memphis Grizzlies;48-34
+2025;S;Golden State Warriors;Houston Rockets;52-30
+2025;S;Denver Nuggets;Los Angeles Clippers;50-32
+2025;S;Oklahoma City Thunder;Denver Nuggets;50-32
+2025;S;Oklahoma City Thunder;Minnesota Timberwolves;49-33
+2025;S;Oklahoma City Thunder;Indiana Pacers;50-32
+2026;S;Oklahoma City Thunder;Phoenix Suns;45-37
+2026;S;Los Angeles Lakers;Houston Rockets;52-30
+2026;S;Oklahoma City Thunder;Los Angeles Lakers;53-29

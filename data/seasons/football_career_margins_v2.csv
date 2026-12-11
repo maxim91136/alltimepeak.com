@@ -1,0 +1,74 @@
+# Top-scorer title seasons with the best other scorer (METRICS v2.14). shared=1 means a shared title (margin 0).
+# Sources, read 2026-12-04: RSSSF season pages (duit69/70/72/73/80/81/84, su72-77, col51/52, arg78, zwit89) and RSSSF nedtops (Netherlands top scorers 1-3);
+# English Wikipedia season pages "Top goalscorers" tables (Serie A, French Division 1, La Liga 1950s, Primeira Divisão 1972-73, MLS 2025/2026, Saudi Pro League, Ekstraklasa 2009-10; rev ids in the source column).
+# Shared titles from football_career_titles_v1.csv need no lookup. Modern top-5 seasons are derived in the script from data/raw/football/top5_scorers_1995_2025.txt.
+# Not found (left out, METRICS v2.14): Eusébio POR 1963-64 1964-65 1966-67 1967-68 1969-70 (pt.wikipedia lists only the winner); Keegan ENG 1981-82 (de.wikipedia lists only the winner); Pelé Paulista 1960-1965 1969 1973 (no scorer list on pt.wikipedia) and 1957 (pt.wikipedia 1957 page lists Fifi 17 as top scorer, in conflict with the title; left out).
+player,league,season,own,second,shared,source
+Alfredo Di Stéfano,COL,1951,31,30,0,RSSSF col51
+Alfredo Di Stéfano,COL,1952,19,18,0,RSSSF col52
+Alfredo Di Stéfano,ESP,1953-54,27,23,0,WP 1953–54 La Liga rev 1367990003
+Alfredo Di Stéfano,ESP,1955-56,24,23,0,WP 1955–56 La Liga rev 1337764010
+Alfredo Di Stéfano,ESP,1956-57,31,18,0,WP 1956–57 La Liga rev 1368049849
+Alfredo Di Stéfano,ESP,1957-58,,,1,shared
+Alfredo Di Stéfano,ESP,1958-59,23,21,0,WP 1958–59 La Liga rev 1337764038
+Omar Sívori,ITA,1959-60,28,26,0,WP 1959–60 Serie A rev 1367210711
+Eusébio,POR,1965-66,,,1,shared
+Eusébio,POR,1972-73,40,21,0,WP 1972–73 Primeira Divisão rev 1359484564
+Flórián Albert,HUN,1961,,,1,shared
+George Best,ENG,1967-68,,,1,shared
+Gianni Rivera,ITA,1972-73,,,1,shared
+Gerd Müller,GER,1966-67,,,1,shared
+Gerd Müller,GER,1968-69,30,23,0,RSSSF duit69
+Gerd Müller,GER,1969-70,38,20,0,RSSSF duit70
+Gerd Müller,GER,1971-72,40,22,0,RSSSF duit72
+Gerd Müller,GER,1972-73,36,28,0,RSSSF duit73
+Gerd Müller,GER,1973-74,,,1,shared
+Gerd Müller,GER,1977-78,,,1,shared
+Johan Cruyff,NED,1966-67,33,24,0,RSSSF nedtops
+Johan Cruyff,NED,1971-72,25,20,0,RSSSF nedtops
+Oleh Blokhin,URS,1972,14,13,0,RSSSF su72
+Oleh Blokhin,URS,1973,18,16,0,RSSSF su73
+Oleh Blokhin,URS,1974,20,16,0,RSSSF su74
+Oleh Blokhin,URS,1975,18,13,0,RSSSF su75
+Oleh Blokhin,URS,1977,17,14,0,RSSSF su77
+Karl-Heinz Rummenigge,GER,1979-80,26,21,0,RSSSF duit80
+Karl-Heinz Rummenigge,GER,1980-81,29,27,0,RSSSF duit81
+Karl-Heinz Rummenigge,GER,1983-84,25,21,0,RSSSF duit84
+Karl-Heinz Rummenigge,SUI,1988-89,18,13,0,RSSSF zwit89
+Paolo Rossi,ITA,1977-78,24,16,0,WP 1977–78 Serie A rev 1388253296
+Michel Platini,ITA,1982-83,16,15,0,WP 1982–83 Serie A rev 1367210842
+Michel Platini,ITA,1983-84,20,19,0,WP 1983–84 Serie A rev 1367210850
+Michel Platini,ITA,1984-85,18,17,0,WP 1984–85 Serie A rev 1388253300
+Marco van Basten,NED,1983-84,28,23,0,RSSSF nedtops
+Marco van Basten,NED,1984-85,22,21,0,RSSSF nedtops
+Marco van Basten,NED,1985-86,37,24,0,RSSSF nedtops
+Marco van Basten,NED,1986-87,31,25,0,RSSSF nedtops
+Marco van Basten,ITA,1989-90,19,17,0,WP 1989–90 Serie A rev 1388253320
+Marco van Basten,ITA,1991-92,25,18,0,WP 1991–92 Serie A rev 1379060095
+Jean-Pierre Papin,FRA,1987-88,19,17,0,WP 1987–88 French Division 1 rev 1373574962
+Jean-Pierre Papin,FRA,1988-89,22,18,0,WP 1988–89 French Division 1 rev 1367097539
+Jean-Pierre Papin,FRA,1989-90,30,18,0,WP 1989–90 French Division 1 rev 1375247770
+Jean-Pierre Papin,FRA,1990-91,23,15,0,WP 1990–91 French Division 1 rev 1379055311
+Jean-Pierre Papin,FRA,1991-92,27,19,0,WP 1991–92 French Division 1 rev 1379383097
+Diego Maradona,ARG,1978M,,,1,shared (RSSSF arg78: Andreuchi and Maradona 21)
+Diego Maradona,ITA,1987-88,15,13,0,WP 1987–88 Serie A rev 1388253314
+Dennis Bergkamp,NED,1990-91,,,1,shared
+Dennis Bergkamp,NED,1991-92,24,19,0,RSSSF nedtops
+Dennis Bergkamp,NED,1992-93,26,22,0,RSSSF nedtops
+Ronaldo Nazário,NED,1994-95,30,18,0,RSSSF nedtops
+Lionel Messi,USA,2025,29,24,0,WP 2025 Major League Soccer season rev 1386300826
+Lionel Messi,USA,2026,26,22,0,WP 2026 Major League Soccer season rev 1389531719
+Cristiano Ronaldo,KSA,2023-24,35,28,0,WP 2023–24 Saudi Pro League rev 1384766015
+Cristiano Ronaldo,KSA,2024-25,25,23,0,WP 2024–25 Saudi Pro League rev 1384766756
+Robert Lewandowski,POL,2009-10,18,14,0,WP 2009–10 Ekstraklasa rev 1364233700
+Alfredo Di Stéfano,ARG,1947,28,23,0,es.WP Campeonato de Primera División 1947 (Argentina) rev 170051647
+Flórián Albert,HUN,1959-60,27,26,0,hu.WP 1959–1960-as magyar labdarúgó-bajnokság (első osztály) rev 29519456
+Flórián Albert,HUN,1965,27,20,0,hu.WP 1965-ös magyar labdarúgó-bajnokság (első osztály) rev 29532311
+Hristo Stoichkov,BUL,1988-89,23,21,0,bg.WP А група 1988/89 rev 12938305
+Hristo Stoichkov,BUL,1989-90,38,24,0,bg.WP А група 1989/90 rev 12938306
+Pelé,SP,1958,58,31,0,pt.WP Campeonato Paulista de Futebol de 1958 rev 72659913
+Pelé,SP,1959,46,41,0,pt.WP Campeonato Paulista de Futebol de 1959 rev 73572587
+Diego Maradona,ARG,1979M,,,1,shared (es.WP Campeonato Metropolitano 1979 (Argentina) rev 174710211: Fortunato and Maradona 14)
+Diego Maradona,ARG,1979N,12,10,0,es.WP Campeonato Nacional 1979 (Argentina) rev 176288561
+Diego Maradona,ARG,1980M,25,22,0,es.WP Campeonato Metropolitano 1980 (Argentina) rev 176577262
+Diego Maradona,ARG,1980N,18,10,0,es.WP Campeonato Nacional 1980 (Argentina) rev 175200968

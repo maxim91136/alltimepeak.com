@@ -1,0 +1,144 @@
+# Countries missing among the 50 best of the gymnastics fields after RULES v1.80 (World Championships added), 2026-12-08.
+# Source: the flag or NOC code beside the gold medallist in the edition's Wikipedia medal table (as listed at the time, Olympic vocabulary),
+# for a gymnast under several flags the one of most of his golds; Melnikova (listed as Individual Neutral Athletes): Wikidata P1532.
+# field|name|country|via
+Gymnastics, men|Marian Drăgulescu|Romania|medal table
+Gymnastics, men|Yuri Korolyov|Soviet Union|medal table
+Gymnastics, men|Hrihoriy Misyutin|Ukraine|medal table
+Gymnastics, men|Ihor Korobchynskyi|Soviet Union|medal table (3 of 4 golds)
+Gymnastics, men|Kenzō Shirai|Japan|medal table
+Gymnastics, men|Shigeru Kasamatsu|Japan|medal table
+Gymnastics, men|Yordan Yovchev|Bulgaria|medal table
+Gymnastics, women|Gina Gogean|Romania|medal table
+Gymnastics, women|Cheng Fei|China|medal table
+Gymnastics, women|Helena Rakoczy|Poland|medal table
+Gymnastics, women|Andreea Răducan|Romania|medal table
+Gymnastics, women|Angelina Melnikova|Russia|P1532
+Gymnastics, women|Beth Tweddle|Great Britain|medal table
+Gymnastics, women|Kim Zmeskal|United States|medal table
+Gymnastics, women|Alicia Sacramone|United States|medal table
+Gymnastics, women|Ann-Sofi Pettersson|Sweden|medal table
+Gymnastics, women|Aurelia Dobre|Romania|medal table
+Gymnastics, women|Chellsie Memmel|United States|medal table
+Gymnastics, women|Dina Kochetkova|Russia|medal table
+Gymnastics, women|Elena Mukhina|Soviet Union|medal table
+Gymnastics, women|Elena Piskun|Belarus|medal table
+Gymnastics, women|Fan Yilin|China|medal table
+# RULES v1.80 point 8 (main lists for breadth), Wikidata 2026-12-08: P1532, else P27 if exactly one; human item with the sport as occupation.
+Football|Werner T.||no match
+Football|Son Heung-Min|South Korea|P1532 (Q439722)
+Football|Sanchez A.||no match
+Football|Mauro Icardi|Argentina|P1532 (Q136986)
+Football|Neymar|Brazil|P1532 (Q142794)
+Football|Raheem Sterling|England|P1532 (Q312157)
+Football|Gomez M.||no match
+Football|Marco Reus|Germany|P1532 (Q152377)
+Football|Ángel Di María|Argentina|P1532 (Q251683)
+Football|Vinicius Junior|Brazil|P1532 (Q28973866)
+Football|Alexandre Lacazette|France|P1532 (Q13306)
+Football|Ousmane Dembélé|France|P1532 (Q20851003)
+Football|Wayne Rooney|England|P1532 (Q266613)
+Football|Jadon Sancho|England|P1532 (Q30148558)
+Football|Duván Zapata|Colombia|P1532 (Q577481)
+Football|Franck Ribéry|France|P1532 (Q1918)
+Football|Eden Hazard|Belgium|P1532 (Q214204)
+Football|Costa D.||no match
+Football|Antoine Griezmann|France|P1532 (Q455462)
+Football|Gareth Bale|Wales|P1532 (Q184586)
+Football|Marcus Thuram|France|P1532 (Q19903718)
+Football|Ollie Watkins|England|P1532 (Q16911979)
+Football|Kevin Gameiro|France|P1532 (Q314028)
+Football|Dries Mertens|Belgium|P1532 (Q11954)
+Football|Sadio Mané|Senegal|P1532 (Q209942)
+Football|Arjen Robben|Netherlands|P1532 (Q43913)
+Football|Olivier Giroud|France|P1532 (Q1911)
+Chess|Garry Kasparov|Soviet Union|P1532 (Q28614)
+Chess|Magnus Carlsen|Norway|P1532 (Q106807)
+Chess|Anatoly Karpov|Russia|P1532 (Q131674)
+Chess|Fischer, Robert James|United States|P1532 (Q41314)
+Chess|Viswanathan Anand|India|P1532 (Q45747)
+Chess|Vladimir Kramnik|Russia|P1532 (Q161092)
+Chess|Korchnoi, Viktor|Switzerland|P1532 (Q212889)
+Chess|Veselin Topalov|Bulgaria|P1532 (Q172798)
+Chess|Fabiano Caruana|United States|P1532 (Q367277)
+Chess|Spassky, Boris V.|Russia|P1532 (Q177310)
+Chess|Levon Aronian|Armenia|P1532 (Q154586)
+Chess|Vasyl Ivanchuk|Ukraine|P1532 (Q208229)
+Chess|Botvinnik, Mikhail|Soviet Union|P1532 (Q178865)
+Chess|Ding Liren|People's Republic of China|P1532 (Q1191198)
+Chess|Petrosian, Tigran|Soviet Union|P1532 (Q180636)
+Chess|Shakhriyar Mamedyarov|Azerbaijan|P1532 (Q312267)
+Chess|Tal, Mikhail N.|Latvia|P1532 (Q102664)
+Chess|Hikaru Nakamura|United States|P1532 (Q337223)
+Chess|Timman, Jan H.|Netherlands|P1532 (Q139438)
+Chess|Alexei Shirov|Soviet Union|P1532 (Q214713)
+Chess|Gata Kamsky|Soviet Union|P1532 (Q315155)
+Chess|Alexander Morozevich|Russia|P1532 (Q312918)
+Chess|Peter Svidler|Soviet Union|P1532 (Q278777)
+Chess|Boris Gelfand|Byelorussian Soviet Socialist Republic|P1532 (Q486778)
+Chess|Maxime Vachier-Lagrave|France|P1532 (Q256923)
+Chess|Wesley So|United States|P1532 (Q147495)
+Chess|Polugaevsky, Lev|Soviet Union|P1532 (Q434000)
+Chess|Larsen, Bent|Denmark|P1532 (Q108807)
+Chess|Peter Leko|Hungary|P1532 (Q210922)
+Chess|Alexander Grischuk|Russia|P1532 (Q314531)
+Chess|Michael Adams|England|P1532 (Q299636)
+Chess|Anish Giri|Netherlands|P1532 (Q548946)
+Chess|Geller, Efim P.|Soviet Union|P1532 (Q352495)
+Chess|Sergey Karjakin|Russia|P1532 (Q217198)
+Chess|Mecking, Henrique|Brazil|P1532 (Q1379826)
+Chess|Vaganian, Rafael A.|Soviet Union|P1532 (Q738665)
+Chess|Huebner, Robert||no match
+Chess|Beliavsky, Alexander G.|Soviet Union|P1532 (Q352413)
+Chess|Ljubojevic, Ljubomir|Serbia|P1532 (Q364327)
+Chess|Yusupov, Artur|Germany|P1532 (Q60598)
+Chess|Nigel Short|England|P1532 (Q313778)
+Chess|Ian Nepomniachtchi|Russia|P1532 (Q521817)
+Chess|Salov, Valery|Russia|P1532 (Q955884)
+Chess|Teimour Radjabov|Azerbaijan|P1532 (Q211634)
+Chess|Andersson, Ulf|Sweden|P1532 (Q434364)
+Chess|Evgeny Bareev|Soviet Union|P1532 (Q253524)
+Chess|Ruslan Ponomariov|Ukraine|P1532 (Q207723)
+Chess|Mikhail Gurevich|Soviet Union|P1532 (Q506493)
+Chess|Hort, Vlastimil|Germany|P1532 (Q61880)
+Wrestling, men|Sergei Beloglazov|Soviet Union|P1532 (Q39298)
+Wrestling, men|Jordan Burroughs|United States|P1532 (Q252667)
+Wrestling, men|Nikolai Balboshin|Soviet Union|P27 (Q1973990)
+Wrestling, men|Abdollah Movahed|Iran|P1532 (Q308271)
+Wrestling, men|Khadzhimurat Gatsalov|Russia|P27 (Q1058695)
+Wrestling, men|Viktor Igumenov|Soviet Union|P1532 (Q2570012)
+Wrestling, men|Aleksandar Tomov|Bulgaria|P27 (Q1385884)
+Wrestling, men|Gogi Koguashvili||no single country (Q1368985)
+Wrestling, men|Rıza Kayaalp|Turkey|P1532 (Q47699)
+Wrestling, men|Eldaniz Azizli|Azerbaijan|P27 (Q21014929)
+Wrestling, men|Ali Aliev|Soviet Union|P1532 (Q336761)
+Wrestling, men|Aleksandr Ivanitsky||no single country (Q1693061)
+Wrestling, men|Vladimir Yumin|Soviet Union|P1532 (Q938254)
+Wrestling, men|Kyle Dake|United States|P1532 (Q6451115)
+Wrestling, women|Yayoi Urano|Japan|P27 (Q535111)
+Wrestling, women|Christine Nordhagen|Canada|P27 (Q432457)
+Wrestling, women|Shoko Yoshimura|Japan|P27 (Q11413294)
+Wrestling, women|Xiue Zhong||no match
+Wrestling, women|Dongfeng Liu||no match
+Wrestling, women|Nikola Hartmann|Austria|P1532 (Q1243699)
+Wrestling, women|Gudrun Høie|Norway|P27 (Q5614692)
+Wrestling, women|Tricia Saunders|United States|P27 (Q2452727)
+Wrestling, women|Seiko Yamamoto|Japan|P27 (Q514138)
+Wrestling, women|Ayako Shoda|Japan|P27 (Q792731)
+Wrestling, women|Haruna Okuno|Japan|P27 (Q37814870)
+Biathlon, women|Kaisa Mäkäräinen|Finland|P1532 (Q240663)
+Biathlon, women|Liv Grete Skjelbreid|Norway|P1532 (Q236675)
+Biathlon, women|Olena Zubrilova|Ukraine|P1532 (Q269249)
+Biathlon, women|Sandrine Bailly|France|P27 (Q236652)
+Biathlon, women|Martina Beck|Germany|P27 (Q234383)
+Biathlon, women|Denise Herrmann-Wick||no single country (Q113753)
+Biathlon, women|Helena Ekholm|Sweden|P27 (Q235527)
+Biathlon, women|Anna Carin Zidek|Sweden|P27 (Q236632)
+# RULES v1.80 point 8 (main lists for breadth), Wikidata 2026-12-08: P1532, else P27 if exactly one; human item with the sport as occupation.
+Biathlon, men|Frank Ullrich|East Germany|P1532 (Q62639)
+Biathlon, men|Frank-Peter Roetsch||no single country (Q680181)
+Biathlon, men|Vladimir Drachev|Soviet Union|P1532 (Q729257)
+Biathlon, men|Eirik Kvalfoss|Norway|P27 (Q740549)
+Biathlon, men|Peter Angerer|West Germany|P1532 (Q695694)
+Biathlon, men|Anton Shipulin|Russia|P1532 (Q520291)
+Biathlon, men|Klaus Siebert||no single country (Q656456)

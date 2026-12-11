@@ -1,0 +1,4 @@
+matches used 1064, without line-up 0; Elo slope b = 0.767 per 400 points
+tournament-position gaps (fewer than 13 with 270 minutes): GK 1930 (6); DF 1934 (9); GK 1934 (4); DF 1938 (12); GK 1938 (5); GK 1950 (9); GK 1954 (8); GK 1966 (12); GK 1970 (11)
+names not found in the squad list: 16; Elo missing: [('elo', 'Congo DR', '2026-06-17'), ('elo', 'Congo DR', '2026-06-23'), ('elo', 'Congo DR', '2026-06-27'), ('elo', 'Congo DR', '2026-07-01')]
+unmatched names (first 60): 1938 Poland: Fryedryk SZERFKE; 1970 Romania: Laszlo GERGELY; 1994 Saudi Arabia: Hamzah FALLATAH; 2018 Egypt: TREZEGUET; 2026 Qatar: ALHASHMI ALHUSSEIN; 2026 Bosnia and Herzegovina: Arjan MALIC; 2026 Paraguay: Alejandro ROMERO GAMARRA; 2026 Saudi Arabia: FERAS ALBRIKAN; 2026 Saudi Arabia: ALA ALHAJJI; 2026 Iraq: MUNAF YOUNUS; 2026 Jordan: MOUSA ALTAMARI; 2026 Uzbekistan: Ruslanbek JIYANOV; 2026 Japan: Shuto MACHINO; 2026 Morocco: Marwane SAADANE; 2026 Morocco: Amine SBAI; 2026 England: Trevoh CHALOBAH

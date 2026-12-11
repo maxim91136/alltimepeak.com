@@ -1,0 +1,293 @@
+HART
+1923;Frank Nighbor
+1924;Billy Burch
+1925;Nels Stewart
+1926;Herb Gardiner
+1927;Howie Morenz
+1928;Roy Worters
+1929;Nels Stewart
+1930;Howie Morenz
+1931;Howie Morenz
+1932;Eddie Shore
+1933;Aurele Joliat
+1934;Eddie Shore
+1935;Eddie Shore
+1936;Babe Siebert
+1937;Eddie Shore
+1938;Toe Blake
+1939;Ebbie Goodfellow
+1940;Bill Cowley
+1941;Tommy Anderson
+1942;Bill Cowley
+1943;Babe Pratt
+1944;Elmer Lach
+1945;Max Bentley
+1946;Maurice Richard
+1947;Buddy O'Connor
+1948;Sid Abel
+1949;Chuck Rayner
+1950;Milt Schmidt
+1951;Gordie Howe
+1952;Gordie Howe
+1953;Al Rollins
+1954;Ted Kennedy
+1955;Jean Beliveau
+1956;Gordie Howe
+1957;Gordie Howe
+1958;Andy Bathgate
+1959;Gordie Howe
+1960;Bernie Geoffrion
+1961;Jacques Plante
+1962;Gordie Howe
+1963;Jean Beliveau
+1964;Bobby Hull
+1965;Bobby Hull
+1966;Stan Mikita
+1967;Stan Mikita
+1968;Phil Esposito
+1969;Bobby Orr
+1970;Bobby Orr
+1971;Bobby Orr
+1972;Bobby Clarke
+1973;Phil Esposito
+1974;Bobby Clarke
+1975;Bobby Clarke
+1976;Guy Lafleur
+1977;Guy Lafleur
+1978;Bryan Trottier
+1979;Wayne Gretzky
+1980;Wayne Gretzky
+1981;Wayne Gretzky
+1982;Wayne Gretzky
+1983;Wayne Gretzky
+1984;Wayne Gretzky
+1985;Wayne Gretzky
+1986;Wayne Gretzky
+1987;Mario Lemieux
+1988;Wayne Gretzky
+1989;Mark Messier
+1990;Brett Hull
+1991;Mark Messier
+1992;Mario Lemieux
+1993;Sergei Fedorov
+1994;Eric Lindros
+1995;Mario Lemieux
+1996;Dominik Hašek
+1997;Dominik Hašek
+1998;Jaromír Jágr~
+1999;Chris Pronger
+2000;Joe Sakic
+2001;Jose Theodore
+2002;Peter Forsberg
+2003;Martin St. Louis
+2004;Season cancelled due to the 2004–05 NHL lockout
+2005;Joe Thornton
+2006;Sidney Crosby^
+2007;Alexander Ovechkin^
+2008;Alexander Ovechkin^
+2009;Henrik Sedin
+2010;Corey Perry^
+2011;Evgeni Malkin^
+2012;Alexander Ovechkin^
+2013;Sidney Crosby^
+2014;Carey Price
+2015;Patrick Kane^
+2016;Connor McDavid^
+2017;Taylor Hall^
+2018;Nikita Kucherov^
+2019;Leon Draisaitl^
+2020;Connor McDavid^
+2021;Auston Matthews^
+2022;Connor McDavid^
+2023;Nathan MacKinnon^
+2024;Connor Hellebuyck^
+2025;Nikita Kucherov^
+ROSS
+1947;Elmer Lach
+1948;Roy Conacher
+1949;Ted Lindsay
+1950;Gordie Howe
+1951;Gordie Howe
+1952;Gordie Howe
+1953;Gordie Howe
+1954;Bernie Geoffrion
+1955;Jean Beliveau
+1956;Gordie Howe
+1957;Dickie Moore
+1958;Dickie Moore
+1959;Bobby Hull
+1960;Bernie Geoffrion
+1961;Bobby Hull
+1962;Gordie Howe
+1963;Stan Mikita
+1964;Stan Mikita
+1965;Bobby Hull
+1966;Stan Mikita
+1967;Stan Mikita
+1968;Phil Esposito
+1969;Bobby Orr
+1970;Phil Esposito
+1971;Phil Esposito
+1972;Phil Esposito
+1973;Phil Esposito
+1974;Bobby Orr
+1975;Guy Lafleur
+1976;Guy Lafleur
+1977;Guy Lafleur
+1978;Bryan Trottier
+1979;Marcel Dionne
+1980;Wayne Gretzky
+1981;Wayne Gretzky
+1982;Wayne Gretzky
+1983;Wayne Gretzky
+1984;Wayne Gretzky
+1985;Wayne Gretzky
+1986;Wayne Gretzky
+1987;Mario Lemieux
+1988;Mario Lemieux
+1989;Wayne Gretzky
+1990;Wayne Gretzky
+1991;Mario Lemieux
+1992;Mario Lemieux
+1993;Wayne Gretzky
+1994;Jaromir Jagr~
+1995;Mario Lemieux
+1996;Mario Lemieux
+1997;Jaromir Jagr~
+1998;Jaromir Jagr~
+1999;Jaromir Jagr~
+2000;Jaromir Jagr~
+2001;Jarome Iginla
+2002;Peter Forsberg
+2003;Martin St. Louis
+2004;—
+2005;Joe Thornton
+2006;Sidney Crosby^
+2007;Alexander Ovechkin^
+2008;Evgeni Malkin^
+2009;Henrik Sedin
+2010;Daniel Sedin
+2011;Evgeni Malkin^
+2012;Martin St. Louis
+2013;Sidney Crosby^
+2014;Jamie Benn^
+2015;Patrick Kane^
+2016;Connor McDavid^
+2017;Connor McDavid^
+2018;Nikita Kucherov^
+2019;Leon Draisaitl^
+2020;Connor McDavid^
+2021;Connor McDavid^
+2022;Connor McDavid^
+2023;Nikita Kucherov^
+2024;Nikita Kucherov^
+2025;Connor McDavid^
+CUP
+1927;Ottawa Senators
+1928;New York Rangers
+1929;Boston Bruins
+1930;Montreal Canadiens
+1931;Montreal Canadiens
+1932;Toronto Maple Leafs
+1933;New York Rangers
+1934;Chicago Black Hawks
+1935;Montreal Maroons
+1936;Detroit Red Wings
+1937;Detroit Red Wings
+1938;Chicago Black Hawks
+1939;Boston Bruins
+1940;New York Rangers
+1941;Boston Bruins
+1942;Toronto Maple Leafs
+1943;Detroit Red Wings
+1944;Montreal Canadiens
+1945;Toronto Maple Leafs
+1946;Montreal Canadiens
+1947;Toronto Maple Leafs
+1948;Toronto Maple Leafs
+1949;Toronto Maple Leafs
+1950;Detroit Red Wings
+1951;Toronto Maple Leafs
+1952;Detroit Red Wings
+1953;Montreal Canadiens
+1954;Detroit Red Wings
+1955;Detroit Red Wings
+1956;Montreal Canadiens
+1957;Montreal Canadiens
+1958;Montreal Canadiens
+1959;Montreal Canadiens
+1960;Montreal Canadiens
+1961;Chicago Black Hawks
+1962;Toronto Maple Leafs
+1963;Toronto Maple Leafs
+1964;Toronto Maple Leafs
+1965;Montreal Canadiens
+1966;Montreal Canadiens
+1967;Toronto Maple Leafs
+1968;Montreal Canadiens
+1969;Montreal Canadiens
+1970;Boston Bruins
+1971;Montreal Canadiens
+1972;Boston Bruins
+1973;Montreal Canadiens
+1974;Philadelphia Flyers
+1975;Philadelphia Flyers
+1976;Montreal Canadiens
+1977;Montreal Canadiens
+1978;Montreal Canadiens
+1979;Montreal Canadiens
+1980;New York Islanders
+1981;New York Islanders
+1982;New York Islanders
+1983;New York Islanders
+1984;Edmonton Oilers
+1985;Edmonton Oilers
+1986;Montreal Canadiens
+1987;Edmonton Oilers
+1988;Edmonton Oilers
+1989;Calgary Flames
+1990;Edmonton Oilers
+1991;Pittsburgh Penguins
+1992;Pittsburgh Penguins
+1993;Montreal Canadiens
+1994;New York Rangers
+1995;New Jersey Devils
+1996;Colorado Avalanche
+1997;Detroit Red Wings
+1998;Detroit Red Wings
+1999;Dallas Stars
+2000;New Jersey Devils
+2001;Colorado Avalanche
+2002;Detroit Red Wings
+2003;New Jersey Devils
+2004;Tampa Bay Lightning
+2005;Season cancelled due to the 2004–05 NHL lockout
+2006;Carolina Hurricanes
+2007;Anaheim Ducks
+2008;Detroit Red Wings
+2009;Pittsburgh Penguins
+2010;Chicago Blackhawks
+2011;Boston Bruins
+2012;Los Angeles Kings
+2013;Chicago Blackhawks
+2014;Los Angeles Kings
+2015;Chicago Blackhawks
+2016;Pittsburgh Penguins
+2017;Pittsburgh Penguins
+2018;Washington Capitals
+2019;St. Louis Blues
+2020;Tampa Bay Lightning
+2021;Tampa Bay Lightning
+2022;Colorado Avalanche
+2023;Vegas Golden Knights
+2024;Florida Panthers
+2025;Florida Panthers
+2026;Carolina Hurricanes
+CUP_EARLY
+1918;Toronto Hockey Club
+1920;Ottawa Senators
+1921;Ottawa Senators
+1922;Toronto St. Patricks
+1923;Ottawa Senators
+1924;Montreal Canadiens
+1926;Montreal Maroons

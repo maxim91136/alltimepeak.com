@@ -1,0 +1,12 @@
+sport_field,low,high,definition,source,read
+Football,265000000,265000000,people who play under rules (federations' count),"FIFA Big Count 2006, as reported (infobae 2007-05-31)",2026-12-04
+Basketball,450000000,610000000,"play at competition and grassroots level (2007) / play at least twice a month, age 6-54 (2024)","FIBA quick facts; FIBA press release World Basketball Day",2026-12-04
+"Tennis, men",87000000,106000000,"play at least once a year (2019 / 2024)","ITF Global Tennis Report 2019 / 2024",2026-12-04
+"Tennis, women",87000000,106000000,"as men (one count for both)","ITF Global Tennis Report 2019 / 2024",2026-12-04
+Chess,352234,600000000,"FIDE standard rating (Dec 2019) / played in the past year (FIDE 2012, YouGov)","FIDE rating analytics; chess.com citing FIDE",2026-12-04
+Handball,27000000,30000000,registered players (2016) / players (IHF marketing page),"Wikipedia Handball infobox; IHF marketing homepage",2026-12-04
+"Ice hockey, skaters",1550000,1779911,registered players (IIHF Survey of Players),"IIHF archive; IIHF survey via Kukla's Korner",2026-12-04
+"Ice hockey, defencemen",1550000,1779911,as skaters,as skaters,2026-12-04
+"Ice hockey, goalkeepers",1550000,1779911,as skaters,as skaters,2026-12-04
+"Swimming, men",33600000,35000000,"registered aquatic athletes 2019, of which about 96 % pool swimmers / all disciplines","FINA General Survey 2019 (World Aquatics; SwimSwam)",2026-12-04
+"Swimming, women",33600000,35000000,as men,as men,2026-12-04

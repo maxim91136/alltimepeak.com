@@ -1,0 +1,159 @@
+# Award podiums (1st|2nd|3rd; ties joined with +). Source: English Wikipedia, read 2026-12-04 via MediaWiki API in Chrome:
+# BDO = "Ballon d'Or" rev 1388488065 (Winners table, 1956-2026); SA = "South American Footballer of the Year" rev 1376287127 (El Mundo 1971-1985, El País 1986-2025; unofficial El Mundo 1986-92 and El Gráfico not used);
+# FIFA = "FIFA World Player of the Year" rev 1386185360 (1991-2009); BEST = "The Best FIFA Men's Player" rev 1386218737 (2016-2025).
+# Names: "Ronaldo Nazário" = Ronaldo (Brazil, b. 1976); "Luis Suárez Miramontes" = Spain (1960s); "Luis Suárez (Uruguay)" = SA 2023; "Oleh Blokhin" = Oleg Blokhin.
+award,year,first,second,third
+BDO,1956,Stanley Matthews,Alfredo Di Stéfano,Raymond Kopa
+BDO,1957,Alfredo Di Stéfano,Billy Wright,Duncan Edwards+Raymond Kopa
+BDO,1958,Raymond Kopa,Helmut Rahn,Just Fontaine
+BDO,1959,Alfredo Di Stéfano,Raymond Kopa,John Charles
+BDO,1960,Luis Suárez Miramontes,Ferenc Puskás,Uwe Seeler
+BDO,1961,Omar Sívori,Luis Suárez Miramontes,Johnny Haynes
+BDO,1962,Josef Masopust,Eusébio,Karl-Heinz Schnellinger
+BDO,1963,Lev Yashin,Gianni Rivera,Jimmy Greaves
+BDO,1964,Denis Law,Luis Suárez Miramontes,Amancio
+BDO,1965,Eusébio,Giacinto Facchetti,Luis Suárez Miramontes
+BDO,1966,Bobby Charlton,Eusébio,Franz Beckenbauer
+BDO,1967,Flórián Albert,Bobby Charlton,Jimmy Johnstone
+BDO,1968,George Best,Bobby Charlton,Dragan Džajić
+BDO,1969,Gianni Rivera,Gigi Riva,Gerd Müller
+BDO,1970,Gerd Müller,Bobby Moore,Gigi Riva
+BDO,1971,Johan Cruyff,Sandro Mazzola,George Best
+BDO,1972,Franz Beckenbauer,Gerd Müller+Günter Netzer,
+BDO,1973,Johan Cruyff,Dino Zoff,Gerd Müller
+BDO,1974,Johan Cruyff,Franz Beckenbauer,Kazimierz Deyna
+BDO,1975,Oleh Blokhin,Franz Beckenbauer,Johan Cruyff
+BDO,1976,Franz Beckenbauer,Rob Rensenbrink,Ivo Viktor
+BDO,1977,Allan Simonsen,Kevin Keegan,Michel Platini
+BDO,1978,Kevin Keegan,Hans Krankl,Rob Rensenbrink
+BDO,1979,Kevin Keegan,Karl-Heinz Rummenigge,Ruud Krol
+BDO,1980,Karl-Heinz Rummenigge,Bernd Schuster,Michel Platini
+BDO,1981,Karl-Heinz Rummenigge,Paul Breitner,Bernd Schuster
+BDO,1982,Paolo Rossi,Alain Giresse,Zbigniew Boniek
+BDO,1983,Michel Platini,Kenny Dalglish,Allan Simonsen
+BDO,1984,Michel Platini,Jean Tigana,Preben Elkjær
+BDO,1985,Michel Platini,Preben Elkjær,Bernd Schuster
+BDO,1986,Igor Belanov,Gary Lineker,Emilio Butragueño
+BDO,1987,Ruud Gullit,Paulo Futre,Emilio Butragueño
+BDO,1988,Marco van Basten,Ruud Gullit,Frank Rijkaard
+BDO,1989,Marco van Basten,Franco Baresi,Frank Rijkaard
+BDO,1990,Lothar Matthäus,Salvatore Schillaci,Andreas Brehme
+BDO,1991,Jean-Pierre Papin,Dejan Savićević+Darko Pančev+Lothar Matthäus,
+BDO,1992,Marco van Basten,Hristo Stoichkov,Dennis Bergkamp
+BDO,1993,Roberto Baggio,Dennis Bergkamp,Eric Cantona
+BDO,1994,Hristo Stoichkov,Roberto Baggio,Paolo Maldini
+BDO,1995,George Weah,Jürgen Klinsmann,Jari Litmanen
+BDO,1996,Matthias Sammer,Ronaldo Nazário,Alan Shearer
+BDO,1997,Ronaldo Nazário,Predrag Mijatović,Zinedine Zidane
+BDO,1998,Zinedine Zidane,Davor Šuker,Ronaldo Nazário
+BDO,1999,Rivaldo,David Beckham,Andriy Shevchenko
+BDO,2000,Luís Figo,Zinedine Zidane,Andriy Shevchenko
+BDO,2001,Michael Owen,Raúl,Oliver Kahn
+BDO,2002,Ronaldo Nazário,Roberto Carlos,Oliver Kahn
+BDO,2003,Pavel Nedvěd,Thierry Henry,Paolo Maldini
+BDO,2004,Andriy Shevchenko,Deco,Ronaldinho
+BDO,2005,Ronaldinho,Frank Lampard,Steven Gerrard
+BDO,2006,Fabio Cannavaro,Gianluigi Buffon,Thierry Henry
+BDO,2007,Kaká,Cristiano Ronaldo,Lionel Messi
+BDO,2008,Cristiano Ronaldo,Lionel Messi,Fernando Torres
+BDO,2009,Lionel Messi,Cristiano Ronaldo,Xavi
+BDO,2010,Lionel Messi,Andrés Iniesta,Xavi
+BDO,2011,Lionel Messi,Cristiano Ronaldo,Xavi
+BDO,2012,Lionel Messi,Cristiano Ronaldo,Andrés Iniesta
+BDO,2013,Cristiano Ronaldo,Lionel Messi,Franck Ribéry
+BDO,2014,Cristiano Ronaldo,Lionel Messi,Manuel Neuer
+BDO,2015,Lionel Messi,Cristiano Ronaldo,Neymar
+BDO,2016,Cristiano Ronaldo,Lionel Messi,Antoine Griezmann
+BDO,2017,Cristiano Ronaldo,Lionel Messi,Neymar
+BDO,2018,Luka Modrić,Cristiano Ronaldo,Antoine Griezmann
+BDO,2019,Lionel Messi,Virgil van Dijk,Cristiano Ronaldo
+BDO,2021,Lionel Messi,Robert Lewandowski,Jorginho
+BDO,2022,Karim Benzema,Sadio Mané,Kevin De Bruyne
+BDO,2023,Lionel Messi,Erling Haaland,Kylian Mbappé
+BDO,2024,Rodri,Vinícius Júnior,Jude Bellingham
+BDO,2025,Ousmane Dembélé,Lamine Yamal,Vitinha
+BDO,2026,Harry Kane,Kylian Mbappé,Lamine Yamal
+SA,1971,Tostão,José Pastoriza,Luis Artime
+SA,1972,Teófilo Cubillas,Pelé,Jairzinho
+SA,1973,Pelé,Miguel Ángel Brindisi,Rivellino
+SA,1974,Elías Figueroa,Marinho Chagas,Carlos Babington
+SA,1975,Elías Figueroa,Norberto Alonso,Fernando Morena
+SA,1976,Elías Figueroa,Zico,Rivellino
+SA,1977,Zico,Rivellino,Elías Figueroa
+SA,1978,Mario Kempes,Ubaldo Fillol,Dirceu
+SA,1979,Diego Maradona,Romerito,Falcão
+SA,1980,Diego Maradona,Zico,Waldemar Victorino
+SA,1981,Zico,Diego Maradona,Júnior
+SA,1982,Zico,Falcão,Diego Maradona
+SA,1983,Sócrates,Ubaldo Fillol,Éder
+SA,1984,Enzo Francescoli,Ubaldo Fillol,Ricardo Bochini
+SA,1985,Romerito,Enzo Francescoli,Claudio Borghi
+SA,1986,Antonio Alzamendi,Careca,Romerito
+SA,1987,Carlos Valderrama,Obdulio Trasante,José Perdomo
+SA,1988,Rubén Paz,Hugo de León,José Pintos Saldanha
+SA,1989,Bebeto,Mazinho,René Higuita
+SA,1990,Raúl Vicente Amarilla,Rubén da Silva,Leonel Álvarez+René Higuita
+SA,1991,Oscar Ruggeri,Ramón Díaz,Patricio Toledo
+SA,1992,Raí,Sergio Goycochea,Alberto Acosta+Fernando Gamboa
+SA,1993,Carlos Valderrama,Marco Etcheverry,Cafu+Freddy Rincón
+SA,1994,Cafu,José Luis Chilavert,Gustavo Adrián López
+SA,1995,Enzo Francescoli,Diego Maradona,Edmundo
+SA,1996,José Luis Chilavert,Enzo Francescoli,Ariel Ortega+Carlos Valderrama
+SA,1997,Marcelo Salas,Nolberto Solano,José Luis Chilavert
+SA,1998,Martín Palermo,Carlos Gamarra,José Luis Chilavert
+SA,1999,Javier Saviola,Francisco Arce,Juan Román Riquelme
+SA,2000,Romário,Juan Román Riquelme,Óscar Córdoba+Martín Palermo
+SA,2001,Juan Román Riquelme,Óscar Córdoba,Romário
+SA,2002,José Cardozo,Sergio Órteman,Alejandro Lembo
+SA,2003,Carlos Tevez,José Cardozo,Diego
+SA,2004,Carlos Tevez,Javier Mascherano,Lucho González+Robinho
+SA,2005,Carlos Tevez,Diego Lugano,Cicinho
+SA,2006,Matías Fernández,Rodrigo Palacio,Fernando Gago
+SA,2007,Salvador Cabañas,Claudio Morel Rodríguez,Hugo Ibarra
+SA,2008,Juan Sebastián Verón,Juan Román Riquelme,Salvador Cabañas
+SA,2009,Juan Sebastián Verón,Édison Méndez+Humberto Suazo,Leandro Desábato
+SA,2010,Andrés D'Alessandro,Juan Sebastián Verón,Neymar
+SA,2011,Neymar,Eduardo Vargas,Paulo Henrique Ganso
+SA,2012,Neymar,Paolo Guerrero,Lucas Moura
+SA,2013,Ronaldinho,Neymar,Maxi Rodríguez
+SA,2014,Teófilo Gutiérrez,Carlos Sánchez,Leonardo Pisculichi
+SA,2015,Carlos Sánchez,Carlos Tevez,Miller Bolaños
+SA,2016,Miguel Borja,Gabriel Jesus,Alejandro Guerra
+SA,2017,Luan,Paolo Guerrero,Arthur
+SA,2018,Pity Martínez,Juan Fernando Quintero,Franco Armani
+SA,2019,Gabriel Barbosa,Bruno Henrique,Giorgian de Arrascaeta
+SA,2020,Marinho,Ignacio Fernández,Gustavo Gómez
+SA,2021,Julián Alvarez,Gabriel Barbosa,Gustavo Gómez
+SA,2022,Pedro,Giorgian de Arrascaeta,Julián Alvarez
+SA,2023,Germán Cano,Luis Suárez (Uruguay),Nicolás de la Cruz
+SA,2024,Luiz Henrique,Jefferson Savarino,Juan Fernando Quintero
+SA,2025,Giorgian de Arrascaeta,Lionel Messi,Adrián Martínez
+FIFA,1991,Lothar Matthäus,Jean-Pierre Papin,Gary Lineker
+FIFA,1992,Marco van Basten,Hristo Stoichkov,Thomas Häßler
+FIFA,1993,Roberto Baggio,Romário,Dennis Bergkamp
+FIFA,1994,Romário,Hristo Stoichkov,Roberto Baggio
+FIFA,1995,George Weah,Paolo Maldini,Jürgen Klinsmann
+FIFA,1996,Ronaldo Nazário,George Weah,Alan Shearer
+FIFA,1997,Ronaldo Nazário,Roberto Carlos,Dennis Bergkamp+Zinedine Zidane
+FIFA,1998,Zinedine Zidane,Ronaldo Nazário,Davor Šuker
+FIFA,1999,Rivaldo,David Beckham,Gabriel Batistuta
+FIFA,2000,Zinedine Zidane,Luís Figo,Rivaldo
+FIFA,2001,Luís Figo,David Beckham,Raúl
+FIFA,2002,Ronaldo Nazário,Oliver Kahn,Zinedine Zidane
+FIFA,2003,Zinedine Zidane,Thierry Henry,Ronaldo Nazário
+FIFA,2004,Ronaldinho,Thierry Henry,Andriy Shevchenko
+FIFA,2005,Ronaldinho,Frank Lampard,Samuel Eto'o
+FIFA,2006,Fabio Cannavaro,Zinedine Zidane,Ronaldinho
+FIFA,2007,Kaká,Lionel Messi,Cristiano Ronaldo
+FIFA,2008,Cristiano Ronaldo,Lionel Messi,Fernando Torres
+FIFA,2009,Lionel Messi,Cristiano Ronaldo,Xavi
+BEST,2016,Cristiano Ronaldo,Lionel Messi,Antoine Griezmann
+BEST,2017,Cristiano Ronaldo,Lionel Messi,Neymar
+BEST,2018,Luka Modrić,Cristiano Ronaldo,Mohamed Salah
+BEST,2019,Lionel Messi,Virgil van Dijk,Cristiano Ronaldo
+BEST,2020,Robert Lewandowski,Cristiano Ronaldo,Lionel Messi
+BEST,2021,Robert Lewandowski,Lionel Messi,Mohamed Salah
+BEST,2022,Lionel Messi,Kylian Mbappé,Karim Benzema
+BEST,2023,Lionel Messi,Erling Haaland,Kylian Mbappé
+BEST,2024,Vinícius Júnior,Rodri,Jude Bellingham
+BEST,2025,Ousmane Dembélé,Lamine Yamal,Kylian Mbappé

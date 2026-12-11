@@ -1,0 +1,20 @@
+# AllTimePeak.com
+
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in three areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) and historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+
+## Pages
+
+- [Start](https://alltimepeak.com/): the three areas
+- [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
+- [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
+- [History](https://alltimepeak.com/history/): the strongest of every birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
+- [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
+- [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
+
+## How to cite
+
+Name the page and its date, for example: "AllTimePeak.com, sport, model 1.6a, as of 11 Dec 2026". Every page states its model and data date in the footer.
+
+## Contact
+
+Errors and questions: kontakt@alltimepeak.com. AllTimePeak.com is an independent, non-commercial project by Steve Dreier (Dreier Labs, https://dreierlabs.com).

@@ -1,0 +1,121 @@
+# World Cup race wins, from Wikipedia (CC BY-SA 4.0), read 2026-12-05 via the MediaWiki API.
+# Cross-country: "List of FIS Cross-Country World Cup men's race winners" rev 1388335399 (171 winners, 985 wins);
+#   "... women's race winners" rev 1389547877 (117 winners, 990 wins). Wins = the list's "Victories": World Cup distance and
+#   sprint races plus stage-event overall wins and Stage World Cup races (as the lists count them). Top 30 extracted.
+# Biathlon: "Biathlon World Cup" rev 1389748970, sections "Race winners" men (28 rows) and women (37 rows): individual race wins
+#   (individual, sprint, pursuit, mass start). Top 28 / 30 extracted. The biathlon lists give no nation.
+# field|athlete|nation|career|wins
+XC-M|Johannes Høsflot Klæbo|Norway|2016–|113
+XC-M|Bjørn Dæhlie|Norway|1989–1999|46
+XC-M|Petter Northug|Norway|2005–2017|38
+XC-M|Gunde Svan|Sweden|1982–1991|30
+XC-M|Vladimir Smirnov|Kazakhstan|1982–1999|30
+XC-M|Martin Johnsrud Sundby|Norway|2005–2020|30
+XC-M|Alexander Bolshunov|Russia|2017–|28
+XC-M|Dario Cologna|Switzerland|2007–2022|26
+XC-M|Lukáš Bauer|Czech Republic|1997–2016|18
+XC-M|Federico Pellegrino|Italy|2010–2026|18
+XC-M|Emil Jönsson|Sweden|2003–2018|16
+XC-M|Sergey Ustiugov|Russia|2013–|15
+XC-M|Torgny Mogren|Sweden|1983–1998|13
+XC-M|Thomas Alsgaard|Norway|1993–2003|13
+XC-M|Tor Arne Hetland|Norway|1995–2009|13
+XC-M|Axel Teichmann|Germany|1998–2014|13
+XC-M|Ola Vigen Hattestad|Norway|2003–2017|13
+XC-M|Pål Golberg|Norway|2010–2025|13
+XC-M|Jens Arne Svartedal|Norway|1997–2010|12
+XC-M|Harald Østberg Amundsen|Norway|2018–|12
+XC-M|Per Elofsson|Sweden|1997–2003|11
+XC-M|Tobias Angerer|Germany|1998–2014|11
+XC-M|Eldar Rønning|Norway|2003–2015|11
+XC-M|Alexey Poltoranin|Kazakhstan|2005–2019|11
+XC-M|Simen Hegstad Krüger|Norway|2013–|11
+XC-M|Mika Myllylä|Finland|1992–2000|10
+XC-M|Maurice Manificat|France|2006–2022|10
+XC-M|Iivo Niskanen|Finland|2011–|10
+XC-W|Marit Bjørgen|Norway|2000–2018|114
+XC-W|Therese Johaug|Norway|2007–2025|89
+XC-W|Justyna Kowalczyk-Tekieli|Poland|2002–2018|50
+XC-W|Yelena Välbe|Russia|1987–1998|45
+XC-W|Bente Skari|Norway|1992–2003|42
+XC-W|Jessie Diggins|United States|2011–2026|31
+XC-W|Virpi Sarasvuo|Finland|1997–2010|27
+XC-W|Petra Majdič|Slovenia|1999–2011|24
+XC-W|Stefania Belmondo|Italy|1989–2002|23
+XC-W|Stina Nilsson|Sweden|2012–2020|23
+XC-W|Maiken Caspersen Falla|Norway|2009–2022|22
+XC-W|Linn Svahn|Sweden|2019–|22
+XC-W|Larisa Lazutina|Russia|1984–2002|21
+XC-W|Kateřina Neumannová|Czech Republic|1991–2007|19
+XC-W|Yuliya Chepalova|Russia|1996–2009|18
+XC-W|Jonna Sundling|Sweden|2015–2026|18
+XC-W|Frida Karlsson|Sweden|2019–|17
+XC-W|Ingvild Flugstad Østberg|Norway|2008–2023|17
+XC-W|Kristina Šmigun-Vähi|Estonia|1994–2010|16
+XC-W|Manuela Di Centa|Italy|1982–1998|15
+XC-W|Heidi Weng|Norway|2010–|14
+XC-W|Kikkan Randall|United States|2001–2018|13
+XC-W|Kristine Stavås Skistad|Norway|2018–|13
+XC-W|Lyubov Yegorova|Russia|1984–2003|13
+XC-W|Charlotte Kalla|Sweden|2006–2022|12
+XC-W|Marja-Liisa Kirvesniemi|Finland|1982–1994|11
+XC-W|Ebba Andersson|Sweden|2015–|10
+XC-W|Brit Pettersen|Norway|1982–1988|10
+BI-M|Ole Einar Bjørndalen||1993–2018|95
+BI-M|Johannes Thingnes Bø||2013–2025|91
+BI-M|Martin Fourcade||2008–2020|84
+BI-M|Raphaël Poirée||1995–2007|44
+BI-M|Emil Hegle Svendsen||2005–2018|38
+BI-M|Sven Fischer||1992–2007|33
+BI-M|Sturla Holm Lægreid||2020–|21
+BI-M|Quentin Fillon Maillet||2013–|19
+BI-M|Frank Ullrich||1978–1984|17
+BI-M|Frank-Peter Roetsch||1983–1992|15
+BI-M|Vladimir Drachev||1988–2006|15
+BI-M|Tarjei Bø||2009–2025|15
+BI-M|Frode Andresen||1993–2011|15
+BI-M|Eirik Kvalfoss||1981–1994|14
+BI-M|Frank Luck||1987–2004|12
+BI-M|Simon Schempp||2009–2021|12
+BI-M|Peter Angerer||1980–1988|11
+BI-M|Mark Kirchner||1989–1998|11
+BI-M|Michael Greis||2001–2012|11
+BI-M|Arnd Peiffer||2009–2021|11
+BI-M|Anton Shipulin||2009–2018|11
+BI-M|Halvard Hanevold||1992–2010|9
+BI-M|Ricco Groß||1990–2007|9
+BI-M|Jakov Fak||2006–|9
+BI-M|Éric Perrot||2021–|9
+BI-M|Klaus Siebert||1975–1980|8
+BI-M|Viktor Maigourov||1989–2003|8
+BI-M|Sebastian Samuelsson||2016–|8
+BI-W|Magdalena Forsberg||1994–2002|42
+BI-W|Darya Domracheva||2006–2018|34
+BI-W|Magdalena Neuner||2006–2012|34
+BI-W|Uschi Disl||1989–2006|30
+BI-W|Tiril Eckhoff||2011–2022|29
+BI-W|Tora Berger||2001–2014|28
+BI-W|Kaisa Mäkäräinen||2005–2020|27
+BI-W|Andrea Henkel||1995–2014|22
+BI-W|Laura Dahlmeier||2013–2019|22
+BI-W|Liv Grete Skjelbreid||1993–2006|22
+BI-W|Olena Zubrilova||1992–2006|21
+BI-W|Kati Wilhelm||2000–2010|21
+BI-W|Sandrine Bailly||2000–2010|20
+BI-W|Julia Simon||2017–|19
+BI-W|Marte Olsbu Røiseland||2012–2023|19
+BI-W|Anastasiya Kuzmina||2006–|18
+BI-W|Gabriela Soukalová||2009–2017|17
+BI-W|Dorothea Wierer||2009–2026|17
+BI-W|Elvira Öberg||2019–|16
+BI-W|Hanna Öberg||2016–|15
+BI-W|Martina Beck||2000–2010|15
+BI-W|Lou Jeanmonnot||2021–|15
+BI-W|Justine Braisaz-Bouchet||2014–|14
+BI-W|Helena Ekholm||2005–2012|13
+BI-W|Denise Herrmann-Wick||2016–2023|13
+BI-W|Olga Zaitseva||2000–2014|13
+BI-W|Anna Carin Zidek||2002–2011|12
+BI-W|Lisa Vittozzi||2014–|12
+BI-W|Petra Behle||1987–1998|11
+BI-W|Anfisa Reztsova||1991–1995|11

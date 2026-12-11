@@ -1,0 +1,3322 @@
+first,last,runs,average,player,tests,country
+1877,1877,7,3.5,James Southerton,2,England
+1877,1877,10,3.33,John Hodges,2,Australia
+1877,1877,11,5.5,Ned Gregory,1,Australia
+1877,1877,16,8.0,James Lillywhite,2,England
+1877,1877,18,9.0,Bransby Cooper,1,Australia
+1877,1877,33,11.0,Tom Armitage,2,England
+1877,1877,39,13.0,Tom Kendall,2,Australia
+1877,1877,63,15.75,Henry Charlwood,2,England
+1877,1877,67,16.75,Nat Thomson,2,Australia
+1877,1877,68,17.0,Harry Jupp,2,England
+1877,1877,77,19.25,Andrew Greenwood,2,England
+1877,1877,101,50.5,Allen Hill,2,England
+1877,1879,60,20.0,Dave Gregory,3,Australia
+1877,1879,64,21.33,Thomas Kelly,2,Australia
+1877,1879,239,59.75,Charles Bannerman,3,Australia
+1877,1882,111,10.09,Alfred Shaw,7,England
+1877,1882,160,13.33,Tom Emmett,7,England
+1877,1882,256,23.27,John Selby,6,England
+1877,1885,471,18.84,Tom Horan,15,Australia
+1877,1887,174,13.38,Billy Midwinter,14,Australia
+1877,1887,217,9.43,Fred Spofforth,18,Australia
+1877,1888,339,12.56,Tom Garrett,19,Australia
+1877,1890,896,32.0,Billy Murdoch,33,Australia
+1877,1890,949,24.33,George Ulyett,25,England
+1877,1894,800,15.69,Jack Blackham,35,Australia
+1879,1879,4,2.0,A. J. Webbe,1,England
+1879,1879,5,5.0,Frank Allan,1,Australia
+1879,1879,5,2.5,Francis MacKinnon,1,England
+1879,1879,13,6.5,Leland Hone,1,England
+1879,1879,20,20.0,Sandford Schultz,1,England
+1879,1879,21,10.5,Vernon Royle,1,England
+1879,1879,58,29.0,Charlie Absolom,1,England
+1879,1884,21,3.5,A. N. Hornby,3,England
+1879,1884,145,29.0,George Harris,4,England
+1879,1884,153,12.75,Harry Boyle,12,Australia
+1879,1884,157,19.62,A. P. Lucas,5,England
+1879,1893,1108,23.08,Alick Bannerman,28,Australia
+1880,1880,1,0.0,Fred Grace,1,England
+1880,1880,11,5.5,Tom Groube,1,Australia
+1880,1880,11,5.5,Jim Slight,1,Australia
+1880,1880,36,18.0,E. M. Grace,1,England
+1880,1880,40,20.0,William Moule,1,Australia
+1880,1880,50,50.0,Frank Penn,1,England
+1880,1883,6,1.5,Fred Morley,4,England
+1880,1884,52,13.0,George Alexander,2,Australia
+1880,1884,94,15.66,Alfred Lyttelton,4,England
+1880,1886,296,14.1,Joey Palmer,17,Australia
+1880,1888,512,17.07,George Bonnor,17,Australia
+1880,1888,600,35.29,A. G. Steel,13,England
+1880,1888,955,28.94,Percy McDonnell,19,Australia
+1880,1890,725,23.38,Billy Barnes,21,England
+1880,1899,1098,32.29,W. G. Grace,22,England
+1881,1882,95,13.57,Billy Midwinter,4,England
+1881,1886,70,11.66,Ted Peate,9,England
+1881,1887,510,22.17,William Scotton,15,England
+1881,1887,591,22.73,Dick Barlow,17,England
+1881,1887,656,27.33,Billy Bates,15,England
+1881,1888,91,7.58,Dick Pilling,8,England
+1881,1893,1277,35.47,Arthur Shrewsbury,23,England
+1882,1882,6,,George Coulthard,1,Australia
+1882,1883,14,14.0,George Vernon,1,England
+1882,1883,31,4.42,George Studd,4,England
+1882,1883,62,10.33,Ivo Bligh,4,England
+1882,1883,106,15.14,Charles Leslie,4,England
+1882,1883,160,20.0,Charles Studd,5,England
+1882,1884,13,6.5,William Cooper,2,Australia
+1882,1885,249,15.56,Hugh Massie,9,Australia
+1882,1886,82,10.25,Edwin Evans,6,Australia
+1882,1886,152,19.0,Edward Tylecote,6,England
+1882,1888,428,21.4,Sammy Jones,12,Australia
+1882,1893,461,17.07,Maurice Read,17,England
+1882,1893,720,27.69,Walter Read,18,England
+1882,1896,1238,23.36,George Giffen,31,Australia
+1884,1884,17,17.0,Stanley Christopherson,1,England
+1884,1885,93,18.6,Joe Hunter,5,England
+1884,1886,359,27.62,Tup Scott,8,Australia
+1884,1892,150,16.66,William Attewell,10,England
+1884,1893,254,18.14,Wilfred Flowers,8,England
+1884,1896,59,7.37,Tim O'Brien,5,England
+1884,1896,427,14.72,Bobby Peel,20,England
+1884,1899,815,18.11,Johnny Briggs,33,England
+1885,1885,2,1.0,Digger Robertson,1,Australia
+1885,1885,3,1.5,Roland Pope,1,Australia
+1885,1885,5,2.5,Percy Marr,1,Australia
+1885,1885,12,6.0,Francis Walters,1,Australia
+1885,1885,13,6.5,Harry Musgrove,1,Australia
+1885,1885,14,14.0,Samuel Morris,1,Australia
+1885,1886,243,20.25,Billy Trumble,7,Australia
+1885,1888,26,5.2,Patrick McShane,3,Australia
+1885,1895,303,16.83,Affie Jarvis,11,Australia
+1885,1895,702,29.25,William Bruce,14,Australia
+1885,1899,478,25.16,Jack Worrall,11,Australia
+1886,1886,9,4.5,John McIlwraith,1,Australia
+1886,1896,213,8.87,George Lohmann,18,England
+1887,1887,4,2.0,John Cottam,1,Australia
+1887,1887,6,3.0,Reginald Wood,1,England
+1887,1887,44,22.0,Reginald Allen,1,Australia
+1887,1888,4,2.0,Frederick Burton,2,Australia
+1887,1888,30,15.0,Mordecai Sherwin,3,England
+1887,1890,98,8.17,J. J. Ferris,16,Australia
+1887,1892,11,1.83,Walter Giffen,3,Australia
+1887,1895,198,19.8,Harry Moses,6,Australia
+1887,1895,323,11.54,Charles Turner,17,Australia
+1887,1897,731,27.07,Jack Lyons,14,Australia
+1887,1899,392,21.77,William Gunn,11,England
+1888,1888,26,13.0,Billy Newham,1,England
+1888,1888,28,28.0,John Shuter,1,England
+1888,1888,32,5.33,Sammy Woods,6,Australia
+1888,1888,48,9.6,Jack Edwards,3,Australia
+1888,1888,55,27.5,Frank Sugg,2,England
+1888,1892,204,68.0,Henry Wood,4,England
+1888,1898,921,21.93,Harry Trott,24,Australia
+1888,1898,996,35.57,Andrew Stoddart,16,England
+1888,1902,744,37.2,Bobby Abel,13,England
+1889,1889,1,0.0,Joseph McMaster,1,England
+1889,1889,2,0.0,Gus Kempis,1,South Africa
+1889,1889,2,0.5,Gobo Ashley,1,South Africa
+1889,1889,2,2.0,Nicolaas Theunissen,1,South Africa
+1889,1889,3,3.0,C. Aubrey Smith,1,England
+1889,1889,4,2.0,William Richards,1,South Africa
+1889,1889,6,3.0,Charlie Finlason,1,South Africa
+1889,1889,13,13.0,Charles Coventry,2,England
+1889,1889,13,6.5,Robert Stewart,1,South Africa
+1889,1889,14,3.5,Philip Hutchinson,2,South Africa
+1889,1889,14,3.5,Albert Rose-Innes,2,South Africa
+1889,1889,16,4.0,Arthur Edward Ochse,2,South Africa
+1889,1889,25,12.5,Monty Bowden,2,England
+1889,1889,33,16.5,Arnold Fothergill,2,England
+1889,1889,40,40.0,Basil Grieve,2,England
+1889,1889,42,14.0,Owen Dunell,2,South Africa
+1889,1889,47,23.5,Frank Hearne,2,England
+1889,1889,87,29.0,Bernard Tancred,2,South Africa
+1889,1892,26,4.33,Charles Vintcent,3,South Africa
+1889,1892,68,11.33,William Milton,3,South Africa
+1889,1896,45,9.0,Fred Smith,3,South Africa
+1890,1890,29,7.25,Percie Charlton,2,Australia
+1890,1890,31,15.5,James Cranston,1,England
+1890,1890,41,10.25,Kenneth Burn,2,Australia
+1890,1890,80,26.67,Jack Barrett,2,Australia
+1890,1892,14,7.0,Frederick Martin,2,England
+1890,1892,44,22.0,John Sharpe,3,England
+1890,1893,96,12.0,Gregor MacGregor,8,England
+1890,1904,851,19.79,Hugh Trumble,32,Australia
+1890,1912,2282,24.54,Syd Gregory,58,Australia
+1892,1892,1,0.0,George Hearne,1,England
+1892,1892,2,0.0,Clarence Wimble,1,South Africa
+1892,1892,6,3.0,Dante Parkin,1,South Africa
+1892,1892,9,9.0,Alec Hearne,1,England
+1892,1892,12,12.0,Billy Murdoch,1,England
+1892,1892,16,16.0,J. J. Ferris,1,England
+1892,1892,17,17.0,Dick Pougher,1,England
+1892,1892,21,10.5,Godfrey Cripps,1,South Africa
+1892,1892,23,23.0,Victor Barton,1,England
+1892,1892,25,12.5,Charles Mills,1,South Africa
+1892,1892,48,48.0,William Chatterton,1,England
+1892,1892,85,47.0,Flooi du Toit,1,South Africa
+1892,1892,92,18.4,George Bean,3,England
+1892,1893,146,13.27,Bob McLeod,6,Australia
+1892,1895,63,9.0,Hylton Philipson,5,England
+1892,1895,87,17.4,Sydney Callaway,3,Australia
+1892,1896,15,3.75,Charles Fichardt,2,South Africa
+1892,1896,72,9.0,Thomas Routledge,4,South Africa
+1892,1896,75,8.33,Harry Donnan,5,Australia
+1892,1896,121,15.13,Frank Hearne,8,South Africa
+1892,1899,126,9.0,Jack T. Hearne,12,England
+1892,1902,188,12.53,Ernest Halliwell,8,South Africa
+1893,1893,3,0.0,Arthur Mold,3,England
+1893,1895,487,37.46,Albert Ward,7,England
+1893,1896,301,30.1,Harry Graham,6,Australia
+1893,1898,132,14.66,Ted Wainwright,5,England
+1893,1898,177,11.06,Tom Richardson,14,England
+1893,1899,202,16.83,Bill Brockwell,7,England
+1893,1902,231,17.76,Bill Lockwood,12,England
+1893,1905,1415,48.79,Stanley Jackson,20,England
+1894,1894,21,10.5,Jack Reedman,1,Australia
+1894,1894,37,18.5,Leslie Gay,1,England
+1894,1895,168,18.66,Francis Ford,5,England
+1894,1899,470,36.15,Jack Brown,8,England
+1894,1899,807,36.68,Frank Iredale,14,Australia
+1894,1902,126,5.04,Ernie Jones,19,Australia
+1894,1905,573,23.88,Charlie McLeod,17,Australia
+1894,1905,1657,28.57,Joe Darling,34,Australia
+1894,1909,1931,33.87,Archie MacLaren,35,England
+1895,1895,8,4.0,John Harry,1,Australia
+1895,1895,13,6.5,Arthur Coningham,1,Australia
+1895,1895,205,102.5,Albert Trott,5,Australia
+1895,1898,88,14.67,Tom McKibbin,5,Australia
+1896,1896,1,0.0,Ted Tyler,1,England
+1896,1896,4,4.0,Robert Gleeson,1,South Africa
+1896,1896,6,3.0,Alfred Richards,1,South Africa
+1896,1896,7,3.5,Frederick Cook,1,South Africa
+1896,1896,7,3.5,William Frank,1,South Africa
+1896,1896,8,4.0,Charles Hime,1,South Africa
+1896,1896,8,2.0,Joseph Willoughby,2,South Africa
+1896,1896,10,5.0,Clement Johnson,1,South Africa
+1896,1896,18,9.0,Christopher Heseltine,2,England
+1896,1896,21,21.0,George Glover,1,South Africa
+1896,1896,22,7.33,Harry Butt,3,England
+1896,1896,23,23.0,Arthur Seccull,1,South Africa
+1896,1896,24,,Audley Miller,1,England
+1896,1896,76,12.67,Robert Poore,3,South Africa
+1896,1896,122,30.5,Sammy Woods,3,England
+1896,1896,125,31.25,Charles Wright,3,England
+1896,1896,251,62.75,Ledger Hill,3,England
+1896,1899,38,9.5,George Shepstone,2,South Africa
+1896,1899,55,7.85,Martin Hawke,5,England
+1896,1899,128,21.33,Hugh Bromley-Davenport,4,England
+1896,1902,20,6.67,Charles Eady,2,Australia
+1896,1902,26,4.33,George Rowe,5,South Africa
+1896,1902,52,7.43,James Middleton,6,South Africa
+1896,1902,999,44.95,Ranjitsinhji}},15,England
+1896,1905,664,17.03,Jim Kelly,36,Australia
+1896,1906,72,12.0,Teddy Wynyard,3,England
+1896,1909,903,20.52,Dick Lilley,35,England
+1896,1909,1999,34.46,Tom Hayward,35,England
+1896,1911,1069,23.24,Jimmy Sinclair,25,South Africa
+1896,1912,544,20.15,Charlie Llewellyn,15,South Africa
+1896,1912,1223,32.18,C. B. Fry,26,England
+1896,1912,3412,39.22,Clem Hill,49,Australia
+1897,1898,129,12.9,Jack Mason,5,England
+1897,1898,252,28.0,Frank Druce,5,England
+1897,1899,215,19.54,Bill Storer,6,England
+1897,1909,790,22.57,George Hirst,24,England
+1898,1904,158,7.52,Bill Howell,18,Australia
+1898,1909,1997,30.26,Monty Noble,42,Australia
+1899,1899,4,2.0,William Solomon,1,South Africa
+1899,1899,6,1.5,Robert Graham,2,South Africa
+1899,1899,6,3.0,Charles Prince,1,South Africa
+1899,1899,7,3.5,Walter Mead,1,England
+1899,1899,9,4.5,Robert Dower,1,South Africa
+1899,1899,16,8.0,Albert Powell,1,South Africa
+1899,1899,23,5.75,Albert Trott,2,England
+1899,1899,23,23.0,Bill Bradley,2,England
+1899,1899,25,12.5,Vincent Tancred,1,South Africa
+1899,1899,26,13.0,Frederick Kuys,1,South Africa
+1899,1899,31,31.0,Alfred Archer,1,England
+1899,1899,39,9.75,Howard Francis,2,South Africa
+1899,1899,42,14.0,Clem Wilson,2,England
+1899,1899,43,21.5,Sailor Young,2,England
+1899,1899,51,17.0,Charlie Townsend,2,England
+1899,1899,58,14.5,Frank Milligan,2,England
+1899,1899,65,16.25,Willis Cuttell,2,England
+1899,1899,88,22.0,Frank Mitchell,2,England
+1899,1902,228,19.0,Willie Quaife,7,England
+1899,1906,108,10.8,Jack Board,6,England
+1899,1907,355,16.14,William Shalders,12,South Africa
+1899,1909,196,11.53,Frank Laver,15,Australia
+1899,1909,291,13.85,Arthur Jones,12,England
+1899,1909,1661,30.75,Johnny Tyldesley,31,England
+1899,1910,103,25.75,Murray Bisset,3,South Africa
+1899,1912,113,7.53,Schofield Haigh,11,England
+1899,1912,569,21.88,Gilbert Jessop,18,England
+1899,1912,622,23.92,Pelham Warner,15,England
+1899,1912,3163,39.05,Victor Trumper,48,Australia
+1899,1930,2325,30.19,Wilfred Rhodes,58,England
+1901,1905,85,10.62,John Gunn,6,England
+1901,1908,987,25.97,Len Braund,23,England
+1901,1910,183,9.63,Colin Blythe,19,England
+1901,1914,242,8.06,Sydney Barnes,27,England
+1902,1902,2,2.0,Henry Taberer,1,South Africa
+1902,1902,2,0.0,Percy Twentyman-Jones,1,South Africa
+1902,1902,9,9.0,Fred Tate,1,England
+1902,1902,10,5.0,Joe Travers,1,Australia
+1902,1902,24,20.0,George Thornton,1,South Africa
+1902,1902,38,9.5,Charlie McGahey,2,England
+1902,1902,43,21.5,Biddy Anderson,1,South Africa
+1902,1902,49,12.25,Lionel Palairet,2,England
+1902,1902,106,21.2,Charlie Smith,3,South Africa
+1902,1905,1317,35.59,Reggie Duff,22,Australia
+1902,1907,5,0.4,Johannes Kotze,3,South Africa
+1902,1908,39,2.29,Jack Saunders,14,Australia
+1902,1909,509,16.42,Bert Hopkins,20,Australia
+1902,1911,325,17.11,Maitland Hathorn,12,South Africa
+1902,1913,530,21.2,Louis Tancred,14,South Africa
+1902,1921,2863,38.69,Warwick Armstrong,50,Australia
+1902,1924,2234,29.79,Dave Nourse,45,South Africa
+1903,1905,147,13.36,Bernard Bosanquet,7,England
+1903,1907,160,13.33,Ted Arnold,10,England
+1903,1907,602,46.3,R. E. Foster,8,England
+1903,1914,416,23.11,Albert Relf,13,England
+1904,1904,81,16.2,Albert Knight,3,England
+1904,1908,78,11.14,Arthur Fielder,6,England
+1904,1909,252,16.8,Peter McAlister,8,Australia
+1904,1911,221,20.09,Algy Gehrs,6,Australia
+1904,1912,457,13.06,Tibby Cotter,21,Australia
+1905,1905,7,7.0,Arnold Warren,1,England
+1905,1910,424,20.19,David Denton,11,England
+1905,1912,21,7.0,Walter Brearley,4,England
+1905,1912,481,32.06,Reggie Spooner,10,England
+1906,1906,15,3.75,John Hartley,2,England
+1906,1906,66,11.0,Walter Lees,5,England
+1906,1906,182,22.75,Leonard Moon,4,England
+1906,1908,469,22.33,Jack Crawford,12,England
+1906,1910,682,26.23,Frederick Fane,14,England
+1906,1911,340,17.0,Bert Vogler,15,South Africa
+1906,1911,427,23.72,Percy Sherwell,13,South Africa
+1906,1912,86,10.75,Ernie Hayes,5,England
+1906,1912,374,13.85,Reggie Schwarz,20,South Africa
+1906,1912,872,30.07,Gordon White,17,South Africa
+1906,1923,1008,22.4,Tip Snooke,26,South Africa
+1906,1924,1754,40.79,Aubrey Faulkner,25,South Africa
+1907,1907,1,0.0,Stanley Snooke,1,South Africa
+1907,1907,24,8.0,Neville Knox,2,England
+1907,1908,27,6.75,Dick Young,2,England
+1907,1908,311,31.1,Joe Hardstaff Sr,5,England
+1907,1909,341,28.41,Kenneth Hutchings,7,England
+1907,1912,89,11.13,Gerry Hazlitt,9,Australia
+1907,1912,1211,37.84,Vernon Ransford,20,Australia
+1907,1921,873,22.97,Sammy Carter,28,Australia
+1907,1926,2131,41.78,Charlie Macartney,35,Australia
+1907,1930,1120,40.0,George Gunn,15,England
+1908,1908,44,8.8,Joe Humphries,3,England
+1908,1908,170,42.5,Roger Hartigan,2,Australia
+1908,1909,86,12.29,Jack O'Connor,4,Australia
+1908,1930,5410,56.94,Jack Hobbs,61,England
+1909,1909,1,0.0,Douglas Carr,1,England
+1909,1909,64,32.0,John King,1,England
+1909,1909,188,47.0,Jack Sharp,3,England
+1909,1910,273,30.33,George Thompson,6,England
+1909,1912,161,13.42,Bill Whitty,14,Australia
+1909,1926,2469,40.48,Warren Bardsley,41,Australia
+1909,1934,3283,36.07,Frank Woolley,64,England
+1910,1910,9,4.5,Norman Norton,1,South Africa
+1910,1910,12,12.0,Claude Floquet,1,South Africa
+1910,1910,14,14.0,Neville Tufnell,1,England
+1910,1910,22,11.0,Sivert Samuelson,1,South Africa
+1910,1910,43,6.14,Claude Buckenham,5,England
+1910,1910,95,23.75,H. D. G. Leveson Gower,3,England
+1910,1910,105,15.0,George Simpson-Hayward,5,England
+1910,1911,55,9.17,Ormerod Pearse,3,South Africa
+1910,1912,90,15.0,Tom Campbell,5,South Africa
+1910,1912,342,14.25,Louis Stricker,13,South Africa
+1910,1914,280,15.0,Morice Bird,10,England
+1910,1921,985,32.83,Billy Zulch,16,South Africa
+1910,1924,356,15.48,Sid Pegler,16,South Africa
+1910,1926,230,7.93,Herbert Strudwick,28,England
+1910,1928,355,16.9,Mick Commaille,12,South Africa
+1910,1928,1422,37.42,Charlie Kelleway,26,Australia
+1911,1911,52,26.0,Septimus Kinneir,1,England
+1911,1912,254,23.09,H. V. Hordern,7,Australia
+1911,1912,330,23.57,Frank Foster,11,England
+1911,1912,391,26.07,Roy Minnett,9,Australia
+1911,1925,962,29.15,Johnny Douglas,23,England
+1911,1926,806,26.0,Jack W. Hearne,24,England
+1911,1928,1185,49.37,Phil Mead,17,England
+1912,1912,6,3.0,Sid Emery,4,Australia
+1912,1912,10,5.0,Harry Dean,3,England
+1912,1912,16,5.33,Barlow Carkeek,6,Australia
+1912,1912,28,4.67,Frank Mitchell,6,South Africa
+1912,1912,30,15.0,David Smith,2,Australia
+1912,1912,46,46.0,Joe Vine,2,England
+1912,1912,107,17.83,Claude Jennings,6,Australia
+1912,1912,144,70.0,John McLaren,1,Australia
+1912,1912,153,17.0,Jimmy Matthews,8,Australia
+1912,1913,113,8.69,Tiger Smith,11,England
+1912,1914,70,7.78,Rolland Beaumont,5,South Africa
+1912,1914,114,11.4,Gerald Hartigan,5,South Africa
+1912,1921,64,21.33,Edgar Mayne,4,Australia
+1912,1921,103,14.71,Bill Hitch,7,England
+1912,1924,181,18.1,Claude Carter,10,South Africa
+1912,1924,459,13.91,Tommy Ward,23,South Africa
+1912,1932,2936,40.78,Herbie Taylor,42,South Africa
+1913,1913,2,0.0,Plum Lewis,1,South Africa
+1913,1913,5,2.5,George Tapscott,1,South Africa
+1913,1913,6,3.0,Alfred Cooper,1,South Africa
+1913,1913,19,9.5,Harold Baumgartner,1,South Africa
+1913,1914,17,3.4,Joseph Cox,3,South Africa
+1913,1914,46,23.0,Major Booth,2,England
+1913,1914,62,7.75,Claude Newberry,4,South Africa
+1913,1921,345,31.36,Lionel Tennyson,9,England
+1913,1924,300,25.0,Philip Hands,7,South Africa
+1913,1924,455,19.78,Jimmy Blanckenberg,18,South Africa
+1914,1914,2,0.0,Cecil Dixon,1,South Africa
+1914,1914,2,0.0,Len Tuckett,1,South Africa
+1914,1914,2,0.5,Fred le Roux,1,South Africa
+1914,1914,2,1.0,Bill Lundie,1,South Africa
+1914,1914,7,3.5,Reginald Hands,1,South Africa
+1914,1914,85,21.25,Dan Taylor,2,South Africa
+1914,1921,39,13.0,Horace Chapman,2,South Africa
+1920,1921,16,4.0,Abe Waddington,2,England
+1920,1921,279,34.87,Harry Makepeace,4,England
+1920,1921,484,37.23,Nip Pellew,10,Australia
+1920,1923,910,56.87,Jack Russell,10,England
+1920,1924,15,7.5,Harry Howell,5,England
+1920,1924,160,12.3,Cec Parkin,10,England
+1920,1926,222,11.1,Arthur Mailey,21,Australia
+1920,1926,997,35.61,Johnny Taylor,20,Australia
+1920,1926,1352,45.07,Herbie Collins,19,Australia
+1920,1928,1146,36.97,Jack Gregory,24,Australia
+1920,1929,1394,51.63,Jack Ryder,20,Australia
+1920,1935,3525,47.63,Patsy Hendren,51,England
+1920,1937,1427,22.65,Bert Oldfield,54,Australia
+1921,1921,1,0.0,Roy Park,1,Australia
+1921,1921,1,0.5,Arthur Dolphin,1,England
+1921,1921,5,2.5,Andy Ducat,1,England
+1921,1921,6,3.0,Tom Richmond,1,England
+1921,1921,8,8.0,Jack Durston,1,England
+1921,1921,10,5.0,Rockley Wilson,1,England
+1921,1921,17,8.5,Norman Reid,1,South Africa
+1921,1921,18,9.0,John Evans,1,England
+1921,1921,30,15.0,Wally Hardinge,1,England
+1921,1921,35,17.5,Neville Lindsay,1,South Africa
+1921,1921,51,25.5,Alf Dipper,1,England
+1921,1921,54,13.5,Donald Knight,2,England
+1921,1921,116,16.57,Ted McDonald,11,Australia
+1921,1921,125,20.83,Eric Marx,3,South Africa
+1921,1921,168,16.0,Charlie Parker,1,England
+1921,1921,236,39.33,Charlie Frank,3,South Africa
+1921,1923,168,16.8,William Ling,6,South Africa
+1921,1923,299,29.9,George Brown,7,England
+1921,1926,592,26.91,Tommy Andrews,16,Australia
+1921,1928,42,42.0,Charlie Hallows,2,England
+1921,1928,208,17.33,Vallance Jupp,8,England
+1921,1929,335,20.94,Hunter Hendry,11,Australia
+1921,1929,380,19.0,Percy Fender,13,England
+1921,1929,990,55.0,Ernest Tyldesley,14,England
+1921,1930,126,14.0,Nigel Haig,5,England
+1921,1930,879,38.21,Andy Sandham,14,England
+1921,1931,239,18.38,Jack White,15,England
+1921,1932,357,27.46,Percy Holmes,7,England
+1921,1936,348,14.5,Buster Nupen,17,South Africa
+1922,1922,4,4.0,Izak Buys,1,South Africa
+1922,1923,71,14.2,William Brann,3,South Africa
+1922,1923,93,15.5,Alec Kennedy,5,England
+1922,1923,252,31.5,Cyril Francois,5,South Africa
+1922,1923,281,35.12,Frank Mann,5,England
+1922,1924,59,11.8,George Hearne,3,South Africa
+1922,1925,209,16.07,Arthur Gilligan,11,England
+1922,1929,237,19.75,Arthur Carr,11,England
+1922,1930,263,15.47,Greville Stevens,10,England
+1922,1931,1555,37.93,Bob Catterall,24,South Africa
+1923,1923,11,11.0,George Street,1,England
+1923,1923,43,14.33,Doug Meintjes,2,South Africa
+1923,1923,58,29.0,Lionel Tapscott,2,South Africa
+1923,1923,366,51.5,Dalton Conyngham,1,South Africa
+1923,1931,11,1.83,Alfred Hall,7,South Africa
+1923,1933,112,18.66,George Macaulay,8,England
+1924,1924,1,,Jack MacBryan,1,England
+1924,1924,4,1.5,George Parker,2,South Africa
+1924,1924,7,3.5,George Wood,3,England
+1924,1924,268,33.5,Manfred Susskind,5,South Africa
+1924,1926,233,33.28,Roy Kilner,9,England
+1924,1926,403,31.0,Arthur Richardson,9,Australia
+1924,1929,154,14.0,Tich Freeman,12,England
+1924,1930,47,7.83,Dick Tyldesley,7,England
+1924,1931,628,25.12,Nummy Deane,17,South Africa
+1924,1931,925,28.9,Percy Chapman,26,England
+1924,1934,249,15.56,George Geary,14,England
+1924,1934,2122,48.23,Bill Ponsford,29,Australia
+1924,1935,1198,25.48,Maurice Tate,39,England
+1924,1935,4555,60.73,Herbert Sutcliffe,54,England
+1924,1936,234,14.62,George Duckworth,24,England
+1924,1936,706,23.53,Vic Richardson,19,Australia
+1925,1925,80,40.0,Albert Hartkopf,1,Australia
+1925,1930,209,29.85,William Whysall,4,England
+1925,1934,1192,36.12,Alan Kippax,22,Australia
+1925,1936,557,13.93,Clarrie Grimmett,37,Australia
+1926,1926,642,24.25,Fred Root,3,England
+1926,1933,485,19.4,Harold Larwood,21,England
+1926,1934,2300,46.0,Bill Woodfull,35,Australia
+1927,1928,13,2.6,Rony Stanyforth,4,England
+1927,1928,14,3.5,Henry Promnitz,2,South Africa
+1927,1928,101,50.5,Shunter Coen,2,South Africa
+1927,1929,30,5.0,Jacobus Duminy,3,South Africa
+1927,1930,190,12.66,Ewart Astill,9,England
+1927,1930,299,49.83,Geoffrey Legge,5,England
+1927,1931,98,10.88,Ian Peebles,13,England
+1927,1932,663,24.56,Denys Morkel,16,South Africa
+1927,1935,526,20.23,Cyril Vincent,25,South Africa
+1927,1935,1239,30.22,Jock Cameron,26,South Africa
+1927,1937,1839,31.7,Bob Wyatt,40,England
+1927,1947,7249,58.45,Wally Hammond,85,England
+1928,1928,7,7.0,Harry Smith,1,England
+1928,1928,15,7.5,Archibald Palm,1,South Africa
+1928,1928,38,19.0,George Bissett,4,South Africa
+1928,1928,52,26.0,Otto Nothling,1,Australia
+1928,1928,65,13.0,Sam Staples,3,England
+1928,1928,101,16.83,George Challenor,3,West Indies
+1928,1928,179,35.8,John Nicolson,3,South Africa
+1928,1929,11,3.67,Arthur Lennox Ochse,3,South Africa
+1928,1929,24,8.0,Don Blackie,3,Australia
+1928,1930,49,12.25,Maurice Fernandes,2,West Indies
+1928,1930,67,22.33,Vibart Wight,2,West Indies
+1928,1930,79,13.16,Joe Small,3,West Indies
+1928,1930,117,19.5,Wilton St Hill,3,West Indies
+1928,1930,175,19.44,Eddie Dawson,5,England
+1928,1930,176,25.14,Snuffy Browne,4,West Indies
+1928,1930,245,30.62,Karl Nunes,4,West Indies
+1928,1931,131,18.71,Barto Bartlett,5,West Indies
+1928,1931,171,17.1,Tommy Scott,8,West Indies
+1928,1931,486,28.58,Frank Martin,9,West Indies
+1928,1933,42,2.63,Bert Ironmonger,14,Australia
+1928,1933,81,5.78,George Francis,10,West Indies
+1928,1933,91,5.05,Herman Griffith,13,West Indies
+1928,1933,98,12.25,Teddy Hoad,4,West Indies
+1928,1934,61,15.25,Harry Elliott,4,England
+1928,1934,1296,48.0,Douglas Jardine,22,England
+1928,1935,952,30.7,Clifford Roach,16,West Indies
+1928,1936,977,28.74,Jack Siedle,18,South Africa
+1928,1938,2764,46.06,Maurice Leyland,41,England
+1928,1939,635,19.24,Learie Constantine,18,West Indies
+1928,1948,6996,99.94,Don Bradman,52,Australia
+1929,1929,81,20.25,Tom Killick,2,England
+1929,1929,252,42.0,Tuppy Owen-Smith,5,South Africa
+1929,1930,28,9.33,Fred Barratt,5,England
+1929,1930,60,10.0,Percy Hornibrook,6,Australia
+1929,1930,153,21.85,Jack O'Connor,4,England
+1929,1930,252,36.0,Ted Bowley,5,England
+1929,1931,151,15.1,Ron Oxenham,7,Australia
+1929,1931,410,51.25,Alan Fairfax,10,Australia
+1929,1931,474,47.4,Archie Jackson,8,Australia
+1929,1931,995,58.52,K. S. Duleepsinhji,12,England
+1929,1932,90,6.0,Neville Quinn,12,South Africa
+1929,1932,143,20.43,Ted à Beckett,4,Australia
+1929,1932,306,18.0,Quintin McMillan,13,South Africa
+1929,1932,618,34.33,Jim Christy,10,South Africa
+1929,1934,36,9.0,Nobby Clark,8,England
+1929,1934,121,6.37,Tim Wall,18,Australia
+1929,1935,69,6.27,Sandy Bell,16,South Africa
+1929,1936,27,9.0,Edward van der Merwe,2,South Africa
+1929,1937,612,26.6,Walter Robins,19,England
+1929,1939,698,31.73,Eric Dalton,15,South Africa
+1929,1939,2434,40.56,Les Ames,47,England
+1929,1949,3471,48.89,Bruce Mitchell,42,South Africa
+1930,1930,4,2.0,Henry Foley,1,New Zealand
+1930,1930,8,8.0,Matt Henderson,1,New Zealand
+1930,1930,18,18.0,Eddie McLeod,1,New Zealand
+1930,1930,18,4.5,Edwin St Hill,2,West Indies
+1930,1930,34,17.0,Mervyn Grell,1,West Indies
+1930,1930,36,9.0,Tich Cornford,4,England
+1930,1930,40,40.0,Leslie Walcott,1,West Indies
+1930,1930,46,46.0,Clarence Passailaigue,1,West Indies
+1930,1930,51,51.0,Herb McGirr,2,New Zealand
+1930,1930,52,26.0,Nelson Betancourt,1,West Indies
+1930,1930,71,17.75,Harold Gilligan,4,England
+1930,1930,129,18.42,Freddie Calthorpe,4,England
+1930,1930,166,33.2,Errol Hunte,3,West Indies
+1930,1930,232,38.66,Frank de Caires,3,West Indies
+1930,1930,300,189.0,George Gladstone,1,West Indies
+1930,1931,5,2.5,Alec Hurwood,2,Australia
+1930,1931,7,7.0,Mal Matheson,2,New Zealand
+1930,1931,14,14.0,Maurice Allom,5,England
+1930,1931,73,10.43,Bill Merritt,6,New Zealand
+1930,1931,136,17.0,Lionel Birkett,4,West Indies
+1930,1931,223,27.88,Tom Lowry,7,New Zealand
+1930,1932,31,6.2,George Dickinson,3,New Zealand
+1930,1932,113,22.6,Cyril Allcott,6,New Zealand
+1930,1932,168,12.0,Syd Curnow,7,South Africa
+1930,1932,330,27.5,Roger Blunt,9,New Zealand
+1930,1933,52,4.73,Ken James,11,New Zealand
+1930,1933,137,19.57,Ted Badcock,7,New Zealand
+1930,1933,241,26.78,John Mills,7,New Zealand
+1930,1933,723,65.73,Stewie Dempster,10,New Zealand
+1930,1934,97,16.16,Leslie Townsend,4,England
+1930,1935,63,9.0,Charles Jones,4,West Indies
+1930,1935,81,8.1,Ellis Achong,6,West Indies
+1930,1935,153,19.13,Oscar Da Costa,5,West Indies
+1930,1935,413,25.81,Jackie Grant,12,West Indies
+1930,1936,224,20.36,Maurice Turnbull,9,England
+1930,1937,248,27.56,Alby Roberts,5,New Zealand
+1930,1937,321,29.18,Stan Worthington,9,England
+1930,1937,416,29.71,Lindsay Weir,11,New Zealand
+1930,1937,492,24.6,Curly Page,14,New Zealand
+1930,1938,2748,48.21,Stan McCabe,39,Australia
+1930,1939,13,6.5,Tom Goddard,8,England
+1930,1939,30,7.5,Bob Newson,3,South Africa
+1930,1939,174,14.5,Xen Balaskas,9,South Africa
+1930,1939,276,16.24,Ivan Barrow,11,West Indies
+1930,1939,355,29.58,Stan Nichols,14,England
+1930,1939,478,28.11,Derek Sealy,11,West Indies
+1930,1947,308,13.39,Bill Voce,27,England
+1930,1948,750,24.19,Gubby Allen,25,England
+1930,1949,1365,28.44,Ken Viljoen,27,South Africa
+1930,1954,2190,60.83,George Headley,22,West Indies
+1931,1931,4,4.0,John Cochran,1,South Africa
+1931,1931,19,9.5,Harry Lee,1,England
+1931,1931,34,17.0,Johnny Arnold,1,England
+1931,1931,53,26.5,Jack Nitschke,2,Australia
+1931,1932,17,5.67,Lennox Brown,2,South Africa
+1931,1932,123,20.5,Ian Cromb,5,New Zealand
+1931,1933,57,19.0,Philip Lee,2,Australia
+1931,1935,116,16.57,Bill Farrimond,4,England
+1931,1935,409,45.44,Fred Bakewell,6,England
+1931,1937,212,19.27,Jack Kerr,7,New Zealand
+1931,1937,401,33.42,Keith Rigg,8,Australia
+1931,1937,421,42.1,Giff Vivian,7,New Zealand
+1931,1939,669,20.9,Hedley Verity,40,England
+1931,1939,1540,59.23,Eddie Paynter,20,England
+1931,1953,734,25.31,Freddie Brown,22,England
+1932,1932,1,0.0,Bill Hunt,1,Australia
+1932,1932,1,0.0,Pud Thurlow,1,Australia
+1932,1932,21,21.0,Lisle Nagel,1,Australia
+1932,1932,44,22.0,Lall Singh,1,India
+1932,1933,4,,C. K. Nayudu,4,India
+1932,1933,33,8.25,Jack Newman,3,New Zealand
+1932,1933,42,10.5,Janardan Navle,2,India
+1932,1933,69,17.25,Sorabji Colah,2,India
+1932,1934,30,7.5,Nazir Ali,2,India
+1932,1934,108,27.0,Naoomal Jeoomal,3,India
+1932,1934,144,28.8,Iftikhar Ali Khan Pataudi,3,England
+1932,1936,29,9.66,Phiroze Palia,2,India
+1932,1936,39,5.57,Jahangir Khan,4,India
+1932,1936,55,6.87,Mohammad Nissar,6,India
+1932,1936,237,16.92,Wazir Ali,7,India
+1932,1936,292,22.46,Amar Singh,7,India
+1932,1936,350,25.0,C. K. Nayudu,7,India
+1932,1937,30,15.0,Laurie Nash,2,Australia
+1932,1938,1189,42.46,Jack Fingleton,18,Australia
+1932,1946,19,19.0,Don Cleverley,2,New Zealand
+1932,1946,28,4.66,Bill Bowes,15,England
+1932,1946,410,12.81,Bill O'Reilly,27,Australia
+1933,1933,1,0.0,Charles Marriott,1,England
+1933,1933,1,0.5,Ladha Ramji,1,India
+1933,1933,2,1.0,Doug Freeman,2,New Zealand
+1933,1933,2,1.0,Archie Wiles,1,West Indies
+1933,1933,4,4.0,Dennis Smith,1,New Zealand
+1933,1933,5,45.66,Rustomji Jamshedji,1,India
+1933,1933,8,4.0,Hammy Love,1,Australia
+1933,1933,17,17.0,Harry Alexander,1,Australia
+1933,1933,19,9.5,L. P. Jai,1,India
+1933,1933,34,8.5,Cyril Merry,2,West Indies
+1933,1933,35,11.67,Vincent Valentine,2,West Indies
+1933,1933,41,20.5,Ben Sealey,1,West Indies
+1933,1933,64,32.0,Paul Whitelaw,2,New Zealand
+1933,1934,38,9.5,Ernest Bromley,2,Australia
+1933,1934,784,52.26,Cyril Walters,11,England
+1933,1935,20,5.0,Tommy Mitchell,5,England
+1933,1936,211,26.38,Leo O'Brien,5,Australia
+1933,1936,298,29.8,Arthur Mitchell,6,England
+1933,1937,38,7.6,Jack Dunning,4,New Zealand
+1933,1937,474,27.88,Len Darling,12,Australia
+1933,1939,58,5.27,Manny Martindale,10,West Indies
+1933,1939,454,64.85,Bryan Valentine,7,England
+1933,1946,242,26.88,James Langridge,8,England
+1933,1948,1098,35.41,Charlie Barnett,20,England
+1933,1951,859,47.72,Vijay Merchant,10,India
+1933,1952,878,24.38,Lala Amarnath,24,India
+1934,1934,7,7.0,Hopper Levett,1,England
+1934,1934,12,6.0,Len Hopwood,2,England
+1934,1934,18,18.0,M. J. Gopalan,1,India
+1934,1934,43,21.5,Hans Ebeling,1,Australia
+1934,1934,84,42.0,Yadavindra Singh,1,India
+1934,1936,254,42.33,Dilawar Hussain,3,India
+1934,1938,552,32.47,Arthur Chipperfield,14,Australia
+1934,1939,57,14.25,Walter Keeton,2,England
+1934,1939,58,4.83,Ken Farnes,15,England
+1934,1948,1592,46.82,Bill Brown,22,Australia
+1934,1952,147,9.18,C. S. Nayudu,11,India
+1934,1952,612,32.21,Mushtaq Ali,11,India
+1935,1935,1,1.0,Dickie Fuller,1,West Indies
+1935,1935,5,5.0,Mandy Mitchell-Innes,1,England
+1935,1935,5,5.0,George Mudie,1,West Indies
+1935,1935,9,9.0,Denis Tomlinson,1,South Africa
+1935,1935,16,16.0,James Neblett,1,West Indies
+1935,1935,52,26.0,Kenneth Wishart,1,West Indies
+1935,1935,77,12.83,David Townsend,3,England
+1935,1935,83,20.75,Wilf Barber,2,England
+1935,1935,97,16.16,George Paine,4,England
+1935,1935,98,19.6,Cyril Christiani,4,West Indies
+1935,1935,114,16.28,Errol Holmes,5,England
+1935,1935,128,32.0,Denis Smith,2,England
+1935,1935,138,,Ernest Bock,1,South Africa
+1935,1935,170,28.33,Jack Iddon,5,England
+1935,1935,192,,Johnnie Clay,1,England
+1935,1935,270,33.33,Hopper Read,1,England
+1935,1936,51,10.2,Jack Robertson,3,South Africa
+1935,1936,76,10.86,Frank Nicholson,4,South Africa
+1935,1936,123,10.25,Bob Crisp,9,South Africa
+1935,1936,327,20.44,Herby Wade,10,South Africa
+1935,1937,16,4.0,Jim Sims,4,England
+1935,1937,102,10.2,Jim Smith,5,England
+1935,1938,54,9.0,Chuck Fleetwood-Smith,10,Australia
+1935,1938,54,6.0,Ernie McCormick,12,Australia
+1935,1939,33,11.0,Dooley Briscoe,2,South Africa
+1935,1939,70,11.67,Leslie Hylton,6,West Indies
+1935,1939,220,22.0,Rolph Grant,7,West Indies
+1935,1939,298,15.68,Arthur Langton,15,South Africa
+1935,1948,1636,46.74,Joe Hardstaff Jr,23,England
+1935,1949,170,28.33,George Carew,4,West Indies
+1935,1950,37,5.28,Eric Hollies,13,England
+1935,1951,1965,43.67,Eric Rowan,26,South Africa
+1935,1951,2960,53.82,Dudley Nourse,34,South Africa
+1936,1936,1,,Khershed Meherhomji,1,India
+1936,1936,3,,Maharajkumar of Vizianagram,3,India
+1936,1936,5,2.5,Ray Robinson,1,Australia
+1936,1936,16,16.0,Baqa Jilani,1,India
+1936,1936,33,8.25,Vijay Ananda Gajapathi Raju,3,India
+1936,1936,51,12.75,Robert Harvey,2,South Africa
+1936,1936,170,56.66,Cotah Ramaswami,2,India
+1936,1937,67,13.4,Morris Sievers,3,Australia
+1936,1938,36,6.0,Frank Ward,4,Australia
+1936,1938,160,14.55,Jack Badcock,7,Australia
+1936,1939,9,1.8,Eric Davies,5,South Africa
+1936,1939,129,32.25,Harold Gimblett,3,England
+1936,1939,150,18.75,Arthur Fagg,5,England
+1936,1946,71,14.2,Dattaram Hindlekar,4,India
+1936,1946,816,44.87,Alf Gover,4,England
+1936,1947,47,11.75,Laurie Fishlock,4,England
+1937,1937,29,14.5,Jim Parks senior,1,England
+1937,1937,32,16.0,Norman Gallichan,1,New Zealand
+1937,1937,153,51.0,Ross Gregory,2,Australia
+1937,1937,156,26.0,Sonny Moloney,3,New Zealand
+1937,1937,180,32.5,Austin Matthews,1,England
+1937,1938,47,11.75,Arthur Wellard,2,England
+1937,1947,73,9.13,Eric Tindill,5,New Zealand
+1937,1949,90,10.0,Jack Cowie,9,New Zealand
+1937,1949,582,52.91,Martin Donnelly,7,New Zealand
+1937,1951,543,30.17,Walter Hadlee,11,New Zealand
+1937,1953,439,20.9,Merv Wallace,13,New Zealand
+1937,1955,6971,56.67,Len Hutton,79,England
+1937,1956,2569,42.81,Cyril Washbrook,37,England
+1937,1957,5807,50.06,Denis Compton,78,England
+1938,1938,1,0.0,Gerald Bond,1,South Africa
+1938,1938,6,6.0,Reg Sinfield,1,England
+1938,1938,6,3.0,Fred Price,1,England
+1938,1938,11,3.67,Mervyn Waite,2,Australia
+1938,1938,195,27.86,Ben Barnett,4,Australia
+1938,1939,8,2.0,Norman Gordon,5,South Africa
+1938,1939,20,3.0,Len Wilkinson,3,England
+1938,1939,80,20.0,Arthur Wood,4,England
+1938,1939,460,51.11,Pieter van der Bijl,5,South Africa
+1938,1946,581,44.69,Paul Gibb,8,England
+1938,1948,1072,63.06,Sid Barnes,13,Australia
+1938,1949,894,52.59,Alan Melville,11,South Africa
+1938,1950,511,28.39,Billy Wade,11,South Africa
+1938,1950,812,25.37,Norman Yardley,20,England
+1938,1951,289,11.11,Doug Wright,34,England
+1938,1953,3073,46.56,Lindsay Hassett,43,Australia
+1938,1955,2440,40.0,Bill Edrich,39,England
+1939,1939,4,1.0,Bertie Clarke,3,West Indies
+1939,1939,6,2.0,John Cameron,2,West Indies
+1939,1939,96,96.0,Vic Stollmeyer,1,West Indies
+1939,1939,99,49.5,Buddy Oldfield,1,England
+1939,1939,114,57.0,Ronnie Grieveson,2,South Africa
+1939,1939,173,57.67,Ken Weekes,2,West Indies
+1939,1939,240,43.0,Tyrell Johnson,1,West Indies
+1939,1939,829,32.27,Reg Perks,2,England
+1939,1947,6,6.0,Bill Copson,3,England
+1939,1948,113,18.83,Foffie Williams,4,West Indies
+1939,1954,1243,30.32,Gerry Gomez,29,West Indies
+1939,1955,2159,42.33,Jeff Stollmeyer,32,West Indies
+1946,1946,1,0.0,Ken Meuleman,1,Australia
+1946,1946,2,0.0,Len Butterfield,1,New Zealand
+1946,1946,2,0.0,Gordon Rowe,1,New Zealand
+1946,1946,3,,Nawab of Pataudi Sr.,3,India
+1946,1946,4,2.0,Ces Burke,1,New Zealand
+1946,1946,5,2.5,Mac Anderson,1,New Zealand
+1946,1946,8,4.0,Don McRae,1,New Zealand
+1946,1946,25,25.0,Frank Smailes,1,England
+1946,1946,55,11.0,Nawab of Pataudi Sr,55,India
+1946,1946,80,16.0,Abdul Hafeez,80,India
+1946,1946,160,24.67,Fred Freer,1,Australia
+1946,1947,33,6.6,Peter Smith,4,England
+1946,1947,35,17.5,George Tribe,3,Australia
+1946,1948,13,13.0,Dick Pollard,4,England
+1946,1948,73,14.6,Ernie Toshack,12,Australia
+1946,1950,459,35.31,Colin McCool,14,Australia
+1946,1951,83,16.6,Ranga Sohoni,4,India
+1946,1951,208,13.0,Chandu Sarwate,9,India
+1946,1952,85,14.16,Sadashiv Shinde,7,India
+1946,1952,166,11.06,Gul Mohammad,166,India
+1946,1952,458,28.63,Verdun Scott,10,New Zealand
+1946,1952,736,46.0,Rusi Modi,10,India
+1946,1953,394,17.13,Don Tallon,21,Australia
+1946,1953,2192,47.65,Vijay Hazare,30,India
+1946,1955,606,20.89,Jack Ikin,18,England
+1946,1955,714,12.75,Alec Bedser,51,England
+1946,1955,3533,46.49,Arthur Morris,46,Australia
+1946,1956,1000,18.52,Ian Johnson,45,Australia
+1946,1956,2958,36.98,Keith Miller,55,Australia
+1946,1959,2109,31.47,Vinoo Mankad,44,India
+1946,1959,2439,20.49,Godfrey Evans,91,England
+1946,1960,1502,21.15,Ray Lindwall,61,Australia
+1947,1947,3,3.0,Jenni Irani,2,India
+1947,1947,4,2.0,Sam Cook,1,England
+1947,1947,16,16.0,Jack Plimsoll,1,South Africa
+1947,1947,17,8.5,Amir Elahi,17,India
+1947,1947,18,18.0,Roy Scott,1,New Zealand
+1947,1947,21,7.0,Johnny Lindsay,3,South Africa
+1947,1947,26,13.0,Jack Martin,1,England
+1947,1947,43,21.5,Merv Harvey,1,Australia
+1947,1947,96,,Colin Snedden,1,New Zealand
+1947,1947,96,16.0,Dennis Dyer,3,South Africa
+1947,1947,218,85.0,George Pope,1,England
+1947,1948,15,5.6,Harold Butler,2,England
+1947,1948,33,5.5,Khandu Rangnekar,3,India
+1947,1948,76,19.0,Bruce Dooland,3,Australia
+1947,1948,81,27.0,Ron Hamence,3,Australia
+1947,1948,145,18.12,Dick Howorth,5,England
+1947,1948,209,14.92,Ken Cranston,8,England
+1947,1949,28,5.6,Jack Young,8,England
+1947,1949,100,25.0,[Tony Harris |Tony Harris,3,South Africa
+1947,1949,131,11.91,Lindsay Tuckett,9,South Africa
+1947,1949,170,28.33,Cliff Gladwin,8,England
+1947,1949,293,20.93,Ossie Dawson,9,South Africa
+1947,1950,72,10.28,Tom Dollery,4,England
+1947,1951,290,17.06,Athol Rowan,15,South Africa
+1947,1951,325,25.0,George Fullerton,7,South Africa
+1947,1951,400,13.33,Tufty Mann,19,South Africa
+1947,1952,15,13.33,Lala Amarnath,15,India
+1947,1952,89,8.9,Gogumal Kishenchand,5,India
+1947,1952,237,47.4,Brun Smith,4,New Zealand
+1947,1952,881,46.36,Jack Robertson,11,England
+1947,1953,252,21.0,Tom Burtt,10,New Zealand
+1947,1955,273,11.38,Bill Johnston,40,Australia
+1947,1956,159,31.8,Don Taylor,3,New Zealand
+1947,1957,39,3.9,Ian Smith,9,South Africa
+1947,1959,872,31.14,Hemu Adhikari,21,India
+1947,1959,1229,32.34,Dattu Phadkar,31,India
+1947,1965,2727,40.1,Bert Sutcliffe,42,New Zealand
+1948,1948,2,2.0,Keki Tarapore,1,India
+1948,1948,8,2.66,C. R. Rangachari,4,India
+1948,1948,10,5.0,George Emmett,1,England
+1948,1948,17,8.5,Dennis Brookes,1,England
+1948,1948,17,5.67,Berkeley Gaskin,2,West Indies
+1948,1948,19,9.5,Alec Coxon,1,England
+1948,1948,20,6.66,Maurice Tremlett,3,England
+1948,1948,26,13.0,Kanwar Rai Singh,1,India
+1948,1948,42,,Lance Pierre,1,West Indies
+1948,1948,70,23.33,Gerald Smithson,2,England
+1948,1948,112,112.0,Andy Ganteaume,1,West Indies
+1948,1948,144,28.8,Winston Place,3,England
+1948,1948,282,12.33,Len Johnson,1,Australia
+1948,1949,151,25.17,Jimmy Cameron,5,West Indies
+1948,1949,157,31.4,Billy Griffith,3,England
+1948,1949,169,21.12,Khanmohammad Ibrahim,4,India
+1948,1949,319,29.0,Jack Crapp,7,England
+1948,1949,376,37.6,George Mann,7,England
+1948,1950,30,10.0,Ron Saggers,6,Australia
+1948,1950,38,9.5,Hines Johnson,3,West Indies
+1948,1950,121,12.1,John Dewes,5,England
+1948,1950,138,19.71,Denis Begbie,5,South Africa
+1948,1950,219,18.25,Owen Wynne,6,South Africa
+1948,1951,28,3.11,Cuan McCarthy,15,South Africa
+1948,1951,47,5.22,Prior Jones,9,West Indies
+1948,1951,554,36.93,Sam Loxton,12,Australia
+1948,1952,21,5.25,John Trim,4,West Indies
+1948,1952,104,34.67,Ken Rickards,2,West Indies
+1948,1952,165,11.78,Probir Sen,14,India
+1948,1952,198,18.0,Roly Jenkins,9,England
+1948,1952,810,40.5,Allan Watkins,15,England
+1948,1953,426,22.42,Doug Ring,13,Australia
+1948,1953,1016,46.18,Allan Rae,15,West Indies
+1948,1954,2,1.0,Esmond Kentish,2,West Indies
+1948,1954,200,28.57,Wilfred Ferguson,8,West Indies
+1948,1954,896,26.35,Robert Christiani,22,West Indies
+1948,1955,1401,33.35,Reg Simpson,27,England
+1948,1957,653,19.78,Johnny Wardle,28,England
+1948,1957,859,30.68,John Goddard,27,West Indies
+1948,1958,922,31.79,Denis Atkinson,22,West Indies
+1948,1958,4455,58.62,Everton Weekes,48,West Indies
+1948,1959,676,14.08,Jim Laker,46,England
+1948,1960,3798,56.69,Clyde Walcott,44,West Indies
+1948,1962,3631,42.22,Polly Umrigar,59,India
+1948,1963,3860,49.49,Frank Worrell,51,West Indies
+1948,1963,6149,48.42,Neil Harvey,79,Australia
+1949,1949,1,0.0,Montu Banerjee,1,India
+1949,1949,1,0.0,Martin Hanley,1,South Africa
+1949,1949,13,6.5,Shute Banerjee,1,India
+1949,1949,15,7.5,Madhusudan Rege,1,India
+1949,1949,20,10.0,Alan Wharton,1,England
+1949,1949,20,20.0,Fish Markham,1,South Africa
+1949,1951,3,3.0,Nirode Chowdhury,2,India
+1949,1951,14,7.0,Fen Cresswell,3,New Zealand
+1949,1952,383,34.82,Jack Moroney,7,Australia
+1949,1954,343,17.15,Frank Mooney,14,New Zealand
+1949,1955,562,31.22,Geoff Rabone,12,New Zealand
+1949,1955,883,23.86,Jack Cheetham,24,South Africa
+1949,1957,150,13.64,Jack Nel,6,South Africa
+1949,1957,612,23.54,John Watkins,15,South Africa
+1949,1958,229,8.81,Harry Cave,19,New Zealand
+1949,1959,192,8.72,Ghulam Ahmed,22,India
+1949,1959,2290,29.74,Trevor Bailey,61,England
+1949,1960,862,16.9,Hugh Tayfield,37,South Africa
+1949,1961,15,15.0,Les Jackson,2,England
+1949,1965,3428,33.28,John Reid,58,New Zealand
+1949,1976,887,25.34,Brian Close,22,England
+1950,1950,6,3.0,Bob Berry,2,England
+1950,1950,25,8.33,Ronald Draper,2,South Africa
+1950,1950,76,19.0,Hubert Doggart,2,England
+1950,1951,7,0.75,Jack Iverson,5,Australia
+1950,1951,234,26.0,Ken Archer,5,Australia
+1950,1952,37,7.4,Malcolm Hilton,4,England
+1950,1953,22,7.33,Geff Noblet,3,Australia
+1950,1953,68,8.5,Michael Melle,7,South Africa
+1950,1955,19,3.16,Arthur McIntyre,3,England
+1950,1955,186,20.67,Paul Winslow,5,South Africa
+1950,1957,408,27.2,Doug Insole,9,England
+1950,1959,373,28.69,Gilbert Parkhouse,7,England
+1950,1961,361,8.2,Sonny Ramadhin,43,West Indies
+1950,1962,141,4.7,Alf Valentine,36,West Indies
+1950,1963,113,18.83,Derek Shackleton,7,England
+1950,1963,1172,37.8,David Sheppard,22,England
+1951,1951,4,1.0,John Warr,2,England
+1951,1951,16,8.0,Don Brennan,2,England
+1951,1951,63,10.5,Geoff Chubb,5,South Africa
+1951,1952,14,7.14,Vijay Hazare,14,India
+1951,1952,40,20.0,Eddie Leadbeater,2,England
+1951,1952,49,8.16,Fred Ridgway,5,England
+1951,1952,86,17.2,Nigel Howard,4,England
+1951,1952,104,26.0,Sammy Guillen,6,West Indies
+1951,1952,135,33.75,Donald Carr,2,England
+1951,1952,143,20.43,Roy Marshall,4,West Indies
+1951,1954,50,5.0,Roy Tattersall,16,England
+1951,1955,67,9.57,Madhav Mantri,4,India
+1951,1955,192,12.8,Don Kenyon,8,England
+1951,1955,245,18.84,Frank Lowson,7,England
+1951,1955,354,27.23,Dick Spooner,7,England
+1951,1955,355,17.75,Percy Mansell,13,South Africa
+1951,1955,789,25.45,Graeme Hole,18,Australia
+1951,1956,374,14.96,Gil Langley,26,Australia
+1951,1958,73,4.87,John Hayes,15,New Zealand
+1951,1958,724,26.81,Clive van Ryneveld,19,South Africa
+1951,1958,814,19.85,Tony MacGibbon,26,New Zealand
+1951,1958,1630,33.96,Russell Endean,28,South Africa
+1951,1959,327,14.86,Alex Moir,17,New Zealand
+1951,1959,879,25.85,Willie Watson,23,England
+1951,1959,1280,34.59,Jim Burke,24,Australia
+1951,1960,207,10.89,Nana Joshi,12,India
+1951,1960,242,22.0,C. D. Gopinath,8,India
+1951,1960,2442,32.56,Pankaj Roy,43,India
+1951,1961,4537,46.77,Peter May,66,England
+1951,1962,2440,42.07,Jackie McGlew,34,South Africa
+1951,1964,2120,30.29,Roy McLean,40,South Africa
+1951,1965,675,11.44,Brian Statham,70,England
+1951,1965,2405,30.44,John Waite,50,South Africa
+1951,1969,4882,44.38,Tom Graveney,79,England
+1952,1952,1,19.0,Bal Dani,1,India
+1952,1952,4,,Vijay Rajindernath,1,India
+1952,1952,7,7.0,Shah Nyalchand,1,India
+1952,1952,22,11.0,Hiralal Gaekwad,1,India
+1952,1952,42,7.0,Anwar Hussain,4,Pakistan
+1952,1952,44,22.0,George Thoms,1,Australia
+1952,1952,46,11.5,Ray Emery,2,New Zealand
+1952,1952,60,12.0,Buck Divecha,5,India
+1952,1952,65,10.83,Amir Elahi,7,Pakistan
+1952,1952,161,40.25,Cyril Poole,3,England
+1952,1952,277,39.57,Nazar Mohammad,5,Pakistan
+1952,1953,2,,Ebrahim Maka,2,India
+1952,1953,181,60.33,Deepak Shodhan,3,India
+1952,1953,542,49.27,Madhav Apte,7,India
+1952,1954,289,22.23,Anton Murray,10,South Africa
+1952,1955,507,19.5,Maqsood Ahmed,16,Pakistan
+1952,1956,101,20.2,Don Beard,4,New Zealand
+1952,1956,200,33.33,Zulfiqar Ahmed,9,Pakistan
+1952,1956,351,21.94,Gordon Leggat,9,New Zealand
+1952,1958,100,10.0,Khan Mohammad,13,Pakistan
+1952,1958,824,25.75,Ken Funston,18,South Africa
+1952,1958,847,24.91,Abdul Hafeez Kardar,37,Pakistan
+1952,1959,33,4.71,Israr Ali,4,Pakistan
+1952,1959,801,27.62,Wazir Mohammad,20,Pakistan
+1952,1959,1071,31.5,Waqar Hasan,21,Pakistan
+1952,1960,1180,24.58,Gulabrai Ramchand,33,India
+1952,1961,183,6.31,Subhash Gupte,36,India
+1952,1961,350,18.42,Datta Gaekwad,11,India
+1952,1961,3107,39.33,Colin McDonald,47,Australia
+1952,1962,336,10.18,Mahmood Hussain,27,Pakistan
+1952,1962,620,14.09,Fazal Mahmood,34,Pakistan
+1952,1962,2079,29.28,Imtiaz Ahmed,41,Pakistan
+1952,1964,2201,24.46,Richie Benaud,63,Australia
+1952,1965,981,13.81,Fred Trueman,67,England
+1952,1965,3208,39.12,Vijay Manjrekar,55,India
+1952,1968,742,13.74,Tony Lock,49,England
+1952,1969,3915,43.99,Hanif Mohammad,55,Pakistan
+1953,1953,5,5.0,Alfred Scott,1,West Indies
+1953,1953,21,21.0,Leslie Wight,1,West Indies
+1953,1953,23,11.5,Eric Fisher,1,New Zealand
+1953,1953,23,23.0,Roy Miller,1,West Indies
+1953,1953,38,19.0,Ted Meuli,1,New Zealand
+1953,1953,50,10.0,Ralph Legall,4,West Indies
+1953,1953,81,16.2,Jim de Courcy,3,Australia
+1953,1954,8,1.6,Guy Overton,3,New Zealand
+1953,1954,37,18.5,David Ironside,3,South Africa
+1953,1954,106,17.67,Eric Dempster,5,New Zealand
+1953,1955,21,7.0,Jack Hill,3,Australia
+1953,1955,129,21.5,Chandrasekhar Gadkari,6,India
+1953,1956,64,9.14,Alfred Binns,5,West Indies
+1953,1956,116,8.29,Frank King,14,West Indies
+1953,1956,355,15.43,Matt Poore,14,New Zealand
+1953,1956,394,26.27,John Beck,8,New Zealand
+1953,1956,713,24.59,Ron Archer,19,Australia
+1953,1957,318,21.2,Headley Keith,8,South Africa
+1953,1957,454,21.62,Bruce Pairaudeau,13,West Indies
+1953,1958,64,8.0,Eddie Fuller,7,South Africa
+1953,1958,346,13.84,Lawrie Miller,13,New Zealand
+1953,1958,358,19.89,Ian Craig,11,Australia
+1953,1959,229,15.26,Jayasinghrao Ghorpade,8,India
+1953,1962,146,5.41,Neil Adcock,26,South Africa
+1953,1963,1328,24.59,Alan Davidson,44,Australia
+1953,1964,189,6.75,Bob Blair,19,New Zealand
+1953,1966,497,19.12,Murray Chapple,14,New Zealand
+1954,1954,1,0.0,Ian Leggat,1,New Zealand
+1954,1954,14,7.0,Khalid Wazir,2,Pakistan
+1954,1954,17,17.0,Khalid Hasan,1,Pakistan
+1954,1954,18,9.0,Jim McConnon,2,England
+1954,1954,22,11.0,Charles Palmer,1,England
+1954,1954,30,15.0,Michael Frederick,1,West Indies
+1954,1954,32,8.0,Mohammed Ghazali,2,Pakistan
+1954,1954,34,17.0,Aslam Khokhar,1,Pakistan
+1954,1954,491,117.5,Bill Bell,2,New Zealand
+1954,1955,202,28.86,Cliff McWatt,6,West Indies
+1954,1956,51,17.0,Bob Appleyard,9,England
+1954,1958,166,18.44,Dick Westcott,5,South Africa
+1954,1959,6,,Vinoo Mankad,6,India
+1954,1959,76,5.84,Peter Loader,13,England
+1954,1959,230,10.95,Frank Tyson,17,England
+1954,1959,1066,36.76,John Holt,17,West Indies
+1954,1960,61,10.16,Alan Moss,9,England
+1954,1961,757,27.04,Les Favell,19,Australia
+1954,1962,395,15.19,Shujauddin,19,Pakistan
+1954,1962,1091,25.37,Alimuddin,25,Pakistan
+1954,1963,29,9.66,Keith Andrew,2,England
+1954,1968,1962,32.16,Jim Parks junior,46,England
+1954,1974,8032,57.78,Garfield Sobers,93,West Indies
+1954,1975,7624,44.06,Colin Cowdrey,114,England
+1955,1955,1,,Narain Swamy,1,India
+1955,1955,2,1.0,Les Watt,1,New Zealand
+1955,1955,3,1.0,Miran Bakhsh,2,Pakistan
+1955,1955,4,0.5,Ian Colquhoun,2,New Zealand
+1955,1955,8,,Agha Saadat Ali,1,Pakistan
+1955,1955,8,4.0,Norman Marshall,1,West Indies
+1955,1955,12,6.0,Glendon Gibbs,1,West Indies
+1955,1955,14,25.5,Sadashiv Patil,1,India
+1955,1955,16,16.0,Lennox Butler,1,West Indies
+1955,1955,106,17.67,Bill Watson,4,Australia
+1955,1955,164,16.4,Pananmal Punjabi,5,India
+1955,1956,3,55.33,Gundibail Sunderam,2,India
+1955,1956,7,2.33,Trevor McMahon,5,New Zealand
+1955,1956,77,19.25,Prakash Bhandari,3,India
+1955,1956,99,19.8,Hammond Furlonge,3,West Indies
+1955,1956,177,17.7,Len Maddocks,7,Australia
+1955,1956,187,31.17,Clairmonte Depeiaza,5,West Indies
+1955,1958,3,,Ghulam Ahmed,3,India
+1955,1958,8,25.0,Polly Umrigar,8,India
+1955,1958,17,2.43,Tom Dewdney,9,West Indies
+1955,1958,229,15.27,Noel Harford,8,New Zealand
+1955,1959,1331,31.69,Collie Smith,26,West Indies
+1955,1960,25,2.77,Jasu Patel,7,India
+1955,1961,225,10.22,Naren Tamhane,21,India
+1955,1961,440,20.95,John Guy,12,New Zealand
+1955,1962,209,9.95,Peter Heine,14,South Africa
+1955,1962,783,23.73,Wallis Mathias,21,Pakistan
+1955,1962,1611,31.58,Nari Contractor,31,India
+1955,1964,329,25.3,Vijay Mehra,8,India
+1955,1964,422,28.13,A. G. Kripal Singh,14,India
+1955,1965,378,22.24,Zin Harris,9,New Zealand
+1955,1965,892,19.82,Noel McGregor,25,New Zealand
+1955,1966,258,12.9,Eric Petrie,14,New Zealand
+1955,1966,2290,38.17,Peter Burge,42,Australia
+1955,1968,1414,25.7,Bapu Nadkarni,41,India
+1955,1968,6806,58.67,Ken Barrington,82,England
+1955,1970,2516,34.47,Trevor Goddard,41,South Africa
+1955,1972,272,9.71,Jack Alabaster,21,New Zealand
+1955,1975,1449,22.29,Fred Titmus,53,England
+1956,1956,4,1.0,Allen Lissette,2,New Zealand
+1956,1956,14,7.0,Alan Oakman,2,England
+1956,1956,14,14.0,Chandrakant Patankar,1,India
+1956,1956,17,8.5,Trevor Barber,1,New Zealand
+1956,1956,18,9.0,Scotch Taylor,1,South Africa
+1956,1956,25,8.33,Ian Sinclair,2,New Zealand
+1956,1956,28,14.0,Alphonso Roberts,1,West Indies
+1956,1956,30,30.0,John Rutherford,1,Australia
+1956,1956,39,39.0,Gul Mohammad,2,Pakistan
+1956,1956,53,17.67,Pat Crawford,4,Australia
+1956,1956,98,16.33,Sammy Guillen,6,New Zealand
+1956,1956,216,64.0,Jack Wilson,1,Australia
+1956,1963,1507,33.49,Ken Mackay,37,Australia
+1956,1963,2061,37.47,Peter Richardson,34,England
+1957,1957,25,8.33,Donald Smith,3,England
+1957,1957,28,7.0,Chris Duckworth,2,South Africa
+1957,1957,33,33.0,Dick Richardson,1,England
+1957,1957,62,15.5,Nyron Asgarali,2,West Indies
+1957,1959,60,5.45,Roy Gilchrist,13,West Indies
+1957,1961,58,8.29,Lindsay Kline,13,Australia
+1957,1961,961,30.03,Gerry Alexander,25,West Indies
+1957,1963,154,11.85,Ian Meckiff,18,Australia
+1957,1965,819,31.5,Tony Pithey,17,South Africa
+1957,1966,890,15.08,Wally Grout,51,Australia
+1957,1974,6227,47.53,Rohan Kanhai,79,West Indies
+1957,1978,4869,46.82,Bob Simpson,62,Australia
+1958,1958,1,,Hemu Adhikari,1,India
+1958,1958,3,1.0,Ivan Madray,2,West Indies
+1958,1958,10,5.0,Fazal-ur-Rehman,1,Pakistan
+1958,1958,21,5.25,Trevor Meale,2,New Zealand
+1958,1958,56,18.66,Manohar Hardikar,2,India
+1958,1958,62,20.67,Christopher Burger,2,South Africa
+1958,1958,136,13.6,John D'Arcy,5,New Zealand
+1958,1959,5,2.0,Jaswick Taylor,3,West Indies
+1958,1959,126,15.75,Eric Atkinson,8,West Indies
+1958,1959,204,25.5,Arthur Milton,6,England
+1958,1960,11,5.5,Ghulam Guard,2,India
+1958,1961,984,46.85,Raman Subba Row,13,England
+1958,1962,61,6.78,Haseeb Ahsan,12,Pakistan
+1958,1963,151,10.07,Bill Playle,8,New Zealand
+1958,1964,6,3.0,Ron Gaunt,3,Australia
+1958,1964,40,6.66,Vasant Ranjane,7,India
+1958,1964,190,14.62,Peter Carlstein,8,South Africa
+1958,1964,229,12.72,John Sparling,11,New Zealand
+1958,1965,1326,34.0,Joe Solomon,27,West Indies
+1958,1965,2779,45.56,Norm O'Neill,42,Australia
+1958,1966,564,26.86,Easton McMorris,13,West Indies
+1958,1967,3245,45.07,Conrad Hunte,44,West Indies
+1958,1968,4502,47.89,Ted Dexter,62,England
+1958,1969,818,15.73,Wes Hall,48,West Indies
+1958,1969,3061,35.59,Chandu Borde,55,India
+1958,1969,3104,43.11,Basil Butcher,44,West Indies
+1958,1972,2278,31.63,Mike Smith,50,England
+1958,1973,747,16.6,Nasim-ul-Ghani,29,Pakistan
+1958,1973,1836,23.24,Ray Illingworth,61,England
+1958,1973,2991,40.42,Saeed Ahmed,41,Pakistan
+1958,1976,488,6.97,Lance Gibbs,79,West Indies
+1959,1959,1,,Pankaj Roy,1,India
+1959,1959,4,,Datta Gaekwad,4,India
+1959,1959,5,20.0,Gulabrai Ramchand,5,India
+1959,1959,9,4.5,Gordon Rorke,4,Australia
+1959,1959,9,4.5,Apoorva Sengupta,1,India
+1959,1959,15,7.5,Arvind Apte,1,India
+1959,1959,31,10.33,Roger Harris,2,New Zealand
+1959,1959,59,19.67,Bruce Bolton,2,New Zealand
+1959,1959,60,30.0,Martin Horton,2,England
+1959,1959,62,62.0,Ken Hough,2,New Zealand
+1959,1959,134,22.33,Duncan Sharpe,3,Pakistan
+1959,1959,256,50.5,Keith Slater,1,Australia
+1959,1959,449,27.11,Harold Rhodes,2,England
+1959,1960,4,1.33,Tommy Greenhough,4,England
+1959,1960,11,5.5,V. M. Muddiah,2,India
+1959,1960,112,16.0,Gavin Stevens,4,Australia
+1959,1960,245,27.22,Ramnath Kenny,5,India
+1959,1960,254,16.93,Roy Swetman,11,England
+1959,1961,136,10.46,Surendranath,11,India
+1959,1962,7,2.33,Munir Malik,3,Pakistan
+1959,1962,63,12.6,Mohammad Munaf,4,Pakistan
+1959,1962,76,38.0,Antao D'Souza,6,Pakistan
+1959,1962,279,19.93,Ijaz Butt,8,Pakistan
+1959,1963,1974,43.86,Geoff Pullar,28,England
+1959,1964,57,11.4,Ken Taylor,3,England
+1959,1964,243,24.3,John Mortimore,9,England
+1959,1967,111,18.5,Robin Bynoe,4,West Indies
+1959,1967,428,23.77,Abbas Ali Baig,10,India
+1959,1968,418,13.48,Ramakant Desai,28,India
+1959,1969,400,14.81,Barry Jarman,19,Australia
+1959,1971,2056,30.68,M. L. Jaisimha,39,India
+1959,1977,1493,22.28,Intikhab Alam,47,Pakistan
+1959,1979,3643,39.17,Mushtaq Mohammad,57,Pakistan
+1960,1960,3,1.5,Man Sood,1,India
+1960,1960,11,3.67,Charran Singh,2,West Indies
+1960,1960,25,6.25,Geoff Griffin,2,South Africa
+1960,1960,26,6.5,Jim Pothecary,3,South Africa
+1960,1960,49,9.8,Colin Wesley,3,South Africa
+1960,1960,51,12.75,Doug Padgett,2,England
+1960,1960,54,18.0,Reginald Scarlett,3,West Indies
+1960,1960,128,32.0,Peter Walker,3,England
+1960,1960,166,27.67,Jonathan Fellows-Smith,4,South Africa
+1960,1961,12,16.66,Nari Contractor,12,India
+1960,1961,92,15.33,A. G. Milkha Singh,4,India
+1960,1961,297,27.0,Sid O'Linn,7,South Africa
+1960,1962,12,2.4,Chester Watson,7,West Indies
+1960,1962,222,24.67,Cammie Smith,5,West Indies
+1960,1965,85,17.0,Mohammad Farooq,7,Pakistan
+1960,1966,159,22.71,Peter Lashley,4,West Indies
+1960,1966,918,25.5,David Allen,39,England
+1960,1967,107,17.83,Atholl McKinnon,8,South Africa
+1960,1967,981,32.7,Budhi Kunderan,18,India
+1960,1968,1495,35.59,Bob Barber,28,England
+1960,1969,530,16.56,Charlie Griffith,28,West Indies
+1960,1969,1263,28.7,Rusi Surti,26,India
+1960,1969,1341,30.48,Javed Burki,25,Pakistan
+1960,1969,2523,47.6,Seymour Nurse,29,West Indies
+1960,1973,1202,25.04,Salim Durani,29,India
+1961,1961,6,3.0,Vaman Kumar,2,India
+1961,1961,11,3.67,Kenneth Walter,2,South Africa
+1961,1961,35,17.5,Des Hoare,1,Australia
+1961,1961,38,19.0,Frank Misson,5,Australia
+1961,1961,323,50.0,Alan Brown,2,England
+1961,1962,2,0.0,Butch White,2,England
+1961,1962,38,9.5,David Smith,5,England
+1961,1962,75,12.5,Kim Elgie,3,South Africa
+1961,1962,141,17.63,Godfrey Lawrence,5,South Africa
+1961,1963,285,20.36,Paul Barton,7,New Zealand
+1961,1964,31,7.75,Jack Flavell,4,England
+1961,1964,240,106.0,Afaq Hussain,2,Pakistan
+1961,1965,28,28.0,Baloo Gupte,3,India
+1961,1965,59,11.8,Harry Bromfield,9,South Africa
+1961,1965,116,11.6,Frank Cameron,19,New Zealand
+1961,1965,370,14.23,Artie Dick,17,New Zealand
+1961,1966,1669,49.09,Colin Bland,21,South Africa
+1961,1966,1773,42.21,Brian Booth,29,Australia
+1961,1967,214,17.83,Johnny Martin,8,Australia
+1961,1967,362,21.29,Eric Russell,10,England
+1961,1967,506,22.0,John Murray,21,England
+1961,1968,263,15.47,Gary Bartlett,10,New Zealand
+1961,1969,612,11.55,Dick Motz,32,New Zealand
+1961,1969,812,26.19,Barry Knight,29,England
+1961,1970,607,21.68,Peter Pollock,28,South Africa
+1961,1970,2516,45.75,Eddie Barlow,30,South Africa
+1961,1971,945,12.27,Graham McKenzie,60,Australia
+1961,1971,5234,47.15,Bill Lawry,67,Australia
+1961,1972,2001,39.23,Dilip Sardesai,30,India
+1961,1972,2306,31.16,Graham Dowling,39,New Zealand
+1961,1974,40,22.5,Nawab of Pataudi Jr.,40,India
+1961,1975,2611,31.08,Farokh Engineer,46,India
+1961,1975,2793,34.91,Mansoor Ali Khan Pataudi,46,India
+1962,1962,4,4.0,Javed Akhtar,1,Pakistan
+1962,1962,25,12.5,Shahid Mahmood,1,Pakistan
+1962,1962,58,19.33,Charlie Stayers,4,West Indies
+1962,1962,60,12.0,Geoff Millman,6,England
+1962,1962,81,40.5,Ivor Mendonca,2,West Indies
+1962,1963,118,29.5,Alan Smith,6,England
+1962,1964,9,4.5,Len Coldwell,7,England
+1962,1964,221,27.63,Buster Farrer,6,South Africa
+1962,1964,385,35.0,Micky Stewart,8,England
+1962,1965,16,3.2,David Larter,10,England
+1962,1965,42,14.0,Sydney Burke,2,South Africa
+1962,1966,75,12.5,David Allan,5,West Indies
+1962,1968,41,10.25,Lester King,2,West Indies
+1962,1968,96,13.71,Willie Rodriguez,5,West Indies
+1962,1969,447,18.63,John Hendriks,20,West Indies
+1962,1970,591,28.14,Tiger Lance,13,South Africa
+1962,1972,1882,40.91,Peter Parfitt,37,England
+1962,1978,735,11.48,E. A. S. Prasanna,49,India
+1963,1963,10,5.0,Bruce Morrison,1,New Zealand
+1963,1963,11,11.0,Colin Guest,1,Australia
+1963,1964,496,41.33,Brian Bolus,7,England
+1963,1965,73,10.43,Joe Partridge,11,South Africa
+1963,1965,502,41.83,Barry Shepherd,9,Australia
+1963,1967,138,12.55,David Pithey,8,South Africa
+1963,1967,533,25.38,Peter van der Merwe,15,South Africa
+1963,1967,813,31.27,Tom Veivers,21,Australia
+1963,1968,365,16.59,Neil Hawke,27,Australia
+1963,1968,1148,29.44,Barry Sinclair,21,New Zealand
+1963,1969,481,17.81,Bryan Yuile,17,New Zealand
+1963,1969,786,46.23,Phil Sharpe,12,England
+1963,1970,84,12.0,Kelly Seymour,7,South Africa
+1963,1970,1130,37.67,Denis Lindsay,19,South Africa
+1963,1970,2256,60.97,Graeme Pollock,23,South Africa
+1963,1971,260,10.4,Alan Connolly,29,Australia
+1963,1972,1127,34.15,Joey Carew,19,West Indies
+1963,1974,265,13.95,Mike Shrimpton,10,New Zealand
+1963,1976,5138,43.54,John Edrich,77,England
+1963,1980,1993,22.91,Deryck Murray,62,West Indies
+1964,1964,1,0.0,Rex Sellers,1,Australia
+1964,1964,3,1.5,Farooq Hamid,1,Pakistan
+1964,1964,5,1.67,Grahame Corling,5,Australia
+1964,1964,6,6.0,Rajinder Pal,1,India
+1964,1964,62,15.5,Wynne Bradburn,2,New Zealand
+1964,1964,91,22.75,Jimmy Binks,2,England
+1964,1964,587,43.33,Clive Halse,3,South Africa
+1964,1965,26,5.2,Tom Cartwright,5,England
+1964,1965,30,15.0,Fred Rumsey,5,England
+1964,1965,59,11.8,Arif Butt,3,Pakistan
+1964,1965,69,23.0,Ian Thomson,5,England
+1964,1965,97,16.17,Derek Varnals,3,South Africa
+1964,1965,193,24.13,Graham Gedye,4,New Zealand
+1964,1965,272,34.0,Abdul Kadir,4,Pakistan
+1964,1966,80,26.67,David Sincock,3,Australia
+1964,1967,253,31.63,Khalid Ibadulla,4,Pakistan
+1964,1968,38,4.75,Jeff Jones,15,England
+1964,1968,75,12.5,John Ward,8,New Zealand
+1964,1968,2061,46.84,Bob Cowper,27,Australia
+1964,1969,51,8.5,Kumar Indrajitsinhji,4,India
+1964,1969,221,31.57,Shafqat Rana,5,Pakistan
+1964,1969,441,23.21,Mohammad Ilyas,10,Pakistan
+1964,1969,686,31.18,Hanumant Singh,14,India
+1964,1971,75,12.5,Don Wilson,6,England
+1964,1972,66,7.33,John Price,15,England
+1964,1972,295,12.83,Bob Cunis,20,New Zealand
+1964,1973,123,13.67,Pervez Sajjad,19,Pakistan
+1964,1973,179,16.27,Norman Gifford,15,England
+1964,1976,4737,43.46,Ian Redpath,66,Australia
+1964,1979,167,4.07,B. S. Chandrasekhar,58,India
+1964,1980,3575,38.86,Asif Iqbal,58,Pakistan
+1964,1980,5345,42.42,Ian Chappell,75,Australia
+1964,1982,8114,47.72,Geoffrey Boycott,108,England
+1964,1983,3931,38.92,Majid Khan,63,Pakistan
+1965,1965,1,0.0,Glen Hall,1,South Africa
+1965,1965,10,10.0,Ken Palmer,1,England
+1965,1965,29,14.5,Peter Truscott,1,New Zealand
+1965,1965,33,16.5,Mike Macaulay,1,South Africa
+1965,1965,65,10.83,Jackie Botten,3,South Africa
+1965,1965,71,23.67,Tony White,2,West Indies
+1965,1965,156,14.18,Naushad Ali,6,Pakistan
+1965,1965,192,41.5,Peter Allan,1,Australia
+1965,1965,222,28.0,Mufasir-ul-Haq,1,Pakistan
+1965,1965,245,30.63,Bryan Davis,4,West Indies
+1965,1966,93,10.33,Peter Philpott,8,Australia
+1965,1966,325,29.55,Grahame Thomas,8,Australia
+1965,1967,153,15.3,Richard Dumbrill,5,South Africa
+1965,1968,185,11.56,Ken Higgs,15,England
+1965,1968,263,18.78,Venkataraman Subramanya,9,India
+1965,1969,117,19.5,Salahuddin,5,Pakistan
+1965,1969,342,11.79,David Brown,26,England
+1965,1970,76,9.5,Laurie Mayne,6,Australia
+1965,1970,679,32.33,Ali Bacher,12,South Africa
+1965,1972,110,18.33,Graham Vivian,5,New Zealand
+1965,1972,734,22.24,Ross Morgan,20,New Zealand
+1965,1973,625,29.76,Terry Jarvis,13,New Zealand
+1965,1973,898,20.41,Bruce Taylor,30,New Zealand
+1965,1973,1266,24.35,Vic Pollard,32,New Zealand
+1965,1976,772,13.54,John Snow,49,England
+1965,1978,533,14.41,Richard Collinge,35,New Zealand
+1965,1978,3448,32.22,Bevan Congdon,61,New Zealand
+1965,1981,5357,48.26,Doug Walters,74,Australia
+1965,1983,748,11.68,Srinivas Venkataraghavan,57,India
+1966,1966,31,15.5,Tom Puna,3,New Zealand
+1966,1966,55,13.75,Grahame Bilby,2,New Zealand
+1966,1968,22,3.67,David Renneberg,8,Australia
+1966,1969,654,46.71,Colin Milburn,9,England
+1966,1970,353,16.05,Brian Taber,16,Australia
+1966,1972,2484,40.06,Basil D'Oliveira,44,England
+1966,1974,2113,31.07,Ajit Wadekar,37,India
+1966,1974,2807,37.43,Keith Stackpole,43,Australia
+1966,1977,768,22.59,David Holford,24,West Indies
+1966,1977,3612,46.3,Dennis Amiss,50,England
+1966,1982,937,11.56,Derek Underwood,86,England
+1966,1985,7515,46.68,Clive Lloyd,110,West Indies
+1967,1967,1,,Chandu Borde,1,India
+1967,1967,2,0.0,Jackie du Preez,2,South Africa
+1967,1967,12,6.0,Ghulam Abbas,1,Pakistan
+1967,1967,25,12.5,Ramesh Saxena,1,India
+1967,1968,13,4.33,Umesh Kulkarni,4,India
+1967,1969,17,3.4,Subrata Guha,4,India
+1967,1969,294,31.33,Niaz Ahmed,2,Pakistan
+1967,1970,13,6.5,Pat Trimborn,4,South Africa
+1967,1970,226,25.11,Mike Procter,7,South Africa
+1967,1971,34,6.8,Robin Hobbs,7,England
+1967,1972,97,10.78,Graeme Watson,5,Australia
+1967,1972,395,10.39,John Gleeson,29,Australia
+1967,1974,1018,20.36,Abid Ali,29,India
+1967,1974,1594,33.91,Paul Sheahan,31,Australia
+1967,1975,421,12.02,Geoff Arnold,34,England
+1967,1978,276,14.53,Saleem Altaf,21,Pakistan
+1967,1979,656,8.98,Bishan Singh Bedi,67,India
+1967,1981,4389,32.75,Alan Knott,95,England
+1967,1984,1366,15.88,Wasim Bari,81,Pakistan
+1968,1968,7,2.33,Roy Harford,3,New Zealand
+1968,1968,9,4.5,Les Joslin,1,Australia
+1968,1968,94,31.33,Keith Thomson,2,New Zealand
+1968,1969,65,9.29,Prof Edwards,5,West Indies
+1968,1969,102,20.4,Roger Prideaux,3,England
+1968,1970,345,19.17,Eric Freeman,11,Australia
+1968,1971,598,23.92,Bruce Murray,13,New Zealand
+1968,1971,640,29.09,Steve Camacho,11,West Indies
+1968,1972,174,17.4,John Inverarity,6,Australia
+1968,1973,1301,54.21,Charlie Davis,15,West Indies
+1968,1977,4334,42.49,Roy Fredericks,59,West Indies
+1968,1980,430,11.62,Ashley Mallett,38,Australia
+1968,1980,2684,31.21,Mark Burgess,50,New Zealand
+1968,1982,3272,39.9,Keith Fletcher,59,England
+1968,1985,206,6.24,Pat Pocock,25,England
+1969,1969,8,8.0,Barry Milburn,3,New Zealand
+1969,1969,10,5.0,Ajit Pai,1,India
+1969,1969,54,13.5,Ashok Gandotra,2,India
+1969,1969,91,13.0,Ambar Roy,4,India
+1969,1971,77,9.63,John Shepherd,5,West Indies
+1969,1971,182,22.75,Aftab Gul,6,Pakistan
+1969,1972,57,8.14,Grayson Shillingford,7,West Indies
+1969,1973,27,6.75,Bob Cottam,4,England
+1969,1973,212,16.31,Mike Findlay,10,West Indies
+1969,1975,97,48.5,Aftab Baloch,2,Pakistan
+1969,1975,403,26.86,John Hampshire,8,England
+1969,1975,1667,39.69,Mike Denness,28,England
+1969,1976,40,8.0,Alan Ward,5,England
+1969,1976,1010,21.49,Ken Wadsworth,33,New Zealand
+1969,1976,1510,30.2,Brian Hastings,31,New Zealand
+1969,1977,93,10.33,Asif Masood,16,Pakistan
+1969,1977,291,12.13,Hedley Howarth,30,New Zealand
+1969,1977,1068,25.42,Eknath Solkar,27,India
+1969,1978,530,14.32,Dayle Hadlee,26,New Zealand
+1969,1978,580,30.53,Maurice Foster,14,West Indies
+1969,1978,991,25.41,Ashok Mankad,22,India
+1969,1979,682,14.21,Vanburn Holder,40,West Indies
+1969,1981,2084,31.57,Chetan Chauhan,40,India
+1969,1981,2579,35.82,Sadiq Mohammad,41,Pakistan
+1969,1983,144,18.0,Mohammad Nazir,14,Pakistan
+1969,1983,2991,44.64,Glenn Turner,41,New Zealand
+1969,1983,6080,41.93,Gundappa Viswanath,91,India
+1969,1984,1045,17.71,Sarfraz Nawaz,55,Pakistan
+1969,1985,5062,44.8,Zaheer Abbas,78,Pakistan
+1969,1987,177,29.5,Younis Ahmed,4,Pakistan
+1969,1988,4378,42.5,Mohinder Amarnath,69,India
+1970,1970,2,0.0,Grahame Chevalier,1,South Africa
+1970,1970,8,4.0,John Traicos,4,South Africa
+1970,1970,39,19.5,Dennis Gamsy,2,South Africa
+1970,1970,353,50.43,Lee Irvine,4,South Africa
+1970,1970,508,72.57,Barry Richards,4,South Africa
+1970,1971,22,22.0,Alan Thomson,4,Australia
+1970,1971,46,7.66,Ken Shuttleworth,5,England
+1970,1974,16,25.0,Ajit Wadekar,16,India
+1970,1974,1298,36.05,Brian Luckhurst,21,England
+1970,1975,208,23.11,Terry Jenner,9,Australia
+1970,1975,350,21.87,Peter Lever,17,England
+1970,1984,3633,26.52,Rod Marsh,96,Australia
+1970,1984,7110,53.86,Greg Chappell,87,Australia
+1971,1971,3,3.0,Ross Duncan,1,Australia
+1971,1971,5,2.5,Ken Eastwood,1,Australia
+1971,1971,5,5.0,Kenia Jayantilal,1,India
+1971,1971,11,3.67,Jack Noreiga,4,West Indies
+1971,1971,33,5.5,Pochiah Krishnamurthy,5,India
+1971,1971,219,36.5,Richard Hutton,5,England
+1971,1971,259,86.33,Desmond Lewis,3,West Indies
+1971,1973,8,8.0,Uton Dowe,4,West Indies
+1971,1974,12,6.0,Murray Webb,3,New Zealand
+1971,1974,214,26.75,John Jameson,4,England
+1971,1974,559,26.67,Tony Dell,2,Australia
+1971,1975,40,6.67,Arthur Barrett,6,West Indies
+1971,1976,657,24.33,Keith Boyce,21,West Indies
+1971,1977,172,10.75,Inshan Ali,12,West Indies
+1971,1977,644,25.76,Kerry O'Keeffe,24,Australia
+1971,1984,840,11.5,Bob Willis,90,England
+1971,1984,905,13.71,Dennis Lillee,70,Australia
+1971,1984,1156,16.28,Bob Taylor,57,England
+1971,1987,10122,51.12,Sunil Gavaskar,125,India
+1971,1992,3807,37.69,Imran Khan,88,Pakistan
+1972,1972,52,10.4,Bruce Francis,3,Australia
+1972,1972,84,21.0,David Colley,3,Australia
+1972,1972,372,70.0,Tony Howard,1,West Indies
+1972,1973,78,11.14,Bob Massie,6,Australia
+1972,1973,80,20.0,Ramnath Parkar,2,India
+1972,1973,209,29.86,Geoff Greenidge,5,West Indies
+1972,1973,223,44.6,John Benaud,3,Australia
+1972,1973,457,32.64,Tony Lewis,9,England
+1972,1975,1171,40.38,Ross Edwards,20,Australia
+1972,1977,3599,40.43,Tony Greig,58,England
+1972,1978,454,21.61,Barry Wood,12,England
+1972,1979,84,21.0,Raphick Jumadeen,12,West Indies
+1972,1979,370,23.13,Talat Ali,10,Pakistan
+1972,1980,2047,43.55,Lawrence Rowe,30,West Indies
+1972,1981,4399,44.43,Alvin Kallicharran,66,West Indies
+1973,1973,28,9.33,Jeff Hammond,5,Australia
+1973,1973,39,39.0,John Watkins,1,Australia
+1973,1973,62,15.5,Ron Headley,2,West Indies
+1973,1973,163,81.5,Rodney Redmond,1,New Zealand
+1973,1974,148,21.14,Jack Birkenshaw,5,England
+1973,1975,74,14.8,Elquemedo Willett,5,West Indies
+1973,1976,158,9.29,David O'Sullivan,11,New Zealand
+1973,1976,244,15.25,Frank Hayes,9,England
+1973,1977,586,19.53,Max Walker,34,Australia
+1973,1977,866,30.93,Bernard Julien,24,West Indies
+1973,1978,860,30.71,Graham Roope,21,England
+1973,1980,1498,24.56,John Parker,36,New Zealand
+1973,1981,845,14.82,Chris Old,46,England
+1973,1985,679,12.81,Jeff Thomson,51,Australia
+1973,1985,2821,36.17,Wasim Raja,57,Pakistan
+1973,1990,3124,27.17,Richard Hadlee,86,New Zealand
+1974,1974,22,22.0,Bryan Andrews,2,New Zealand
+1974,1974,27,27.0,Ashley Woodcock,1,Australia
+1974,1974,68,11.33,Wally Edwards,3,Australia
+1974,1974,111,27.75,Hemant Kanitkar,2,India
+1974,1975,141,23.5,Sudhir Naik,3,India
+1974,1975,552,42.46,David Lloyd,9,England
+1974,1977,187,18.7,Parthasarathy Sharma,5,India
+1974,1977,483,23.0,Gary Gilmour,15,Australia
+1974,1977,692,26.62,Ian Davis,15,Australia
+1974,1977,972,29.45,Brijesh Patel,21,India
+1974,1979,5,,Srinivas Venkataraghavan,5,India
+1974,1979,102,6.0,Alan Hurst,12,Australia
+1974,1980,236,9.44,Geoff Dymock,21,Australia
+1974,1981,99,11.0,Shafiq Ahmed,6,Pakistan
+1974,1981,128,6.4,Mike Hendrick,30,England
+1974,1982,656,22.62,John Morrison,17,New Zealand
+1974,1983,762,14.94,Andy Roberts,47,West Indies
+1974,1985,928,16.28,Lance Cairns,43,New Zealand
+1974,1986,1042,22.65,Madan Lal,39,India
+1974,1987,2668,37.58,Jeremy Coney,52,New Zealand
+1974,1991,7558,44.72,Gordon Greenidge,108,West Indies
+1974,1991,8540,50.24,Viv Richards,121,West Indies
+1975,1975,15,7.5,Agha Zahid,1,Pakistan
+1975,1976,184,46.0,Len Baichan,3,West Indies
+1975,1976,673,42.06,David Steele,8,England
+1975,1977,768,29.54,Alan Turner,14,Australia
+1975,1978,22,27.27,Bishan Singh Bedi,22,India
+1975,1978,28,7.0,Liaqat Ali,5,Pakistan
+1975,1978,897,28.94,Gary Cosier,18,Australia
+1975,1980,1622,39.56,Rick McCosker,25,Australia
+1975,1981,913,21.23,Karsan Ghavri,39,India
+1975,1981,1059,33.09,Bob Woolmer,19,England
+1975,1984,47,19.14,Sunil Gavaskar,47,India
+1975,1985,1985,30.07,Anshuman Gaekwad,40,India
+1975,1985,2531,32.45,Geoff Howarth,47,New Zealand
+1975,1987,875,17.5,Phil Edmonds,51,England
+1975,1987,910,13.79,Michael Holding,60,West Indies
+1975,1989,180,8.57,Ewen Chatfield,43,New Zealand
+1975,1995,8900,42.58,Graham Gooch,118,England
+1976,1976,7,,Shahid Israr,1,Pakistan
+1976,1976,8,8.0,Albert Padmore,2,West Indies
+1976,1976,39,9.75,Chris Balderstone,2,England
+1976,1976,80,,Farrukh Zaman,1,Pakistan
+1976,1976,89,14.83,Murray Parker,3,New Zealand
+1976,1976,204,44.5,Imtiaz Ali,1,West Indies
+1976,1976,254,23.09,Andy Roberts,7,New Zealand
+1976,1977,15,7.5,Mike Selvey,3,England
+1976,1977,17,4.25,Graham Barlow,3,England
+1976,1977,34,4.86,Peter Petherick,6,New Zealand
+1976,1978,423,23.5,Robert Anderson,9,New Zealand
+1976,1978,550,30.55,Surinder Amarnath,10,India
+1976,1980,418,32.15,Collis King,9,West Indies
+1976,1981,1442,22.88,Mike Brearley,39,England
+1976,1983,146,6.35,Sikander Bakht,26,Pakistan
+1976,1983,778,23.58,Warren Lees,21,New Zealand
+1976,1984,46,6.57,Wayne Daniel,10,West Indies
+1976,1984,1213,25.8,Geoff Miller,34,England
+1976,1984,2756,41.13,Graham Yallop,39,Australia
+1976,1986,55,4.58,Gary Troup,15,New Zealand
+1976,1986,306,11.76,John Lever,21,England
+1976,1986,1184,26.9,Peter Willey,26,England
+1976,1986,2759,27.04,Syed Kirmani,88,India
+1976,1987,3171,39.64,Larry Gomes,60,West Indies
+1976,1988,549,13.07,Iqbal Qasim,50,Pakistan
+1976,1989,4114,38.09,Mudassar Nazar,76,Pakistan
+1976,1992,6868,42.13,Dilip Vengsarkar,116,India
+1976,1993,8832,52.57,Javed Miandad,124,Pakistan
+1977,1977,15,7.5,Paul Hibbert,1,Australia
+1977,1977,46,46.0,Mick Malone,1,Australia
+1977,1977,100,16.67,Richie Robinson,3,Australia
+1977,1977,129,25.8,Roger Tolchard,4,England
+1977,1978,5,3.0,Sam Gannon,3,Australia
+1977,1978,40,13.33,Geoff Cope,3,England
+1977,1978,178,17.8,David Ogilvie,5,Australia
+1977,1978,189,23.63,Tony Mann,4,Australia
+1977,1978,218,31.14,Irvine Shillingford,4,West Indies
+1977,1978,522,23.73,Craig Serjeant,12,Australia
+1977,1979,98,5.76,Wayne Clark,10,Australia
+1977,1979,109,18.16,Yajurvindra Singh,4,India
+1977,1980,893,31.89,Peter Toohey,15,Australia
+1977,1981,358,25.57,Brian Rose,9,England
+1977,1981,377,25.13,Jock Edwards,8,New Zealand
+1977,1982,106,10.6,Len Pascoe,14,Australia
+1977,1982,158,10.53,Colin Croft,27,West Indies
+1977,1983,1217,34.77,Haroon Rasheed,23,Pakistan
+1977,1984,1359,26.65,John Dyson,30,Australia
+1977,1984,2470,33.37,Derek Randall,47,England
+1977,1984,4415,37.42,Kim Hughes,70,Australia
+1977,1985,394,18.76,Steve Rixon,13,Australia
+1977,1985,1306,34.37,David Hookes,23,Australia
+1977,1986,445,14.35,Ray Bright,25,Australia
+1977,1987,672,12.44,Joel Garner,58,West Indies
+1977,1990,1029,15.59,Abdul Qadir,67,Pakistan
+1977,1992,5200,33.54,Ian Botham,102,England
+1978,1978,22,11.0,Richard Austin,2,West Indies
+1978,1978,87,17.4,Trevor Laughlin,3,Australia
+1978,1978,440,31.83,Ian Callen,1,Australia
+1978,1978,481,48.1,Clive Radley,8,England
+1978,1979,79,11.29,John Maclean,4,Australia
+1978,1979,222,22.2,Alvin Greenidge,6,West Indies
+1978,1979,297,29.7,Norbert Phillip,9,West Indies
+1978,1979,379,29.15,Sew Shivnarine,8,West Indies
+1978,1979,469,39.08,Basil Williams,7,West Indies
+1978,1979,697,26.81,Rick Darling,14,Australia
+1978,1980,381,22.41,Derick Parry,12,West Indies
+1978,1981,111,5.55,Jim Higgs,22,Australia
+1978,1982,172,15.64,Sylvester Clarke,11,West Indies
+1978,1982,601,21.46,David Murray,19,West Indies
+1978,1982,782,26.07,Faoud Bacchus,19,West Indies
+1978,1983,978,19.56,Bruce Yardley,33,Australia
+1978,1984,439,9.76,Rodney Hogg,38,Australia
+1978,1985,24,2.4,Brendon Bracewell,6,New Zealand
+1978,1986,1958,30.59,Bruce Edgar,39,New Zealand
+1978,1986,2709,37.11,Mohsin Khan,48,Pakistan
+1978,1988,3374,31.83,Graeme Wood,59,Australia
+1978,1989,207,6.27,Stephen Boock,30,New Zealand
+1978,1991,1810,18.85,Malcolm Marshall,81,West Indies
+1978,1992,8231,44.25,David Gower,117,England
+1978,1993,5334,37.83,John Wright,82,New Zealand
+1978,1994,5248,31.05,Kapil Dev,131,India
+1978,1994,7487,42.3,Desmond Haynes,116,West Indies
+1978,1994,11174,50.56,Allan Border,156,Australia
+1978,1995,1713,22.53,John Emburey,64,England
+1978,1995,4409,35.55,Mike Gatting,79,England
+1979,1979,2,0.5,Dhiraj Parsana,2,India
+1979,1979,2,,Gundappa Viswanath,2,India
+1979,1979,8,4.0,Herbert Chang,1,West Indies
+1979,1979,15,15.0,Anwar Khan,1,Pakistan
+1979,1979,23,5.75,Phil Carlson,2,Australia
+1979,1979,34,17.0,Alan Butcher,1,England
+1979,1979,38,9.5,Bharath Reddy,4,India
+1979,1979,46,9.2,M. V. Narasimha Rao,4,India
+1979,1979,60,60.0,Jeff Moss,1,Australia
+1979,1979,219,16.85,Kevin Wright,10,Australia
+1979,1979,293,22.54,Dav Whatmore,7,Australia
+1979,1980,281,25.55,Julien Wiener,6,Australia
+1979,1981,125,20.83,David Bairstow,4,England
+1979,1982,5,1.0,Ehteshamuddin,5,Pakistan
+1979,1982,1341,35.29,Bruce Laird,21,Australia
+1979,1983,129,4.6,Dilip Doshi,33,India
+1979,1983,1606,33.45,Yashpal Sharma,37,India
+1979,1985,1073,31.56,Andrew Hilditch,18,Australia
+1979,1986,1296,46.29,John Reid,19,New Zealand
+1979,1987,403,14.39,Shivlal Yadav,35,India
+1979,1987,830,23.05,Roger Binny,27,India
+1979,1989,521,13.35,Graham Dilley,41,England
+1979,1990,483,24.15,Peter Sleep,14,Australia
+1980,1980,11,3.67,Peter Webb,2,New Zealand
+1980,1980,14,14.0,Azhar Khan,1,Pakistan
+1980,1980,16,8.0,Rangy Nanan,1,West Indies
+1980,1980,49,49.0,Azmat Rana,1,Pakistan
+1980,1980,114,22.8,Graeme Beard,3,Australia
+1980,1980,501,62.63,Taslim Arif,6,Pakistan
+1980,1981,28,28.0,Graham Stevenson,2,England
+1980,1984,96,16.0,Paul McEwan,4,New Zealand
+1980,1984,1588,36.93,Sandeep Patil,29,India
+1980,1988,183,26.14,Ijaz Faqih,5,Pakistan
+1980,1988,919,22.97,Bill Athey,23,England
+1980,1989,894,15.96,Geoff Lawson,46,Australia
+1980,1989,1755,32.5,Chris Tavaré,31,England
+1980,1990,655,25.19,Mansoor Akhtar,19,Pakistan
+1980,1990,1001,20.43,John Bracewell,41,New Zealand
+1980,1991,493,20.54,Wayne Larkins,13,England
+1980,1992,1815,25.56,Ian Smith,63,New Zealand
+1980,1993,318,17.67,Tauseef Ahmed,34,Pakistan
+1981,1981,10,5.0,Yograj Singh,1,India
+1981,1981,13,6.5,Paul Parker,1,England
+1981,1981,48,24.0,T. E. Srinivasan,1,India
+1981,1981,71,14.2,Roland Butcher,3,England
+1981,1981,79,15.8,Trevor Chappell,3,Australia
+1981,1981,145,29.0,Everton Mattis,4,West Indies
+1981,1981,171,28.5,Martin Kent,3,Australia
+1981,1982,42,7.0,Robin Jackman,4,England
+1981,1983,135,11.25,Kirti Azad,7,India
+1981,1985,213,14.2,Paul Allott,13,England
+1981,1987,257,23.36,Dirk Wellham,6,Australia
+1981,1988,785,19.62,Paul Downton,30,England
+1981,1989,345,19.17,Rizwan-uz-Zaman,11,Pakistan
+1981,1990,327,14.86,Martin Snedden,25,New Zealand
+1981,1991,203,6.55,Terry Alderman,41,Australia
+1981,1991,3322,31.94,Jeff Dujon,81,West Indies
+1981,1992,68,6.18,Mike Whitney,12,Australia
+1981,1992,2062,29.88,Krishnamachari Srikkanth,43,India
+1981,1992,3830,35.79,Ravi Shastri,80,India
+1982,1982,2,76.0,Rakesh Shukla,1,India
+1982,1982,2,1.0,Rohan Jayasekera,1,Sri Lanka
+1982,1982,7,3.5,Ghulam Parkar,1,India
+1982,1982,12,4.0,Lalith Kaluperuma,2,Sri Lanka
+1982,1982,19,9.5,Suru Nayak,2,India
+1982,1982,26,6.5,Ian Greig,2,England
+1982,1982,41,8.2,Ajit de Silva,4,Sri Lanka
+1982,1982,71,35.5,Pranab Roy,2,India
+1982,1982,88,22.0,Anura Ranasinghe,2,Sri Lanka
+1982,1982,96,12.0,Bandula Warnapura,4,Sri Lanka
+1982,1982,177,22.13,Mahes Goonatilleke,5,Sri Lanka
+1982,1983,203,15.61,Geoff Cook,7,England
+1982,1984,249,27.66,Vic Marks,6,England
+1982,1984,406,21.37,Somachandra de Silva,12,Sri Lanka
+1982,1985,6,3.0,Jalal-ud-din,6,Pakistan
+1982,1985,22,4.4,Roger Wijesuriya,4,Sri Lanka
+1982,1985,155,51.67,Rashid Khan,4,Pakistan
+1982,1985,175,7.95,Norman Cowans,19,England
+1982,1985,226,25.11,Ashok Malhotra,7,India
+1982,1985,300,21.43,Tahir Naqqash,15,Pakistan
+1982,1985,1307,35.32,Graeme Fowler,21,England
+1982,1985,1761,42.95,Kepler Wessels,42,Australia
+1982,1986,34,11.7,Kapil Dev,34,India
+1982,1986,326,14.17,Ashantha de Mel,17,Sri Lanka
+1982,1987,229,45.8,Ashraf Ali,8,Pakistan
+1982,1987,1221,29.07,Sidath Wettimuny,23,Sri Lanka
+1982,1987,1285,36.71,Roy Dias,20,Sri Lanka
+1982,1987,1690,35.21,Greg Ritchie,30,Australia
+1982,1988,1029,29.4,Ranjan Madugalle,21,Sri Lanka
+1982,1988,1329,31.64,Duleep Mendis,24,Sri Lanka
+1982,1989,729,26.03,Arun Lal,16,India
+1982,1989,807,25.22,Ravi Ratnayeke,22,Sri Lanka
+1982,1990,1055,27.05,Saleem Yousuf,32,Pakistan
+1982,1991,53,5.3,Carl Rackemann,12,Australia
+1982,1991,383,22.52,Eddie Hemmings,16,England
+1982,1992,695,15.5,Derek Pringle,30,England
+1982,1992,4656,36.09,Allan Lamb,79,England
+1982,1993,99,3.8,Maninder Singh,35,India
+1982,1995,5444,45.37,Martin Crowe,77,New Zealand
+1982,1999,5768,43.7,Saleem Malik,103,Pakistan
+1982,2000,5105,35.7,Arjuna Ranatunga,93,Sri Lanka
+1983,1983,2,,T. A. Sekhar,2,India
+1983,1983,6,3.0,Raghuram Bhat,2,India
+1983,1983,19,4.75,Sridharan Jeganathan,2,Sri Lanka
+1983,1983,28,7.0,Mithra Wettimuny,2,Sri Lanka
+1983,1983,48,12.0,Yohan Goonasekera,2,Sri Lanka
+1983,1983,102,,Roshan Guneratne,1,Sri Lanka
+1983,1983,214,30.57,Balwinder Sandhu,8,India
+1983,1984,21,10.5,Roger Woolley,2,Australia
+1983,1984,28,7.0,John Maguire,3,Australia
+1983,1984,53,10.6,Vinothen John,6,Sri Lanka
+1983,1984,112,11.2,Susil Fernando,5,Sri Lanka
+1983,1984,205,18.64,Tom Hogan,7,Australia
+1983,1985,134,8.38,Azeem Hafeez,18,Pakistan
+1983,1986,130,16.25,Laxman Sivaramakrishnan,9,India
+1983,1986,392,30.15,Chris Smith,8,England
+1983,1986,1485,32.28,Wayne B. Phillips,27,Australia
+1983,1986,1502,36.63,Qasim Umar,26,Pakistan
+1983,1988,152,8.0,Guy de Alwis,11,Sri Lanka
+1983,1988,202,15.54,Winston Davis,15,West Indies
+1983,1988,248,15.5,Evan Gray,10,New Zealand
+1983,1988,353,25.21,Amal Silva,9,Sri Lanka
+1983,1989,179,8.52,Nick Cook,15,England
+1983,1990,233,23.3,Eldine Baptiste,10,West Indies
+1983,1990,1601,26.25,Jeff Crowe,39,New Zealand
+1983,1991,828,23.0,Trevor Franklin,21,New Zealand
+1983,1991,2470,35.8,Gus Logie,52,West Indies
+1983,1992,433,14.43,Rumesh Ratnayake,23,Sri Lanka
+1983,1993,446,11.73,Neil Foster,29,England
+1983,1993,535,18.45,Roger Harper,25,West Indies
+1983,1993,1849,41.09,Greg Matthews,33,Australia
+1983,1995,2705,44.34,Shoaib Mohammad,45,Pakistan
+1983,1995,5949,44.4,Richie Richardson,86,West Indies
+1983,1999,3202,42.13,Navjot Singh Sidhu,51,India
+1984,1984,10,,Andy Lloyd,1,England
+1984,1984,12,12.0,Tony Pigott,1,England
+1984,1984,16,5.33,Paul Terry,2,England
+1984,1984,41,8.2,Steve Smith,3,Australia
+1984,1984,54,18.0,Jayantha Amerasinghe,2,Sri Lanka
+1984,1984,270,38.25,Milton Small,2,West Indies
+1984,1985,10,10.0,Jonathan Agnew,3,England
+1984,1985,71,23.67,Murray Bennett,3,Australia
+1984,1985,167,15.18,Anil Dalpat,9,Pakistan
+1984,1986,35,3.18,Bob Holland,11,Australia
+1984,1986,108,15.43,Derek Stirling,6,New Zealand
+1984,1986,202,13.46,Richard Ellison,11,England
+1984,1988,88,11.0,Sanath Kaluperuma,4,Sri Lanka
+1984,1988,101,14.42,Chris Cowdrey,6,England
+1984,1989,396,22.0,Chetan Sharma,23,India
+1984,1989,1601,36.38,Tim Robinson,29,England
+1984,1989,1661,39.54,Chris Broad,25,England
+1984,1992,3631,46.55,Dean Jones,52,Australia
+1984,1994,37,9.25,Mohsin Kamal,9,Pakistan
+1984,1995,123,15.38,Manzoor Elahi,6,Pakistan
+1984,1995,1600,32.65,Manoj Prabhakar,39,India
+1984,1996,940,12.21,Craig McDermott,71,Australia
+1984,1996,7422,43.66,David Boon,107,Australia
+1984,1997,2833,31.83,Rameez Raja,57,Pakistan
+1984,2001,936,7.55,Courtney Walsh,132,West Indies
+1984,2002,6361,42.98,Aravinda de Silva,93,Sri Lanka
+1985,1985,2,2.0,Arnie Sidebottom,1,England
+1985,1985,3,3.0,Sanjeewa Weerasinghe,1,Sri Lanka
+1985,1985,11,5.5,Saliya Ahangama,3,Sri Lanka
+1985,1985,31,7.75,Robbie Kerr,2,Australia
+1985,1985,31,6.2,Sadanand Viswanath,3,India
+1985,1985,51,25.5,Vaughan Brown,2,New Zealand
+1985,1985,105,26.25,Lalchand Rajput,2,India
+1985,1985,206,29.43,Simon O'Donnell,6,Australia
+1985,1985,381,44.5,Les Taylor,2,England
+1985,1986,4,0.25,Roshan Jurangpathy,2,Sri Lanka
+1985,1986,57,7.13,Dave Gilbert,9,Australia
+1985,1988,108,15.43,Clyde Butts,7,West Indies
+1985,1990,11,3.66,Gopal Sharma,5,India
+1985,1991,185,15.42,Asoka de Silva,10,Sri Lanka
+1985,1992,93,4.65,Bruce Reid,27,Australia
+1985,1992,2854,33.19,Geoff Marsh,50,Australia
+1985,1994,1032,16.65,Merv Hughes,53,Australia
+1985,1995,2465,27.09,Ken Rutherford,56,New Zealand
+1985,1996,2452,38.92,Asanka Gurusinha,41,Sri Lanka
+1985,2000,6215,45.03,Mohammad Azharuddin,99,India
+1985,2002,2898,22.64,Wasim Akram,104,Pakistan
+1985,2004,10927,51.06,Steve Waugh,168,Australia
+1986,1986,1,0.0,Simon Davis,1,Australia
+1986,1986,5,5.0,Thelston Payne,1,West Indies
+1986,1986,11,11.0,James Whitaker,1,England
+1986,1986,12,12.0,Gary Robertson,1,New Zealand
+1986,1986,24,6.0,Zulqarnain,3,Pakistan
+1986,1986,28,28.0,Stu Gillespie,1,New Zealand
+1986,1986,51,25.5,Mark Benson,1,England
+1986,1986,80,20.0,David Smith,2,England
+1986,1986,81,13.5,Wilf Slack,3,England
+1986,1986,83,13.83,Greg Thomas,5,England
+1986,1987,3,1.0,Raju Kulkarni,3,India
+1986,1987,4,4.0,Bharat Arun,2,India
+1986,1987,48,8.0,Tony Gray,5,West Indies
+1986,1987,102,20.4,Raman Lamba,4,India
+1986,1987,246,20.5,Tim Zoehrer,10,Australia
+1986,1987,272,18.63,Kosala Kuruppuarachchi,2,Sri Lanka
+1986,1988,9,9.0,Kaushik Amalean,2,Sri Lanka
+1986,1988,21,7.0,Neal Radford,3,England
+1986,1988,54,10.8,Chris Matthews,3,Australia
+1986,1988,131,21.83,Greg Dyer,6,Australia
+1986,1988,285,21.92,Jack Richards,8,England
+1986,1988,308,18.11,Bruce French,16,England
+1986,1989,444,51.8,Zakir Khan,2,Pakistan
+1986,1989,455,28.43,Martyn Moxon,10,England
+1986,1990,342,28.5,Carlisle Best,8,West Indies
+1986,1991,158,14.36,Graeme Labrooy,9,Sri Lanka
+1986,1991,263,15.47,Gladstone Small,17,England
+1986,1992,42,5.25,Saleem Jaffar,14,Pakistan
+1986,1992,145,6.59,Patrick Patterson,28,West Indies
+1986,1992,171,24.42,Chandrakant Pandit,5,India
+1986,1993,60,5.0,Willie Watson,15,New Zealand
+1986,1993,1285,25.7,Kiran More,49,India
+1986,1994,39,4.33,Jayananda Warnaweera,10,Sri Lanka
+1986,1994,456,26.82,Tony Blain,11,New Zealand
+1986,1995,934,14.82,Phillip DeFreitas,44,England
+1986,1997,928,24.42,Asif Mujtaba,25,Pakistan
+1986,1998,91,5.35,Don Anurasiri,18,Sri Lanka
+1986,1998,2576,29.27,Roshan Mahanama,52,Sri Lanka
+1987,1987,1,100.0,Ravi Shastri,1,India
+1987,1989,10,20.0,Dilip Vengsarkar,10,India
+1987,1989,257,17.13,Arshad Ayub,13,India
+1987,1990,71,10.14,Phil Horne,4,New Zealand
+1987,1990,207,18.82,Mike Veletta,8,Australia
+1987,1990,374,15.58,David Capel,15,England
+1987,1991,320,53.33,Brendon Kuruppu,4,Sri Lanka
+1987,1991,431,26.94,Peter Taylor,13,Australia
+1987,1992,202,22.44,Tony Dodemaide,10,Australia
+1987,1993,219,15.64,Neil Fairbrother,10,England
+1987,1994,565,35.31,Aamer Malik,14,Pakistan
+1987,1995,225,14.06,Tim May,24,Australia
+1987,1995,470,18.8,Winston Benjamin,21,West Indies
+1987,1995,2922,44.27,Andrew Jones,39,New Zealand
+1987,1996,2043,37.14,Sanjay Manjrekar,37,India
+1987,1997,379,8.42,Danny Morrison,48,New Zealand
+1987,1997,1200,20.69,Dipak Patel,37,New Zealand
+1987,2001,3315,37.67,Ijaz Ahmed,60,Pakistan
+1987,2002,5762,36.47,Carl Hooper,102,West Indies
+1988,1988,1,0.0,Rashid Patel,1,India
+1988,1988,7,1.75,Chris Kuggeleijn,2,New Zealand
+1988,1988,53,26.5,Ajay Sharma,1,India
+1988,1988,516,61.0,John Childs,2,England
+1988,1989,140,15.55,Tim Curtis,5,England
+1988,1989,207,29.57,Kim Barnett,4,England
+1988,1989,207,29.57,Robert Vance,4,New Zealand
+1988,1990,56,28.0,Sanjeev Sharma,2,India
+1988,1990,119,14.87,Rob Bailey,4,England
+1988,1991,110,27.5,Phil Newport,3,England
+1988,1991,118,16.86,Athula Samarasekera,4,Sri Lanka
+1988,1992,24,4.8,Ranjith Madurasinghe,3,Sri Lanka
+1988,1992,60,10.0,David Lawrence,5,England
+1988,1993,132,10.15,Paul Jarvis,9,England
+1988,1993,143,9.53,Champaka Ramanayake,18,Sri Lanka
+1988,1994,87,10.87,Matthew Maynard,4,England
+1988,1995,1382,30.71,Keith Arthurton,33,West Indies
+1988,1996,54,5.4,Narendra Hirwani,17,India
+1988,1996,2021,30.62,Mark Greatbatch,41,New Zealand
+1988,1996,4236,43.67,Robin Smith,62,England
+1988,1997,448,24.88,Woorkeri Raman,11,India
+1988,1997,1002,22.27,Phil Simmons,26,West Indies
+1988,1998,1897,27.1,Jack Russell,54,England
+1988,1999,4356,27.4,Ian Healy,119,Australia
+1988,2000,1439,12.41,Curtly Ambrose,98,West Indies
+1989,1989,1,58.0,M. Venkataramana,1,India
+1989,1989,4,,Krishnamachari Srikkanth,4,India
+1989,1989,6,6.0,Salil Ankola,1,India
+1989,1989,6,6.0,Vivek Razdan,2,India
+1989,1989,12,12.0,Shahid Saeed,1,Pakistan
+1989,1989,36,18.0,John Stephenson,1,England
+1989,1989,46,23.0,Nadeem Abbasi,3,Pakistan
+1989,1989,87,29.0,Dammika Ranatunga,2,Sri Lanka
+1989,1989,136,22.67,Trevor Hohns,7,Australia
+1989,1989,294,65.5,Shahid Mahboob,1,Pakistan
+1989,1990,10,2.5,Greg Campbell,4,Australia
+1989,1990,44,14.67,Naved Anjum,2,Pakistan
+1989,1992,17,8.5,Gamini Wickremasinghe,3,Sri Lanka
+1989,1992,456,32.57,Tom Moody,8,Australia
+1989,1994,6,3.0,Alan Igglesden,3,England
+1989,1995,153,15.3,Akram Raza,9,Pakistan
+1989,1997,236,6.05,Devon Malcolm,40,England
+1989,1998,47,29.78,Mohammad Azharuddin,47,India
+1989,1998,101,5.05,Aaqib Javed,22,Pakistan
+1989,1998,388,7.46,Angus Fraser,46,England
+1989,1998,632,12.15,Ian Bishop,43,West Indies
+1989,1999,7525,43.5,Mark Taylor,104,Australia
+1989,2001,7728,37.69,Michael Atherton,115,England
+1989,2003,1010,10.2,Waqar Younis,87,Pakistan
+1989,2004,3320,33.54,Chris Cairns,62,New Zealand
+1989,2004,4545,42.88,Hashan Tillakaratne,83,Sri Lanka
+1989,2013,15921,53.86,Sachin Tendulkar,200,India
+1990,1990,1,0.0,Nadeem Ghauri,1,Pakistan
+1990,1990,18,18.0,Gursharan Singh,1,India
+1990,1990,31,7.75,David White,2,New Zealand
+1990,1990,35,8.75,Ezra Moseley,2,West Indies
+1990,1990,38,38.0,Neil Williams,1,England
+1990,1990,39,19.5,Masood Anwar,1,Pakistan
+1990,1990,71,23.66,John Morris,3,England
+1990,1990,94,23.5,Atul Wassan,4,India
+1990,1995,175,10.29,Chris Pringle,14,New Zealand
+1990,1995,288,18.0,Zahid Fazal,9,Pakistan
+1990,1995,958,30.9,Shane Thomson,19,New Zealand
+1990,1996,1105,23.02,Chris Lewis,32,England
+1990,1998,56,14.0,Mark Priest,3,New Zealand
+1990,2001,105,13.13,Grant Bradburn,7,New Zealand
+1990,2001,153,5.1,Phil Tufnell,42,England
+1990,2001,240,10.0,Venkatapathy Raju,28,India
+1990,2001,4052,45.53,Saeed Anwar,55,Pakistan
+1990,2002,2865,26.28,Adam Parore,78,New Zealand
+1990,2003,656,11.71,Mushtaq Ahmed,52,Pakistan
+1990,2003,8463,39.54,Alec Stewart,133,England
+1990,2004,2741,28.55,Moin Khan,69,Pakistan
+1990,2004,5764,37.18,Nasser Hussain,96,England
+1990,2006,11912,53.17,Brian Lara,230,West Indies
+1990,2007,5502,39.02,Marvan Atapattu,90,Sri Lanka
+1990,2008,2506,17.77,Anil Kumble,132,India
+1991,1991,97,19.4,Charith Senanayake,3,Sri Lanka
+1991,1991,115,19.16,Hugh Morris,3,England
+1991,1991,282,36.0,Ian Allen,2,West Indies
+1991,1992,14,4.67,Kapila Wijegunawardene,2,Sri Lanka
+1991,1993,25,5.0,Steve Watkin,3,England
+1991,1995,128,18.28,Richard Illingworth,9,England
+1991,1998,284,31.56,Clayton Lambert,5,West Indies
+1991,1999,1274,29.63,Chandika Hathurusingha,26,Sri Lanka
+1991,2001,555,9.41,Pramodya Wickramasinghe,40,Sri Lanka
+1991,2001,3383,31.32,Graeme Hick,65,England
+1991,2002,1009,14.21,Javagal Srinath,67,India
+1991,2002,2350,27.32,Mark Ramprakash,52,England
+1991,2002,8029,41.82,Mark Waugh,128,Australia
+1991,2007,6973,40.07,Sanath Jayasuriya,110,Sri Lanka
+1992,1992,3,3.0,Subroto Banerjee,1,India
+1992,1992,6,3.0,Mark Rushmere,1,South Africa
+1992,1992,8,2.66,Neil Mallender,2,England
+1992,1992,22,11.0,Wayne N. Phillips,1,Australia
+1992,1992,25,25.0,Tim Munton,2,England
+1992,1992,34,17.0,Adrian Kuiper,1,South Africa
+1992,1992,54,27.0,Mark Burmester,3,Zimbabwe
+1992,1992,69,23.0,Gary Crocker,3,Zimbabwe
+1992,1992,124,24.8,Dermot Reeve,3,England
+1992,1992,152,30.4,Andy Pycroft,3,Zimbabwe
+1992,1992,237,34.67,Tertius Bosch,1,South Africa
+1992,1993,11,2.75,John Traicos,4,Zimbabwe
+1992,1993,53,17.67,Omar Henry,3,South Africa
+1992,1993,107,17.83,Jimmy Cook,3,South Africa
+1992,1993,219,31.29,Rod Latham,4,New Zealand
+1992,1993,302,43.14,Kevin Arnott,4,Zimbabwe
+1992,1993,425,42.5,Pravin Amre,11,India
+1992,1994,5,2.0,Malcolm Jarvis,5,Zimbabwe
+1992,1994,16,2.67,Michael Owens,8,New Zealand
+1992,1994,95,13.57,Richard Snell,5,South Africa
+1992,1994,303,16.83,Blair Hartland,9,New Zealand
+1992,1994,626,31.3,Peter Kirsten,12,South Africa
+1992,1994,1027,38.03,Kepler Wessels,29,South Africa
+1992,1995,4,4.0,Mark Haslam,4,New Zealand
+1992,1995,67,16.75,Meyrick Pringle,4,South Africa
+1992,1995,115,10.45,David Brain,9,Zimbabwe
+1992,1995,165,12.69,Murphy Su'a,13,New Zealand
+1992,1995,348,18.32,Craig Matthews,18,South Africa
+1992,1996,76,8.44,Ata-ur-Rehman,13,Pakistan
+1992,1996,122,24.4,Ali Shah,3,Zimbabwe
+1992,1997,9,1.5,Brett Schultz,9,South Africa
+1992,1997,201,18.27,Justin Vaughan,6,New Zealand
+1992,1997,1464,43.05,David Houghton,22,Zimbabwe
+1992,1998,222,7.93,Kenny Benjamin,26,West Indies
+1992,1998,242,13.44,David Williams,11,West Indies
+1992,1998,955,26.53,Paul Reiffel,35,Australia
+1992,1998,1359,24.27,Dave Richardson,42,South Africa
+1992,1998,1968,39.36,Brian McMillan,38,South Africa
+1992,1998,2007,33.45,Andrew Hudson,35,South Africa
+1992,1999,121,10.08,Eddo Brandes,10,Zimbabwe
+1992,2000,368,16.72,Ian Salisbury,15,England
+1992,2000,570,14.62,Simon Doull,32,New Zealand
+1992,2000,576,26.18,Ajay Jadeja,15,India
+1992,2000,2532,35.66,Jonty Rhodes,52,South Africa
+1992,2000,2823,35.29,Aamer Sohail,47,Pakistan
+1992,2000,3714,36.41,Hansie Cronje,68,South Africa
+1992,2001,69,7.67,Dulip Liyanage,9,Sri Lanka
+1992,2001,729,23.52,Dion Nash,32,New Zealand
+1992,2001,3012,41.26,Jimmy Adams,54,West Indies
+1992,2002,652,10.69,Allan Donald,72,South Africa
+1992,2002,777,20.45,Chris Harris,23,New Zealand
+1992,2002,2858,27.21,Alistair Campbell,60,Zimbabwe
+1992,2002,4794,51.54,Andy Flower,63,Zimbabwe
+1992,2003,1381,28.77,Rashid Latif,37,Pakistan
+1992,2004,1933,26.12,Romesh Kaluwitharana,49,Sri Lanka
+1992,2004,3457,29.54,Grant Flower,67,Zimbabwe
+1992,2006,4406,46.37,Damien Martyn,67,Australia
+1992,2007,3154,17.32,Shane Warne,145,Australia
+1992,2007,8829,50.16,Inzamam-ul-Haq,198,Pakistan
+1992,2010,1259,11.87,Muttiah Muralitharan,162,Sri Lanka
+1993,1993,2,1.0,Ashfaq Ahmed,1,Pakistan
+1993,1993,7,1.75,Richard Blakey,2,England
+1993,1993,8,4.0,Ujesh Ranchod,1,Zimbabwe
+1993,1993,10,3.33,Ashley de Silva,3,Sri Lanka
+1993,1993,10,5.0,Piyal Wijetunge,1,Sri Lanka
+1993,1993,17,8.5,Gavin Briant,1,Zimbabwe
+1993,1993,30,30.0,Vijay Yadav,1,India
+1993,1993,39,9.75,Glen Bruk-Jackson,2,Zimbabwe
+1993,1993,78,19.5,Mark Lathwell,2,England
+1993,1994,21,4.2,Martin McCague,3,England
+1993,1994,34,17.0,Paul Taylor,2,England
+1993,1994,45,7.5,Richard de Groen,5,New Zealand
+1993,1994,60,15.0,Stephen Peall,4,Zimbabwe
+1993,1994,61,15.25,Wayne James,4,Zimbabwe
+1993,1994,98,19.6,Anderson Cummins,5,West Indies
+1993,1994,196,13.07,Pubudu Dassanayake,11,Sri Lanka
+1993,1995,28,7.0,Mark Ilott,5,England
+1993,1995,31,6.2,Aamer Nazir,6,Pakistan
+1993,1995,35,5.83,Jo Angel,4,Australia
+1993,1995,74,14.8,Shakeel Ahmed Jr.,3,Pakistan
+1993,1995,128,16.0,Brendon Julian,7,Australia
+1993,1995,211,15.07,Dulip Samaraweera,7,Sri Lanka
+1993,1995,858,26.81,Basit Ali,19,Pakistan
+1993,1995,1084,54.2,Vinod Kambli,17,India
+1993,1996,333,15.85,Mark Dekker,14,Zimbabwe
+1993,1997,62,12.4,John Rennie,4,Zimbabwe
+1993,1997,665,22.93,Blair Pocock,15,New Zealand
+1993,1998,98,7.0,Rajesh Chauhan,21,India
+1993,1998,359,18.89,Fanie de Villiers,18,South Africa
+1993,1998,741,28.5,Pat Symcox,20,South Africa
+1993,1999,34,17.0,Nadeem Khan,2,Pakistan
+1993,1999,67,6.09,Peter Such,11,England
+1993,1999,294,18.38,Ruwan Kalpage,11,Sri Lanka
+1993,1999,2034,31.78,Bryan Young,35,New Zealand
+1993,2000,91,10.11,Clive Eksteen,7,South Africa
+1993,2001,4554,44.21,Daryll Cullinan,70,South Africa
+1993,2001,5312,42.84,Michael Slater,74,Australia
+1993,2002,918,22.39,Junior Murray,33,West Indies
+1993,2002,2207,29.42,Guy Whittall,46,Zimbabwe
+1993,2003,45,6.42,Martin Bicknell,4,England
+1993,2003,861,10.37,Andy Caddick,62,England
+1993,2004,868,19.73,Kumar Dharmasena,31,Sri Lanka
+1993,2004,7289,45.27,Gary Kirsten,101,South Africa
+1993,2005,1990,22.35,Heath Streak,65,Zimbabwe
+1993,2005,6744,44.66,Graham Thorpe,100,England
+1993,2007,641,7.36,Glenn McGrath,124,Australia
+1993,2007,7696,45.27,Justin Langer,105,Australia
+1994,1994,1,0.0,Joey Benjamin,1,England
+1994,1994,8,,Phil Emery,1,Australia
+1994,1994,25,12.5,Atif Rauf,1,Pakistan
+1994,1995,7,3.5,Steven Jack,2,South Africa
+1994,1995,24,8.0,Kabir Khan,4,Pakistan
+1994,1995,125,25.0,John Commins,3,South Africa
+1994,1995,294,24.5,Steve Rhodes,11,England
+1994,1995,303,20.2,Darrin Murray,8,New Zealand
+1994,1995,353,17.65,Matthew Hart,14,New Zealand
+1994,1996,17,4.25,Rajindra Dhanraj,4,West Indies
+1994,1996,97,19.4,Aashish Kapoor,4,India
+1994,1996,127,14.11,Gavin Larsen,8,New Zealand
+1994,1997,20,6.67,Heath Davis,5,New Zealand
+1994,1997,531,33.19,Sanjeeva Ranatunga,9,Sri Lanka
+1994,1998,785,29.07,Michael Bevan,18,Australia
+1994,2001,166,8.74,Ravindra Pushpakumara,23,Sri Lanka
+1994,2001,305,19.06,Damien Fleming,20,Australia
+1994,2001,839,27.06,Paul Strang,24,Zimbabwe
+1994,2001,1442,24.03,Nayan Mongia,44,India
+1994,2002,58,4.14,Cameron Cuffy,15,West Indies
+1994,2002,1052,24.46,Craig White,30,England
+1994,2002,1183,24.14,Stuart Williams,31,West Indies
+1994,2003,855,12.57,Darren Gough,58,England
+1994,2003,1800,34.61,John Crawley,37,England
+1994,2008,7172,40.06,Stephen Fleming,111,New Zealand
+1994,2009,3089,24.32,Chaminda Vaas,111,Sri Lanka
+1994,2009,8625,50.74,Matthew Hayden,103,Australia
+1994,2015,11867,51.37,Shivnarine Chanderpaul,164,West Indies
+1995,1995,3,3.0,Alan Wells,1,England
+1995,1995,8,8.0,Charlie Lock,1,Zimbabwe
+1995,1995,23,11.5,Iain Butchart,1,Zimbabwe
+1995,1995,29,9.67,Ijaz Ahmed Jr.,2,Pakistan
+1995,1995,54,,Stuart Law,1,Australia
+1995,1995,74,12.33,Jason Gallian,3,England
+1995,1995,127,21.17,Rudi Steyn,3,South Africa
+1995,1995,160,16.0,Chamara Dunusinghe,5,Sri Lanka
+1995,1995,1198,47.92,Michael Bracewell,52,New Zealand
+1995,1996,22,7.33,Peter McIntyre,2,Australia
+1995,1996,167,33.4,Mike Watkinson,4,England
+1995,1997,115,8.84,Peter Martin,8,England
+1995,1997,382,21.22,Lee Germon,12,New Zealand
+1995,1998,7,2.0,Jayantha Silva,7,Sri Lanka
+1995,1999,93,23.25,Ottis Gibson,2,West Indies
+1995,1999,628,25.12,Roger Twose,16,New Zealand
+1995,2000,13,2.6,Kerry Walmsley,3,New Zealand
+1995,2000,922,26.34,Craig Spearman,19,New Zealand
+1995,2000,2552,34.03,Greg Blewett,46,Australia
+1995,2001,24,2.67,Mohammad Akram,9,Pakistan
+1995,2001,465,12.91,Bryan Strang,26,Zimbabwe
+1995,2001,719,23.96,Nick Knight,17,England
+1995,2002,184,5.41,Henry Olonga,30,Zimbabwe
+1995,2002,864,18.0,Dominic Cork,37,England
+1995,2002,2882,32.38,Sherwin Campbell,52,West Indies
+1995,2003,436,18.96,Saleem Elahi,13,Pakistan
+1995,2004,360,9.0,Paul Adams,45,South Africa
+1995,2004,927,14.48,Saqlain Mushtaq,49,Pakistan
+1995,2005,387,16.13,Courtney Browne,20,West Indies
+1995,2005,1098,22.4,Craig Wishart,27,Zimbabwe
+1995,2005,1615,26.91,Stuart Carlisle,37,Zimbabwe
+1995,2008,3781,32.31,Shaun Pollock,108,South Africa
+1995,2012,13378,51.85,Ricky Ponting,168,Australia
+1995,2013,13206,55.25,Jacques Kallis,278,South Africa
+1996,1996,4,,Greg Loveridge,1,New Zealand
+1996,1996,8,4.0,David Johnson,2,India
+1996,1996,11,11.0,Simon Brown,1,England
+1996,1996,14,14.0,Azam Khan,1,Pakistan
+1996,1996,28,7.0,Robert Kennedy,4,New Zealand
+1996,1996,30,10.0,Zahoor Elahi,2,Pakistan
+1996,1996,45,22.5,Min Patel,2,England
+1996,1996,58,29.0,Paras Mhambrey,2,India
+1996,1996,69,23.0,Andy Waller,2,Zimbabwe
+1996,1997,17,8.5,Patterson Thompson,2,West Indies
+1996,1997,131,13.1,Vikram Rathour,6,India
+1996,1997,372,37.2,Robert Samuels,6,West Indies
+1996,1998,18,6.0,Mohammad Hussain,2,Pakistan
+1996,1998,210,21.0,Mark Ealham,8,England
+1996,1999,17,4.25,Everton Matambanadzo,3,Zimbabwe
+1996,1999,25,16.0,Sachin Tendulkar,25,India
+1996,1999,27,3.38,Geoff Allott,10,New Zealand
+1996,1999,86,17.2,Ronnie Irani,3,England
+1996,1999,114,7.6,Andy Whittall,10,Zimbabwe
+1996,1999,833,26.03,Adam Bacher,19,South Africa
+1996,2000,34,2.0,Pommie Mbangwa,15,Zimbabwe
+1996,2000,352,20.7,Sunil Joshi,15,India
+1996,2000,783,30.12,Mohammad Wasim,18,Pakistan
+1996,2001,127,5.52,Alan Mullally,19,England
+1996,2001,203,7.51,Venkatesh Prasad,33,India
+1996,2001,421,16.19,Robert Croft,21,England
+1996,2002,29,7.25,Chris Silverwood,6,England
+1996,2002,148,21.14,Shadab Kabir,5,Pakistan
+1996,2003,7,1.4,Mohammad Zahid,5,Pakistan
+1996,2003,52,8.66,Craig Evans,3,Zimbabwe
+1996,2004,1172,33.49,Matthew Elliott,21,Australia
+1996,2004,1906,32.86,Lance Klusener,49,South Africa
+1996,2005,235,26.11,Hasan Raza,7,Pakistan
+1996,2006,445,10.6,Michael Kasprowicz,38,Australia
+1996,2006,1218,18.74,Jason Gillespie,71,Australia
+1996,2006,4702,37.02,Nathan Astle,81,New Zealand
+1996,2007,194,12.12,Shahid Nazir,15,Pakistan
+1996,2008,186,26.57,Brad Hogg,7,Australia
+1996,2008,6167,41.95,Herschelle Gibbs,90,South Africa
+1996,2008,7212,42.17,Sourav Ganguly,113,India
+1996,2012,8781,45.97,V. V. S. Laxman,134,India
+1996,2012,13265,52.63,Rahul Dravid,13265,India
+1997,1997,4,4.0,Shaun Young,1,Australia
+1997,1997,4,4.0,Mike Smith,1,England
+1997,1997,4,59.75,Debashish Mohanty,2,India
+1997,1997,25,6.25,Dodda Ganesh,4,India
+1997,1997,36,18.0,Mohammad Ramzan,1,Pakistan
+1997,1997,36,18.0,Lanka de Silva,3,Sri Lanka
+1997,1997,66,6.6,Abey Kuruvilla,10,India
+1997,1997,111,36.0,Ali Hussain Rizvi,1,Pakistan
+1997,1997,138,,David Sewell,1,New Zealand
+1997,1997,224,20.29,Simon Cook,2,Australia
+1997,1998,44,11.0,Ben Hollioake,2,England
+1997,1998,65,10.83,Adam Hollioake,4,England
+1997,1998,74,6.72,Adam Huckle,8,Zimbabwe
+1997,1998,242,30.25,Ali Naqvi,5,Pakistan
+1997,1999,65,9.29,Sajeewa de Silva,8,Sri Lanka
+1997,1999,186,8.45,Dean Headley,15,England
+1997,1999,279,21.46,Philo Wallace,7,West Indies
+1997,1999,380,25.33,Roland Holder,11,West Indies
+1997,2000,344,13.23,Franklyn Rose,19,West Indies
+1997,2000,638,24.54,Adrian Griffith,14,West Indies
+1997,2001,5,5.0,Nilesh Kulkarni,3,India
+1997,2001,103,5.72,Shayne O'Connor,19,New Zealand
+1997,2001,900,30.0,Azhar Mahmood,21,Pakistan
+1997,2002,1023,22.73,Gavin Rennie,23,Zimbabwe
+1997,2003,355,16.9,Andy Bichel,19,Australia
+1997,2003,1788,28.38,Matt Horne,35,New Zealand
+1997,2004,288,8.47,Nuwan Zoysa,30,Sri Lanka
+1997,2004,549,8.45,Mervyn Dillon,38,West Indies
+1997,2004,1821,28.02,Russel Arnold,44,Sri Lanka
+1997,2004,4288,34.58,Mark Butcher,71,England
+1997,2005,31,5.17,Arshad Khan,9,Pakistan
+1997,2005,3116,38.47,Craig McMillan,55,New Zealand
+1997,2007,544,10.07,Shoaib Akhtar,46,Pakistan
+1997,2008,89,8.9,Rawl Lewis,5,West Indies
+1997,2009,111,9.25,Floyd Reifer,6,West Indies
+1997,2012,5498,30.54,Mark Boucher,204,South Africa
+1997,2014,4523,30.15,Daniel Vettori,172,New Zealand
+1997,2014,11814,49.84,Mahela Jayawardene,149,Sri Lanka
+1998,1998,1,1.0,Shakeel Ahmed Sr.,1,Pakistan
+1998,1998,14,7.0,Matthew Nicholson,1,Australia
+1998,1998,27,13.5,Robin Singh,1,India
+1998,1998,71,17.75,Steve James,2,England
+1998,1998,72,,Paul Wilson,1,Australia
+1998,1998,104,13.0,Gerhardus Liebenberg,5,South Africa
+1998,1998,140,20.0,Gavin Robertson,4,Australia
+1998,1998,161,20.13,HD Ackerman,4,South Africa
+1998,1999,6,2.0,Adam Dale,2,Australia
+1998,1999,30,7.5,Warren Hegg,2,England
+1998,2000,57,14.25,Dirk Viljoen,2,Zimbabwe
+1998,2000,64,21.33,Naved Ashraf,2,Pakistan
+1998,2000,90,30.0,Trevor Madondo,3,Zimbabwe
+1998,2000,532,24.18,Neil Johnson,13,Zimbabwe
+1998,2000,1414,42.84,Murray Goodwin,19,Zimbabwe
+1998,2001,6,2.0,Harvinder Singh,3,India
+1998,2001,77,25.67,Suresh Perera,3,Sri Lanka
+1998,2001,93,11.63,Niroshan Bandaratilleke,7,Sri Lanka
+1998,2001,174,8.29,Colin Miller,18,Australia
+1998,2001,368,12.27,Nixon McLean,19,West Indies
+1998,2002,72,18.0,Steve Elworthy,4,South Africa
+1998,2002,106,6.24,Dinanath Ramnarine,12,West Indies
+1998,2002,229,19.08,Alex Tudor,10,England
+1998,2004,16,5.33,David Terbrugge,7,South Africa
+1998,2004,52,13.0,Fazl-e-Akbar,5,Pakistan
+1998,2004,1798,44.95,Darren Lehmann,27,Australia
+1998,2004,2577,28.32,Ridley Jacobs,65,West Indies
+1998,2005,366,14.08,Paul Wiseman,25,New Zealand
+1998,2006,124,15.5,Malinga Bandara,8,Sri Lanka
+1998,2006,571,16.79,Ajit Agarkar,26,India
+1998,2006,1421,20.89,Ashley Giles,54,England
+1998,2008,349,9.69,Stuart MacGill,44,Australia
+1998,2008,729,24.3,Matthew Bell,18,New Zealand
+1998,2008,2160,25.71,Daren Ganga,48,West Indies
+1998,2009,699,9.84,Makhaya Ntini,101,South Africa
+1998,2009,3845,31.77,Andrew Flintoff,79,England
+1998,2010,1683,37.4,Shahid Afridi,26,Pakistan
+1998,2010,6770,55.49,Mohammad Yousuf,89,Pakistan
+1998,2015,2224,18.22,Harbhajan Singh,103,India
+1999,1999,1,0.0,Gavin Hamilton,1,England
+1999,1999,1,0.0,Robin Singh Jr.,1,India
+1999,1999,1,0.0,Lincoln Roberts,1,West Indies
+1999,1999,3,3.0,Indika Gallage,1,Sri Lanka
+1999,1999,13,4.33,Suruj Ragoonath,2,West Indies
+1999,1999,26,8.66,Aftab Habib,2,England
+1999,1999,74,12.33,Nehemiah Perry,4,West Indies
+1999,1999,141,20.14,Dave Joseph,4,West Indies
+1999,1999,204,34.0,Devang Gandhi,4,India
+1999,1999,278,34.75,Gary Stead,5,New Zealand
+1999,1999,348,36.86,Scott Muller,2,Australia
+1999,2000,10,2.5,Ed Giddins,4,England
+1999,2000,28,9.33,Vijay Bharadwaj,3,India
+1999,2000,46,11.5,Darren Maddy,3,England
+1999,2000,74,18.5,Hrishikesh Kanitkar,2,India
+1999,2000,104,13.0,Chris Adams,5,England
+1999,2000,106,11.77,MSK Prasad,6,India
+1999,2000,117,23.4,Indika de Saram,4,Sri Lanka
+1999,2000,329,36.56,Wajahatullah Wasti,6,Pakistan
+1999,2001,35,5.83,Gary Brent,4,Zimbabwe
+1999,2001,1367,37.97,Sadagoppan Ramesh,19,India
+1999,2002,10,3.33,Eric Upashantha,2,Sri Lanka
+1999,2002,33,11.0,Ruchira Perera,8,Sri Lanka
+1999,2002,427,32.85,Imran Nazir,8,Pakistan
+1999,2004,53,17.67,Ricardo Powell,2,West Indies
+1999,2004,66,7.33,Nantie Hayward,16,South Africa
+1999,2004,77,5.5,Ashish Nehra,17,India
+1999,2004,809,21.86,Trevor Gripper,20,Zimbabwe
+1999,2005,66,3.47,Reon King,19,West Indies
+1999,2005,181,16.45,Avishka Gunawardene,6,Sri Lanka
+1999,2005,616,26.78,Upul Chandana,16,Sri Lanka
+1999,2006,235,5.87,Pedro Collins,32,West Indies
+1999,2006,1946,28.61,Abdul Razzaq,46,Pakistan
+1999,2007,197,7.88,Corey Collymore,30,West Indies
+1999,2007,360,18.94,Chris Read,15,England
+1999,2007,1718,30.14,Boeta Dippenaar,38,South Africa
+1999,2008,1451,20.15,Brett Lee,76,Australia
+1999,2008,5570,47.6,Adam Gilchrist,96,Australia
+1999,2008,5719,41.44,Michael Vaughan,82,England
+1999,2010,1635,32.05,Mathew Sinclair,33,New Zealand
+1999,2013,261,8.7,Ray Price,22,Zimbabwe
+1999,2013,5492,40.98,Tillakaratne Dilshan,87,Sri Lanka
+1999,2018,1699,14.64,Rangana Herath,93,Sri Lanka
+2000,2000,2,1.0,Ranjan Das,1,Bangladesh
+2000,2000,2,2.0,Qaiser Abbas,1,Pakistan
+2000,2000,4,4.0,Irfan Fazil,1,Pakistan
+2000,2000,6,,Vijay Dahiya,2,India
+2000,2000,7,3.5,Nikhil Chopra,1,India
+2000,2000,10,5.0,David Mutendera,1,Zimbabwe
+2000,2000,15,15.0,Saba Karim,1,India
+2000,2000,26,13.0,Atiq-uz-Zaman,1,Pakistan
+2000,2000,35,11.67,Pieter Strydom,2,South Africa
+2000,2000,67,22.33,Chris Schofield,2,England
+2000,2001,24,3.43,Colin Stuart,6,West Indies
+2000,2001,97,10.77,Hasibul Hossain,5,Bangladesh
+2000,2001,123,10.25,Brian Murphy,11,Zimbabwe
+2000,2001,392,17.18,Mfuneko Ngam,3,South Africa
+2000,2002,21,2.63,Marlon Black,6,West Indies
+2000,2002,43,43.0,Sarandeep Singh,3,India
+2000,2002,118,19.67,Brooke Walker,5,New Zealand
+2000,2002,185,26.43,Mahendra Nagamootoo,5,West Indies
+2000,2002,186,31.0,Dougie Marillier,5,Zimbabwe
+2000,2002,210,15.0,Naimur Rahman,8,Bangladesh
+2000,2002,530,21.2,Aminul Islam Bulbul,13,Bangladesh
+2000,2002,1326,34.89,Shiv Sunder Das,23,India
+2000,2003,241,13.38,Mehrab Hossain,9,Bangladesh
+2000,2003,259,16.18,Akram Khan,8,Bangladesh
+2000,2003,683,22.76,Al Sahariar,15,Bangladesh
+2000,2004,88,9.77,Murali Kartik,8,India
+2000,2004,99,19.8,Shahriar Hossain,3,Bangladesh
+2000,2004,2776,44.77,Mark Richardson,38,New Zealand
+2000,2005,49,42.85,Sourav Ganguly,49,India
+2000,2005,187,14.38,Mluleki Nkala,10,Zimbabwe
+2000,2005,2608,33.01,Wavell Hinds,45,West Indies
+2000,2006,624,32.84,Mohammad Kaif,13,India
+2000,2006,652,38.35,Hamish Marshall,13,New Zealand
+2000,2006,1312,25.23,Nicky Boje,43,South Africa
+2000,2006,5825,43.79,Marcus Trescothick,76,England
+2000,2007,1409,19.04,Khaled Mashud,44,Bangladesh
+2000,2008,473,7.27,Matthew Hoggard,67,England
+2000,2008,1059,18.57,Mohammad Rafique,33,Bangladesh
+2000,2008,1944,34.1,Wasim Jaffer,31,India
+2000,2008,3026,30.87,Habibul Bashar,50,Bangladesh
+2000,2009,3253,37.39,Neil McKenzie,58,South Africa
+2000,2010,360,7.05,Danish Kaneria,61,Pakistan
+2000,2010,427,16.42,Daryl Tuffey,26,New Zealand
+2000,2011,5842,40.01,Ramnaresh Sarwan,87,West Indies
+2000,2012,249,8.3,Dilhara Fernando,40,Sri Lanka
+2000,2013,123,2.36,Chris Martin,71,New Zealand
+2000,2014,1231,11.95,Zaheer Khan,92,India
+2000,2014,7214,42.18,Chris Gayle,103,West Indies
+2000,2015,2124,29.5,Prasanna Jayawardene,58,Sri Lanka
+2000,2015,12400,57.4,Kumar Sangakkara,134,Sri Lanka
+2000,2016,3917,32.64,Marlon Samuels,71,West Indies
+2000,2017,10099,52.05,Younis Khan,118,Pakistan
+2001,2001,2,1.0,Rahul Sanghvi,1,India
+2001,2001,2,0.0,Dinuka Hettiarachchi,1,Sri Lanka
+2001,2001,27,13.5,Leon Garrick,1,West Indies
+2001,2001,29,29.0,Iqbal Siddiqui,1,India
+2001,2001,38,12.66,James Ormond,2,England
+2001,2001,39,13.0,Sairaj Bahutule,2,India
+2001,2001,54,27.0,Humayun Farhat,1,Pakistan
+2001,2001,61,15.25,Neil McGarrell,4,West Indies
+2001,2001,83,16.6,Usman Afzaal,3,England
+2001,2001,94,15.66,Hemang Badani,4,India
+2001,2001,129,16.12,Ian Ward,5,England
+2001,2001,141,15.66,Sameer Dighe,6,India
+2001,2002,10,3.33,Chris Drum,5,New Zealand
+2001,2002,11,3.66,Brighton Watambwa,6,Zimbabwe
+2001,2002,13,51.2,Tinu Yohannan,3,India
+2001,2002,65,9.29,Claude Henderson,7,South Africa
+2001,2002,132,26.4,Charitha Buddhika,9,Sri Lanka
+2001,2002,226,25.11,James Foster,7,England
+2001,2002,344,28.66,Deep Dasgupta,8,India
+2001,2002,470,29.37,Sanjay Bangar,12,India
+2001,2003,114,11.4,Richard Dawson,7,England
+2001,2003,180,12.0,Enamul Haque,10,Bangladesh
+2001,2003,266,12.09,Khaled Mahmud,12,Bangladesh
+2001,2003,345,19.16,Sanwar Hossain,9,Bangladesh
+2001,2004,81,3.68,Manjural Islam,17,Bangladesh
+2001,2004,232,13.64,Mushfiqur Rahman,10,Bangladesh
+2001,2004,447,29.8,Travis Friend,13,Zimbabwe
+2001,2005,80,13.33,Justin Kemp,4,South Africa
+2001,2005,83,9.22,Douglas Hondo,9,Zimbabwe
+2001,2005,886,26.84,Andy Blignaut,19,Zimbabwe
+2001,2005,1225,22.68,Dion Ebrahim,29,Zimbabwe
+2001,2007,122,7.17,Mohammad Sharif,10,Bangladesh
+2001,2007,1332,34.15,Lou Vincent,23,New Zealand
+2001,2007,1720,22.05,Javed Omar,40,Bangladesh
+2001,2008,337,9.91,André Nel,36,South Africa
+2001,2008,1144,36.9,Michael Vandort,20,Sri Lanka
+2001,2009,168,12.92,Shane Bond,18,New Zealand
+2001,2009,797,12.85,Mashrafe Mortaza,36,Bangladesh
+2001,2010,313,15.65,Ryan Sidebottom,22,England
+2001,2010,1124,26.76,Faisal Iqbal,26,Pakistan
+2001,2010,4188,45.03,Simon Katich,56,Australia
+2001,2012,487,11.59,Mohammad Sami,36,Pakistan
+2001,2012,1546,30.31,Tatenda Taibu,28,Zimbabwe
+2001,2013,808,20.71,James Franklin,31,New Zealand
+2001,2013,2400,32.0,Imran Farhat,40,Pakistan
+2001,2013,2737,24.0,Mohammad Ashraful,61,Bangladesh
+2001,2013,5462,48.76,Thilan Samaraweera,81,Sri Lanka
+2001,2013,8503,49.43,Virender Sehwag,8503,India
+2001,2014,2963,37.98,Taufeeq Umar,44,Pakistan
+2001,2015,1898,35.14,Shoaib Malik,35,Pakistan
+2001,2017,5222,46.62,Misbah-ul-Haq,75,Pakistan
+2001,2018,2223,30.04,Hamilton Masakadza,38,Zimbabwe
+2002,2002,5,2.5,Gareth Breese,1,West Indies
+2002,2002,7,3.5,Ehsanul Haque,1,Bangladesh
+2002,2002,7,3.5,Rafikul Khan,1,Bangladesh
+2002,2002,14,7.0,Anwar Hossain,1,Bangladesh
+2002,2002,18,9.0,Andre Adams,1,New Zealand
+2002,2002,20,10.0,Naved Latif,1,Pakistan
+2002,2002,38,9.5,Hasantha Fernando,2,Sri Lanka
+2002,2002,42,14.0,Chamila Gamage,2,Sri Lanka
+2002,2002,52,8.66,Fahim Muntasir,3,Bangladesh
+2002,2002,99,99.0,Naveed Nawaz,1,Sri Lanka
+2002,2002,163,18.11,Ajay Ratra,6,India
+2002,2003,22,7.33,Dewald Pretorius,4,South Africa
+2002,2003,233,46.6,Martin Love,5,Australia
+2002,2003,260,16.25,Robbie Hart,11,New Zealand
+2002,2004,8,2.0,Alamgir Kabir,3,Bangladesh
+2002,2004,52,6.5,Talha Jubair,7,Bangladesh
+2002,2004,57,19.0,Justin Ontong,2,South Africa
+2002,2004,72,4.8,Adam Sanford,11,West Indies
+2002,2004,76,9.5,Ian Butler,8,New Zealand
+2002,2004,386,21.44,Vasbert Drakes,12,West Indies
+2002,2004,397,30.54,Martin van Jaarsveld,9,South Africa
+2002,2004,662,20.06,Hannan Sarkar,17,Bangladesh
+2002,2005,52,3.47,Jermaine Lawson,13,West Indies
+2002,2005,147,13.36,Blessing Mahwire,10,Zimbabwe
+2002,2005,205,15.76,Simon Jones,18,England
+2002,2005,384,11.29,Tapash Baisya,21,Bangladesh
+2002,2005,775,31.0,Rob Key,15,England
+2002,2006,584,17.69,Alok Kapali,17,Bangladesh
+2002,2007,10,10.0,Sujeewa de Silva,3,Sri Lanka
+2002,2007,89,8.9,Tushar Imran,5,Bangladesh
+2002,2007,760,26.2,Andrew Hall,21,South Africa
+2002,2007,1586,36.04,Scott Styris,29,New Zealand
+2002,2009,407,7.82,Daren Powell,37,West Indies
+2002,2009,505,21.04,Ryan Hinds,15,West Indies
+2002,2009,742,12.16,Steve Harmison,62,England
+2002,2009,1780,36.32,Jacob Oram,33,New Zealand
+2002,2010,2648,30.79,Kamran Akmal,53,Pakistan
+2002,2011,3665,41.64,Ashwell Prince,66,South Africa
+2002,2014,449,24.94,Mark Vermeulen,9,Zimbabwe
+2002,2014,9253,48.7,Graeme Smith,203,South Africa
+2002,2015,385,17.5,Jehan Mubarak,13,Sri Lanka
+2002,2018,934,31.13,Parthiv Patel,25,India
+2003,2003,10,5.0,Kabir Ali,1,England
+2003,2003,10,10.0,Alan Dawson,2,South Africa
+2003,2003,18,6.0,Prabath Nissanka,4,Sri Lanka
+2003,2003,23,11.5,Richard Jones,1,New Zealand
+2003,2003,32,5.33,James Kirtley,4,England
+2003,2003,33,16.5,Farhan Adil,1,Pakistan
+2003,2003,49,16.33,Mohammad Salim,2,Bangladesh
+2003,2003,56,28.0,Dinusha Fernando,2,Sri Lanka
+2003,2003,59,14.75,Richard Johnson,3,England
+2003,2003,87,17.4,Ed Smith,3,England
+2003,2003,96,32.0,Rikki Clarke,2,England
+2003,2003,120,27.5,Yasir Ali,1,Pakistan
+2003,2003,201,40.2,Anthony McGrath,4,England
+2003,2003,300,125.0,Charl Willoughby,2,South Africa
+2003,2004,3,0.33,Martin Saggers,3,England
+2003,2004,23,7.66,Brad Williams,4,Australia
+2003,2004,94,23.5,Kaushal Lokuarachchi,4,Sri Lanka
+2003,2004,261,32.62,Sean Ervine,5,Zimbabwe
+2003,2004,437,23.0,Aakash Chopra,10,India
+2003,2005,22,7.33,Anwar Hossain Monir,3,Bangladesh
+2003,2005,51,5.66,Lakshmipathy Balaji,8,India
+2003,2005,70,17.5,Nathan Bracken,5,Australia
+2003,2005,88,8.8,Shabbir Ahmed,10,Pakistan
+2003,2005,108,18.0,Gavin Ewing,3,Zimbabwe
+2003,2005,318,26.5,Omari Banks,10,West Indies
+2003,2005,351,23.4,Stuart Matsikenyeri,8,Zimbabwe
+2003,2005,717,37.74,Asim Kamal,12,Pakistan
+2003,2007,25,32.0,Rahul Dravid,25,India
+2003,2008,82,20.5,Monde Zondeki,5,South Africa
+2003,2008,1105,31.57,Irfan Pathan,29,India
+2003,2008,1141,25.93,Rajin Saleh,24,Bangladesh
+2003,2009,202,40.4,David Bernard,3,West Indies
+2003,2010,94,8.54,Thilan Thushara,10,Sri Lanka
+2003,2010,1491,32.41,Yasir Hameed,25,Pakistan
+2003,2010,1889,30.46,Salman Butt,33,Pakistan
+2003,2011,610,17.94,Carlton Baugh,21,West Indies
+2003,2011,4259,40.56,Paul Collingwood,68,England
+2003,2012,394,6.56,Fidel Edwards,55,West Indies
+2003,2012,1900,33.92,Yuvraj Singh,40,India
+2003,2012,2622,35.43,Jacques Rudolph,48,South Africa
+2003,2013,59,5.9,Enamul Haque Jr,15,Bangladesh
+2003,2013,401,12.53,Tino Best,25,West Indies
+2003,2013,577,9.94,Umar Gul,47,Pakistan
+2003,2014,464,27.29,Robin Peterson,15,South Africa
+2003,2014,591,21.1,Vusi Sibanda,14,Zimbabwe
+2003,2016,149,14.9,Gareth Batty,9,England
+2003,2016,856,12.96,Jerome Taylor,46,West Indies
+2003,2018,1760,23.78,Devon Smith,43,West Indies
+2003,2018,3652,37.64,Mohammad Hafeez,55,Pakistan
+2003,2024,1353,8.96,James Anderson,188,England
+2004,2004,3,1.5,Michael Mason,1,New Zealand
+2004,2004,7,3.5,Faisal Hossain,1,Bangladesh
+2004,2004,9,9.0,Riaz Afridi,1,Pakistan
+2004,2004,15,15.0,Tawanda Mupariwa,1,Zimbabwe
+2004,2004,22,11.0,Tareq Aziz,3,Bangladesh
+2004,2004,47,9.4,Thami Tsolekile,3,South Africa
+2004,2004,74,18.5,Alester Maregwede,2,Zimbabwe
+2004,2004,155,38.75,Zander de Bruyn,3,South Africa
+2004,2004,257,25.7,Manjural Islam Rana,6,Bangladesh
+2004,2005,9,3.0,Mohammad Khalil,2,Pakistan
+2004,2006,225,32.14,Dave Mohammed,5,West Indies
+2004,2006,320,24.61,Dwayne Smith,10,West Indies
+2004,2006,518,23.54,Nafees Iqbal,11,Bangladesh
+2004,2006,1172,23.91,Geraint Jones,34,England
+2004,2007,147,14.7,Sylvester Joseph,5,West Indies
+2004,2007,239,19.91,Naved-ul-Hasan,9,Pakistan
+2004,2007,246,16.4,Michael Papps,8,New Zealand
+2004,2009,289,11.56,Kyle Mills,19,New Zealand
+2004,2009,1462,40.61,Andrew Symonds,26,Australia
+2004,2010,275,11.45,Lasith Malinga,30,Sri Lanka
+2004,2010,426,25.05,Nathan Hauritz,17,Australia
+2004,2010,582,20.78,Aftab Ahmed,16,Bangladesh
+2004,2010,2200,31.42,Dwayne Bravo,40,West Indies
+2004,2011,16,8.0,Nazmul Hossain,2,Bangladesh
+2004,2011,556,18.53,Farveez Maharoof,22,Sri Lanka
+2004,2012,7037,40.91,Andrew Strauss,100,England
+2004,2013,107,15.28,Prosper Utseya,4,Zimbabwe
+2004,2014,201,16.75,Tinashe Panyangara,9,Zimbabwe
+2004,2014,569,21.07,Elton Chigumbura,14,Zimbabwe
+2004,2015,7727,42.69,Ian Bell,118,England
+2004,2015,8643,49.1,Michael Clarke,115,Australia
+2004,2016,4154,41.95,Gautam Gambhir,58,India
+2004,2016,6453,38.64,Brendon McCullum,101,New Zealand
+2004,2018,1025,25.0,Dinesh Karthik,26,India
+2004,2018,8765,50.66,AB de Villiers,114,South Africa
+2004,2019,1251,13.59,Dale Steyn,93,South Africa
+2004,2019,9282,46.64,Hashim Amla,124,South Africa
+2004,2025,2403,35.86,Brendan Taylor,36,Zimbabwe
+2005,2005,8,4.0,Shantha Kalavitigoda,1,Sri Lanka
+2005,2005,15,15.0,Waddington Mwayenga,1,Zimbabwe
+2005,2005,21,10.5,Neil Ferreira,1,Zimbabwe
+2005,2005,26,13.0,Ryan Ramdass,1,West Indies
+2005,2005,32,16.0,Bazid Khan,1,Pakistan
+2005,2005,37,12.33,Donovan Pagon,2,West Indies
+2005,2005,38,12.67,Gayan Wijekoon,2,Sri Lanka
+2005,2005,80,20.0,Terry Duffin,2,Zimbabwe
+2005,2005,88,22.0,Charles Coventry,2,Zimbabwe
+2005,2005,90,11.25,Barney Rogers,4,Zimbabwe
+2005,2005,90,15.0,Keith Dabengwa,3,Zimbabwe
+2005,2005,174,,Dwight Washington,1,West Indies
+2005,2005,218,19.81,James Marshall,7,New Zealand
+2005,2006,16,8.0,Charl Langeveldt,6,South Africa
+2005,2006,109,18.16,Shaun Udal,4,England
+2005,2007,37,4.62,Syed Rasel,6,Bangladesh
+2005,2008,20,6.66,Shaun Tait,3,Australia
+2005,2008,441,25.94,Craig Cumming,11,New Zealand
+2005,2008,503,55.88,Brad Hodge,6,Australia
+2005,2008,573,22.03,Runako Morton,15,West Indies
+2005,2008,902,47.47,Phil Jaques,11,Australia
+2005,2009,219,7.55,Iain O'Brien,22,New Zealand
+2005,2009,243,20.25,Xavier Marshall,7,West Indies
+2005,2010,141,5.64,Mohammad Asif,23,Pakistan
+2005,2012,4,50.0,Virender Sehwag,4,India
+2005,2013,725,25.89,Narsingh Deonarine,18,West Indies
+2005,2013,1267,26.39,Shahriar Nafees,24,Bangladesh
+2005,2013,6235,51.52,Michael Hussey,79,Australia
+2005,2014,238,15.86,Liam Plunkett,13,England
+2005,2014,391,14.48,Nuwan Kulasekara,21,Sri Lanka
+2005,2014,4876,38.09,MS Dhoni,90,India
+2005,2014,8181,47.28,Kevin Pietersen,104,England
+2005,2015,521,10.01,Shahadat Hossain,38,Bangladesh
+2005,2015,3731,35.2,Shane Watson,59,Australia
+2005,2016,2898,25.87,Denesh Ramdin,74,West Indies
+2005,2017,105,5.83,Christopher Mpofu,15,Zimbabwe
+2005,2017,540,16.36,Graeme Cremer,19,Zimbabwe
+2005,2017,1754,31.89,Upul Tharanga,31,Sri Lanka
+2005,2026,7062,38.8,Mushfiqur Rahim,108,Bangladesh
+2006,2006,4,4.0,Ian Blackwell,1,England
+2006,2006,27,13.5,Jon Lewis,1,England
+2006,2006,84,54.0,Dan Cullen,1,Australia
+2006,2006,84,,Iftikhar Anjum,1,Pakistan
+2006,2006,96,13.71,Ian Bradshaw,5,West Indies
+2006,2007,47,11.75,V. R. V. Singh,5,India
+2006,2007,81,8.1,Sajid Mahmood,8,England
+2006,2008,537,33.56,Chamara Silva,11,Sri Lanka
+2006,2009,248,13.05,Stuart Clark,24,Australia
+2006,2009,269,26.9,Owais Shah,6,England
+2006,2009,418,34.83,Chamara Kapugedera,8,Sri Lanka
+2006,2009,772,22.7,Jamie How,19,New Zealand
+2006,2010,83,20.75,Johan Botha,5,South Africa
+2006,2011,60,7.5,Munaf Patel,13,India
+2006,2011,116,7.25,R. P. Singh,14,India
+2006,2011,281,10.4,S. Sreesanth,27,India
+2006,2012,5,2.5,Piyush Chawla,3,India
+2006,2013,220,4.88,Monty Panesar,50,England
+2006,2013,843,31.22,Peter Fulton,17,New Zealand
+2006,2017,381,12.7,Jeetan Patel,24,New Zealand
+2006,2018,248,15.5,Abdur Razzak,13,Bangladesh
+2006,2018,944,11.65,Morné Morkel,86,South Africa
+2006,2018,12472,45.35,Alastair Cook,161,England
+2007,2007,13,6.5,Ramesh Powar,2,India
+2007,2007,17,5.66,Sohail Tanvir,2,Pakistan
+2007,2008,14,21.42,Anil Kumble,14,India
+2007,2009,94,47.0,Yasir Arafat,3,Pakistan
+2007,2009,243,20.25,Mehrab Hossain,7,Bangladesh
+2007,2009,821,35.69,Malinda Warnapura,14,Sri Lanka
+2007,2011,460,10.69,Paul Harris,37,South Africa
+2007,2012,76,10.85,Mark Gillespie,5,New Zealand
+2007,2012,575,31.94,Ravi Bopara,13,England
+2007,2013,113,10.27,Chris Tremlett,12,England
+2007,2013,1323,21.68,Daren Sammy,38,West Indies
+2007,2014,60,45.76,M. S. Dhoni,60,India
+2007,2014,218,9.08,Chanaka Welegedara,21,Sri Lanka
+2007,2014,395,14.1,Abdur Rehman,22,Pakistan
+2007,2014,4099,40.18,Matt Prior,79,England
+2007,2015,2065,22.2,Mitchell Johnson,73,Australia
+2007,2021,785,8.26,Ishant Sharma,105,India
+2007,2022,7683,44.66,Ross Taylor,112,New Zealand
+2007,2023,3662,18.03,Stuart Broad,167,England
+2007,2024,4609,37.77,Shakib Al Hasan,71,Bangladesh
+2008,2008,2,0.0,Amit Jaggernauth,1,West Indies
+2008,2008,5,1.25,Mahbubul Alam,4,Bangladesh
+2008,2008,10,10.0,Beau Casson,1,Australia
+2008,2008,21,10.5,Darren Pattinson,1,England
+2008,2008,55,13.75,Brenton Parchment,2,West Indies
+2008,2008,71,23.66,Jason Krejza,2,Australia
+2008,2008,127,18.14,Sewnarine Chattergoon,4,West Indies
+2008,2008,146,29.2,Cameron White,4,Australia
+2008,2008,150,105.0,Ishara Amerasinghe,1,Sri Lanka
+2008,2008,299,23.0,Aaron Redmond,7,New Zealand
+2008,2009,23,11.5,Lionel Baker,4,West Indies
+2008,2009,86,10.75,Grant Elliott,5,New Zealand
+2008,2009,447,29.8,Tim Ambrose,11,England
+2008,2011,336,19.76,Raqibul Hasan,9,Bangladesh
+2008,2011,854,27.54,Tim McIntosh,17,New Zealand
+2008,2011,1103,33.42,Brendan Nash,21,West Indies
+2008,2011,1269,40.93,Jesse Ryder,18,New Zealand
+2008,2012,71,11.82,Gareth Hopkins,4,New Zealand
+2008,2012,416,32.0,Naeem Islam,8,Bangladesh
+2008,2012,969,26.18,Junaid Siddique,19,Bangladesh
+2008,2013,18,3.0,Sajidul Islam,3,Bangladesh
+2008,2013,1038,25.95,Daniel Flynn,24,New Zealand
+2008,2013,1370,22.09,Graeme Swann,60,England
+2008,2014,213,16.38,Ajantha Mendis,19,Sri Lanka
+2008,2015,476,12.86,Dhammika Prasad,25,Sri Lanka
+2008,2015,486,14.29,Sulieman Benn,26,West Indies
+2008,2015,2015,42.87,Chris Rogers,25,Australia
+2008,2015,3266,32.98,Brad Haddin,66,Australia
+2008,2016,648,21.6,Amit Mishra,22,India
+2008,2017,2103,32.85,JP Duminy,46,South Africa
+2008,2018,3982,38.28,Murali Vijay,61,India
+2008,2019,1164,14.73,Peter Siddle,67,Australia
+2008,2019,1797,24.28,Imrul Kayes,39,Bangladesh
+2008,2023,5134,38.89,Tamim Iqbal,70,Bangladesh
+2008,2024,2245,15.48,Tim Southee,107,New Zealand
+2009,2009,2,1.0,Bryce McGain,1,Australia
+2009,2009,5,2.5,Nikita Miller,1,West Indies
+2009,2009,10,10.0,Clint McKay,1,Australia
+2009,2009,13,3.25,Chadwick Walton,2,West Indies
+2009,2009,20,20.0,Imraan Khan,1,South Africa
+2009,2009,21,21.0,Graham Manou,1,Australia
+2009,2009,25,25.0,Gavin Tonge,1,West Indies
+2009,2009,39,9.75,Ryan Austin,2,West Indies
+2009,2009,52,8.66,Abdur Rauf,3,Pakistan
+2009,2009,58,58.0,Albie Morkel,1,South Africa
+2009,2009,107,21.4,Andrew McDonald,4,Australia
+2009,2009,160,40.0,Omar Phillips,2,West Indies
+2009,2009,174,122.0,Amjad Khan,1,England
+2009,2010,20,10.0,Friedel de Wet,2,South Africa
+2009,2010,54,7.71,Doug Bollinger,12,Australia
+2009,2010,125,20.83,Dale Richards,3,West Indies
+2009,2010,343,31.18,Travis Dowlin,6,West Indies
+2009,2010,1171,35.48,Marcus North,21,Australia
+2009,2011,278,17.37,Lendl Simmons,8,West Indies
+2009,2011,1003,35.82,Umar Akmal,16,Pakistan
+2009,2012,30,10.0,Graham Onions,9,England
+2009,2012,335,14.56,Ravi Rampaul,18,West Indies
+2009,2012,355,13.65,Ben Hilfenhaus,27,Australia
+2009,2012,657,23.46,Adrian Barath,15,West Indies
+2009,2012,1792,32.58,Tharanga Paranavitana,32,Sri Lanka
+2009,2013,89,17.8,Pragyan Ojha,24,India
+2009,2013,575,26.13,Tim Bresnan,23,England
+2009,2013,1535,32.65,Phillip Hughes,26,Australia
+2009,2014,34,8.5,Mohammad Talha,4,Pakistan
+2009,2014,451,11.0,Saeed Ajmal,35,Pakistan
+2009,2014,817,28.17,Khurram Manzoor,16,Pakistan
+2009,2015,3835,44.08,Jonathan Trott,52,England
+2009,2016,252,25.2,Sohail Khan,9,Pakistan
+2009,2016,2586,29.38,Martin Guptill,47,New Zealand
+2009,2019,751,13.41,Mohammad Amir,36,Pakistan
+2009,2020,265,9.46,Rubel Hossain,27,Bangladesh
+2009,2021,2914,33.49,Mahmudullah,50,Bangladesh
+2009,2021,3790,37.52,BJ Watling,75,New Zealand
+2009,2022,1011,38.88,Fawad Alam,19,Pakistan
+2009,2025,8214,44.4,Angelo Mathews,119,Sri Lanka
+2009,2026,1403,12.09,Kemar Roach,91,West Indies
+2010,2010,2,1.0,Peter George,1,Australia
+2010,2010,2,2.0,Andre Russell,1,West Indies
+2010,2010,4,4.0,Hamish Bennett,1,New Zealand
+2010,2010,5,5.0,Ajmal Shahzad,1,England
+2010,2010,11,11.0,Brandon Bess,1,West Indies
+2010,2010,12,6.0,Nelon Pascal,2,West Indies
+2010,2010,25,25.0,Andy McKay,1,New Zealand
+2010,2010,61,15.25,Peter Ingram,2,New Zealand
+2010,2010,63,21.0,Subramaniam Badrinath,2,India
+2010,2010,88,44.0,Zulqarnain Haider,1,Pakistan
+2010,2010,99,12.37,Umar Amin,4,Pakistan
+2010,2011,19,6.33,Lonwabo Tsotsobe,5,South Africa
+2010,2011,120,24.0,Abhimanyu Mithun,4,India
+2010,2012,45,5.62,Brent Arnel,6,New Zealand
+2010,2012,147,9.18,Suraj Randiv,12,Sri Lanka
+2010,2012,700,30.43,Eoin Morgan,16,England
+2010,2013,51,12.75,Xavier Doherty,4,Australia
+2010,2013,170,34.0,Tanvir Ahmed,5,Pakistan
+2010,2013,347,26.69,Jahurul Islam,7,Bangladesh
+2010,2014,99,9.0,Robiul Islam,9,Bangladesh
+2010,2014,150,43.0,Ryan McLaren,2,South Africa
+2010,2014,266,13.3,Shane Shillingford,16,West Indies
+2010,2014,345,28.75,Michael Carberry,6,England
+2010,2014,591,24.62,Adnan Akmal,21,Pakistan
+2010,2015,45,22.5,James Tredwell,2,England
+2010,2015,578,19.32,Ryan Harris,27,Australia
+2010,2015,768,26.48,Suresh Raina,18,India
+2010,2015,2093,34.88,Alviro Petersen,36,South Africa
+2010,2016,279,11.16,Steven Finn,36,England
+2010,2017,67,16.75,Wayne Parnell,6,South Africa
+2010,2017,211,10.55,Shafiul Islam,11,Bangladesh
+2010,2018,306,8.5,Wahab Riaz,27,Pakistan
+2010,2020,3538,36.47,Darren Bravo,56,West Indies
+2010,2020,4660,38.19,Asad Shafiq,77,Pakistan
+2010,2021,1353,29.41,Wriddhiman Saha,40,India
+2010,2021,1534,32.63,Tim Paine,35,Australia
+2010,2022,934,11.11,Suranga Lakmal,70,Sri Lanka
+2010,2022,7142,42.26,Azhar Ali,97,Pakistan
+2010,2023,36,12.0,Jaydev Unadkat,4,India
+2010,2023,3031,37.41,Sarfaraz Ahmed,54,Pakistan
+2010,2023,7195,43.6,Cheteshwar Pujara,103,India
+2010,2026,9515,54.06,Kane Williamson,110,New Zealand
+2010,2026,11003,55.29,Steven Smith,127,Australia
+2011,2011,5,5.0,Seekkuge Prasanna,1,Sri Lanka
+2011,2011,15,7.5,Suhrawadi Shuvo,1,Bangladesh
+2011,2011,17,8.5,Njabulo Ncube,1,Zimbabwe
+2011,2011,22,11.0,Kosala Kulasekara,1,Sri Lanka
+2011,2011,25,6.25,Mohammad Salman,2,Pakistan
+2011,2011,39,13.0,Trent Copeland,3,Australia
+2011,2011,46,23.0,Greg Lamb,1,Zimbabwe
+2011,2011,149,14.9,Praveen Kumar,6,India
+2011,2011,169,24.14,Reece Young,5,New Zealand
+2011,2012,6,3.0,Michael Beer,2,Australia
+2011,2012,9,4.5,Marchant de Lange,2,South Africa
+2011,2012,125,20.83,Nazimuddin,3,Bangladesh
+2011,2012,203,20.3,Thisara Perera,6,Sri Lanka
+2011,2012,1200,31.9,Aizaz Cheema,7,Pakistan
+2011,2013,38,7.6,Elias Sunny,4,Bangladesh
+2011,2013,52,10.4,Brian Vitori,4,Zimbabwe
+2011,2013,711,29.62,Dean Brownlie,14,New Zealand
+2011,2013,1001,31.28,Ed Cowan,18,Australia
+2011,2014,986,31.8,Kirk Edwards,17,West Indies
+2011,2015,35,3.88,Varun Aaron,9,India
+2011,2015,122,7.17,Junaid Khan,22,Pakistan
+2011,2015,130,9.28,Imran Tahir,20,South Africa
+2011,2016,193,12.86,Shaminda Eranga,19,Sri Lanka
+2011,2016,615,29.28,Tino Mawoyo,11,Zimbabwe
+2011,2017,132,4.0,Nuwan Pradeep,28,Sri Lanka
+2011,2017,320,22.85,Abhinav Mukund,7,India
+2011,2017,577,21.37,Malcolm Waller,14,Zimbabwe
+2011,2017,1044,34.8,Nasir Hossain,19,Bangladesh
+2011,2018,707,15.36,Devendra Bishoo,36,West Indies
+2011,2018,2099,28.36,Kaushal Silva,39,Sri Lanka
+2011,2019,2265,34.31,Shaun Marsh,38,Australia
+2011,2020,128,9.14,Kyle Jarvis,13,Zimbabwe
+2011,2020,417,26.06,James Pattinson,21,Australia
+2011,2020,1779,24.04,Vernon Philander,64,South Africa
+2011,2021,1061,27.2,Regis Chakabva,22,Zimbabwe
+2011,2021,2113,25.76,Kieran Powell,44,West Indies
+2011,2022,759,15.81,Trent Boult,78,New Zealand
+2011,2022,2088,26.43,Lahiru Thirimanne,44,Sri Lanka
+2011,2023,460,11.21,Umesh Yadav,57,India
+2011,2023,568,13.85,Doug Bracewell,28,New Zealand
+2011,2024,3503,25.75,Ravichandran Ashwin,106,India
+2011,2024,8786,44.59,David Warner,112,Australia
+2011,2025,1931,33.29,Craig Ervine,31,Zimbabwe
+2011,2025,5950,32.51,Kraigg Brathwaite,100,West Indies
+2011,2025,6361,43.56,Dinesh Chandimal,90,Sri Lanka
+2011,2025,9230,46.85,Virat Kohli,123,India
+2011,2026,1681,16.48,Pat Cummins,77,Australia
+2011,2026,1766,13.08,Nathan Lyon,145,Australia
+2011,2026,2527,19.58,Mitchell Starc,110,Australia
+2011,2026,6229,42.95,Usman Khawaja,88,Australia
+2012,2012,9,3.0,Rob Quiney,2,Australia
+2012,2012,11,5.5,Vinay Kumar,1,India
+2012,2012,24,12.0,Forster Mutizwa,1,Zimbabwe
+2012,2012,28,7.0,Rob Nicol,2,New Zealand
+2012,2012,47,23.5,Mohammad Ayub,1,Pakistan
+2012,2012,52,26.0,John Hastings,1,Australia
+2012,2012,122,30.5,Assad Fudadin,3,West Indies
+2012,2012,341,21.31,Kruger van Wyk,9,New Zealand
+2012,2013,27,9.0,Rory Kleinveldt,4,South Africa
+2012,2013,40,8.0,Sunil Narine,6,West Indies
+2012,2013,165,82.5,Abul Hasan,3,Bangladesh
+2012,2014,88,11.0,Shingirai Masakadza,5,Zimbabwe
+2012,2014,325,21.66,Sohag Gazi,10,Bangladesh
+2012,2015,151,16.77,Samit Patel,6,England
+2012,2016,312,26.0,James Taylor,7,England
+2012,2016,775,28.7,Nick Compton,16,England
+2012,2017,43,14.33,Jackson Bird,9,Australia
+2012,2020,98,19.6,Todd Astle,5,New Zealand
+2012,2021,1613,29.87,Matthew Wade,36,Australia
+2012,2021,4163,40.02,Francois du Plessis,69,South Africa
+2012,2022,145,13.18,Veerasammy Permaul,9,West Indies
+2012,2023,229,4.24,Shannon Gabriel,59,West Indies
+2012,2024,875,14.58,Neil Wagner,64,New Zealand
+2012,2024,5347,37.92,Dean Elgar,86,South Africa
+2012,2024,6042,36.39,Jonny Bairstow,100,England
+2012,2025,4095,38.27,Ravindra Jadeja,89,India
+2012,2025,7222,39.25,Dimuth Karunaratne,100,Sri Lanka
+2012,2026,14278,50.45,Joe Root,169,England
+2013,2013,14,7.0,Ziaur Rahman,1,Bangladesh
+2013,2013,15,7.5,Colin Munro,1,New Zealand
+2013,2013,28,5.6,Mohammad Irfan,4,Pakistan
+2013,2013,45,22.5,James Faulkner,1,Australia
+2013,2013,48,,Simon Kerrigan,1,England
+2013,2013,51,12.75,Nasir Jamshed,2,Pakistan
+2013,2013,72,24.0,Keegan Meth,2,Zimbabwe
+2013,2013,74,14.8,Bruce Martin,5,New Zealand
+2013,2014,5,5.0,Sachithra Senanayake,1,Sri Lanka
+2013,2014,11,2.75,Sheldon Cottrell,2,West Indies
+2013,2014,70,35.0,Bilawal Bhatti,2,Pakistan
+2013,2014,125,20.83,Marshall Ayub,3,Bangladesh
+2013,2014,183,26.14,George Bailey,5,Australia
+2013,2014,217,19.72,Richmond Mutumbami,6,Zimbabwe
+2013,2015,21,5.25,Ehsan Adil,3,Pakistan
+2013,2015,370,26.42,Kithuruwan Vithanage,10,Sri Lanka
+2013,2015,755,26.96,Hamish Rutherford,16,New Zealand
+2013,2015,982,40.91,Ahmed Shehzad,13,Pakistan
+2013,2016,144,16.0,Zulfiqar Babar,15,Pakistan
+2013,2016,164,23.42,Moises Henriques,4,Australia
+2013,2016,683,32.52,Corey Anderson,13,New Zealand
+2013,2017,95,6.78,Kyle Abbott,11,South Africa
+2013,2017,339,26.07,Glenn Maxwell,7,Australia
+2013,2018,136,7.55,Rahat Ali,21,Pakistan
+2013,2018,552,22.08,Bhuvneshwar Kumar,21,India
+2013,2018,2315,40.61,Shikhar Dhawan,34,India
+2013,2019,90,22.5,Al-Amin Hossain,7,Bangladesh
+2013,2021,68,9.71,Timycen Maruma,4,Zimbabwe
+2013,2023,195,32.5,Ashton Agar,5,Australia
+2013,2023,750,12.09,Mohammed Shami,64,India
+2013,2023,5077,38.46,Ajinkya Rahane,85,India
+2013,2024,94,6.26,Tendai Chatara,10,Zimbabwe
+2013,2024,561,20.77,Ish Sodhi,21,New Zealand
+2013,2024,4301,40.57,Rohit Sharma,67,India
+2013,2025,162,10.8,Anamul Haque,8,Bangladesh
+2013,2025,1434,34.14,Sikandar Raza,22,Zimbabwe
+2013,2025,1946,45.25,Sean Williams,24,Zimbabwe
+2013,2025,2034,25.11,Chris Woakes,62,England
+2013,2026,2550,30.72,Shan Masood,44,Pakistan
+2013,2026,5312,36.63,Mominul Haque,84,Bangladesh
+2013,2026,7273,34.46,Ben Stokes,122,England
+2014,2014,1,0.0,Kenroy Peters,1,West Indies
+2014,2014,5,2.5,Scott Borthwick,1,England
+2014,2014,5,2.5,Tafadzwa Kamungozi,1,Zimbabwe
+2014,2014,8,8.0,Karn Sharma,1,India
+2014,2014,8,2.0,Natsai Mushangwe,2,Zimbabwe
+2014,2014,10,3.33,Pankaj Singh,2,India
+2014,2014,13,6.5,Boyd Rankin,1,England
+2014,2014,191,23.88,Alex Doolan,4,Australia
+2014,2014,305,25.41,Shamsur Rahman,6,Bangladesh
+2014,2014,336,30.54,Sam Robson,7,England
+2014,2015,13,4.33,Jubair Hossain,6,Bangladesh
+2014,2015,106,10.6,Tharindu Kaushal,7,Sri Lanka
+2014,2015,180,18.0,Chris Jordan,8,England
+2014,2015,194,21.55,Stuart Binny,6,India
+2014,2016,38,7.6,John Nyumbu,3,Zimbabwe
+2014,2016,244,22.18,Shuvagata Hom,8,Bangladesh
+2014,2016,395,26.33,Stiaan van Zyl,12,South Africa
+2014,2016,403,25.18,Leon Johnson,9,West Indies
+2014,2016,589,36.81,Mark Craig,15,New Zealand
+2014,2017,86,9.55,Steve O'Keefe,9,Australia
+2014,2017,709,33.76,James Neesham,12,New Zealand
+2014,2017,1498,37.45,Gary Ballance,23,England
+2014,2018,254,18.14,Brian Chari,7,Zimbabwe
+2014,2019,16,2.28,Imran Khan,10,Pakistan
+2014,2020,1442,36.97,Joe Burns,23,Australia
+2014,2021,1303,18.88,Dilruwan Perera,43,Sri Lanka
+2014,2021,3330,38.82,Quinton de Kock,54,South Africa
+2014,2022,68,58.82,Virat Kohli,68,India
+2014,2022,918,14.12,Yasir Shah,48,Pakistan
+2014,2022,2907,31.94,Jos Buttler,57,England
+2014,2023,531,22.12,Donald Tiripano,16,Zimbabwe
+2014,2023,2757,30.97,Niroshan Dickwella,54,Sri Lanka
+2014,2023,2898,30.18,Jermaine Blackwood,56,West Indies
+2014,2023,3094,28.12,Moeen Ali,68,England
+2014,2024,214,15.28,Dane Piedt,12,South Africa
+2014,2024,2083,28.53,Mitchell Marsh,46,Australia
+2014,2024,3073,29.83,Jason Holder,69,West Indies
+2014,2026,586,11.26,Josh Hazlewood,81,Australia
+2014,2026,995,10.36,Taijul Islam,65,Bangladesh
+2014,2026,4096,39.0,Temba Bavuma,70,South Africa
+2014,2026,4153,36.43,KL Rahul,68,India
+2014,2026,6450,39.09,Tom Latham,95,New Zealand
+2015,2015,30,7.5,Udara Jayasundera,2,Sri Lanka
+2015,2015,56,28.0,Naman Ojha,1,India
+2015,2015,57,11.4,Mohammad Shahid,5,Bangladesh
+2015,2015,265,20.38,Adam Lyth,7,England
+2015,2016,94,10.44,Dane Vilas,6,South Africa
+2015,2016,140,14.0,Rajendra Chandrika,5,West Indies
+2015,2016,181,45.25,Carlos Brathwaite,3,West Indies
+2015,2016,298,33.11,Milinda Siriwardana,5,Sri Lanka
+2015,2016,319,39.87,Luke Ronchi,4,New Zealand
+2015,2016,468,22.28,Peter Nevill,17,Australia
+2015,2016,573,27.28,Alex Hales,11,England
+2015,2016,1485,61.87,Adam Voges,20,Australia
+2015,2017,758,31.58,Sami Aslam,13,Pakistan
+2015,2019,540,19.28,Adil Rashid,19,England
+2015,2020,1570,29.07,Shane Dowrich,35,West Indies
+2015,2021,101,5.61,Dushmantha Chameera,12,Sri Lanka
+2015,2021,831,27.7,Soumya Sarkar,16,Bangladesh
+2015,2021,1177,30.97,Kusal Perera,22,Sri Lanka
+2015,2022,66,4.4,Mustafizur Rahman,15,Bangladesh
+2015,2025,811,15.59,Mark Wood,38,England
+2015,2025,2518,27.97,Shai Hope,49,West Indies
+2015,2025,4757,36.87,Kusal Mendis,73,Sri Lanka
+2015,2026,392,19.6,Simon Harmer,19,South Africa
+2015,2026,398,13.72,Jomel Warrican,27,West Indies
+2015,2026,676,15.72,Matt Henry,35,New Zealand
+2015,2026,1089,24.75,Mitchell Santner,33,New Zealand
+2015,2026,1176,12.78,Kagiso Rabada,77,South Africa
+2015,2026,3746,36.36,Litton Das,61,Bangladesh
+2016,2016,4,2.0,Callum Ferguson,1,Australia
+2016,2016,4,0.5,Michael Chinouya,2,Zimbabwe
+2016,2016,10,5.0,Joe Mennie,1,Australia
+2016,2016,26,26.0,Hardus Viljoen,1,South Africa
+2016,2016,49,9.8,Zafar Ansari,3,England
+2016,2017,67,8.37,Jake Ball,4,England
+2016,2017,173,24.71,Chris Morris,4,South Africa
+2016,2017,455,56.87,Asela Gunaratne,6,Sri Lanka
+2016,2017,632,33.26,Stephen Cook,11,South Africa
+2016,2018,7,3.0,Jon Holland,4,Australia
+2016,2018,20,20.0,Tabraiz Shamsi,2,South Africa
+2016,2018,51,5.66,Kamrul Islam Rabbi,7,Bangladesh
+2016,2018,117,10.63,Lakshan Sandakan,11,Sri Lanka
+2016,2018,481,24.05,Sabbir Rahman,11,Bangladesh
+2016,2018,533,35.53,Peter Moor,8,Zimbabwe
+2016,2018,548,24.9,James Vince,13,England
+2016,2019,114,7.6,Miguel Cummins,14,West Indies
+2016,2019,781,25.19,Keaton Jennings,17,England
+2016,2020,25,8.33,Carl Mumba,3,Zimbabwe
+2016,2021,140,14.0,Dasun Shanaka,6,Sri Lanka
+2016,2022,61,12.2,Iftikhar Ahmed,4,Pakistan
+2016,2022,144,16.0,Mohammad Nawaz,6,Pakistan
+2016,2022,248,31.0,Jayant Yadav,6,India
+2016,2022,439,24.38,Haseeb Hameed,10,England
+2016,2023,175,17.5,Chamu Chibhabha,5,Zimbabwe
+2016,2023,1079,37.2,Peter Handscomb,20,Australia
+2016,2025,110,22.0,Liam Dawson,4,England
+2016,2025,135,4.65,Lahiru Kumara,34,Sri Lanka
+2016,2025,161,7.0,Vishwa Fernando,28,Sri Lanka
+2016,2025,451,25.05,Prince Masvaure,10,Zimbabwe
+2016,2025,579,41.35,Karun Nair,10,India
+2016,2025,4133,38.99,Dhananjaya de Silva,65,Sri Lanka
+2016,2026,83,10.37,Nic Maddinson,5,Australia
+2016,2026,804,12.36,Alzarri Joseph,42,West Indies
+2016,2026,1022,35.24,Matt Renshaw,18,Australia
+2016,2026,1369,15.55,Keshav Maharaj,63,South Africa
+2016,2026,2399,39.98,Mohammad Rizwan,41,Pakistan
+2016,2026,2450,23.78,Mehidy Hasan Miraz,64,Bangladesh
+2016,2026,2851,26.15,Roston Chase,63,West Indies
+2016,2026,3364,38.22,Ben Duckett,49,England
+2016,2026,4366,42.38,Babar Azam,61,Pakistan
+2017,2017,14,14.0,Subashis Roy,4,Bangladesh
+2017,2017,44,22.0,Sharjeel Khan,1,Pakistan
+2017,2017,55,27.5,Hilton Cartwright,2,Australia
+2017,2017,63,10.5,Vishaul Singh,3,West Indies
+2017,2017,78,19.5,Solomon Mire,2,Zimbabwe
+2017,2017,82,20.5,Toby Roland-Jones,4,England
+2017,2017,101,11.22,Kyle Hope,5,West Indies
+2017,2017,113,14.12,Heino Kuhn,4,South Africa
+2017,2017,193,24.12,Tom Westley,5,England
+2017,2018,8,1.5,Lahiru Gamage,5,Sri Lanka
+2017,2018,19,9.5,Andile Phehlukwayo,4,South Africa
+2017,2018,66,33.0,Tom Curran,2,England
+2017,2018,102,17.0,Malinda Pushpakumara,4,Sri Lanka
+2017,2018,166,15.09,Sunil Ambris,6,West Indies
+2017,2018,192,32.0,Fakhar Zaman,3,Pakistan
+2017,2018,299,18.68,Danushka Gunathilaka,8,Sri Lanka
+2017,2018,526,27.68,Mark Stoneman,11,England
+2017,2018,532,31.29,Hardik Pandya,11,India
+2017,2019,446,26.23,Cameron Bancroft,10,Australia
+2017,2019,702,35.1,Roshen Silva,12,Sri Lanka
+2017,2019,838,27.93,Shimron Hetmyer,16,West Indies
+2017,2020,300,33.33,Shadab Khan,6,Pakistan
+2017,2021,6,66.66,Ajinkya Rahane,6,India
+2017,2021,24,4.8,Ryan Burl,3,Zimbabwe
+2017,2021,27,5.4,Tendai Chisoro,3,Zimbabwe
+2017,2021,134,14.88,Tarisai Musakanda,5,Zimbabwe
+2017,2021,847,32.57,Haris Sohail,16,Pakistan
+2017,2022,173,28.83,Mosaddek Hossain,4,Bangladesh
+2017,2022,182,15.16,Craig Overton,8,England
+2017,2022,468,19.5,Theunis de Bruyn,13,South Africa
+2017,2022,1074,27.53,Dawid Malan,22,England
+2017,2023,298,22.92,Raymon Reifer,8,West Indies
+2017,2023,440,22.0,Nurul Hasan,11,Bangladesh
+2017,2024,66,6.0,Duanne Olivier,16,South Africa
+2017,2024,308,23.69,Sadeera Samarawickrama,9,Sri Lanka
+2017,2025,288,12.52,Blessing Muzarabani,18,Zimbabwe
+2017,2026,120,5.71,Mohammad Abbas,27,Pakistan
+2017,2026,234,12.32,Kuldeep Yadav,18,India
+2017,2026,379,11.14,Taskin Ahmed,24,Bangladesh
+2017,2026,382,11.93,Hasan Ali,25,Pakistan
+2017,2026,2927,32.52,Najmul Hossain Shanto,49,Bangladesh
+2017,2026,3427,35.32,Aiden Markram,55,South Africa
+2018,2018,2,0.0,Chadd Sayers,1,Australia
+2018,2018,4,2.0,Nazmul Islam,1,Bangladesh
+2018,2018,6,3.0,Mason Crane,1,England
+2018,2018,14,7.0,Tyrone Kane,1,Ireland
+2018,2018,18,9.0,Mujeeb Ur Rahman}},1,Afghanistan
+2018,2018,18,9.0,Niall O'Brien,1,Ireland
+2018,2018,23,5.75,Mahela Udawatte,2,Sri Lanka
+2018,2018,24,24.0,Sunzamul Islam,1,Bangladesh
+2018,2018,24,6.0,Shermon Lewis,2,West Indies
+2018,2018,37,18.5,Usman Salahuddin,1,Pakistan
+2018,2018,47,23.5,Ed Joyce,1,Ireland
+2018,2018,73,9.12,Bilal Asif,5,Pakistan
+2018,2018,88,29.33,Ariful Haque,2,Bangladesh
+2018,2018,135,16.87,Akila Dananjaya,6,Sri Lanka
+2018,2018,278,27.8,Aaron Finch,5,Australia
+2018,2019,12,6.0,Wafadar Momand}},2,Afghanistan
+2018,2019,30,10.0,Boyd Rankin,2,Ireland
+2018,2019,33,5.5,Mohammad Nabi}},3,Afghanistan
+2018,2019,45,15.0,Gary Wilson,2,Ireland
+2018,2019,58,9.66,William Porterfield,3,Ireland
+2018,2019,64,10.66,Stuart Thompson,3,Ireland
+2018,2019,69,17.25,Mohammad Shahzad}},2,Afghanistan
+2018,2019,96,16.0,Keemo Paul,3,West Indies
+2018,2019,109,27.25,Tim Murtagh,3,Ireland
+2018,2019,258,51.6,Kevin O'Brien,3,Ireland
+2018,2020,339,42.37,Prithvi Shaw,5,India
+2018,2021,36,2.57,Abu Jayed,13,Bangladesh
+2018,2021,113,18.83,Javed Ahmadi}},3,Afghanistan
+2018,2021,319,22.78,Dom Bess,14,England
+2018,2021,333,18.5,Mohammad Mithun,10,Bangladesh
+2018,2021,440,44.0,Asghar Afghan}},6,Afghanistan
+2018,2021,815,24.69,Sam Curran,24,England
+2018,2022,607,25.29,Marcus Harris,14,Australia
+2018,2022,839,33.56,Hanuma Vihari,16,India
+2018,2022,1488,41.33,Mayank Agarwal,21,India
+2018,2022,1789,30.32,Rory Burns,32,England
+2018,2023,687,26.42,Faheem Ashraf,17,Pakistan
+2018,2024,82,10.25,Brandon Mavuta,5,Zimbabwe
+2018,2024,133,7.0,Kasun Rajitha,18,Sri Lanka
+2018,2024,498,13.45,Jack Leach,39,England
+2018,2024,1139,29.2,Ben Foakes,25,England
+2018,2025,77,5.92,Yamin Ahmadzai}},8,Afghanistan
+2018,2025,97,4.85,Lungi Ngidi,20,South Africa
+2018,2025,154,17.11,Rashid Khan}},6,Afghanistan
+2018,2025,159,13.25,Wellington Masakadza,7,Zimbabwe
+2018,2025,348,6.56,Jasprit Bumrah,52,India
+2018,2025,377,18.85,Shardul Thakur,13,India
+2018,2025,521,26.05,Paul Stirling,10,Ireland
+2018,2025,3732,34.55,Ollie Pope,64,England
+2018,2026,51,6.37,Mir Hamza,7,Pakistan
+2018,2026,60,2.5,Khaled Ahmed,19,Bangladesh
+2018,2026,256,7.31,Shaheen Afridi,33,Pakistan
+2018,2026,332,16.6,Nayeem Hasan,17,Bangladesh
+2018,2026,378,23.62,Afsar Zazai}},10,Afghanistan
+2018,2026,575,23.0,Andrew Balbirnie,13,Ireland
+2018,2026,796,44.22,Hashmatullah Shahidi}},12,Afghanistan
+2018,2026,1043,45.34,Rahmat Shah}},12,Afghanistan
+2018,2026,1687,36.67,Imam-ul-Haq,26,Pakistan
+2018,2026,1696,29.24,Shadman Islam,33,Bangladesh
+2018,2026,3557,43.38,Rishabh Pant,50,India
+2018,2026,4861,42.64,Marnus Labuschagne,68,Australia
+2018,2026,4863,42.65,Travis Head,70,Australia
+2019,2019,1,0.5,Stuart Poynter,1,Ireland
+2019,2019,5,2.5,Jahmar Hamilton,1,West Indies
+2019,2019,22,11.0,Chamika Karunaratne,1,Sri Lanka
+2019,2019,41,41.0,James Cameron-Dow,1,Ireland
+2019,2019,90,54.0,Usman Shinwari,1,Pakistan
+2019,2019,110,22.0,Ihsanullah}},3,Afghanistan
+2019,2019,120,,Muhammad Musa,1,Pakistan
+2019,2019,144,144.0,Kurtis Patterson,2,Australia
+2019,2019,186,25.25,Waqar Salamkheil}},1,Afghanistan
+2019,2019,187,18.7,Jason Roy,5,England
+2019,2020,83,13.83,Dwaine Pretorius,3,South Africa
+2019,2020,827,29.53,Joe Denly,15,England
+2019,2021,2,0.5,Shahbaz Nadeem,2,India
+2019,2021,135,22.5,George Linde,3,South Africa
+2019,2021,1042,28.94,Dom Sibley,22,England
+2019,2022,191,7.34,Lasith Embuldeniya,17,Sri Lanka
+2019,2022,553,23.04,Shamarh Brooks,13,West Indies
+2019,2022,905,30.16,Rassie van der Dussen,18,South Africa
+2019,2023,98,24.5,George Dockrell,2,Ireland
+2019,2023,104,13.0,Heinrich Klaasen,4,South Africa
+2019,2023,199,18.09,James McCollum,6,Ireland
+2019,2023,261,18.64,Rahkeem Cornwall,10,West Indies
+2019,2024,8,1.6,Zahir Khan|dab=Afghan cricketer}},6,Afghanistan
+2019,2024,29,9.66,Ikram Alikhil}},2,Afghanistan
+2019,2024,45,11.25,Qais Ahmad}},2,Afghanistan
+2019,2024,83,20.75,Amir Hamza|dab=cricketer}},4,Afghanistan
+2019,2024,102,11.33,Olly Stone,5,England
+2019,2024,160,22.85,Nasir Jamal}},5,Afghanistan
+2019,2025,388,55.42,Senuran Muthusamy,8,South Africa
+2019,2025,602,37.62,Ibrahim Zadran}},8,Afghanistan
+2019,2025,1104,31.54,Oshada Fernando,22,Sri Lanka
+2019,2026,25,6.25,Jhye Richardson,4,Australia
+2019,2026,108,4.9,Ebadot Hossain,28,Bangladesh
+2019,2026,144,7.57,Naseem Shah,20,Pakistan
+2019,2026,207,7.96,Anrich Nortje,22,South Africa
+2019,2026,364,12.13,Jofra Archer,23,England
+2019,2026,397,33.08,Mark Adair,8,Ireland
+2019,2026,417,23.16,Zubayr Hamza,10,South Africa
+2019,2026,667,35.1,Andy McBrine,12,Ireland
+2019,2026,1180,49.16,Abid Ali,16,Pakistan
+2019,2026,1540,36.66,Wiaan Mulder,29,South Africa
+2019,2026,1541,28.53,John Campbell,31,West Indies
+2019,2026,3586,31.18,Zak Crawley,64,England
+2020,2020,3,1.5,Charlton Tshuma,1,Zimbabwe
+2020,2020,9,9.0,Beuran Hendricks,1,South Africa
+2020,2020,9,2.25,Ainsley Ndlovu,2,Zimbabwe
+2020,2020,16,16.0,Brian Mudzinganyama,1,Zimbabwe
+2020,2020,41,20.5,Tinotenda Mutombodzi,1,Zimbabwe
+2020,2020,156,26.0,Pieter Malan,3,South Africa
+2020,2020,156,55.0,Chemar Holder,1,West Indies
+2020,2021,159,14.45,Saif Hassan,6,Bangladesh
+2020,2021,196,28.0,Wanindu Hasaranga,4,Sri Lanka
+2020,2021,249,22.63,Kevin Kasuza,7,Zimbabwe
+2020,2022,15,5.0,Lutho Sipamla,3,South Africa
+2020,2025,77,7.7,Victor Nyauchi,11,Zimbabwe
+2020,2026,130,14.44,Dane Paterson,8,South Africa
+2020,2026,176,4.89,Mohammed Siraj,46,India
+2020,2026,1306,24.64,Joshua Da Silva,35,West Indies
+2020,2026,2012,34.68,Cameron Green,40,Australia
+2020,2026,2969,43.66,Shubman Gill,41,India
+2021,2021,1,,Jeremy Solozano,1,West Indies
+2021,2021,3,39.66,Thangarasu Natarajan,1,India
+2021,2021,6,3.0,Minod Bhanuka,1,Sri Lanka
+2021,2021,8,2.66,James Bracey,2,England
+2021,2021,8,4.0,Navdeep Saini,2,India
+2021,2021,12,6.0,Abdul Wasi}},1,Afghanistan
+2021,2021,13,6.5,Munir Ahmad}},1,Afghanistan
+2021,2021,28,7.0,Shayne Moseley,2,West Indies
+2021,2021,56,28.0,Luke Jongwe,1,Zimbabwe
+2021,2021,59,9.83,Roy Kaia,3,Zimbabwe
+2021,2021,71,35.5,Zafar Gohar,1,Pakistan
+2021,2021,72,36.0,Will Pucovski,1,Australia
+2021,2021,156,68.0,Tabish Khan,1,Pakistan
+2021,2021,178,17.8,Imran Butt,6,Pakistan
+2021,2021,252,32.33,Sayed Shirzad}},1,Afghanistan
+2021,2022,12,12.0,Praveen Jayawickrama,5,Sri Lanka
+2021,2022,88,14.66,Charith Asalanka,3,Sri Lanka
+2021,2022,205,20.5,Yasir Ali,6,Bangladesh
+2021,2022,803,38.23,Nkrumah Bonner,15,West Indies
+2021,2023,111,13.87,Milton Shumba,4,Zimbabwe
+2021,2023,949,32.72,Kyle Mayers,18,West Indies
+2021,2024,704,28.16,Keegan Petersen,14,South Africa
+2021,2024,811,36.86,Shreyas Iyer,14,India
+2021,2025,58,3.22,Asitha Fernando,24,Sri Lanka
+2021,2025,63,21.0,Shahidullah|dab=cricketer}},3,Afghanistan
+2021,2025,132,16.5,Anderson Phillip,6,West Indies
+2021,2025,136,9.71,Richard Ngarava,11,Zimbabwe
+2021,2025,174,17.4,Dion Myers,5,Zimbabwe
+2021,2025,244,17.42,Wessly Madhevere,8,Zimbabwe
+2021,2025,258,21.5,Takudzwanashe Kaitano,6,Zimbabwe
+2021,2025,408,17.73,Ramesh Mendis,16,Sri Lanka
+2021,2025,688,34.4,Axar Patel,15,India
+2021,2025,1305,45.0,Pathum Nissanka,18,Sri Lanka
+2021,2026,119,10.81,Abdul Malik|dab=cricketer}},6,Afghanistan
+2021,2026,131,18.71,Michael Neser,5,Australia
+2021,2026,167,9.82,Scott Boland,20,Australia
+2021,2026,191,9.09,Shoriful Islam,16,Bangladesh
+2021,2026,225,12.5,Sajid Khan,14,Pakistan
+2021,2026,266,8.31,Jayden Seales,32,West Indies
+2021,2026,385,15.4,Noman Ali,21,Pakistan
+2021,2026,498,14.64,Ollie Robinson,24,England
+2021,2026,858,29.58,Dan Lawrence,17,England
+2021,2026,897,27.18,Marco Jansen,26,South Africa
+2021,2026,937,44.62,Washington Sundar,18,India
+2021,2026,1129,26.25,Mahmudul Hasan Joy,23,Bangladesh
+2021,2026,1280,29.09,Kyle Verreynne,32,South Africa
+2021,2026,1610,44.15,Abdullah Shafique,24,Pakistan
+2021,2026,2544,34.84,Alex Carey,53,Australia
+2022,2022,3,66.66,KL Rahul,3,India
+2022,2022,8,8.0,Matt Parkinson,1,England
+2022,2022,11,5.5,Glenton Stuurman,2,South Africa
+2022,2022,11,11.0,Marquino Mindley,1,West Indies
+2022,2022,12,6.0,Haris Rauf,1,Pakistan
+2022,2022,16,16.0,Liam Livingstone,1,England
+2022,2022,24,12.0,Mohammad Naim,1,Bangladesh
+2022,2022,25,8.33,Lizaad Williams,2,South Africa
+2022,2022,28,7.0,Mitchell Swepson,4,Australia
+2022,2022,29,14.5,Dunith Wellalage,1,Sri Lanka
+2022,2022,31,15.5,Devon Thomas,1,West Indies
+2022,2022,52,52.0,Saqib Mahmood,2,England
+2022,2022,55,18.33,Mohammad Wasim Jr.,2,Pakistan
+2022,2022,59,19.66,Maheesh Theekshana,2,Sri Lanka
+2022,2022,66,22.0,Sam Billings,3,England
+2022,2022,453,23.84,Alex Lees,10,England
+2022,2023,120,20.0,Khaya Zondo,5,South Africa
+2022,2023,479,26.61,Sarel Erwee,10,South Africa
+2022,2024,20,4.0,Zahid Mahmood,4,Pakistan
+2022,2024,24,50.0,Rohit Sharma,24,India
+2022,2024,103,10.3,Rehan Ahmed,5,England
+2022,2024,593,23.72,Zakir Hasan,13,Bangladesh
+2022,2025,3,33.33,Jasprit Bumrah,3,India
+2022,2025,71,17.75,Jeffrey Vandersay,2,Sri Lanka
+2022,2025,106,35.33,Jamie Overton,2,England
+2022,2025,255,7.96,Prabath Jayasuriya,22,Sri Lanka
+2022,2025,265,22.08,Gudakesh Motie,11,West Indies
+2022,2025,1316,62.66,Kamindu Mendis,14,Sri Lanka
+2022,2026,7,0.4,Mohammad Ali,4,Pakistan
+2022,2026,50,50.0,Matthew Fisher,2,England
+2022,2026,68,8.5,Abrar Ahmed,10,Pakistan
+2022,2026,105,10.5,Matthew Potts,11,England
+2022,2026,234,21.27,Will Jacks,6,England
+2022,2026,815,28.1,Tagenarine Chanderpaul,16,West Indies
+2022,2026,1195,38.54,Ryan Rickelton,20,South Africa
+2022,2026,1487,39.13,Salman Ali Agha,23,Pakistan
+2022,2026,1773,47.91,Saud Shakeel,21,Pakistan
+2022,2026,3610,53.08,Harry Brook,41,England
+2023,2023,2,0.0,Dilshan Madushanka,1,Sri Lanka
+2023,2023,3,0.5,Ben White,3,Ireland
+2023,2023,6,1.5,Murray Commins,2,Ireland
+2023,2023,8,8.0,Suryakumar Yadav,1,India
+2023,2023,8,4.0,Fionn Hand,1,Ireland
+2023,2023,36,7.2,Graham Hume,3,Ireland
+2023,2023,43,10.75,Tanunurwa Makoni,2,Zimbabwe
+2023,2023,78,78.0,Ishan Kishan,2,India
+2023,2023,155,155.0,Gary Ballance,1,Zimbabwe
+2023,2023,172,43.0,Innocent Kaia,2,Zimbabwe
+2023,2024,7,25.57,Mukesh Kumar,3,India
+2023,2024,16,3.2,Nijat Masood}},3,Afghanistan
+2023,2024,33,8.25,Nandre Burger,3,South Africa
+2023,2024,95,31.66,Karim Janat}},2,Afghanistan
+2023,2024,190,15.83,Shahadat Hossain,6,Bangladesh
+2023,2024,203,16.91,Kirk McKenzie,6,West Indies
+2023,2024,221,20.09,K.S. Bharat,7,India
+2023,2024,571,33.58,Nishan Madushka,10,Sri Lanka
+2023,2025,42,21.0,Brad Evans,2,Zimbabwe
+2023,2025,51,17.0,Bahir Shah}},2,Afghanistan
+2023,2025,67,11.16,Matthew Humphreys,5,Ireland
+2023,2025,76,6.9,Tanaka Chivanga,8,Zimbabwe
+2023,2025,201,14.35,Peter Moor,7,Ireland
+2023,2025,206,14.71,Tafadzwa Tsiga,9,Zimbabwe
+2023,2025,703,43.93,Lorcan Tucker,9,Ireland
+2023,2025,781,23.66,Alick Athanaze,17,West Indies
+2023,2026,10,2.0,Prasidh Krishna,7,India
+2023,2026,18,4.5,Matthew Kuhnemann,5,Australia
+2023,2026,68,9.71,Gerald Coetzee,5,South Africa
+2023,2026,83,9.22,Khurram Shahzad,6,Pakistan
+2023,2026,122,13.55,Todd Murphy,7,Australia
+2023,2026,133,7.82,Josh Tongue,15,England
+2023,2026,352,27.07,Aamer Jamal,8,Pakistan
+2023,2026,466,25.88,Curtis Campher,10,Ireland
+2023,2026,492,24.6,Harry Tector,10,Ireland
+2023,2026,984,35.14,David Bedingham,18,South Africa
+2023,2026,985,31.77,Tony de Zorzi,18,South Africa
+2023,2026,2535,48.75,Yashasvi Jaiswal,29,India
+2024,2024,1,1.0,Theo van Woerkom,1,Ireland
+2024,2024,6,6.0,AM Ghazanfar,1,Afghanistan
+2024,2024,9,9.0,Josh Hull,1,England
+2024,2024,10,5.0,Clive Madande,1,Zimbabwe
+2024,2024,15,7.5,Tshepo Moreki,2,South Africa
+2024,2024,23,5.75,Clyde Fortuin,2,South Africa
+2024,2024,23,11.5,Edward Moore,1,South Africa
+2024,2024,29,14.5,Mahidul Islam Ankon,1,Bangladesh
+2024,2024,40,20.0,Shaun von Berg,1,South Africa
+2024,2024,41,10.25,Naveed Zadran}},3,Afghanistan
+2024,2024,54,,Chamika Gunasekara,1,Sri Lanka
+2024,2024,63,10.5,Rajat Patidar,3,India
+2024,2024,64,16.0,Raynard van Tonder,2,South Africa
+2024,2024,66,16.5,Neil Brand,2,South Africa
+2024,2024,72,14.4,Nathan McSweeney,3,Australia
+2024,2024,90,30.0,Devdutt Paddikal,2,India
+2024,2024,99,33.0,Ruan de Swardt,2,South Africa
+2024,2024,117,29.25,Noor Ali Zadran}},2,Afghanistan
+2024,2024,129,21.5,Joylord Gumbie,3,Zimbabwe
+2024,2024,185,18.5,Tom Hartley,5,England
+2024,2024,190,31.66,Milan Rathnayake,5,Sri Lanka
+2024,2024,371,37.1,Sarfaraz Khan,6,India
+2024,2025,7,2.33,Harshit Rana,2,India
+2024,2025,9,3.0,Nishan Peiris,3,Sri Lanka
+2024,2025,11,3.66,Craig Young,3,Ireland
+2024,2025,17,4.25,Barry McCarthy,3,Ireland
+2024,2025,17,8.5,Kwena Maphaka,2,South Africa
+2024,2025,23,5.75,Trevor Gwandu,3,Zimbabwe
+2024,2025,42,7.0,Zia-ur-Rehman}},4,Afghanistan
+2024,2025,55,7.85,Newman Nyamhuri,4,Zimbabwe
+2024,2025,118,16.85,Kevin Sinclair,4,West Indies
+2024,2025,163,11.64,Akash Deep,10,India
+2024,2025,235,16.78,Keacy Carty,7,West Indies
+2024,2025,369,18.45,Mikyle Louis,10,West Indies
+2024,2025,396,26.4,Nitish Kumar Reddy,10,India
+2024,2025,495,33.0,Ben Curran,8,Zimbabwe
+2024,2025,509,29.94,Brian Bennett,11,Zimbabwe
+2024,2026,2,0.5,Mohammad Saleem|dab=cricketer}},2,Afghanistan
+2024,2026,4,1.33,Azmatullah Omarzai}},2,Afghanistan
+2024,2026,21,2.62,Nahid Rana,12,Bangladesh
+2024,2026,46,11.5,Mohammad Huraira,2,Pakistan
+2024,2026,62,20.66,Sediqullah Atal}},2,Afghanistan
+2024,2026,85,10.62,Matthew Breetzke,6,South Africa
+2024,2026,106,7.57,Shoaib Bashir,21,England
+2024,2026,133,22.16,Rahmanullah Gurbaz}},3,Afghanistan
+2024,2026,163,16.3,Sam Konstas,5,Australia
+2024,2026,237,9.87,Hasan Mahmud,20,Bangladesh
+2024,2026,245,61.25,Corbin Bosch,4,South Africa
+2024,2026,312,28.36,Kamran Ghulam,6,Pakistan
+2024,2026,357,17.85,Brydon Carse,14,England
+2024,2026,362,25.85,Jaker Ali,8,Bangladesh
+2024,2026,364,26.0,Saim Ayub,8,Pakistan
+2024,2026,420,15.55,Shamar Joseph,17,West Indies
+2024,2026,478,34.14,Dhruv Jurel,10,India
+2024,2026,579,34.05,Jacob Bethell,9,England
+2024,2026,587,19.56,Gus Atkinson,21,England
+2024,2026,792,30.46,Tristan Stubbs,15,South Africa
+2024,2026,1070,31.47,Kavem Hodge,19,West Indies
+2024,2026,1112,33.69,Justin Greaves,20,West Indies
+2024,2026,1549,39.71,Jamie Smith,25,England
+2025,2025,1,0.0,Anshul Kamboj,1,India
+2025,2025,2,0.0,Kundai Matigimu,1,Zimbabwe
+2025,2025,3,3.0,Lesego Senokwane,1,South Africa
+2025,2025,3,1.5,Kevlon Anderson,1,West Indies
+2025,2025,8,4.0,Khalil Gurbaz}},1,Afghanistan
+2025,2025,9,3.0,Ojay Shields,2,West Indies
+2025,2025,10,5.0,Tharindu Rathnayake,2,Sri Lanka
+2025,2025,11,11.0,Sonal Dinusha,1,Sri Lanka
+2025,2025,12,6.0,Prenelan Subrayen,2,South Africa
+2025,2025,15,5.0,Johann Layne,2,West Indies
+2025,2025,19,19.0,Fareed Ahmad|dab=cricketer}},1,Afghanistan
+2025,2025,23,11.5,Riaz Hassan|dab=cricketer}},1,Afghanistan
+2025,2025,27,13.5,Hasan Murad,2,Bangladesh
+2025,2025,35,35.0,Codi Yusuf,2,South Africa
+2025,2025,37,18.5,Johnathan Campbell,1,Zimbabwe
+2025,2025,38,5.42,Vincent Masekesa,4,Zimbabwe
+2025,2025,41,41.0,Tanzim Hasan Sakib,1,Bangladesh
+2025,2025,41,20.5,Gavin Hoey,1,Ireland
+2025,2025,47,15.66,Khary Pierre,2,West Indies
+2025,2025,62,15.5,Nyasha Mayavo,2,Zimbabwe
+2025,2025,78,26.0,Lahiru Udara,2,Sri Lanka
+2025,2025,125,31.25,Ismat Alam}},2,Afghanistan
+2025,2025,138,23.0,Dewald Brevis,4,South Africa
+2025,2025,145,36.25,Jordan Neill,2,Ireland
+2025,2025,169,15.36,Tevin Imlach,6,West Indies
+2025,2025,186,119.0,Sam Cook,1,England
+2025,2025,235,78.33,Lhuan-dre Pretorius,2,South Africa
+2025,2025,368,26.28,Nick Welch,8,Zimbabwe
+2025,2026,1,0.0,Rishabh Pant,1,India
+2025,2026,2,0.5,Kashif Ali,1,Pakistan
+2025,2026,4,4.0,Asif Afridi,1,Pakistan
+2025,2026,6,2.0,Ziaur Rahman|dab=Afghan cricketer}},2,Afghanistan
+2025,2026,8,50.0,Shubman Gill,8,India
+2025,2026,13,13.0,Michael Rae,2,New Zealand
+2025,2026,20,6.66,Sharafuddin Ashraf}},2,Afghanistan
+2025,2026,20,20.0,Brendan Doggett,2,Australia
+2025,2026,33,11.0,Cooper Connolly,2,Australia
+2025,2026,45,15.0,Zak Foulkes,6,New Zealand
+2025,2026,61,61.0,Mitchell Hay,1,New Zealand
+2025,2026,71,19.0,Matthew Fisher,1,New Zealand
+2025,2026,78,19.5,Jacob Duffy,4,New Zealand
+2025,2026,106,17.66,Cade Carmichael,3,Ireland
+2025,2026,118,29.5,Stephen Doheny,2,Ireland
+2025,2026,224,20.36,Jake  Weatherald,6,Australia
+2025,2026,290,32.22,Josh Inglis,6,Australia
+2025,2026,383,31.92,Sai Sudharsan,7,India
+2025,2026,508,50.8,Amir Jangoo,7,West Indies
+2025,2026,533,31.35,Beau Webster,12,Australia
+2025,2026,660,33.0,Brandon King,12,West Indies
+2026,2026,1,,Abdullah Fazal,1,Pakistan
+2026,2026,1,,Azan Awais,1,Pakistan
+2026,2026,1,,Ali Usman,1,Pakistan
+2026,2026,1,,Awais Zafar,1,Pakistan
+2026,2026,1,,Ubaid Shah,1,Pakistan
+2026,2026,1,,Ghazi Ghori,1,Pakistan
+2026,2026,1,,Mohammad Imran Randhawa,1,Pakistan
+2026,2026,1,,Razaullah Mashwani,1,Pakistan
+2026,2026,1,0.0,Pasindu Sooriyabandara,1,Sri Lanka
+2026,2026,1,,Kamil Mishara,1,Sri Lanka
+2026,2026,4,4.0,Sonny Baker,1,England
+2026,2026,4,2.0,Reuben Wilson,1,Ireland
+2026,2026,8,4.0,Thomas Mayes,1,Ireland
+2026,2026,10,10.0,Nangialai Kharoti}},1,Afghanistan
+2026,2026,12,6.0,Liam McCarthy,1,Ireland
+2026,2026,22,11.0,Keshara Nuwantha,1,Sri Lanka
+2026,2026,24,12.0,Isitha Wijesundara,1,Sri Lanka
+2026,2026,28,8.86,Manav Suthar,1,India
+2026,2026,28,8.86,Saransh Jain,1,India
+2026,2026,29,14.5,Amite Hasan,1,Bangladesh
+2026,2026,39,19.5,James Rew,1,England
+2026,2026,58,29.0,Joshua Bishop,2,West Indies
+2026,2026,93,23.25,Mahfijul Islam,2,Bangladesh
+2026,2026,98,98.0,Dean Foxcroft,1,New Zealand
+2026,2026,139,69.5,Kevin Wickham,1,West Indies
+2026,2026,254,42.33,Jordan Cox,4,England
+2026,2026,271,24.63,Emilio Gay,6,England
+2026,2026,401,25.06,Tanzid Hasan,8,Bangladesh
+2026,2026,470,78.33,Marques Ackerman,4,South Africa
+2026,2026,598,66.44,Towhid Hridoy,5,Bangladesh

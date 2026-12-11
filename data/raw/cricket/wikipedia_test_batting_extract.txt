@@ -1,0 +1,114 @@
+# Test batting, men: extract from the Wikipedia "List of <country> Test cricketers" pages (CC BY-SA 4.0), read 2026-12-04 via the MediaWiki API.
+# Revisions: AUS 1388538833, ENG 1388538904, RSA 1389558761, WI 1384856665, NZ 1388539015, IND 1388538944, PAK 1388539042,
+#            SL 1370815931, ZIM 1375679229, BAN 1354418301, IRE 1388958677, AFG 1375677843.
+# Full pages: 3,289 player rows, 2,459,681 Test runs. Extracted here: every row with at least 1,000 runs and an average of at least 45
+# (105 rows, 586,120 runs), enough for the 21 best of every qualification used (1,000 / 2,000 / 5,000 runs).
+# A row is one player for one country (Kepler Wessels played for two; both rows are below 45 and not needed).
+# Cross-check: List of Test cricket records rev 1389322995, highest career average (20 innings): Bradman 99.94, Voges 61.87, Pollock 60.97, Headley 60.83, Sutcliffe 60.73.
+# country|player|career|tests|runs|average
+# Correction 2026-12-06 (independent recheck): Sachin Tendulkar's average read as 53.86 fits no whole number of dismissals for 15,921 runs; 329 innings, 33 not out = 296 dismissals give 53.78.
+AUS|Herbie Collins|1920–1926|19|1352|45.07
+AUS|Jack Ryder|1920–1929|20|1394|51.63
+AUS|Bill Ponsford|1924–1934|29|2122|48.23
+AUS|Bill Woodfull|1926–1934|35|2300|46.00
+AUS|Don Bradman|1928–1948|52|6996|99.94
+AUS|Stan McCabe|1930–1938|39|2748|48.21
+AUS|Bill Brown|1934–1948|22|1592|46.82
+AUS|Lindsay Hassett|1938–1953|43|3073|46.56
+AUS|Sid Barnes|1938–1948|13|1072|63.06
+AUS|Arthur Morris|1946–1955|46|3533|46.49
+AUS|Neil Harvey|1948–1963|79|6149|48.42
+AUS|Bob Simpson|1957–1978|62|4869|46.82
+AUS|Norm O'Neill|1958–1965|42|2779|45.56
+AUS|Bill Lawry|1961–1971|67|5234|47.15
+AUS|Bob Cowper|1964–1968|27|2061|46.84
+AUS|Doug Walters|1965–1981|74|5357|48.26
+AUS|Greg Chappell|1970–1984|87|7110|53.86
+AUS|Allan Border|1978–1994|156|11174|50.56
+AUS|Dean Jones|1984–1992|52|3631|46.55
+AUS|Steve Waugh|1985–2004|168|10927|51.06
+AUS|Damien Martyn|1992–2006|67|4406|46.37
+AUS|Justin Langer|1993–2007|105|7696|45.27
+AUS|Matthew Hayden|1994–2009|103|8625|50.74
+AUS|Ricky Ponting|1995–2012|168|13378|51.85
+AUS|Adam Gilchrist|1999–2008|96|5570|47.60
+AUS|Simon Katich|2001–2010|56|4188|45.03
+AUS|Michael Clarke|2004–2015|115|8643|49.10
+AUS|Michael Hussey|2005–2013|79|6235|51.52
+AUS|Steven Smith|2010–|127|11003|55.29
+AUS|Adam Voges|2015–2016|20|1485|61.87
+ENG|Stanley Jackson|1893–1905|20|1415|48.79
+ENG|Jack Hobbs|1908–1930|61|5410|56.94
+ENG|Phil Mead|1911–1928|17|1185|49.37
+ENG|Patsy Hendren|1920–1935|51|3525|47.63
+ENG|Herbert Sutcliffe|1924–1935|54|4555|60.73
+ENG|Wally Hammond|1927–1947|85|7249|58.45
+ENG|Douglas Jardine|1928–1934|22|1296|48.00
+ENG|Maurice Leyland|1928–1938|41|2764|46.06
+ENG|Eddie Paynter|1931–1939|20|1540|59.23
+ENG|Joe Hardstaff Jr|1935–1948|23|1636|46.74
+ENG|Len Hutton|1937–1955|79|6971|56.67
+ENG|Denis Compton|1937–1957|78|5807|50.06
+ENG|Peter May|1951–1961|66|4537|46.77
+ENG|Ken Barrington|1955–1968|82|6806|58.67
+ENG|Ted Dexter|1958–1968|62|4502|47.89
+ENG|Geoffrey Boycott|1964–1982|108|8114|47.72
+ENG|Dennis Amiss|1966–1977|50|3612|46.30
+ENG|Kevin Pietersen|2005–2014|104|8181|47.28
+ENG|Alastair Cook|2006–2018|161|12472|45.35
+ENG|Joe Root|2012–2026|169|14278|50.45
+ENG|Harry Brook|2022–2026|41|3610|53.08
+RSA|Bruce Mitchell|1929–1949|42|3471|48.89
+RSA|Dudley Nourse|1935–1951|34|2960|53.82
+RSA|Eddie Barlow|1961–1970|30|2516|45.75
+RSA|Colin Bland|1961–1966|21|1669|49.09
+RSA|Graeme Pollock|1963–1970|23|2256|60.97
+RSA|Gary Kirsten|1993–2004|101|7289|45.27
+RSA|Jacques Kallis|1995–2013|165|13206|55.25
+RSA|Graeme Smith|2002–2014|116|9253|48.70
+RSA|Hashim Amla|2004–2019|124|9282|46.64
+RSA|AB de Villiers|2004–2018|114|8765|50.66
+WI|George Headley|1930–1954|22|2190|60.83
+WI|Clyde Walcott|1948–1960|44|3798|56.69
+WI|Everton Weekes|1948–1958|48|4455|58.62
+WI|Frank Worrell|1948–1963|51|3860|49.49
+WI|Allan Rae|1948–1953|15|1016|46.18
+WI|Garfield Sobers|1954–1974|93|8032|57.78
+WI|Rohan Kanhai|1957–1974|79|6227|47.53
+WI|Conrad Hunte|1958–1967|44|3245|45.07
+WI|Seymour Nurse|1960–1969|29|2523|47.60
+WI|Clive Lloyd|1966–1985|110|7515|46.68
+WI|Charlie Davis|1968–1973|15|1301|54.21
+WI|Viv Richards|1974–1991|121|8540|50.24
+WI|Brian Lara|1990–2006|130|11912|53.17
+WI|Shivnarine Chanderpaul|1994–2015|164|11867|51.37
+NZ|John Reid|1979–1986|19|1296|46.29
+NZ|Martin Crowe|1982–1995|77|5444|45.37
+NZ|Kane Williamson|2010–2026|110|9515|54.06
+NZ|Rachin Ravindra|2021–|24|1865|47.82
+IND|Vijay Hazare|1946–1953|30|2192|47.65
+IND|Sunil Gavaskar|1971–1987|125|10122|51.12
+IND|Mohammad Azharuddin|1985–2000|99|6215|45.03
+IND|Sachin Tendulkar|1989–2013|200|15921|53.78
+IND|Vinod Kambli|1993–1995|17|1084|54.20
+IND|Rahul Dravid|1996–2012|163|13265|52.63
+IND|V. V. S. Laxman|1996–2012|134|8781|45.97
+IND|Virender Sehwag|2001–2013|103|8503|49.43
+IND|Virat Kohli|2011–2025|123|9230|46.85
+IND|Yashasvi Jaiswal|2023–2026|29|2535|48.75
+PAK|Javed Miandad|1976–1993|124|8832|52.57
+PAK|Saeed Anwar|1990–2001|55|4052|45.53
+PAK|Inzamam-ul-Haq|1992–2007|119|8829|50.16
+PAK|Mohammad Yousuf|1998–2010|89|6770|55.49
+PAK|Younis Khan|2000–2017|118|10099|52.05
+PAK|Misbah-ul-Haq|2001–2017|75|5222|46.62
+PAK|Abid Ali|2019–present|16|1180|49.16
+PAK|Saud Shakeel|2022–present|21|1773|47.91
+SL|Mahela Jayawardene|1997–2014|149|11814|49.84
+SL|Kumar Sangakkara|2000–2015|134|12400|57.40
+SL|Thilan Samaraweera|2001–2013|81|5462|48.76
+SL|Pathum Nissanka|2021–2025|18|1305|45.00
+SL|Kamindu Mendis|2022–2025|14|1316|62.66
+ZIM|Andy Flower|1992–2002|63|4794|51.54
+ZIM|Sean Williams|2013–2025|24|1946|45.25
+AFG|Rahmat Shah|2018–2026|12|1043|45.34

@@ -1,0 +1,600 @@
+rank,player,country,career,tests,runs,average_era,average,era_runs_per_dismissal
+1,Don Bradman,Australia,1928–1948,52,6996,97.61,99.94,30.83
+2,Kamindu Mendis,Sri Lanka,2022–2025,14,1316,65.93,62.66,28.62
+3,Stanley Jackson,England,1893–1905,20,1415,63.69,48.79,23.06
+4,Everton Weekes,West Indies,1948–1958,48,4455,63.3,58.62,27.88
+5,Herbert Sutcliffe,England,1924–1935,54,4555,62.04,60.73,29.47
+6,Adam Voges,Australia,2015–2016,20,1485,61.09,61.87,30.49
+7,Clyde Walcott,West Indies,1948–1960,44,3798,60.59,56.69,28.17
+8,Jack Hobbs,England,1908–1930,61,5410,60.52,56.94,28.33
+9,Ken Barrington,England,1955–1968,82,6806,60.21,58.67,29.34
+10,George Headley,West Indies,1930–1954,22,2190,60.04,60.83,30.51
+11,Graeme Pollock,South Africa,1963–1970,23,2256,59.79,60.97,30.7
+12,Eddie Paynter,England,1931–1939,20,1540,58.8,59.23,30.33
+13,Garfield Sobers,West Indies,1954–1974,93,8032,58.42,57.78,29.78
+14,Len Hutton,England,1937–1955,79,6971,56.82,56.67,30.03
+15,Wally Hammond,England,1927–1947,85,7249,56.02,58.45,31.41
+16,Harry Brook,England,2022–2026,41,3610,55.79,53.08,28.65
+17,Arthur Shrewsbury,England,1881–1893,,1277,55.76,35.47,19.15
+18,Steven Smith,Australia,2010–2026,127,11003,55.47,55.29,30.01
+19,Kumar Sangakkara,Sri Lanka,2000–2015,134,12400,55.45,57.4,31.17
+20,Sid Barnes,Australia,1938–1948,13,1072,54.67,63.06,34.73
+21,Kane Williamson,New Zealand,2010–2026,110,9515,54.17,54.06,30.05
+22,Mohammad Yousuf,Pakistan,1998–2010,89,6770,54.04,55.49,30.92
+23,Jacques Kallis,South Africa,1995–2013,165,13206,53.78,55.25,30.93
+24,Greg Chappell,Australia,1970–1984,87,7110,53.74,53.86,30.17
+25,Vinod Kambli,India,1993–1995,17,1084,53.57,54.2,30.46
+26,Charlie Davis,West Indies,1968–1973,15,1301,52.86,54.21,30.88
+27,Brian Lara,West Indies,1990–2006,130,11912,52.53,53.17,30.48
+28,Sachin Tendulkar,India,1989–2013,200,15921,52.43,53.86,30.93
+29,Javed Miandad,Pakistan,1976–1993,124,8832,52.4,52.57,30.21
+30,Frank Worrell,West Indies,1948–1963,51,3860,51.86,49.49,28.73
+31,Andy Flower,Zimbabwe,1992–2002,63,4794,51.43,51.54,30.17
+32,Yashasvi Jaiswal,India,2023–2026,29,2535,51.33,48.75,28.59
+33,Rahul Dravid,India,1996–2012,163,13265,51.31,52.63,30.89
+34,Sunil Gavaskar,India,1971–1987,125,10122,51.26,51.12,30.03
+35,Joe Root,England,2012–2026,169,14278,51.21,50.45,29.66
+36,Dudley Nourse,South Africa,1935–1951,34,2960,51.17,53.82,31.67
+37,Abid Ali,Pakistan,2019–2026,16,1180,51.03,49.16,29.0
+38,Neil Harvey,Australia,1948–1963,79,6149,50.94,48.42,28.62
+39,Jack Ryder,Australia,1920–1929,20,1394,50.75,51.63,30.63
+40,Steve Waugh,Australia,1985–2004,168,10927,50.74,51.06,30.3
+41,Ricky Ponting,Australia,1995–2012,168,13378,50.55,51.85,30.88
+42,Phil Mead,England,1911–1928,17,1185,50.52,49.37,29.42
+43,Denis Compton,England,1937–1957,78,5807,50.44,50.06,29.88
+44,Allan Border,Australia,1978–1994,156,11174,50.39,50.56,30.21
+45,Younis Khan,Pakistan,2000–2017,118,10099,50.37,52.05,31.11
+46,Saud Shakeel,Pakistan,2022–2026,21,1773,50.07,47.91,28.81
+47,Viv Richards,West Indies,1974–1991,121,8540,50.06,50.24,30.22
+48,Peter May,England,1951–1961,66,4537,49.93,46.77,28.2
+49,Shivnarine Chanderpaul,West Indies,1994–2015,164,11867,49.9,51.37,31.0
+50,Vijay Hazare,India,1946–1953,30,2192,49.89,47.65,28.76
+51,Matthew Hayden,Australia,1994–2009,103,8625,49.75,50.74,30.71
+52,Clem Hill,Australia,1896–1912,,3412,49.49,39.22,23.86
+53,Arthur Morris,Australia,1946–1955,46,3533,49.47,46.49,28.29
+54,Inzamam-ul-Haq,Pakistan,1992–2007,119,8829,49.41,50.16,30.56
+55,Victor Trumper,Australia,1899–1912,,3163,49.0,39.05,23.99
+56,Stan McCabe,Australia,1930–1938,39,2748,48.95,48.21,29.65
+57,Allan Rae,West Indies,1948–1953,15,1016,48.76,46.18,28.52
+58,AB de Villiers,South Africa,2004–2018,114,8765,48.71,50.66,31.32
+59,Michael Hussey,Australia,2005–2013,79,6235,48.58,51.52,31.93
+60,Douglas Jardine,England,1928–1934,22,1296,48.36,48.0,29.88
+61,Mahela Jayawardene,Sri Lanka,1997–2014,149,11814,48.36,49.84,31.03
+62,Colin Bland,South Africa,1961–1966,21,1669,48.21,49.09,30.66
+63,Ted Dexter,England,1958–1968,62,4502,48.01,47.89,30.03
+64,Bill Ponsford,Australia,1924–1934,29,2122,47.98,48.23,30.26
+65,Patsy Hendren,England,1920–1935,51,3525,47.88,47.63,29.95
+66,Doug Walters,Australia,1965–1981,74,5357,47.74,48.26,30.44
+67,Michael Bracewell,New Zealand,1995,,1198,47.55,47.92,30.34
+68,Virender Sehwag,India,2001–2013,103,8503,47.46,49.43,31.36
+69,Geoffrey Boycott,England,1964–1982,108,8114,47.34,47.72,30.35
+70,W. G. Grace,England,1880–1899,,1098,47.28,32.29,20.56
+71,Rohan Kanhai,West Indies,1957–1974,79,6227,47.24,47.53,30.29
+72,Pathum Nissanka,Sri Lanka,2021–2025,18,1305,47.18,45.0,28.72
+73,Seymour Nurse,West Indies,1960–1969,29,2523,47.14,47.6,30.4
+74,Virat Kohli,India,2011–2025,123,9230,47.12,46.85,29.94
+75,Rahmat Shah}},Afghanistan,2018–2026,,1043,47.03,45.34,29.03
+76,Thilan Samaraweera,Sri Lanka,2001–2013,81,5462,46.72,48.76,31.43
+77,Michael Clarke,Australia,2004–2015,115,8643,46.6,49.1,31.72
+78,Graeme Smith,South Africa,2002–2014,116,9253,46.58,48.7,31.48
+79,Bill Lawry,Australia,1961–1971,67,5234,46.55,47.15,30.5
+80,Bruce Mitchell,South Africa,1929–1949,42,3471,46.51,48.89,31.65
+81,Maurice Leyland,England,1928–1938,41,2764,46.5,46.06,29.82
+82,John Reid,New Zealand,1979–1986,19,1296,46.49,46.29,29.98
+83,Bob Simpson,Australia,1957–1978,62,4869,46.47,46.82,30.34
+84,Adam Gilchrist,Australia,1999–2008,96,5570,46.42,47.6,30.87
+85,Clive Lloyd,West Indies,1966–1985,110,7515,46.35,46.68,30.33
+86,Bob Cowper,Australia,1964–1968,27,2061,46.13,46.84,30.57
+87,Bill Woodfull,Australia,1926–1934,35,2300,46.09,46.0,30.05
+88,Abdullah Shafique,Pakistan,2021–2026,,1610,46.08,44.15,28.85
+89,Norm O'Neill,Australia,1958–1965,42,2779,45.95,45.56,29.85
+90,Sean Williams,Zimbabwe,2013–2025,24,1946,45.82,45.25,29.74
+91,Dean Jones,Australia,1984–1992,52,3631,45.71,46.55,30.66
+92,Damien Martyn,Australia,1992–2006,67,4406,45.7,46.37,30.55
+93,Vernon Ransford,Australia,1907–1912,,1211,45.69,37.84,24.94
+94,Tom Graveney,England,1951–1969,,4882,45.53,44.38,29.35
+95,Shubman Gill,India,2020–2026,,2969,45.49,43.66,28.9
+96,Dennis Amiss,England,1966–1977,50,3612,45.42,46.3,30.69
+97,Reggie Duff,Australia,1902–1905,,1317,45.39,35.59,23.61
+98,Gary Kirsten,South Africa,1993–2004,101,7289,45.17,45.27,30.18
+99,Conrad Hunte,West Indies,1958–1967,44,3245,45.11,45.07,30.08
+100,Rishabh Pant,India,2018–2026,,3557,45.11,43.38,28.95
+101,Warwick Armstrong,Australia,1902–1921,,2863,45.09,38.69,25.83
+102,Saeed Anwar,Pakistan,1990–2001,55,4052,45.07,45.53,30.42
+103,Aubrey Faulkner,South Africa,1906–1924,,1754,45.04,40.79,27.27
+104,Hanif Mohammad,Pakistan,1952–1969,,3915,45.01,43.99,29.42
+105,Hashim Amla,South Africa,2004–2019,124,9282,45.0,46.64,31.21
+106,Lindsay Hassett,Australia,1938–1953,43,3073,44.91,46.56,31.21
+107,Eddie Barlow,South Africa,1961–1970,30,2516,44.91,45.75,30.67
+108,Misbah-ul-Haq,Pakistan,2001–2017,75,5222,44.89,46.62,31.27
+109,Darren Lehmann,Australia,1998–2004,,1798,44.82,44.95,30.2
+110,Martin Crowe,New Zealand,1982–1995,77,5444,44.81,45.37,30.49
+111,Charlie Macartney,Australia,1907–1926,,2131,44.77,41.78,28.1
+112,Kevin Pietersen,England,2005–2014,104,8181,44.69,47.28,31.85
+113,David Warner,Australia,2011–2024,,8786,44.66,44.59,30.06
+114,V. V. S. Laxman,India,1996–2012,134,8781,44.65,45.97,31.0
+115,Mark Richardson,New Zealand,2000–2004,,2776,44.63,44.77,30.2
+116,Justin Langer,Australia,1993–2007,105,7696,44.58,45.27,30.58
+117,Mohammad Azharuddin,India,1985–2000,99,6215,44.55,45.03,30.44
+118,Zaheer Abbas,Pakistan,1969–1985,,5062,44.48,44.8,30.32
+119,Polly Umrigar,India,1948–1962,,3631,44.47,42.22,28.59
+120,Gordon Greenidge,West Indies,1974–1991,,7558,44.46,44.72,30.29
+121,Travis Head,Australia,2018–2026,,4863,44.41,42.65,28.92
+122,Jackie McGlew,South Africa,1951–1962,,2440,44.4,42.07,28.53
+123,Marnus Labuschagne,Australia,2018–2026,,4861,44.39,42.64,28.92
+124,Graham Thorpe,England,1993–2005,,6744,44.35,44.66,30.32
+125,Herbie Collins,Australia,1920–1926,19,1352,44.31,45.07,30.63
+126,Colin Cowdrey,England,1954–1975,,7624,44.29,44.06,29.96
+127,Geoff Pullar,England,1959–1963,,1974,44.26,43.86,29.84
+128,Glenn Turner,New Zealand,1969–1983,,2991,44.25,44.64,30.37
+129,Angelo Mathews,Sri Lanka,2009–2025,,8214,44.24,44.4,30.22
+130,Daryll Cullinan,South Africa,1993–2001,,4554,44.16,44.21,30.14
+131,Alvin Kallicharran,West Indies,1972–1981,,4399,44.09,44.43,30.34
+132,David Gower,England,1978–1992,,8231,43.96,44.25,30.31
+133,Babar Azam,Pakistan,2016–2026,,4366,43.79,42.38,29.14
+134,Richie Richardson,West Indies,1983–1995,,5949,43.78,44.4,30.53
+135,Ross Taylor,New Zealand,2007–2022,,7683,43.71,44.66,30.76
+136,Dinesh Chandimal,Sri Lanka,2011–2025,,6361,43.71,43.56,30.01
+137,Alastair Cook,England,2006–2018,161,12472,43.69,45.35,31.26
+138,Shoaib Mohammad,Pakistan,1983–1995,,2705,43.6,44.34,30.62
+139,Simon Katich,Australia,2001–2010,56,4188,43.36,45.03,31.27
+140,Saleem Malik,Pakistan,1982–1999,,5768,43.29,43.7,30.39
+141,Andrew Jones,New Zealand,1987–1995,,2922,43.22,44.27,30.84
+142,Tom Hayward,England,1896–1909,,1999,43.19,34.46,24.02
+143,Kepler Wessels,Australia,1982–1985,,1761,43.18,42.95,29.95
+144,Cheteshwar Pujara,India,2010–2023,,7195,43.17,43.6,30.41
+145,Usman Khawaja,Australia,2011–2026,,6229,43.09,42.95,30.01
+146,Basil Butcher,West Indies,1958–1969,,3104,43.05,43.11,30.15
+147,Marcus Trescothick,England,2000–2006,,5825,43.04,43.79,30.63
+148,David Boon,Australia,1984–1996,,7422,43.0,43.66,30.57
+149,Mark Taylor,Australia,1989–1999,,7525,42.99,43.5,30.47
+150,Lawrence Rowe,West Indies,1972–1980,,2047,42.98,43.55,30.51
+151,Murray Goodwin,Zimbabwe,1998–2000,,1414,42.94,42.84,30.04
+152,Michael Slater,Australia,1993–2001,,5312,42.81,42.84,30.13
+153,Warren Bardsley,Australia,1909–1926,,2469,42.71,40.48,28.54
+154,Robin Smith,England,1988–1996,,4236,42.68,43.67,30.8
+155,Mayank Agarwal,India,2018–2022,,1488,42.67,41.33,29.16
+156,Archie MacLaren,England,1894–1909,,1931,42.63,33.87,23.92
+157,Aravinda de Silva,Sri Lanka,1984–2002,,6361,42.62,42.98,30.37
+158,Cyril Washbrook,England,1937–1956,,2569,42.59,42.81,30.27
+159,John Edrich,England,1963–1976,,5138,42.57,43.54,30.79
+160,Ian Redpath,Australia,1964–1976,,4737,42.56,43.46,30.75
+161,Bill Brown,Australia,1934–1948,22,1592,42.55,46.82,33.13
+162,Jack Fingleton,Australia,1932–1938,,1189,42.54,42.46,30.05
+163,David Houghton,Zimbabwe,1992–1997,,1464,42.47,43.05,30.52
+164,Joe Hardstaff Jr,England,1935–1948,23,1636,42.4,46.74,33.19
+165,Hashan Tillakaratne,Sri Lanka,1989–2004,,4545,42.38,42.88,30.46
+166,Graham Gooch,England,1975–1995,,8900,42.22,42.58,30.37
+167,Mohinder Amarnath,India,1969–1988,,4378,42.19,42.5,30.33
+168,Jeff Stollmeyer,West Indies,1939–1955,,2159,42.0,42.33,30.34
+169,Desmond Haynes,West Indies,1978–1994,,7487,41.93,42.3,30.38
+170,Jamie Smith,England,2024–2026,,1549,41.89,39.71,28.54
+171,Dilip Vengsarkar,India,1976–1992,,6868,41.82,42.13,30.33
+172,Ian Chappell,Australia,1964–1980,,5345,41.8,42.42,30.56
+173,Jonathan Trott,England,2009–2015,,3835,41.8,44.08,31.75
+174,Roy Fredericks,West Indies,1968–1977,,4334,41.79,42.49,30.62
+175,Colin McDonald,Australia,1952–1961,,3107,41.75,39.33,28.37
+176,George Gunn,England,1907–1930,,1120,41.74,40.0,28.85
+177,Azhar Ali,Pakistan,2010–2022,,7142,41.72,42.26,30.5
+178,Gundappa Viswanath,India,1969–1983,,6080,41.66,41.93,30.3
+179,Navjot Singh Sidhu,India,1983–1999,,3202,41.62,42.13,30.48
+180,Mark Waugh,Australia,1991–2002,,8029,41.6,41.82,30.27
+181,Bert Sutcliffe,New Zealand,1947–1965,,2727,41.47,40.1,29.12
+182,Herbie Taylor,South Africa,1912–1932,,2936,41.39,40.78,29.67
+183,Brian Booth,Australia,1961–1966,,1773,41.39,42.21,30.7
+184,Sourav Ganguly,India,1996–2008,,7212,41.33,42.17,30.72
+185,Graham Yallop,Australia,1976–1984,,2756,41.32,41.13,29.97
+186,Eric Rowan,South Africa,1935–1951,,1965,41.26,43.67,31.87
+187,Mohammad Rizwan,Pakistan,2016–2026,,2399,41.24,39.98,29.19
+188,Herschelle Gibbs,South Africa,1996–2008,,6167,41.1,41.95,30.74
+189,Jimmy Adams,West Indies,1992–2001,,3012,41.02,41.26,30.29
+190,Rohit Sharma,India,2013–2024,,4301,40.98,40.57,29.81
+191,Salman Ali Agha,Pakistan,2022–2026,,1487,40.82,39.13,28.86
+192,Chris Rogers,Australia,2008–2015,,2015,40.53,42.87,31.85
+193,Chris Gayle,West Indies,2000–2014,,7214,40.51,42.18,31.35
+194,Vijay Manjrekar,India,1952–1965,,3208,40.49,39.12,29.09
+195,Ian Bell,England,2004–2015,,7727,40.43,42.69,31.79
+196,Greg Matthews,Australia,1983–1993,,1849,40.38,41.09,30.64
+197,Michael Vaughan,England,1999–2008,,5719,40.37,41.44,30.91
+198,Dhananjaya de Silva,Sri Lanka,2016–2025,,4133,40.33,38.99,29.11
+199,Les Ames,England,1929–1939,,2434,40.23,40.56,30.35
+200,Ryan Rickelton,South Africa,2022–2026,,1195,40.18,38.54,28.88
+201,Shikhar Dhawan,India,2013–2018,,2315,39.97,40.61,30.59
+202,Saeed Ahmed,Pakistan,1958–1973,,2991,39.92,40.42,30.49
+203,Peter Parfitt,England,1962–1972,,1882,39.91,40.91,30.86
+204,Tom Latham,New Zealand,2014–2026,,6450,39.91,39.09,29.49
+205,C. B. Fry,England,1896–1912,,1223,39.9,32.18,24.28
+206,Gautam Gambhir,India,2004–2016,,4154,39.8,41.95,31.74
+207,Ashwell Prince,South Africa,2002–2011,,3665,39.78,41.64,31.51
+208,Temba Bavuma,South Africa,2014–2026,,4096,39.77,39.0,29.52
+209,Tony Greig,England,1972–1977,,3599,39.75,40.43,30.62
+210,Larry Gomes,West Indies,1976–1987,,3171,39.74,39.64,30.04
+211,Francois du Plessis,South Africa,2012–2021,,4163,39.7,40.02,30.35
+212,Dimuth Karunaratne,Sri Lanka,2012–2025,,7222,39.55,39.25,29.88
+213,Bill Edrich,England,1938–1955,,2440,39.52,40.0,30.47
+214,Rick McCosker,Australia,1975–1980,,1622,39.47,39.56,30.18
+215,David Sheppard,England,1950–1963,,1172,39.45,37.8,28.85
+216,Keith Fletcher,England,1968–1982,,3272,39.45,39.9,30.45
+217,Ben Duckett,England,2016–2026,,3364,39.44,38.22,29.18
+218,Tillakaratne Dilshan,Sri Lanka,1999–2013,,5492,39.42,40.98,31.3
+219,John Holt,West Indies,1954–1959,,1066,39.33,36.76,28.14
+220,Sanath Jayasuriya,Sri Lanka,1991–2007,,6973,39.29,40.07,30.71
+221,Alec Stewart,England,1990–2003,,8463,39.26,39.54,30.32
+222,Stephen Fleming,New Zealand,1994–2008,,7172,39.25,40.06,30.73
+223,Chris Broad,England,1984–1989,,1661,39.24,39.54,30.34
+224,Keith Miller,Australia,1946–1956,,2958,39.23,36.98,28.38
+225,Quinton de Kock,South Africa,2014–2021,,3330,39.12,38.82,29.88
+226,Basil D'Oliveira,England,1966–1972,,2484,39.06,40.06,30.88
+227,Brian McMillan,South Africa,1992–1998,,1968,38.97,39.36,30.41
+228,Ross Edwards,Australia,1972–1975,,1171,38.95,40.38,31.21
+229,Peter Burge,Australia,1955–1966,,2290,38.88,38.17,29.56
+230,Charlie Kelleway,Australia,1910–1928,,1422,38.7,37.42,29.12
+231,Mushtaq Mohammad,Pakistan,1959–1979,,3643,38.69,39.17,30.48
+232,Ajinkya Rahane,India,2013–2023,,5077,38.65,38.46,29.96
+233,Andrew Strauss,England,2004–2012,,7037,38.62,40.91,31.89
+234,Ramnaresh Sarwan,West Indies,2000–2011,,5842,38.57,40.01,31.23
+235,Mike Denness,England,1969–1975,,1667,38.53,39.69,31.02
+236,Paul Collingwood,England,2003–2011,,4259,38.53,40.56,31.69
+237,Jesse Ryder,New Zealand,2008–2011,,1269,38.53,40.93,31.98
+238,Ravindra Jadeja,India,2012–2025,,4095,38.51,38.27,29.92
+239,Majid Khan,Pakistan,1964–1983,,3931,38.45,38.92,30.48
+240,Peter Richardson,England,1956–1963,,2061,38.43,37.47,29.36
+241,Andrew Symonds,Australia,2004–2009,,1462,38.33,40.61,31.9
+242,Dilip Sardesai,India,1961–1972,,2001,38.31,39.23,30.83
+243,Tamim Iqbal,Bangladesh,2008–2023,,5134,38.21,38.89,30.65
+244,Asif Iqbal,Pakistan,1964–1980,,3575,38.2,38.86,30.63
+245,Marvan Atapattu,Sri Lanka,1990–2007,,5502,38.2,39.02,30.75
+246,Craig McMillan,New Zealand,1997–2005,,3116,38.2,38.47,30.32
+247,Mushfiqur Rahim,Bangladesh,2005–2026,,7062,38.16,38.8,30.61
+248,Fawad Alam,Pakistan,2009–2022,,1011,38.16,38.88,30.68
+249,Asanka Gurusinha,Sri Lanka,1985–1996,,2452,38.11,38.92,30.75
+250,Peter Handscomb,Australia,2016–2023,,1079,38.09,37.2,29.4
+251,Johnny Tyldesley,England,1899–1909,,1661,38.06,30.75,24.33
+252,Mudassar Nazar,Pakistan,1976–1989,,4114,38.06,38.09,30.13
+253,Dean Elgar,South Africa,2012–2024,,5347,38.04,37.92,30.02
+254,Imam-ul-Haq,Pakistan,2018–2026,,1687,38.03,36.67,29.03
+255,Wiaan Mulder,South Africa,2019–2026,,1540,38.03,36.66,29.02
+256,Sadagoppan Ramesh,India,1999–2001,,1367,38.0,37.97,30.08
+257,Kusal Mendis,Sri Lanka,2015–2025,,4757,37.87,36.87,29.31
+258,Matt Prior,England,2007–2014,,4099,37.86,40.18,31.95
+259,Kim Hughes,Australia,1977–1984,,4415,37.67,37.42,29.91
+260,Monty Noble,Australia,1898–1909,,1997,37.5,30.26,24.29
+261,Jeremy Coney,New Zealand,1974–1987,,2668,37.5,37.58,30.17
+262,John Wright,New Zealand,1978–1993,,5334,37.43,37.83,30.43
+263,Bob Catterall,South Africa,1922–1931,,1555,37.31,37.93,30.61
+264,Asad Shafiq,Pakistan,2010–2020,,4660,37.31,38.19,30.82
+265,Kepler Wessels,South Africa,1992–1994,,1027,37.29,38.03,30.71
+266,Michael Atherton,England,1989–2001,,7728,37.28,37.69,30.44
+267,Litton Das,Bangladesh,2015–2026,,3746,37.28,36.36,29.37
+268,Mohsin Khan,Pakistan,1978–1986,,2709,37.24,37.11,30.0
+269,Ijaz Ahmed,Pakistan,1987–2001,,3315,37.18,37.67,30.51
+270,Shakib Al Hasan,Bangladesh,2007–2024,,4609,37.16,37.77,30.6
+271,Imran Khan,Pakistan,1971–1992,,3807,37.14,37.69,30.55
+272,KL Rahul,India,2014–2026,,4153,37.14,36.43,29.54
+273,Mominul Haque,Bangladesh,2013–2026,,5312,37.1,36.63,29.73
+274,Joe Burns,Australia,2014–2020,,1442,37.02,36.97,30.07
+275,Jim Burke,Australia,1951–1959,,1280,36.97,34.59,28.17
+276,Sandeep Patil,India,1980–1984,,1588,36.94,36.93,30.1
+277,Sarfaraz Ahmed,Pakistan,2010–2023,,3031,36.94,37.41,30.49
+278,Frank Woolley,England,1909–1934,,3283,36.92,36.07,29.41
+279,Murali Vijay,India,2008–2018,,3982,36.87,38.28,31.26
+280,Gary Ballance,England,2014–2017,,1498,36.81,37.45,30.63
+281,Roy Dias,Sri Lanka,1982–1987,,1285,36.78,36.71,30.05
+282,Qasim Umar,Pakistan,1983–1986,,1502,36.78,36.63,29.99
+283,Nasser Hussain,England,1990–2004,,5764,36.76,37.18,30.45
+284,BJ Watling,New Zealand,2009–2021,,3790,36.73,37.52,30.75
+285,Denis Lindsay,South Africa,1963–1970,,1130,36.7,37.67,30.9
+286,Brendon McCullum,New Zealand,2004–2016,,6453,36.66,38.64,31.73
+287,Joe Darling,Australia,1894–1905,,1657,36.61,28.57,23.49
+288,Aiden Markram,South Africa,2017–2026,,3427,36.58,35.32,29.07
+289,Nathan Astle,New Zealand,1996–2006,,4702,36.5,37.02,30.54
+290,Jonny Bairstow,England,2012–2024,,6042,36.5,36.39,30.02
+291,Russell Endean,South Africa,1951–1958,,1630,36.48,33.96,28.03
+292,Keith Stackpole,Australia,1966–1974,,2807,36.39,37.43,30.97
+293,Alex Carey,Australia,2021–2026,,2544,36.34,34.84,28.87
+294,Taufeeq Umar,Pakistan,2001–2014,,2963,36.3,37.98,31.5
+295,Matt Renshaw,Australia,2016–2026,,1022,36.3,35.24,29.23
+296,Shahid Afridi,Pakistan,1998–2010,,1683,36.25,37.4,31.07
+297,Sanjay Manjrekar,India,1987–1996,,2043,36.2,37.14,30.89
+298,Neil McKenzie,South Africa,2000–2009,,3253,36.18,37.39,31.11
+299,Mohammad Hafeez,Pakistan,2003–2018,,3652,36.13,37.64,31.36
+300,Hansie Cronje,South Africa,1992–2000,,3714,36.11,36.41,30.36
+301,Jack Gregory,Australia,1920–1928,,1146,36.1,36.97,30.84
+302,Tim Robinson,England,1984–1989,,1601,36.07,36.38,30.37
+303,Carl Hooper,West Indies,1987–2002,,5762,36.06,36.47,30.45
+304,Cameron Green,Australia,2020–2026,,2012,36.03,34.68,28.98
+305,Wasim Raja,Pakistan,1973–1985,,2821,35.99,36.17,30.26
+306,Ollie Pope,England,2018–2025,,3732,35.96,34.55,28.93
+307,MS Dhoni,India,2005–2014,,4876,35.85,38.09,31.99
+308,Alick Bannerman,Australia,1879–1893,,1108,35.84,23.08,19.39
+309,Alan Kippax,Australia,1925–1934,,1192,35.67,36.12,30.49
+310,Michael Vandort,Sri Lanka,2001–2008,,1144,35.63,36.9,31.18
+311,Darren Bravo,West Indies,2010–2020,,3538,35.6,36.47,30.84
+312,Allan Lamb,England,1982–1992,,4656,35.56,36.09,30.56
+313,Reg Simpson,England,1948–1955,,1401,35.53,33.35,28.26
+314,Chandu Borde,India,1958–1969,,3061,35.46,35.59,30.22
+315,Bruce Laird,Australia,1979–1982,,1341,35.45,35.29,29.97
+316,Justin Greaves,West Indies,2024–2026,,1112,35.44,33.69,28.62
+317,Graeme Fowler,England,1982–1985,,1307,35.39,35.32,30.05
+318,Jonty Rhodes,South Africa,1992–2000,,2532,35.34,35.66,30.38
+319,Arjuna Ranatunga,Sri Lanka,1982–2000,,5105,35.31,35.7,30.44
+320,Sadiq Mohammad,Pakistan,1969–1981,,2579,35.3,35.82,30.56
+321,Ravi Shastri,India,1981–1992,,3830,35.29,35.79,30.54
+322,Greg Ritchie,Australia,1982–1987,,1690,35.28,35.21,30.05
+323,Gus Logie,West Indies,1983–1991,,2470,35.22,35.8,30.61
+324,Brendan Taylor,Zimbabwe,2004–2025,,2403,35.16,35.86,30.71
+325,Mike Gatting,England,1978–1995,,4409,35.1,35.55,30.5
+326,Bob Barber,England,1960–1968,,1495,35.05,35.59,30.58
+327,Aamer Sohail,Pakistan,1992–2000,,2823,34.98,35.29,30.38
+328,Shiv Sunder Das,India,2000–2002,,1326,34.98,34.89,30.03
+329,Haroon Rasheed,Pakistan,1977–1983,,1217,34.92,34.77,29.98
+330,Ben Stokes,England,2013–2026,,7273,34.9,34.46,29.73
+331,George Giffen,Australia,1882–1896,,1238,34.87,23.36,20.17
+332,Jacob Oram,New Zealand,2002–2009,,1780,34.8,36.32,31.42
+333,Trevor Goddard,South Africa,1955–1970,,2516,34.72,34.47,29.89
+334,Scott Styris,New Zealand,2002–2007,,1586,34.71,36.04,31.27
+335,Pankaj Roy,India,1951–1960,,2442,34.7,32.56,28.25
+336,Brian Luckhurst,England,1970–1974,,1298,34.69,36.05,31.29
+337,Sikandar Raza,Zimbabwe,2013–2025,,1434,34.53,34.14,29.76
+338,Mark Butcher,England,1997–2004,,4288,34.52,34.58,30.16
+339,John Crawley,England,1994–2003,,1800,34.5,34.61,30.2
+340,John Reid,New Zealand,1949–1965,19,3428,34.4,33.28,29.13
+341,David Hookes,Australia,1977–1985,,1306,34.4,34.37,30.08
+342,Ken Mackay,Australia,1956–1963,,1507,34.28,33.49,29.42
+343,Dattu Phadkar,India,1947–1959,,1229,34.21,32.34,28.46
+344,Joe Solomon,West Indies,1958–1965,,1326,34.09,34.0,30.03
+345,Mansoor Ali Khan Pataudi,India,1961–1975,,2793,34.01,34.91,30.9
+346,Greg Blewett,Australia,1995–2000,,2552,33.89,34.03,30.23
+347,Collie Smith,West Indies,1955–1959,,1331,33.87,31.69,28.17
+348,Umar Akmal,Pakistan,2009–2011,,1003,33.73,35.82,31.98
+349,Waqar Hasan,Pakistan,1952–1959,,1071,33.66,31.5,28.18
+350,Najmul Hossain Shanto,Bangladesh,2017–2026,,2927,33.65,32.52,29.1
+351,Yashpal Sharma,India,1979–1983,,1606,33.62,33.45,29.95
+352,Shoaib Malik,Pakistan,2001–2015,,1898,33.59,35.14,31.49
+353,Jacques Rudolph,South Africa,2003–2012,,2622,33.54,35.43,31.8
+354,Shaun Marsh,Australia,2011–2019,,2265,33.51,34.31,30.83
+355,Derek Randall,England,1977–1984,,2470,33.48,33.37,30.01
+356,Nasir Hossain,Bangladesh,2011–2017,,1044,33.48,34.8,31.3
+357,Dave Nourse,South Africa,1902–1924,,2234,33.42,29.79,26.84
+358,Matthew Elliott,Australia,1996–2004,,1172,33.34,33.49,30.25
+359,Marcus North,Australia,2009–2010,,1171,33.34,35.48,32.04
+360,Craig Ervine,Zimbabwe,2011–2025,,1931,33.3,33.29,30.1
+361,Joey Carew,West Indies,1963–1972,,1127,33.18,34.15,30.99
+362,Ian Botham,England,1977–1992,,5200,33.17,33.54,30.44
+363,Shane Watson,Australia,2005–2015,,3731,33.17,35.2,31.95
+364,Vinoo Mankad,India,1946–1959,,2109,33.15,31.47,28.59
+365,Lou Vincent,New Zealand,2001–2007,,1332,33.1,34.15,31.06
+366,Chris Cairns,New Zealand,1989–2004,,3320,33.09,33.54,30.51
+367,Andrew Hudson,South Africa,1992–1998,,2007,33.09,33.45,30.44
+368,Kavem Hodge,West Indies,2024–2026,,1070,33.08,31.47,28.64
+369,Wasim Jaffer,India,2000–2008,,1944,33.04,34.1,31.08
+370,Nari Contractor,India,1955–1962,,1611,32.99,31.58,28.82
+371,Bob Woolmer,England,1975–1981,,1059,32.97,33.09,30.22
+372,Paul Sheahan,Australia,1967–1974,,1594,32.96,33.91,30.98
+373,Alviro Petersen,South Africa,2010–2015,,2093,32.96,34.88,31.86
+374,Wilfred Rhodes,England,1899–1930,,2325,32.84,30.19,27.68
+375,Oshada Fernando,Sri Lanka,2019–2025,,1104,32.79,31.54,28.96
+376,Mahmudullah,Bangladesh,2009–2021,,2914,32.76,33.49,30.78
+377,Lance Klusener,South Africa,1996–2004,,1906,32.71,32.86,30.25
+378,Jim Parks junior,England,1954–1968,,1962,32.64,32.16,29.67
+379,Wavell Hinds,West Indies,2000–2005,,2608,32.56,33.01,30.52
+380,Kraigg Brathwaite,West Indies,2011–2025,,5950,32.53,32.51,30.09
+381,Charlie Barnett,England,1933–1948,,1098,32.39,35.41,32.92
+382,Geoff Howarth,New Zealand,1975–1985,,2531,32.39,32.45,30.16
+383,Geoff Marsh,Australia,1985–1992,,2854,32.37,33.19,30.87
+384,Wayne B. Phillips,Australia,1983–1986,,1485,32.36,32.28,30.04
+385,Zak Crawley,England,2019–2026,,3586,32.34,31.18,29.03
+386,Sherwin Campbell,West Indies,1995–2002,,2882,32.32,32.38,30.17
+387,Chris Tavaré,England,1980–1989,,1755,32.3,32.5,30.3
+388,Alan Knott,England,1967–1981,,4389,32.25,32.75,30.57
+389,Jos Buttler,England,2014–2022,,2907,32.2,31.94,29.87
+390,Yuvraj Singh,India,2003–2012,,1900,32.1,33.92,31.81
+391,Tim Paine,Australia,2010–2021,,1534,31.99,32.63,30.71
+392,Manoj Prabhakar,India,1984–1995,,1600,31.97,32.65,30.75
+393,Graeme Wood,Australia,1978–1988,,3374,31.8,31.83,30.14
+394,Bob Wyatt,England,1927–1937,,1839,31.79,31.7,30.02
+395,Duleep Mendis,Sri Lanka,1982–1988,,1329,31.61,31.64,30.14
+396,Trevor Bailey,England,1949–1959,,2290,31.59,29.74,28.35
+397,Bevan Congdon,New Zealand,1965–1978,,3448,31.57,32.22,30.73
+398,Shaun Pollock,South Africa,1995–2008,,3781,31.57,32.31,30.81
+399,Andrew Hilditch,Australia,1979–1985,,1073,31.55,31.56,30.12
+400,Bryan Young,New Zealand,1993–1999,,2034,31.55,31.78,30.33
+401,Jeff Dujon,West Indies,1981–1991,,3322,31.53,31.94,30.5
+402,John Waite,South Africa,1951–1965,,2405,31.45,30.44,29.14
+403,Brendan Nash,West Indies,2008–2011,,1103,31.42,33.42,32.03
+404,Roy McLean,South Africa,1951–1964,,2120,31.38,30.29,29.07
+405,Kusal Perera,Sri Lanka,2015–2021,,1177,31.38,30.97,29.72
+406,JP Duminy,South Africa,2008–2017,,2103,31.37,32.85,31.53
+407,Marlon Samuels,West Indies,2000–2016,,3917,31.34,32.64,31.36
+408,Niroshan Dickwella,Sri Lanka,2014–2023,,2757,31.28,30.97,29.81
+409,Rameez Raja,Pakistan,1984–1997,,2833,31.25,31.83,30.67
+410,Rory Burns,England,2018–2022,,1789,31.24,30.32,29.22
+411,Mike Smith,England,1958–1972,,2278,31.21,31.63,30.51
+412,Brad Haddin,Australia,2008–2015,,3266,31.14,32.98,31.89
+413,Syd Gregory,Australia,1890–1912,,2282,31.07,24.54,23.78
+414,Chetan Chauhan,India,1969–1981,,2084,31.07,31.57,30.59
+415,Shan Masood,Pakistan,2013–2026,,2550,31.06,30.72,29.78
+416,Graeme Hick,England,1991–2001,,3383,30.96,31.32,30.46
+417,Mathew Sinclair,New Zealand,1999–2010,,1635,30.95,32.05,31.18
+418,Andrew Flintoff,England,1998–2009,,3845,30.88,31.77,30.97
+419,Imtiaz Ahmed,Pakistan,1952–1962,,2079,30.75,29.28,28.67
+420,Yasir Hameed,Pakistan,2003–2010,,1491,30.73,32.41,31.76
+421,Mark Burgess,New Zealand,1968–1980,,2684,30.67,31.21,30.64
+422,Phillip Hughes,Australia,2009–2013,,1535,30.64,32.65,32.08
+423,Bruce Edgar,New Zealand,1978–1986,,1958,30.63,30.59,30.07
+424,Kapil Dev,India,1978–1994,,5248,30.63,31.05,30.52
+425,Tharanga Paranavitana,Sri Lanka,2009–2012,,1792,30.59,32.58,32.07
+426,Imran Farhat,Pakistan,2001–2013,,2400,30.56,32.0,31.53
+427,Jermaine Blackwood,West Indies,2014–2023,,2898,30.47,30.18,29.82
+428,Graham Dowling,New Zealand,1961–1972,,2306,30.37,31.16,30.89
+429,Jock Cameron,South Africa,1927–1935,,1239,30.3,30.22,30.03
+430,Upul Tharanga,Sri Lanka,2005–2017,,1754,30.3,31.89,31.69
+431,Shadman Islam,Bangladesh,2018–2026,,1696,30.3,29.24,29.06
+432,Jason Holder,West Indies,2014–2024,,3073,30.28,29.83,29.66
+433,Kyle Verreynne,South Africa,2021–2026,,1280,30.28,29.09,28.93
+434,M. L. Jaisimha,India,1959–1971,,2056,30.25,30.68,30.54
+435,Farokh Engineer,India,1961–1975,,2611,30.25,31.08,30.94
+436,Ben Foakes,England,2018–2024,,1139,30.25,29.2,29.07
+437,Ajit Wadekar,India,1966–1974,,2113,30.11,31.07,31.07
+438,Javed Burki,Pakistan,1960–1969,,1341,30.03,30.48,30.56
+439,Irfan Pathan,India,2003–2008,,1105,30.03,31.57,31.65
+440,Anshuman Gaekwad,India,1975–1985,,1985,29.99,30.07,30.19
+441,Aizaz Cheema,Pakistan,2011–2012,,1200,29.95,31.9,32.07
+442,Habibul Bashar,Bangladesh,2000–2008,,3026,29.89,30.87,31.09
+443,Keith Arthurton,West Indies,1988–1995,,1382,29.85,30.71,30.98
+444,Mark Greatbatch,New Zealand,1988–1996,,2021,29.79,30.62,30.95
+445,Dom Sibley,England,2019–2021,,1042,29.79,28.94,29.25
+446,John Campbell,West Indies,2019–2026,,1541,29.56,28.53,29.06
+447,Dwayne Bravo,West Indies,2004–2010,,2200,29.55,31.42,32.01
+448,Matthew Wade,Australia,2012–2021,,1613,29.55,29.87,30.43
+449,Mark Boucher,South Africa,1997–2012,,5498,29.52,30.54,31.15
+450,Gerry Gomez,West Indies,1939–1954,,1243,29.47,30.32,30.98
+451,Krishnamachari Srikkanth,India,1981–1992,,2062,29.4,29.88,30.6
+452,Kamran Akmal,Pakistan,2002–2010,,2648,29.38,30.79,31.55
+453,Boeta Dippenaar,South Africa,1999–2007,,1718,29.37,30.14,30.9
+454,Ranjan Madugalle,Sri Lanka,1982–1988,,1029,29.36,29.4,30.15
+455,Ed Cowan,Australia,2011–2013,,1001,29.35,31.28,32.09
+456,Brian Hastings,New Zealand,1969–1976,,1510,29.33,30.2,31.0
+457,Shane Dowrich,West Indies,2015–2020,,1570,29.3,29.07,29.87
+458,Guy Whittall,Zimbabwe,1993–2002,,2207,29.28,29.42,30.25
+459,Grant Flower,Zimbabwe,1992–2004,,3457,29.26,29.54,30.39
+460,Chandika Hathurusingha,Sri Lanka,1991–1999,,1274,29.17,29.63,30.58
+461,Daniel Vettori,New Zealand,1997–2014,,4523,29.08,30.15,31.22
+462,Sidath Wettimuny,Sri Lanka,1982–1987,,1221,29.07,29.07,30.11
+463,Tatenda Taibu,Zimbabwe,2001–2012,,1546,28.98,30.31,31.49
+464,Hamilton Masakadza,Zimbabwe,2001–2018,,2223,28.97,30.04,31.22
+465,Mitchell Marsh,Australia,2014–2024,,2083,28.95,28.53,29.67
+466,Salman Butt,Pakistan,2003–2010,,1889,28.87,30.46,31.77
+467,Wriddhiman Saha,India,2010–2021,,1353,28.82,29.41,30.72
+468,Roshan Mahanama,Sri Lanka,1986–1998,,2576,28.77,29.27,30.63
+469,Shai Hope,West Indies,2015–2025,,2518,28.65,27.97,29.39
+470,Barry Sinclair,New Zealand,1963–1968,,1148,28.62,29.44,30.97
+471,Jimmy Sinclair,South Africa,1896–1911,,1069,28.61,23.24,24.46
+472,Rashid Latif,Pakistan,1992–2003,,1381,28.58,28.77,30.31
+473,Matt Horne,New Zealand,1997–2003,,1788,28.43,28.38,30.06
+474,Moeen Ali,England,2014–2023,,3094,28.38,28.12,29.84
+475,Dawid Malan,England,2017–2022,,1074,28.28,27.53,29.31
+476,Rusi Surti,India,1960–1969,,1263,28.26,28.7,30.58
+477,Prasanna Jayawardene,Sri Lanka,2000–2015,,2124,28.26,29.5,31.43
+478,Moin Khan,Pakistan,1990–2004,,2741,28.17,28.55,30.52
+479,Ridley Jacobs,West Indies,1998–2004,,2577,28.17,28.32,30.27
+480,Abdul Razzaq,Pakistan,1999–2006,,1946,28.01,28.61,30.76
+481,Russel Arnold,Sri Lanka,1997–2004,,1821,27.92,28.02,30.22
+482,Martin Guptill,New Zealand,2009–2016,,2586,27.9,29.38,31.7
+483,Kaushal Silva,Sri Lanka,2011–2018,,2099,27.5,28.36,31.05
+484,Mahmudul Hasan Joy,Bangladesh,2021–2026,,1129,27.31,26.25,28.94
+485,Syed Kirmani,India,1976–1986,,2759,27.04,27.04,30.11
+486,Mark Ramprakash,England,1991–2002,,2350,27.02,27.32,30.44
+487,Alistair Campbell,Zimbabwe,1992–2002,,2858,27.0,27.21,30.34
+488,Peter Willey,England,1976–1986,,1184,26.92,26.9,30.09
+489,Roston Chase,West Indies,2016–2026,,2851,26.91,26.15,29.26
+490,Richard Hadlee,New Zealand,1973–1990,,3124,26.89,27.17,30.43
+491,Ian Healy,Australia,1988–1999,,4356,26.88,27.4,30.69
+492,Saleem Yousuf,Pakistan,1982–1990,,1055,26.79,27.05,30.4
+493,Regis Chakabva,Zimbabwe,2011–2021,,1061,26.79,27.2,30.57
+494,Ken Viljoen,South Africa,1930–1949,,1365,26.73,28.44,32.03
+495,John Dyson,Australia,1977–1984,,1359,26.68,26.65,30.07
+496,Stuart Carlisle,Zimbabwe,1995–2005,,1615,26.61,26.91,30.45
+497,Jack Russell,England,1988–1998,,1897,26.56,27.1,30.72
+498,Alimuddin,Pakistan,1954–1962,,1091,26.51,25.37,28.81
+499,Ken Rutherford,New Zealand,1985–1995,,2465,26.45,27.09,30.84
+500,Rod Marsh,Australia,1970–1984,,3633,26.16,26.52,30.53
+501,Gulabrai Ramchand,India,1952–1960,,1180,26.11,24.58,28.35
+502,Lahiru Thirimanne,Sri Lanka,2011–2022,,2088,26.1,26.43,30.49
+503,Bapu Nadkarni,India,1955–1968,,1414,25.96,25.7,29.81
+504,Adam Parore,New Zealand,1990–2002,,2865,25.94,26.28,30.5
+505,Jeff Crowe,New Zealand,1983–1990,,1601,25.91,26.25,30.51
+506,Romesh Kaluwitharana,Sri Lanka,1992–2004,,1933,25.87,26.12,30.41
+507,Geoff Miller,England,1976–1984,,1213,25.8,25.8,30.1
+508,Faisal Iqbal,Pakistan,2001–2010,,1124,25.68,26.76,31.38
+509,Ravichandran Ashwin,India,2011–2024,,3503,25.63,25.75,30.25
+510,Alan Davidson,Australia,1953–1963,,1328,25.54,24.59,28.99
+511,Joshua Da Silva,West Indies,2020–2026,,1306,25.54,24.64,29.05
+512,Chris Woakes,England,2013–2025,,2034,25.37,25.11,29.8
+513,Kieran Powell,West Indies,2011–2021,,2113,25.35,25.76,30.59
+514,Mitchell Santner,New Zealand,2015–2026,,1089,25.32,24.75,29.43
+515,Richie Benaud,Australia,1952–1964,,2201,25.24,24.46,29.18
+516,Maurice Tate,England,1924–1935,,1198,25.21,25.48,30.43
+517,Ian Smith,New Zealand,1980–1992,,1815,25.1,25.56,30.66
+518,Kiran More,India,1986–1993,,1285,25.04,25.7,30.9
+519,Daren Ganga,West Indies,1998–2008,,2160,25.02,25.71,30.94
+520,Eknath Solkar,India,1969–1977,,1068,24.78,25.42,30.88
+521,Shahriar Nafees,Bangladesh,2005–2013,,1267,24.71,26.39,32.15
+522,Nicky Boje,South Africa,2000–2006,,1312,24.64,25.23,30.83
+523,Rajin Saleh,Bangladesh,2003–2008,,1141,24.64,25.93,31.68
+524,Tip Snooke,South Africa,1906–1923,,1008,24.63,22.4,27.38
+525,Salim Durani,India,1960–1973,,1202,24.45,25.04,30.84
+526,Mehidy Hasan Miraz,Bangladesh,2016–2026,,2450,24.45,23.78,29.28
+527,Denesh Ramdin,West Indies,2005–2016,,2898,24.43,25.87,31.89
+528,Craig White,England,1994–2002,,1052,24.34,24.46,30.25
+529,Daniel Flynn,New Zealand,2008–2013,,1038,24.32,25.95,32.13
+530,John Parker,New Zealand,1973–1980,,1498,24.22,24.56,30.53
+531,Stuart Williams,West Indies,1994–2002,,1183,24.02,24.14,30.26
+532,Dave Richardson,South Africa,1992–1998,,1359,23.95,24.27,30.51
+533,Dinesh Karthik,India,2004–2018,,1025,23.9,25.0,31.49
+534,Nayan Mongia,India,1994–2001,,1442,23.88,24.03,30.3
+535,Chaminda Vaas,Sri Lanka,1994–2009,,3089,23.69,24.32,30.91
+536,Vic Pollard,New Zealand,1965–1973,,1266,23.64,24.35,31.01
+537,Vernon Philander,South Africa,2011–2020,,1779,23.53,24.04,30.77
+538,Imrul Kayes,Bangladesh,2008–2019,,1797,23.44,24.28,31.18
+539,Mohammad Ashraful,Bangladesh,2001–2013,,2737,22.88,24.0,31.58
+540,Ray Illingworth,England,1958–1973,,1836,22.84,23.24,30.63
+541,Devon Smith,West Indies,2003–2018,,1760,22.79,23.78,31.42
+542,Mike Brearley,England,1976–1981,,1442,22.78,22.88,30.24
+543,Gavin Rennie,Zimbabwe,1997–2002,,1023,22.76,22.73,30.07
+544,Madan Lal,India,1974–1986,,1042,22.56,22.65,30.23
+545,Geraint Jones,England,2004–2006,,1172,22.55,23.91,31.92
+546,Deryck Murray,West Indies,1963–1980,,1993,22.39,22.91,30.8
+547,Bert Oldfield,Australia,1920–1937,,1427,22.38,22.65,30.47
+548,Wasim Akram,Pakistan,1985–2002,,2898,22.34,22.64,30.52
+549,Chris Lewis,England,1990–1996,,1105,22.33,23.02,31.05
+550,Dion Ebrahim,Zimbabwe,2001–2005,,1225,22.27,22.68,30.66
+551,John Emburey,England,1978–1995,,1713,22.18,22.53,30.58
+552,Ray Lindwall,Australia,1946–1960,,1502,22.16,21.15,28.74
+553,Fred Titmus,England,1955–1975,,1449,22.16,22.29,30.28
+554,Craig Wishart,Zimbabwe,1995–2005,,1098,22.14,22.4,30.46
+555,Heath Streak,Zimbabwe,1993–2005,,1990,22.07,22.35,30.49
+556,Intikhab Alam,Pakistan,1959–1977,,1493,21.85,22.28,30.7
+557,Phil Simmons,West Indies,1988–1997,,1002,21.74,22.27,30.85
+558,Godfrey Evans,England,1946–1959,,2439,21.44,20.49,28.78
+559,Javed Omar,Bangladesh,2001–2007,,1720,21.32,22.05,31.15
+560,Mitchell Johnson,Australia,2007–2015,,2065,20.88,22.2,32.02
+561,Ken Wadsworth,New Zealand,1969–1976,,1010,20.81,21.49,31.09
+562,Graeme Swann,England,2008–2013,,1370,20.67,22.09,32.17
+563,Ashley Giles,England,1998–2006,,1421,20.49,20.89,30.7
+564,Daren Sammy,West Indies,2007–2013,,1323,20.28,21.68,32.19
+565,John Bracewell,New Zealand,1980–1990,,1001,20.19,20.43,30.46
+566,Dipak Patel,New Zealand,1987–1997,,1200,20.19,20.69,30.85
+567,Abid Ali,India,1967–1974,16,1018,19.7,20.36,31.12
+568,Mitchell Starc,Australia,2011–2026,,2527,19.54,19.58,30.17
+569,Brett Lee,Australia,1999–2008,,1451,19.53,20.15,31.07
+570,Ian Johnson,Australia,1946–1956,,1000,19.46,18.52,28.66
+571,Dilruwan Perera,Sri Lanka,2014–2021,,1303,18.93,18.88,30.02
+572,Malcolm Marshall,West Indies,1978–1991,,1810,18.57,18.85,30.56
+573,Khaled Mashud,Bangladesh,2000–2007,,1409,18.46,19.04,31.05
+574,Jason Gillespie,Australia,1996–2006,,1218,18.41,18.74,30.64
+575,Mohammad Rafique,Bangladesh,2000–2008,,1059,17.95,18.57,31.15
+576,Stuart Broad,England,2007–2023,,3662,17.57,18.03,30.91
+577,Harbhajan Singh,India,1998–2015,,2224,17.5,18.22,31.34
+578,Sarfraz Nawaz,Pakistan,1969–1984,,1045,17.47,17.71,30.52
+579,Anil Kumble,India,1990–2008,,2506,17.28,17.77,30.96
+580,Shane Warne,Australia,1992–2007,,3154,16.9,17.32,30.85
+581,Pat Cummins,Australia,2011–2026,,1681,16.45,16.48,30.17
+582,Merv Hughes,Australia,1985–1994,,1032,16.21,16.65,30.92
+583,Bob Taylor,England,1971–1984,,1156,16.07,16.28,30.5
+584,Keshav Maharaj,South Africa,2016–2026,,1369,15.96,15.55,29.33
+585,Wasim Bari,Pakistan,1967–1984,,1366,15.64,15.88,30.57
+586,Abdul Qadir,Pakistan,1977–1990,,1029,15.45,15.59,30.37
+587,Tim Southee,New Zealand,2008–2024,,2245,15.21,15.48,30.64
+588,Peter Siddle,Australia,2008–2019,,1164,14.2,14.73,31.23
+589,Rangana Herath,Sri Lanka,1999–2018,,1699,14.13,14.64,31.19
+590,Javagal Srinath,India,1991–2002,,1009,14.03,14.21,30.5
+591,Kagiso Rabada,South Africa,2015–2026,,1176,13.04,12.78,29.52
+592,Nathan Lyon,Australia,2011–2026,,1766,13.03,13.08,30.21
+593,Dale Steyn,South Africa,2004–2019,,1251,13.02,13.59,31.43
+594,Curtly Ambrose,West Indies,1988–2000,,1439,12.15,12.41,30.76
+595,Kemar Roach,West Indies,2009–2026,,1403,11.97,12.09,30.41
+596,Muttiah Muralitharan,Sri Lanka,1992–2010,,1259,11.52,11.87,31.03
+597,Zaheer Khan,India,2000–2014,,1231,11.41,11.95,31.53
+598,Waqar Younis,Pakistan,1989–2003,,1010,10.04,10.2,30.58
+599,James Anderson,England,2003–2024,,1353,8.73,8.96,30.9

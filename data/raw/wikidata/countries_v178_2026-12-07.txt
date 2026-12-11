@@ -1,0 +1,105 @@
+# Countries missing among the 50 best of a field, looked up 2026-12-07 in Wikidata (CC0) via query.wikidata.org (RULES v1.78 K3).
+# Country for sport (P1532) where set, else citizenship (P27) if exactly one; matched by English label + occupation (P106) or by the English Wikipedia article.
+# Names normalised to the field's own vocabulary (Olympic fields: Great Britain; darts: flag codes; 'United Kingdom' in darts stays unknown, the home nation is not given).
+# field|name|country|via
+Basketball|Bill Walton|United States|P1532
+Basketball|Alex English|United States|P1532
+Basketball|Bobby Jones|United States|P1532
+Basketball|LeBron James|United States|P1532
+Basketball|Michael Jordan|United States|P1532
+Basketball|Shaquille O'Neal|United States|P1532
+Basketball|Scottie Pippen|United States|P1532
+Basketball|John Stockton|United States|P1532
+Basketball|Patrick Ewing|United States|P1532
+Basketball|Clyde Drexler|United States|P1532
+Basketball|Baron Davis|United States|P1532
+Basketball|Josh Smith|United States|P1532
+Basketball|George Gervin|United States|P27
+Basketball|Marcus Camby|United States|P1532
+Basketball|Larry Nance|United States|P1532
+Basketball|Nikola Jokić|Serbia|P1532
+Basketball|Charles Barkley|United States|P1532
+Football|Cristiano Ronaldo|Portugal|P1532
+Football|Luis Suárez|Uruguay|P1532
+Football|Gerd Müller|Germany|P1532
+Football|Manfred Burgsmüller|Germany|P1532
+Football|Roberto Baggio|Italy|P1532
+Football|Sergio Agüero|Argentina|P1532
+Football|Klaus Fischer|Germany|P1532
+Football|Pauleta|Portugal|P1532
+Football|Ronaldo|Brazil|P1532
+Football|Timo Werner|Germany|P1532
+Football|Kylian Mbappé|France|P1532
+Football|Mo Salah|Belgium|P1532
+Handball|Mirza Džomba|Croatia|P27
+Handball|Lars Christiansen|Denmark|P27
+Handball|Niclas Ekberg|Sweden|P1532
+Handball|Karol Bielecki|Poland|P1532
+Handball|Valero Rivera|Spain|P1532
+Handball|Ondřej Zdráhala|Czech Republic|P1532
+Handball|Wissem Hmam|Tunisia|P27
+Handball|Sander Sagosen|Norway|P1532
+Handball|Ómar Ingi Magnússon|Iceland|P27
+Handball|Martim Costa|Portugal|P27
+Basketball|Kareem Abdul-Jabbar|United States|P27
+Basketball|Tim Duncan|United States|P1532
+Basketball|James Harden|United States|P1532
+Basketball|Chris Paul|United States|P1532
+Basketball|Moses Malone|United States|P27
+Basketball|Gary Payton|United States|P1532
+Basketball|Allen Iverson|United States|P1532
+Basketball|Paul Pierce|United States|P1532
+Basketball|Dirk Nowitzki|Germany|P1532
+Darts, men|Michael van Gerwen|NED|P1532
+Darts, men|Gary Anderson|SCO|P1532
+Darts, men|Peter Wright|SCO|P1532
+Darts, men|Gerwyn Price|WAL|P1532
+Darts, men|Luke Humphries|ENG|P1532
+Darts, men|Andy Baetens|BEL|P27
+Darts, men|Jimmy van Schie|NED|P27
+Darts, men|Shane McGuirk|IRL|P27
+Athletics, men|Sergey Bubka|Ukraine|P1532
+Athletics, men|Lars Riedel|Germany|P1532
+Athletics, men|Noah Lyles|United States|P1532
+Athletics, men|Paweł Fajdek|Poland|P1532
+Athletics, men|Allen Johnson|United States|P1532
+Athletics, men|Dwight Phillips|United States|P1532
+Athletics, men|Iván Pedroso|Cuba|P1532
+Athletics, men|Maurice Greene|United States|P1532
+Athletics, men|Daniel Ståhl|Sweden|P1532
+Athletics, men|Jefferson Pérez|Ecuador|P1532
+Athletics, men|Moses Kiptanui|Kenya|P1532
+Athletics, men|Robert Harting|Germany|P1532
+Athletics, women|Yulimar Rojas|Venezuela|P1532
+Athletics, women|Maria Mutola|Mozambique|P1532
+Athletics, women|Yipsi Moreno|Albania|P1532
+Athletics, women|Carolina Klüft|Sweden|P1532
+Athletics, women|Jessica Ennis-Hill|Great Britain|P1532
+Athletics, women|Merlene Ottey|Slovenia|P1532
+Athletics, women|Eunice Barber|France|P1532
+Athletics, women|Shericka Jackson|Jamaica|P1532
+Athletics, women|Blanka Vlašić|Croatia|P1532
+Athletics, women|Dafne Schippers|Netherlands|P1532
+Athletics, women|Gudaf Tsegay|Ethiopia|P1532
+Athletics, women|Almaz Ayana|Ethiopia|P1532
+Swimming, men|Qin Haiyang|China|P1532
+Swimming, men|Camille Lacourt|France|P1532
+Swimming, men|Brendan Hansen|United States|P1532
+Swimming, men|Daiya Seto|Japan|P1532
+Swimming, men|Maxime Grousset|France|P1532
+Swimming, men|Roland Schoeman|South Africa|P1532
+Swimming, men|András Hargitay|Hungary|P27
+Swimming, women|Yuliya Yefimova|Russia|P1532
+Swimming, women|Rūta Meilutytė|Lithuania|P1532
+Swimming, women|Hannah Stockbauer|Germany|P27
+Swimming, women|Mollie O'Callaghan|Australia|P1532
+Swimming, women|Kate Ziegler|United States|P1532
+Swimming, women|Luo Xuejuan|China|P27
+Swimming, women|Katie Hoff|United States|P1532
+Swimming, women|Simona Quadarella|Italy|P1532
+Swimming, women|Jessicah Schipper|Australia|P1532
+Swimming, women|Claire Curzan|United States|P1532
+Swimming, women|Emily Seebohm|Australia|P1532
+Swimming, women|Jenny Thompson|United States|P1532
+Swimming, women|Kylie Masse|Canada|P1532
+Swimming, women|Kanako Watanabe|Japan|P1532

@@ -1,0 +1,56 @@
+field,athletes_in_main_measure,country_share_top50,licence,K1_results_not_votes,K2_full_reference_group,K3_country_known,K4_same_basis,K5_free_licence,admitted,fails
+Boxing,1148,0.98,"English Wikipedia, CC BY-SA 4.0 (fight records, Elo of world champions)",yes,yes,yes,yes,yes,yes,
+"Tennis, men",602,0.86,"Jeff Sackmann tennis_atp, CC BY-NC-SA 4.0 (non-commercial; holds while the page is non-commercial)",yes,yes,yes,yes,yes,yes,
+"Tennis, women",496,0.86,"Jeff Sackmann tennis_wta, CC BY-NC-SA 4.0 (non-commercial; holds while the page is non-commercial)",yes,yes,yes,yes,yes,yes,
+"Cricket, Test batting",344,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Baseball, batters",1032,1.0,"Baseball Databank, CC BY-SA 3.0",yes,yes,yes,yes,yes,yes,
+"Baseball, pitchers",761,1.0,"Baseball Databank, CC BY-SA 3.0",yes,yes,yes,yes,yes,yes,
+"Wrestling, men",39,0.949,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Wrestling, women",25,0.92,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Alpine skiing, men",350,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Alpine skiing, women",311,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Cross-country skiing, men",175,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Cross-country skiing, women",126,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Biathlon, men",160,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Biathlon, women",146,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Road cycling, men",43,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+Chess,33,0.818,"FIDE January ratings via Wikidata, CC0, from 2001 (model 1.4c)",yes,yes,yes,yes,yes,yes,
+Football,233,0.92,"schochastics/football-data, ODC-BY 1.0",yes,yes,yes,yes,yes,yes,
+Handball,35,0.914,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
+"Football, women",15,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
+"Field hockey, men",18,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
+"Field hockey, women",17,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
+"Rugby union, men",19,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
+"Ice hockey, women",40,1.0,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
+"Judo, men",223,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Judo, women",165,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Weightlifting, men",398,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Weightlifting, women",186,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"MMA, men",235,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"MMA, women",63,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Golf, men",180,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Golf, women",133,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Darts, men",39,0.872,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Darts, women",7,0.714,"English Wikipedia, CC BY-SA 4.0",yes,no,no,yes,yes,no,K2_full_reference_group; K3_country_known
+"Squash, men",24,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Squash, women",23,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+Sumo,81,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Table tennis, men",26,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Table tennis, women",26,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Karate, men",130,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Karate, women",82,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Handball, women",39,0.974,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
+"Basketball, women",29,0.966,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
+"Road cycling, women",54,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Ice hockey, forwards",250,1.0,"Hockey Databank, free use with credit",yes,yes,yes,yes,yes,yes,
+"Ice hockey, defencemen",182,1.0,"Hockey Databank, free use with credit",yes,yes,yes,yes,yes,yes,
+"Ice hockey, goalkeepers",83,1.0,"Hockey Databank, free use with credit",yes,yes,yes,yes,yes,yes,
+Basketball,107,1.0,"FiveThirtyEight RAPTOR, CC BY 4.0 (model 1.4a)",yes,yes,yes,yes,yes,yes,
+"American football, quarterbacks",132,0.9,"FiveThirtyEight QB Elo, CC BY 4.0 (to 2022, v1.73)",yes,yes,yes,yes,yes,yes,
+Formula 1,122,0.98,"Jolpica-F1, CC BY-NC-SA 4.0 (non-commercial; holds while the page is non-commercial)",yes,yes,yes,yes,yes,yes,
+"Athletics, men",181,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Athletics, women",119,0.94,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Swimming, men",138,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Swimming, women",139,0.98,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Gymnastics, men",186,1.0,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
+"Gymnastics, women",114,1.0,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes

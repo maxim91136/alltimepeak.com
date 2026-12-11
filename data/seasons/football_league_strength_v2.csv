@@ -1,0 +1,648 @@
+league,season,mean_elo,clubs,best_club,best_elo
+ENG,1888,1500.0,12,Preston North End (England),1636
+ENG,1889,1500.0,12,Preston North End (England),1659
+ENG,1890,1500.0,12,Preston North End (England),1619
+ENG,1891,1500.0,14,Preston North End (England),1637
+ENG,1892,1485.7,16,Sunderland Afc (England),1661
+ENG,1893,1485.7,16,Sunderland Afc (England),1623
+ENG,1894,1485.7,16,Sunderland Afc (England),1665
+ENG,1895,1485.7,16,Aston Villa (England),1640
+ENG,1896,1485.7,16,Aston Villa (England),1679
+ENG,1897,1485.7,16,Aston Villa (England),1577
+ENG,1898,1487.3,18,Aston Villa (England),1582
+ENG,1899,1487.3,18,Aston Villa (England),1632
+ENG,1900,1487.3,18,Liverpool (England),1584
+ENG,1901,1487.3,18,Sunderland Afc (England),1572
+ENG,1902,1487.3,18,Sunderland Afc (England),1565
+ENG,1903,1487.3,18,Sheffield Wednesday (England),1588
+ENG,1904,1487.3,18,Everton (England),1604
+ENG,1905,1488.6,20,Liverpool (England),1578
+ENG,1906,1488.6,20,Newcastle United (England),1583
+ENG,1907,1488.6,20,Aston Villa (England),1554
+ENG,1908,1488.6,20,Newcastle United (England),1588
+ENG,1909,1488.6,20,Aston Villa (England),1589
+ENG,1910,1488.6,20,Aston Villa (England),1599
+ENG,1911,1488.6,20,Blackburn Rovers (England),1564
+ENG,1912,1488.6,20,Sunderland Afc (England),1620
+ENG,1913,1488.6,20,Blackburn Rovers (England),1586
+ENG,1914,1488.6,20,Blackburn Rovers (England),1548
+ENG,1919,1481.6,22,West Bromwich Albion (England),1591
+ENG,1920,1481.6,22,Burnley FC (England),1588
+ENG,1921,1481.6,22,Liverpool (England),1581
+ENG,1922,1481.6,22,Liverpool (England),1614
+ENG,1923,1481.6,22,Huddersfield Town (England),1597
+ENG,1924,1481.6,22,Huddersfield Town (England),1622
+ENG,1925,1481.6,22,Huddersfield Town (England),1614
+ENG,1926,1481.6,22,Huddersfield Town (England),1567
+ENG,1927,1481.6,22,Huddersfield Town (England),1556
+ENG,1928,1481.6,22,Leicester City (England),1554
+ESP,1928,1500.0,10,FC Barcelona (Spain),1562
+ENG,1929,1481.6,22,Sheffield Wednesday (England),1607
+ESP,1929,1500.0,10,Athletic Club (Spain),1607
+ITA,1929,1500.0,18,Inter (Italy),1612
+ENG,1930,1481.6,22,Arsenal FC (England),1622
+ESP,1930,1500.0,10,Athletic Club (Spain),1591
+ITA,1930,1500.0,20,Juventus FC (Italy),1663
+ENG,1931,1481.6,22,Arsenal FC (England),1603
+ESP,1931,1500.0,10,Athletic Club (Spain),1602
+ITA,1931,1509.1,18,Juventus FC (Italy),1711
+ENG,1932,1481.6,22,Arsenal FC (England),1603
+ESP,1932,1500.0,10,Real Madrid (Spain),1625
+ITA,1932,1509.1,18,Juventus FC (Italy),1730
+ENG,1933,1481.6,22,Arsenal FC (England),1626
+ESP,1933,1500.0,10,Athletic Club (Spain),1622
+FRA,1933,1500.0,14,FC Sete (France),1554
+ITA,1933,1509.1,18,Juventus FC (Italy),1740
+ENG,1934,1481.6,22,Arsenal FC (England),1625
+ESP,1934,1500.0,12,Real Madrid (Spain),1639
+FRA,1934,1489.3,16,FC Sochaux (France),1606
+ITA,1934,1521.7,16,Juventus FC (Italy),1719
+POR,1934,1500.0,8,Porto (Portugal),1567
+ENG,1935,1481.6,22,Sunderland Afc (England),1568
+ESP,1935,1500.0,12,Real Madrid (Spain),1623
+FRA,1935,1489.3,16,Lens (France),1609
+ITA,1935,1521.7,16,Juventus FC (Italy),1631
+POR,1935,1500.0,8,Porto (Portugal),1598
+ENG,1936,1481.6,22,Manchester City (England),1600
+FRA,1936,1489.3,16,Lens (France),1589
+ITA,1936,1521.7,16,Bologna (Italy),1632
+POR,1936,1500.0,8,Benfica (Portugal),1640
+ENG,1937,1481.6,22,Arsenal FC (England),1568
+FRA,1937,1495.9,15,FC Sochaux (France),1620
+ITA,1937,1521.7,16,Bologna (Italy),1619
+POR,1937,1500.0,8,Benfica (Portugal),1670
+ENG,1938,1481.6,22,Wolverhampton Wanderers (England),1587
+FRA,1938,1495.4,15,Olympique Marseille (France),1620
+ITA,1938,1521.7,16,Bologna (Italy),1641
+POR,1938,1500.0,8,Benfica (Portugal),1675
+ESP,1939,1500.0,12,Athletic Club (Spain),1594
+ITA,1939,1521.7,16,Inter (Italy),1664
+POR,1939,1467.8,10,Porto (Portugal),1716
+ESP,1940,1500.0,12,Athletic Club (Spain),1625
+ITA,1940,1521.7,16,Bologna (Italy),1626
+POR,1940,1507.8,8,Sporting CP (Portugal),1721
+ESP,1941,1487.3,14,Valencia (Spain),1613
+ITA,1941,1521.7,16,Roma (Italy),1603
+POR,1941,1435.1,12,Sporting CP (Portugal),1703
+ESP,1942,1487.3,14,Athletic Club (Spain),1584
+ITA,1942,1521.7,16,Torino (Italy),1649
+POR,1942,1458.6,10,Sporting CP (Portugal),1711
+ESP,1943,1487.3,14,Valencia (Spain),1612
+POR,1943,1458.6,10,Sporting CP (Portugal),1732
+ESP,1944,1487.3,14,FC Barcelona (Spain),1598
+POR,1944,1458.6,10,Sporting CP (Portugal),1715
+ESP,1945,1487.3,14,FC Barcelona (Spain),1607
+FRA,1945,1484.3,22,Lille (France),1567
+GER,1945,1500.0,16,Stuttgart (Germany),1624
+ITA,1945,1489.8,25,Torino (Italy),1710
+POR,1945,1434.3,12,Benfica (Portugal),1712
+ENG,1946,1481.6,22,Wolverhampton Wanderers (England),1593
+ESP,1946,1487.3,14,Athletic Club (Spain),1577
+FRA,1946,1491.9,19,RC Roubaix (France),1572
+GER,1946,1500.0,20,1 FC Nuernberg (Germany),1672
+ITA,1946,1510.7,20,Torino (Italy),1754
+POR,1946,1409.3,14,Sporting CP (Portugal),1718
+ENG,1947,1481.6,22,Manchester United (England),1574
+ESP,1947,1487.3,14,FC Barcelona (Spain),1617
+FRA,1947,1495.9,18,Olympique Marseille (France),1613
+GER,1947,1500.0,37,1 FC Nuernberg (Germany),1729
+ITA,1947,1509.3,23,Torino (Italy),1764
+POR,1947,1420.6,16,Sporting CP (Portugal),1706
+ENG,1948,1481.6,22,Manchester United (England),1580
+ESP,1948,1487.3,14,FC Barcelona (Spain),1629
+FRA,1948,1495.9,18,Reims (France),1631
+GER,1948,1496.3,39,Kickers Offenbach (Germany),1651
+ITA,1948,1517.9,20,Torino (Italy),1761
+POR,1948,1447.7,14,Sporting CP (Portugal),1702
+ENG,1949,1481.6,22,Portsmouth FC (England),1586
+ESP,1949,1487.3,14,Atlético Madrid (Spain),1593
+FRA,1949,1499.9,17,Reims (France),1615
+GER,1949,1490.2,43,Kickers Offenbach (Germany),1651
+ITA,1949,1517.9,20,Juventus FC (Italy),1688
+POR,1949,1447.7,14,Benfica (Portugal),1700
+ENG,1950,1481.6,22,Manchester United (England),1599
+ESP,1950,1476.4,16,Atlético Madrid (Spain),1595
+FRA,1950,1500.7,17,Lille (France),1590
+GER,1950,1500.5,38,1 FC Nuernberg (Germany),1633
+ITA,1950,1517.9,20,Milan (Italy),1703
+POR,1950,1447.7,14,Sporting CP (Portugal),1708
+ENG,1951,1481.6,22,Manchester United (England),1616
+ESP,1951,1476.4,16,FC Barcelona (Spain),1606
+FRA,1951,1499.7,17,Nice (France),1607
+GER,1951,1482.3,51,Stuttgart (Germany),1663
+ITA,1951,1517.9,20,Juventus FC (Italy),1711
+POR,1951,1447.7,14,Sporting CP (Portugal),1699
+ENG,1952,1481.6,22,Arsenal FC (England),1578
+ESP,1952,1476.4,16,FC Barcelona (Spain),1627
+FRA,1952,1499.3,17,Reims (France),1602
+GER,1952,1482.3,51,1 FC Kaiserslautern (Germany),1662
+ITA,1952,1528.7,18,Juventus FC (Italy),1671
+POR,1952,1447.7,14,Sporting CP (Portugal),1706
+ENG,1953,1481.6,22,Wolverhampton Wanderers (England),1572
+ESP,1953,1476.4,16,Real Madrid (Spain),1573
+FRA,1953,1494.1,18,Reims (France),1608
+GER,1953,1484.0,50,1 FC Kaiserslautern (Germany),1703
+ITA,1953,1528.7,18,Juventus FC (Italy),1690
+POR,1953,1447.7,14,Sporting CP (Portugal),1715
+ENG,1954,1481.6,22,Chelsea (England),1554
+ESP,1954,1476.9,16,Real Madrid (Spain),1639
+FRA,1954,1497.5,17,Reims (France),1599
+GER,1954,1482.2,51,1 FC Kaiserslautern (Germany),1696
+ITA,1954,1528.7,18,Milan (Italy),1653
+POR,1954,1447.3,14,Sporting CP (Portugal),1666
+ENG,1955,1482.3,22,Manchester United (England),1615
+ESP,1955,1477.6,16,FC Barcelona (Spain),1644
+FRA,1955,1499.1,17,Saint-Étienne (France),1556
+GER,1955,1482.0,51,1 FC Kaiserslautern (Germany),1716
+ITA,1955,1528.9,18,Acf Fiorentina (Italy),1666
+POR,1955,1446.4,14,Benfica (Portugal),1655
+ENG,1956,1483.4,22,Manchester United (England),1651
+ESP,1956,1480.9,16,Real Madrid (Spain),1662
+FRA,1956,1498.1,17,Saint-Étienne (France),1615
+GER,1956,1481.8,51,1 FC Kaiserslautern (Germany),1690
+ITA,1956,1528.5,18,Milan (Italy),1646
+NED,1956,1499.1,17,Ajax (Netherlands),1610
+POR,1956,1445.1,14,Benfica (Portugal),1662
+ENG,1957,1484.2,22,Wolverhampton Wanderers (England),1629
+ESP,1957,1482.3,16,Real Madrid (Spain),1674
+FRA,1957,1497.3,17,Reims (France),1609
+GER,1957,1481.6,51,1 FC Kaiserslautern (Germany),1646
+ITA,1957,1529.3,18,Juventus FC (Italy),1631
+NED,1957,1495.2,18,SC Enschede Alt (Netherlands),1593
+POR,1957,1444.1,14,Porto (Portugal),1656
+ENG,1958,1485.5,22,Wolverhampton Wanderers (England),1658
+ESP,1958,1485.2,16,FC Barcelona (Spain),1689
+FRA,1958,1490.4,19,Nice (France),1606
+GER,1958,1481.6,51,Eintracht Frankfurt (Germany),1715
+ITA,1958,1528.3,18,Acf Fiorentina (Italy),1656
+NED,1958,1494.2,18,Sparta Rotterdam (Netherlands),1606
+POR,1958,1442.5,14,Porto (Portugal),1657
+ENG,1959,1485.8,22,Wolverhampton Wanderers (England),1599
+ESP,1959,1488.7,16,Real Madrid (Spain),1723
+FRA,1959,1490.1,19,Reims (France),1669
+GER,1959,1481.8,51,Eintracht Frankfurt (Germany),1651
+ITA,1959,1527.5,18,Juventus FC (Italy),1698
+NED,1959,1493.8,18,Feyenoord (Netherlands),1631
+POR,1959,1441.5,14,Benfica (Portugal),1685
+ENG,1960,1488.7,22,Tottenham Hotspur (England),1628
+ESP,1960,1488.4,16,Real Madrid (Spain),1749
+FRA,1960,1490.8,19,Reims (France),1634
+GER,1960,1481.8,51,1 FC Nuernberg (Germany),1679
+ITA,1960,1526.0,18,Juventus FC (Italy),1689
+NED,1960,1492.9,18,Feyenoord (Netherlands),1675
+POR,1960,1442.1,14,Benfica (Portugal),1741
+ENG,1961,1488.2,22,Tottenham Hotspur (England),1603
+ESP,1961,1495.1,16,Real Madrid (Spain),1696
+FRA,1961,1489.0,19,Reims (France),1605
+GER,1961,1462.0,65,1 FC Nuernberg (Germany),1683
+ITA,1961,1526.6,18,Milan (Italy),1705
+NED,1961,1492.7,18,Feyenoord (Netherlands),1656
+POR,1961,1441.5,14,Benfica (Portugal),1680
+ENG,1962,1489.2,22,Everton (England),1626
+ESP,1962,1497.6,16,Real Madrid (Spain),1714
+FRA,1962,1488.7,19,Monaco (France),1598
+GER,1962,1461.8,65,1 FC Nuernberg (Germany),1665
+ITA,1962,1528.4,18,Milan (Italy),1672
+NED,1962,1499.5,16,PSV (Netherlands),1637
+POR,1962,1440.2,14,Benfica (Portugal),1731
+ENG,1963,1488.7,22,Everton (England),1588
+ESP,1963,1502.6,16,Real Madrid (Spain),1727
+FRA,1963,1494.5,17,Monaco (France),1571
+GER,1963,1567.8,16,1 FC Koeln (Germany),1705
+ITA,1963,1531.3,18,Inter (Italy),1759
+NED,1963,1500.0,16,PSV (Netherlands),1634
+POR,1963,1438.2,14,Benfica (Portugal),1756
+ENG,1964,1492.4,22,Manchester United (England),1627
+ESP,1964,1504.4,16,Real Madrid (Spain),1735
+FRA,1964,1493.7,18,Nantes (France),1555
+GER,1964,1565.5,16,1 FC Koeln (Germany),1676
+ITA,1964,1532.0,18,Inter (Italy),1768
+NED,1964,1500.8,16,Feyenoord (Netherlands),1648
+POR,1964,1437.5,14,Benfica (Portugal),1743
+ENG,1965,1496.4,22,Liverpool (England),1630
+ESP,1965,1508.9,16,Real Madrid (Spain),1708
+FRA,1965,1482.1,20,Nantes (France),1633
+GER,1965,1554.9,18,Werder Bremen (Germany),1669
+ITA,1965,1530.3,18,Inter (Italy),1717
+NED,1965,1501.1,16,Feyenoord (Netherlands),1670
+POR,1965,1436.2,14,Benfica (Portugal),1703
+ENG,1966,1498.9,22,Manchester United (England),1644
+ESP,1966,1507.9,16,Real Madrid (Spain),1698
+FRA,1966,1480.5,20,Saint-Étienne (France),1604
+GER,1966,1554.9,18,TSV 1860 Muenchen (Germany),1660
+ITA,1966,1532.5,18,Inter (Italy),1687
+NED,1966,1490.7,18,Ajax (Netherlands),1697
+POR,1966,1433.0,14,Benfica (Portugal),1695
+ENG,1967,1501.6,22,Manchester United (England),1636
+ESP,1967,1508.1,16,Real Madrid (Spain),1661
+FRA,1967,1480.4,20,Saint-Étienne (France),1642
+GER,1967,1553.0,18,Werder Bremen (Germany),1640
+ITA,1967,1545.7,16,Milan (Italy),1657
+NED,1967,1490.2,18,Ajax (Netherlands),1740
+POR,1967,1432.5,14,Benfica (Portugal),1685
+ENG,1968,1505.0,22,Leeds United (England),1689
+ESP,1968,1509.7,16,Real Madrid (Spain),1685
+FRA,1968,1480.5,22,Saint-Étienne (France),1670
+GER,1968,1552.5,18,Bayern München (Germany),1635
+ITA,1968,1544.6,16,Acf Fiorentina (Italy),1677
+NED,1968,1489.3,18,Ajax (Netherlands),1730
+POR,1968,1433.9,14,Benfica (Portugal),1659
+ENG,1969,1509.8,22,Everton (England),1685
+ESP,1969,1508.9,16,Atlético Madrid (Spain),1600
+FRA,1969,1493.6,18,Saint-Étienne (France),1685
+GER,1969,1554.3,18,Bayern München (Germany),1672
+ITA,1969,1546.4,16,Cagliari (Italy),1674
+NED,1969,1487.4,18,Ajax (Netherlands),1746
+POR,1969,1434.7,14,Benfica (Portugal),1646
+ENG,1970,1515.0,22,Leeds United (England),1696
+ESP,1970,1509.5,16,Atlético Madrid (Spain),1639
+FRA,1970,1492.3,20,Saint-Étienne (France),1636
+GER,1970,1557.3,18,Borussia M'gladbach (Germany),1714
+ITA,1970,1548.5,16,Inter (Italy),1696
+NED,1970,1487.7,18,Feyenoord (Netherlands),1752
+POR,1970,1435.3,14,Benfica (Portugal),1661
+ENG,1971,1521.1,22,Leeds United (England),1662
+ESP,1971,1495.3,18,Real Madrid (Spain),1625
+FRA,1971,1491.3,20,Olympique Marseille (France),1646
+GER,1971,1558.5,18,Bayern München (Germany),1750
+ITA,1971,1547.0,16,Juventus FC (Italy),1675
+NED,1971,1488.9,18,Ajax (Netherlands),1833
+POR,1971,1424.8,16,Benfica (Portugal),1727
+ENG,1972,1523.8,22,Liverpool (England),1683
+ESP,1972,1494.5,18,Atlético Madrid (Spain),1626
+FRA,1972,1488.3,20,Nantes (France),1617
+GER,1972,1561.1,18,Bayern München (Germany),1778
+ITA,1972,1542.7,16,Juventus FC (Italy),1706
+NED,1972,1488.2,18,Ajax (Netherlands),1858
+POR,1972,1425.5,16,Benfica (Portugal),1763
+ENG,1973,1528.3,22,Leeds United (England),1660
+ESP,1973,1495.3,18,FC Barcelona (Spain),1642
+FRA,1973,1488.4,20,Saint-Étienne (France),1630
+GER,1973,1561.1,18,Bayern München (Germany),1749
+ITA,1973,1541.6,16,Juventus FC (Italy),1679
+NED,1973,1487.2,18,Ajax (Netherlands),1776
+POR,1973,1424.2,16,Benfica (Portugal),1716
+ENG,1974,1531.2,22,Derby County (England),1629
+ESP,1974,1494.7,18,Real Madrid (Spain),1601
+FRA,1974,1488.2,20,Saint-Étienne (France),1617
+GER,1974,1566.3,18,Borussia M'gladbach (Germany),1770
+ITA,1974,1539.7,16,Juventus FC (Italy),1675
+NED,1974,1485.9,18,Feyenoord (Netherlands),1732
+POR,1974,1421.6,16,Benfica (Portugal),1706
+ENG,1975,1532.4,22,Liverpool (England),1699
+ESP,1975,1493.8,18,Real Madrid (Spain),1615
+FRA,1975,1488.6,20,Saint-Étienne (France),1624
+GER,1975,1568.5,18,Borussia M'gladbach (Germany),1711
+ITA,1975,1535.1,16,Juventus FC (Italy),1667
+NED,1975,1491.2,17,Feyenoord (Netherlands),1708
+POR,1975,1422.1,16,Benfica (Portugal),1685
+ENG,1976,1534.1,22,Liverpool (England),1685
+ESP,1976,1495.6,18,FC Barcelona (Spain),1604
+FRA,1976,1489.3,20,Nantes (France),1644
+GER,1976,1569.0,18,Borussia M'gladbach (Germany),1668
+ITA,1976,1533.9,16,Juventus FC (Italy),1740
+NED,1976,1489.3,17,Ajax (Netherlands),1680
+POR,1976,1420.3,16,Benfica (Portugal),1699
+ENG,1977,1536.4,22,Liverpool (England),1702
+ESP,1977,1496.8,18,FC Barcelona (Spain),1588
+FRA,1977,1491.3,20,Nantes (France),1634
+GER,1977,1568.0,18,Borussia M'gladbach (Germany),1715
+ITA,1977,1528.5,16,Juventus FC (Italy),1708
+NED,1977,1487.4,18,Ajax (Netherlands),1677
+POR,1977,1417.7,16,Benfica (Portugal),1691
+ENG,1978,1539.2,22,Liverpool (England),1753
+ESP,1978,1497.6,18,Real Madrid (Spain),1616
+FRA,1978,1489.3,20,Nantes (France),1651
+GER,1978,1573.2,18,Hamburger SV (Germany),1674
+ITA,1978,1528.1,16,Juventus FC (Italy),1653
+NED,1978,1485.4,18,Ajax (Netherlands),1698
+POR,1978,1416.2,16,Benfica (Portugal),1688
+ENG,1979,1538.1,22,Liverpool (England),1713
+ESP,1979,1497.2,18,Real Madrid (Spain),1675
+FRA,1979,1488.5,20,Nantes (France),1676
+GER,1979,1578.4,18,Bayern München (Germany),1705
+ITA,1979,1526.3,16,Juventus FC (Italy),1648
+NED,1979,1486.4,18,Ajax (Netherlands),1662
+POR,1979,1415.7,16,Porto (Portugal),1682
+ENG,1980,1538.6,22,Liverpool (England),1667
+ESP,1980,1497.5,18,Real Madrid (Spain),1647
+FRA,1980,1489.8,20,Saint-Étienne (France),1664
+GER,1980,1576.9,18,Bayern München (Germany),1762
+ITA,1980,1525.1,16,Juventus FC (Italy),1671
+NED,1980,1492.7,17,AZ (Netherlands),1713
+POR,1980,1413.8,16,Porto (Portugal),1668
+ENG,1981,1539.5,22,Liverpool (England),1721
+ESP,1981,1498.1,18,Real Sociedad (Spain),1629
+FRA,1981,1489.1,20,Saint-Étienne (France),1649
+GER,1981,1571.3,18,Bayern München (Germany),1684
+ITA,1981,1523.8,16,Juventus FC (Italy),1694
+NED,1981,1485.9,18,Ajax (Netherlands),1729
+POR,1981,1415.2,16,Benfica (Portugal),1638
+ENG,1982,1537.2,22,Liverpool (England),1665
+ESP,1982,1500.1,18,Real Madrid (Spain),1636
+FRA,1982,1487.9,20,Nantes (France),1644
+GER,1982,1571.9,18,Hamburger SV (Germany),1742
+ITA,1982,1523.9,16,Juventus FC (Italy),1674
+NED,1982,1483.0,18,Ajax (Netherlands),1750
+POR,1982,1416.8,16,Benfica (Portugal),1677
+ENG,1983,1543.5,22,Liverpool (England),1698
+ESP,1983,1497.7,18,Real Madrid (Spain),1650
+FRA,1983,1487.3,20,Monaco (France),1620
+GER,1983,1569.4,18,Hamburger SV (Germany),1730
+ITA,1983,1524.1,16,Juventus FC (Italy),1679
+NED,1983,1482.3,18,Feyenoord (Netherlands),1697
+POR,1983,1416.7,16,Benfica (Portugal),1677
+ENG,1984,1544.6,22,Liverpool (England),1694
+ESP,1984,1496.2,18,FC Barcelona (Spain),1673
+FRA,1984,1489.8,19,Girondins Bordeaux (France),1654
+GER,1984,1570.0,18,Bayern München (Germany),1725
+ITA,1984,1527.4,16,Juventus FC (Italy),1651
+NED,1984,1479.3,18,Ajax (Netherlands),1688
+POR,1984,1415.9,16,Porto (Portugal),1716
+ENG,1985,1544.6,22,Liverpool (England),1723
+ESP,1985,1497.0,18,Real Madrid (Spain),1654
+FRA,1985,1484.6,20,Nantes (France),1627
+GER,1985,1570.6,18,Bayern München (Germany),1738
+ITA,1985,1528.1,16,Juventus FC (Italy),1673
+NED,1985,1479.6,18,PSV (Netherlands),1710
+POR,1985,1416.4,16,Porto (Portugal),1707
+ENG,1986,1544.6,22,Everton (England),1719
+ESP,1986,1496.7,18,Real Madrid (Spain),1699
+FRA,1986,1484.7,20,Girondins Bordeaux (France),1620
+GER,1986,1571.9,18,Bayern München (Germany),1762
+ITA,1986,1530.0,16,Juventus FC (Italy),1653
+NED,1986,1478.9,18,PSV (Netherlands),1748
+POR,1986,1419.2,16,Porto (Portugal),1697
+ENG,1987,1549.2,21,Liverpool (England),1727
+ESP,1987,1491.8,20,Real Madrid (Spain),1736
+FRA,1987,1486.5,20,Girondins Bordeaux (France),1592
+GER,1987,1571.2,18,Bayern München (Germany),1738
+ITA,1987,1530.0,16,Milan (Italy),1655
+NED,1987,1478.4,18,PSV (Netherlands),1744
+POR,1987,1437.8,20,Porto (Portugal),1723
+ENG,1988,1554.1,20,Liverpool (England),1734
+ESP,1988,1492.5,20,Real Madrid (Spain),1747
+FRA,1988,1485.3,20,Monaco (France),1590
+GER,1988,1570.4,18,Bayern München (Germany),1727
+ITA,1988,1528.1,18,Inter (Italy),1713
+NED,1988,1476.4,18,PSV (Netherlands),1709
+POR,1988,1438.9,20,Benfica (Portugal),1670
+ENG,1989,1550.0,21,Liverpool (England),1736
+ESP,1989,1493.8,20,Real Madrid (Spain),1755
+FRA,1989,1487.8,20,Olympique Marseille (France),1631
+GER,1989,1572.5,18,Bayern München (Germany),1745
+ITA,1989,1533.1,18,Milan (Italy),1721
+NED,1989,1474.3,18,PSV (Netherlands),1652
+POR,1989,1448.5,18,Porto (Portugal),1710
+ENG,1990,1554.8,20,Arsenal FC (England),1722
+ESP,1990,1493.3,20,Real Madrid (Spain),1647
+FRA,1990,1489.6,20,Olympique Marseille (France),1666
+GER,1990,1574.0,18,Bayern München (Germany),1719
+ITA,1990,1541.0,18,Sampdoria (Italy),1681
+NED,1990,1474.2,18,Ajax (Netherlands),1670
+POR,1990,1435.3,20,Porto (Portugal),1740
+ENG,1991,1541.9,22,Arsenal FC (England),1675
+ESP,1991,1495.9,20,FC Barcelona (Spain),1681
+FRA,1991,1489.5,20,Olympique Marseille (France),1685
+GER,1991,1561.7,20,Stuttgart (Germany),1675
+ITA,1991,1546.4,18,Milan (Italy),1747
+NED,1991,1474.3,18,Ajax (Netherlands),1725
+POR,1991,1441.9,18,Porto (Portugal),1732
+ENG,1992,1541.2,22,Manchester United (England),1690
+ESP,1992,1495.7,20,FC Barcelona (Spain),1678
+FRA,1992,1493.7,20,Olympique Marseille (France),1696
+GER,1992,1570.5,18,Werder Bremen (Germany),1674
+ITA,1992,1552.2,18,Milan (Italy),1752
+NED,1992,1473.2,18,Ajax (Netherlands),1697
+POR,1992,1442.9,18,Porto (Portugal),1708
+ENG,1993,1541.4,22,Manchester United (England),1723
+ESP,1993,1498.2,20,FC Barcelona (Spain),1717
+FRA,1993,1495.1,20,PSG (France),1667
+GER,1993,1571.0,18,Bayern München (Germany),1671
+ITA,1993,1557.7,18,Milan (Italy),1752
+NED,1993,1470.0,18,Ajax (Netherlands),1693
+POR,1993,1433.1,21,Porto (Portugal),1694
+ENG,1994,1540.4,22,Manchester United (England),1713
+ESP,1994,1497.2,20,Real Madrid (Spain),1630
+FRA,1994,1498.5,20,Nantes (France),1635
+GER,1994,1572.5,18,Borussia Dortmund (Germany),1683
+ITA,1994,1563.3,18,Juventus FC (Italy),1719
+NED,1994,1472.1,18,Ajax (Netherlands),1783
+POR,1994,1443.9,18,Porto (Portugal),1754
+ENG,1995,1547.7,20,Manchester United (England),1728
+ESP,1995,1486.0,22,FC Barcelona (Spain),1636
+FRA,1995,1505.6,20,Auxerre (France),1612
+GER,1995,1571.8,18,Borussia Dortmund (Germany),1697
+ITA,1995,1562.3,18,Milan (Italy),1739
+NED,1995,1473.6,18,Ajax (Netherlands),1782
+POR,1995,1441.4,18,Porto (Portugal),1726
+ENG,1996,1543.9,20,Manchester United (England),1698
+ESP,1996,1490.9,22,FC Barcelona (Spain),1675
+FRA,1996,1507.9,20,Monaco (France),1687
+GER,1996,1578.5,18,Bayern München (Germany),1727
+ITA,1996,1564.7,18,Juventus FC (Italy),1734
+NED,1996,1471.3,18,PSV (Netherlands),1673
+POR,1996,1442.7,18,Porto (Portugal),1742
+ENG,1997,1544.3,20,Manchester United (England),1708
+ESP,1997,1503.2,20,Real Madrid (Spain),1628
+FRA,1997,1525.7,18,Monaco (France),1649
+GER,1997,1582.8,18,Bayern München (Germany),1711
+ITA,1997,1566.4,18,Juventus FC (Italy),1748
+NED,1997,1468.8,18,Ajax (Netherlands),1699
+POR,1997,1440.2,18,Porto (Portugal),1670
+ENG,1998,1544.9,20,Manchester United (England),1754
+ESP,1998,1512.8,20,FC Barcelona (Spain),1670
+FRA,1998,1529.0,18,Girondins Bordeaux (France),1660
+GER,1998,1582.3,18,Bayern München (Germany),1763
+ITA,1998,1569.5,18,Lazio (Italy),1700
+NED,1998,1466.8,18,Feyenoord (Netherlands),1652
+POR,1998,1436.7,18,Porto (Portugal),1672
+ENG,1999,1549.7,20,Manchester United (England),1790
+ESP,1999,1529.5,20,Valencia (Spain),1651
+FRA,1999,1532.0,18,Monaco (France),1639
+GER,1999,1576.5,18,Bayern München (Germany),1765
+ITA,1999,1575.0,18,Lazio (Italy),1752
+NED,1999,1462.8,18,PSV (Netherlands),1673
+POR,1999,1436.9,18,Porto (Portugal),1633
+ENG,2000,1552.0,20,Manchester United (England),1716
+ESP,2000,1543.5,20,Real Madrid (Spain),1697
+FRA,2000,1536.1,18,Olympique Lyon (France),1684
+GER,2000,1576.0,18,Bayern München (Germany),1758
+ITA,2000,1571.6,18,Juventus FC (Italy),1741
+NED,2000,1459.8,18,PSV (Netherlands),1709
+POR,2000,1435.9,18,Porto (Portugal),1633
+ENG,2001,1553.3,20,Arsenal FC (England),1750
+ESP,2001,1551.0,20,Real Madrid (Spain),1704
+FRA,2001,1538.3,18,Olympique Lyon (France),1658
+GER,2001,1577.8,18,Bayern München (Germany),1762
+ITA,2001,1571.0,18,Juventus FC (Italy),1746
+NED,2001,1465.6,18,PSV (Netherlands),1667
+POR,2001,1437.4,18,Sporting CP (Portugal),1632
+ENG,2002,1556.8,20,Manchester United (England),1784
+ESP,2002,1563.6,20,Real Madrid (Spain),1738
+FRA,2002,1533.0,20,Olympique Lyon (France),1638
+GER,2002,1575.0,18,Bayern München (Germany),1742
+ITA,2002,1573.2,18,Juventus FC (Italy),1737
+NED,2002,1465.0,18,PSV (Netherlands),1710
+POR,2002,1437.8,18,Porto (Portugal),1691
+ENG,2003,1561.2,20,Arsenal FC (England),1776
+ESP,2003,1572.7,20,Valencia (Spain),1719
+FRA,2003,1541.7,20,Olympique Lyon (France),1701
+GER,2003,1572.5,18,Bayern München (Germany),1721
+ITA,2003,1569.2,18,Milan (Italy),1760
+NED,2003,1462.0,18,Ajax (Netherlands),1684
+POR,2003,1442.1,18,Porto (Portugal),1741
+ENG,2004,1567.8,20,Chelsea (England),1783
+ESP,2004,1576.1,20,FC Barcelona (Spain),1743
+FRA,2004,1545.1,20,Olympique Lyon (France),1739
+GER,2004,1573.2,18,Bayern München (Germany),1773
+ITA,2004,1562.1,20,Milan (Italy),1770
+NED,2004,1464.2,18,PSV (Netherlands),1755
+POR,2004,1443.5,18,Porto (Portugal),1630
+ENG,2005,1570.1,20,Chelsea (England),1781
+ESP,2005,1581.5,20,FC Barcelona (Spain),1796
+FRA,2005,1550.2,20,Olympique Lyon (France),1765
+GER,2005,1571.9,18,Bayern München (Germany),1765
+ITA,2005,1566.0,20,Milan (Italy),1815
+NED,2005,1464.2,18,PSV (Netherlands),1744
+POR,2005,1445.1,18,Porto (Portugal),1654
+ENG,2006,1578.6,20,Chelsea (England),1806
+ESP,2006,1593.7,20,FC Barcelona (Spain),1763
+FRA,2006,1552.4,20,Olympique Lyon (France),1737
+GER,2006,1568.8,18,Bayern München (Germany),1697
+ITA,2006,1568.1,20,Inter (Italy),1799
+NED,2006,1462.4,18,PSV (Netherlands),1686
+POR,2006,1455.4,16,Porto (Portugal),1668
+ENG,2007,1589.1,20,Manchester United (England),1844
+ESP,2007,1600.2,20,Real Madrid (Spain),1756
+FRA,2007,1550.7,20,Olympique Lyon (France),1725
+GER,2007,1570.9,18,Bayern München (Germany),1732
+ITA,2007,1571.5,20,Inter (Italy),1779
+NED,2007,1460.5,18,PSV (Netherlands),1671
+POR,2007,1457.2,16,Porto (Portugal),1699
+ENG,2008,1593.7,20,Manchester United (England),1861
+ESP,2008,1604.0,20,FC Barcelona (Spain),1796
+FRA,2008,1553.7,20,Girondins Bordeaux (France),1712
+GER,2008,1572.2,18,Bayern München (Germany),1747
+ITA,2008,1573.8,20,Inter (Italy),1758
+NED,2008,1459.8,18,Ajax (Netherlands),1627
+POR,2008,1456.4,16,Porto (Portugal),1721
+ENG,2009,1594.5,20,Manchester United (England),1843
+ESP,2009,1601.7,20,FC Barcelona (Spain),1877
+FRA,2009,1559.1,20,Olympique Marseille (France),1713
+GER,2009,1576.9,18,Bayern München (Germany),1756
+ITA,2009,1577.9,20,Inter (Italy),1809
+NED,2009,1461.6,18,Ajax (Netherlands),1690
+POR,2009,1464.7,16,Porto (Portugal),1725
+ENG,2010,1599.1,20,Manchester United (England),1838
+ESP,2010,1606.4,20,FC Barcelona (Spain),1914
+FRA,2010,1559.2,20,Lille (France),1703
+GER,2010,1582.0,18,Bayern München (Germany),1752
+ITA,2010,1570.4,20,Inter (Italy),1737
+NED,2010,1462.1,18,Ajax (Netherlands),1675
+POR,2010,1471.5,16,Porto (Portugal),1824
+ENG,2011,1600.9,20,Manchester United (England),1794
+ESP,2011,1611.9,20,Real Madrid (Spain),1926
+FRA,2011,1558.6,20,Lille (France),1700
+GER,2011,1585.7,18,Bayern München (Germany),1792
+ITA,2011,1572.0,20,Milan (Italy),1743
+NED,2011,1468.1,18,Ajax (Netherlands),1705
+POR,2011,1472.4,16,Porto (Portugal),1787
+ENG,2012,1602.4,20,Manchester United (England),1802
+ESP,2012,1613.5,20,FC Barcelona (Spain),1893
+FRA,2012,1559.5,20,PSG (France),1772
+GER,2012,1592.1,18,Bayern München (Germany),1911
+ITA,2012,1571.7,20,Juventus FC (Italy),1775
+NED,2012,1462.0,18,Ajax (Netherlands),1710
+POR,2012,1473.6,16,Porto (Portugal),1810
+ENG,2013,1607.3,20,Manchester City (England),1820
+ESP,2013,1624.4,20,Real Madrid (Spain),1899
+FRA,2013,1555.1,20,PSG (France),1804
+GER,2013,1595.2,18,Bayern München (Germany),1910
+ITA,2013,1574.5,20,Juventus FC (Italy),1853
+NED,2013,1461.1,18,Ajax (Netherlands),1673
+POR,2013,1473.4,16,Benfica (Portugal),1795
+ENG,2014,1608.2,20,Chelsea (England),1822
+ESP,2014,1628.9,20,FC Barcelona (Spain),1937
+FRA,2014,1556.4,20,PSG (France),1798
+GER,2014,1599.3,18,Bayern München (Germany),1868
+ITA,2014,1579.2,20,Juventus FC (Italy),1841
+NED,2014,1461.1,18,PSV (Netherlands),1665
+POR,2014,1458.7,18,Porto (Portugal),1762
+ENG,2015,1608.5,20,Manchester City (England),1743
+ESP,2015,1632.0,20,FC Barcelona (Spain),1919
+FRA,2015,1553.5,20,PSG (France),1835
+GER,2015,1604.4,18,Bayern München (Germany),1910
+ITA,2015,1580.9,20,Juventus FC (Italy),1851
+NED,2015,1460.5,18,PSV (Netherlands),1732
+POR,2015,1459.3,18,Benfica (Portugal),1792
+ENG,2016,1610.6,20,Chelsea (England),1805
+ESP,2016,1635.8,20,Real Madrid (Spain),1955
+FRA,2016,1557.8,20,PSG (France),1822
+GER,2016,1607.7,18,Bayern München (Germany),1890
+ITA,2016,1582.0,20,Juventus FC (Italy),1877
+NED,2016,1455.8,18,Ajax (Netherlands),1698
+POR,2016,1457.7,18,Benfica (Portugal),1765
+ENG,2017,1614.9,20,Manchester City (England),1852
+ESP,2017,1636.2,20,FC Barcelona (Spain),1923
+FRA,2017,1554.9,20,PSG (France),1822
+GER,2017,1603.4,18,Bayern München (Germany),1893
+ITA,2017,1584.4,20,Juventus FC (Italy),1897
+NED,2017,1453.7,18,PSV (Netherlands),1702
+POR,2017,1456.9,18,Porto (Portugal),1738
+ENG,2018,1622.8,20,Manchester City (England),1908
+ESP,2018,1641.2,20,FC Barcelona (Spain),1924
+FRA,2018,1553.0,20,PSG (France),1801
+GER,2018,1609.4,18,Bayern München (Germany),1872
+ITA,2018,1580.3,20,Juventus FC (Italy),1833
+NED,2018,1455.3,18,Ajax (Netherlands),1774
+POR,2018,1459.4,18,Porto (Portugal),1770
+ENG,2019,1624.8,20,Liverpool (England),1923
+ESP,2019,1643.7,20,FC Barcelona (Spain),1885
+FRA,2019,1553.3,20,PSG (France),1859
+GER,2019,1616.0,18,Bayern München (Germany),1946
+ITA,2019,1581.5,20,Juventus FC (Italy),1854
+NED,2019,1456.6,18,Ajax (Netherlands),1724
+POR,2019,1459.1,18,Porto (Portugal),1717
+ENG,2020,1616.9,23,Manchester City (England),1886
+ESP,2020,1628.6,23,Real Madrid (Spain),1860
+FRA,2020,1549.5,20,PSG (France),1796
+GER,2020,1617.7,18,Bayern München (Germany),1921
+ITA,2020,1574.8,23,Inter (Italy),1823
+NED,2020,1460.4,18,Ajax (Netherlands),1773
+POR,2020,1468.3,20,Porto (Portugal),1760
+ENG,2021,1638.4,20,Manchester City (England),1910
+ESP,2021,1640.3,20,Real Madrid (Spain),1884
+FRA,2021,1558.3,20,PSG (France),1789
+GER,2021,1619.7,18,Bayern München (Germany),1880
+ITA,2021,1596.4,20,Inter (Italy),1824
+NED,2021,1468.1,18,Ajax (Netherlands),1789
+POR,2021,1481.6,18,Porto (Portugal),1786
+ENG,2022,1648.9,20,Manchester City (England),1929
+ESP,2022,1639.5,20,Real Madrid (Spain),1838
+FRA,2022,1558.7,20,PSG (France),1765
+GER,2022,1623.1,18,Bayern München (Germany),1869
+ITA,2022,1600.3,20,Napoli (Italy),1816
+NED,2022,1470.6,18,PSV (Netherlands),1719
+POR,2022,1477.4,19,Porto (Portugal),1798
+ENG,2023,1649.0,20,Manchester City (England),1958
+ESP,2023,1641.5,20,Real Madrid (Spain),1937
+FRA,2023,1582.3,18,PSG (France),1783
+GER,2023,1627.1,18,Bayer Leverkusen (Germany),1842
+ITA,2023,1607.2,20,Inter (Italy),1854
+NED,2023,1466.5,18,PSV (Netherlands),1773
+POR,2023,1482.7,18,Sporting CP (Portugal),1770
+ENG,2024,1661.4,20,Liverpool (England),1859
+ESP,2024,1640.7,20,Real Madrid (Spain),1877
+FRA,2024,1585.4,18,PSG (France),1865
+GER,2024,1626.4,18,Bayern München (Germany),1866
+ITA,2024,1611.7,20,Inter (Italy),1863
+NED,2024,1470.1,18,PSV (Netherlands),1754
+POR,2024,1483.3,18,Benfica (Portugal),1760
+ENG,2025,1662.0,20,Liverpool (England),1896
+ESP,2025,1640.8,20,Real Madrid (Spain),1895
+FRA,2025,1585.8,18,PSG (France),1867
+GER,2025,1627.8,18,Bayern München (Germany),1885
+ITA,2025,1611.7,20,Inter (Italy),1846
+NED,2025,1470.6,18,PSV (Netherlands),1729
+POR,2025,1484.2,18,Sporting CP (Portugal),1761

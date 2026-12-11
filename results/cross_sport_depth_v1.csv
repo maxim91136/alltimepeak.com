@@ -1,0 +1,111 @@
+rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,rank_unweighted_all_fields
+1,1,Michael Phelps,"Swimming, men",2.77,1.0,33600000,35000000,1,2,1
+2,1,Katie Ledecky,"Swimming, women",2.57,1.0,33600000,35000000,2,4,2
+3,1,Wayne Gretzky,"Ice hockey, skaters",2.31,0.91,1550000,1779911,2,9,3
+4,1,Bobby Orr,"Ice hockey, defencemen",2.16,0.91,1550000,1779911,2,8,4
+5,1,Lionel Messi,Football,1.88,1.057,265000000,265000000,1,68,9
+6,2,Mathias Gidsel,Handball,1.78,0.996,27000000,30000000,5,10,8
+7,2,Novak Djokovic,"Tennis, men",1.59,1.031,87000000,106000000,3,16,13
+8,1,Garry Kasparov,Chess,1.56,1.079,352234,600000000,1,24,16
+9,2,Magnus Carlsen,Chess,1.55,1.079,352234,600000000,4,106,18
+10,2,Steffi Graf,"Tennis, women",1.48,1.031,87000000,106000000,6,19,17
+11,2,LeBron James,Basketball,1.48,1.079,450000000,610000000,4,12,25
+12,2,Kareem Abdul-Jabbar,Basketball,1.47,1.079,450000000,610000000,9,106,26
+13,2,Dominik Hasek,"Ice hockey, goalkeepers",1.4,0.91,1550000,1779911,8,17,14
+14,2,Robert Lewandowski,Football,1.4,1.057,265000000,265000000,7,106,27
+15,2,Anatoly Karpov,Chess,1.31,1.079,352234,600000000,12,63,29
+16,1,Michael Jordan,Basketball,1.24,1.079,450000000,610000000,2,18,32
+17,2,Roger Federer,"Tennis, men",1.21,1.031,87000000,106000000,9,20,31
+18,2,Mikkel Hansen,Handball,1.18,0.996,27000000,30000000,10,19,30
+19,2,Jacques Plante,"Ice hockey, goalkeepers",1.11,0.91,1550000,1779911,14,25,28
+20,2,Chris Evert,"Tennis, women",1.05,1.031,87000000,106000000,14,23,36
+21,2,Sarah Sjöström,"Swimming, women",1.02,1.0,33600000,35000000,13,103,35
+22,3,Martina Navratilova,"Tennis, women",0.98,1.031,87000000,106000000,17,39,37
+23,2,Paul Coffey,"Ice hockey, defencemen",0.98,0.91,1550000,1779911,16,27,33
+24,2,Serena Williams,"Tennis, women",0.97,1.031,87000000,106000000,5,26,38
+25,3,Ken Dryden,"Ice hockey, goalkeepers",0.95,0.91,1550000,1779911,19,28,34
+26,3,Nikola Karabatić,Handball,0.88,0.996,27000000,30000000,18,27,40
+27,3,Mario Lemieux,"Ice hockey, skaters",0.78,0.91,1550000,1779911,20,37,41
+28,2,Cristiano Ronaldo,Football,0.78,1.057,265000000,265000000,6,100,45
+29,3,Ivano Balić,Handball,0.73,0.996,27000000,30000000,23,30,44
+30,3,Bill Durnan,"Ice hockey, goalkeepers",0.65,0.91,1550000,1779911,26,35,46
+31,3,"Fischer, Robert James",Chess,0.59,1.079,352234,600000000,25,54,51
+32,3,Bjorn Borg,"Tennis, men",0.51,1.031,87000000,106000000,26,67,58
+33,3,Sun Yang,"Swimming, men",0.49,1.0,33600000,35000000,25,84,59
+34,3,Shaquille O'Neal,Basketball,0.48,1.079,450000000,610000000,28,102,60
+35,3,Pete Sampras,"Tennis, men",0.43,1.031,87000000,106000000,20,45,62
+36,3,Rafael Nadal,"Tennis, men",0.35,1.031,87000000,106000000,29,54,63
+37,3,Margaret Court,"Tennis, women",0.27,1.031,87000000,106000000,29,82,67
+38,3,Gordie Howe,"Ice hockey, skaters",0.26,0.91,1550000,1779911,27,43,65
+39,3,Katinka Hosszú,"Swimming, women",0.25,1.0,33600000,35000000,27,91,68
+40,3,Red Kelly,"Ice hockey, defencemen",0.25,0.91,1550000,1779911,29,44,66
+41,2,Kylian Mbappé,Football,0.24,1.057,265000000,265000000,10,109,69
+42,3,Harry Kane,Football,0.21,1.057,265000000,265000000,30,110,71
+43,3,Ivan Lendl,"Tennis, men",0.19,1.031,87000000,106000000,32,75,72
+44,3,Caeleb Dressel,"Swimming, men",0.14,1.0,33600000,35000000,31,86,74
+45,3,Patrick Roy,"Ice hockey, goalkeepers",0.13,0.91,1550000,1779911,39,76,73
+46,3,Connor McDavid,"Ice hockey, skaters",0.11,0.91,1550000,1779911,32,54,76
+47,3,Oscar Robertson,Basketball,0.11,1.079,450000000,610000000,37,108,77
+48,3,Ryan Lochte,"Swimming, men",-0.04,1.0,33600000,35000000,33,99,78
+49,3,Doug Harvey,"Ice hockey, defencemen",-0.06,0.91,1550000,1779911,35,55,80
+50,3,Eddie Shore,"Ice hockey, defencemen",-0.15,0.91,1550000,1779911,36,59,84
+51,4,Talant Dujshebaev,Handball,-0.16,0.996,27000000,30000000,45,79,83
+52,3,Aaron Peirsol,"Swimming, men",-0.21,1.0,33600000,35000000,37,83,86
+53,4,Pierre Pilote,"Ice hockey, defencemen",-0.23,0.91,1550000,1779911,40,60,89
+54,3,Sidney Crosby,"Ice hockey, skaters",-0.25,0.91,1550000,1779911,39,74,90
+55,2,Gerd Müller,Football,-0.3,1.057,265000000,265000000,16,107,91
+56,4,Summer McIntosh,"Swimming, women",-0.33,1.0,33600000,35000000,41,104,93
+57,3,Inge de Bruijn,"Swimming, women",-0.33,1.0,33600000,35000000,38,69,94
+58,3,Phil Esposito,"Ice hockey, skaters",-0.34,0.91,1550000,1779911,34,65,100
+59,4,Viswanathan Anand,Chess,-0.34,1.079,352234,600000000,45,110,92
+60,4,Justine Henin,"Tennis, women",-0.35,1.031,87000000,106000000,45,106,95
+61,4,Erik Karlsson,"Ice hockey, defencemen",-0.41,0.91,1550000,1779911,47,66,106
+62,3,Magic Johnson,Basketball,-0.43,1.079,450000000,610000000,33,102,101
+63,4,Jimmy Connors,"Tennis, men",-0.45,1.031,87000000,106000000,44,89,104
+64,4,Bob Cousy,Basketball,-0.46,1.079,450000000,610000000,49,109,103
+65,4,Denis Potvin,"Ice hockey, defencemen",-0.47,0.91,1550000,1779911,49,67,114
+66,4,Vladimir Kramnik,Chess,-0.49,1.079,352234,600000000,49,104,107
+67,4,Zlatan Ibrahimović,Football,-0.52,1.057,265000000,265000000,45,107,109
+68,4,Federica Pellegrini,"Swimming, women",-0.52,1.0,33600000,35000000,48,105,115
+69,3,Yana Klochkova,"Swimming, women",-0.52,1.0,33600000,35000000,39,84,116
+70,4,Grant Hackett,"Swimming, men",-0.56,1.0,33600000,35000000,45,101,121
+71,3,Aleksandr Popov,"Swimming, men",-0.56,1.0,33600000,35000000,31,81,122
+72,4,Ian Thorpe,"Swimming, men",-0.56,1.0,33600000,35000000,46,85,123
+73,4,John McEnroe,"Tennis, men",-0.56,1.031,87000000,106000000,46,97,118
+74,4,Monica Seles,"Tennis, women",-0.58,1.031,87000000,106000000,54,108,119
+75,5,Clint Benedict,"Ice hockey, goalkeepers",-0.63,0.91,1550000,1779911,63,96,125
+76,4,Guy Lafleur,"Ice hockey, skaters",-0.65,0.91,1550000,1779911,51,76,126
+77,4,Jean Beliveau,"Ice hockey, skaters",-0.67,0.91,1550000,1779911,56,96,130
+78,5,Tiny Thompson,"Ice hockey, goalkeepers",-0.69,0.91,1550000,1779911,67,97,134
+79,4,Kornelia Ender,"Swimming, women",-0.71,1.0,33600000,35000000,56,99,127
+80,2,Krisztina Egerszegi,"Swimming, women",-0.71,1.0,33600000,35000000,16,100,128
+81,4,Kristin Otto,"Swimming, women",-0.71,1.0,33600000,35000000,40,101,129
+82,5,Bobby Orr,"Ice hockey, skaters",-0.73,0.91,1550000,1779911,61,83,137
+83,3,Tamás Darnyi,"Swimming, men",-0.74,1.0,33600000,35000000,32,94,131
+84,4,Adam Peaty,"Swimming, men",-0.74,1.0,33600000,35000000,44,100,132
+85,5,Jackson Richardson,Handball,-0.76,0.996,27000000,30000000,76,91,135
+86,5,Yoon Kyung-shin,Handball,-0.76,0.996,27000000,30000000,77,92,136
+87,5,Bobby Hull,"Ice hockey, skaters",-0.83,0.91,1550000,1779911,63,92,142
+88,5,Veselin Topalov,Chess,-0.89,1.079,352234,600000000,61,105,140
+89,5,George Hainsworth,"Ice hockey, goalkeepers",-0.91,0.91,1550000,1779911,79,99,149
+90,5,Niklas Landin Jacobsen,Handball,-0.91,0.996,27000000,30000000,80,104,143
+91,5,Filip Jícha,Handball,-0.91,0.996,27000000,30000000,81,105,144
+92,5,Nicklas Lidstrom,"Ice hockey, defencemen",-0.97,0.91,1550000,1779911,66,98,154
+93,5,Tony Esposito,"Ice hockey, goalkeepers",-1.0,0.91,1550000,1779911,81,101,156
+94,6,Bernie Parent,"Ice hockey, goalkeepers",-1.02,0.91,1550000,1779911,84,103,158
+95,4,Thierry Henry,Football,-1.04,1.057,265000000,265000000,56,108,147
+96,5,"Korchnoi, Viktor",Chess,-1.04,1.079,352234,600000000,71,109,145
+97,5,Fabiano Caruana,Chess,-1.05,1.079,352234,600000000,62,108,146
+98,3,Giannis Antetokounmpo,Basketball,-1.06,1.079,450000000,610000000,38,110,148
+99,6,Daniel Stephan,Handball,-1.06,0.996,27000000,30000000,85,110,155
+100,5,Babe Pratt,"Ice hockey, defencemen",-1.08,0.91,1550000,1779911,70,107,163
+101,5,"Spassky, Boris V.",Chess,-1.19,1.079,352234,600000000,80,109,157
+102,4,Iga Swiatek,"Tennis, women",-1.21,1.031,87000000,106000000,59,107,161
+103,5,Venus Williams,"Tennis, women",-1.22,1.031,87000000,106000000,76,109,162
+104,3,Larry Bird,Basketball,-1.29,1.079,450000000,610000000,28,107,164
+105,4,Édinson Cavani,Football,-1.31,1.057,265000000,265000000,59,109,166
+106,5,Karim Benzema,Football,-1.34,1.057,265000000,265000000,61,110,173
+107,5,Boris Becker,"Tennis, men",-1.34,1.031,87000000,106000000,65,110,174
+108,5,Martina Hingis,"Tennis, women",-1.4,1.031,87000000,106000000,83,110,175
+109,5,Wilt Chamberlain,Basketball,-1.53,1.079,450000000,610000000,70,109,177
+110,5,Rod Laver,"Tennis, men",-1.93,1.031,87000000,106000000,68,110,180

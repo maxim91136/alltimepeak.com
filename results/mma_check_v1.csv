@@ -1,0 +1,300 @@
+player,women,ufc,other,at_1,at_075,at_05,promotions
+Jon Jones,False,15.5,0.0,15.5,15.5,15.5,UFC
+Demetrious Johnson,False,12.0,2.0,14.0,13.5,13.0,ONE UFC
+Georges St-Pierre,False,12.5,0.0,12.5,12.5,12.5,UFC
+Anderson Silva,False,11.0,0.0,11.0,11.0,11.0,UFC
+Bibiano Fernandes,False,0.0,13.5,13.5,10.125,6.75,Dream ONE
+José Aldo,False,7.5,3.0,10.5,9.75,9.0,UFC WEC
+Patrício Pitbull,False,0.0,13.0,13.0,9.75,6.5,Bellator
+Alexander Volkanovski,False,9.0,0.0,9.0,9.0,9.0,UFC
+Matt Hughes,False,9.0,0.0,9.0,9.0,9.0,UFC
+Israel Adesanya,False,7.5,0.0,7.5,7.5,7.5,UFC
+Dominick Cruz,False,5.0,3.0,8.0,7.25,6.5,UFC WEC
+Islam Makhachev,False,7.0,0.0,7.0,7.0,7.0,UFC
+Ben Askren,False,0.0,9.0,9.0,6.75,4.5,Bellator ONE
+Gegard Mousasi,False,0.0,9.0,9.0,6.75,4.5,Bellator Dream Strikeforce
+Gilbert Melendez,False,0.0,9.0,9.0,6.75,4.5,Strikeforce WEC
+Joshua Pacio,False,0.0,9.0,9.0,6.75,4.5,ONE
+Randy Couture,False,6.5,0.0,6.5,6.5,6.5,UFC
+Alex Pereira,False,6.0,0.0,6.0,6.0,6.0,UFC
+Daniel Cormier,False,6.0,0.0,6.0,6.0,6.0,UFC
+Kamaru Usman,False,6.0,0.0,6.0,6.0,6.0,UFC
+Stipe Miocic,False,6.0,0.0,6.0,6.0,6.0,UFC
+Benson Henderson,False,4.0,2.5,6.5,5.875,5.25,UFC WEC
+Shinya Aoki,False,0.0,7.0,7.0,5.25,3.5,Dream ONE
+Alexandre Pantoja,False,5.0,0.0,5.0,5.0,5.0,UFC
+B.J. Penn,False,5.0,0.0,5.0,5.0,5.0,UFC
+Chuck Liddell,False,5.0,0.0,5.0,5.0,5.0,UFC
+T.J. Dillashaw,False,5.0,0.0,5.0,5.0,5.0,UFC
+Tim Sylvia,False,5.0,0.0,5.0,5.0,5.0,UFC
+Adriano Moraes,False,0.0,6.5,6.5,4.875,3.25,ONE
+Aung La Nsang,False,0.0,6.0,6.0,4.5,3.0,ONE
+Christian Lee,False,0.0,6.0,6.0,4.5,3.0,ONE
+Max Holloway,False,4.5,0.0,4.5,4.5,4.5,UFC
+Michael Chandler,False,0.0,6.0,6.0,4.5,3.0,Bellator
+Ryan Bader,False,0.0,6.0,6.0,4.5,3.0,Bellator
+Urijah Faber,False,0.0,6.0,6.0,4.5,3.0,WEC
+Aljamain Sterling,False,4.0,0.0,4.0,4.0,4.0,UFC
+Cain Velasquez,False,4.0,0.0,4.0,4.0,4.0,UFC
+Chris Weidman,False,4.0,0.0,4.0,4.0,4.0,UFC
+Henry Cejudo,False,4.0,0.0,4.0,4.0,4.0,UFC
+Khabib Nurmagomedov,False,4.0,0.0,4.0,4.0,4.0,UFC
+Merab Dvalishvili,False,4.0,0.0,4.0,4.0,4.0,UFC
+Tito Ortiz,False,4.0,0.0,4.0,4.0,4.0,UFC
+Tyron Woodley,False,4.0,0.0,4.0,4.0,4.0,UFC
+Eduardo Dantas,False,0.0,5.0,5.0,3.75,2.5,Bellator
+Martin Nguyen,False,0.0,5.0,5.0,3.75,2.5,ONE
+Nick Diaz,False,0.0,5.0,5.0,3.75,2.5,Strikeforce WEC
+Vadim Nemkov,False,0.0,5.0,5.0,3.75,2.5,Bellator
+Wanderlei Silva,False,0.0,5.0,5.0,3.75,2.5,Pride
+Carlos Condit,False,0.5,4.0,4.5,3.5,2.5,UFC WEC
+Petr Yan,False,3.5,0.0,3.5,3.5,3.5,UFC
+Anatoly Malykhin,False,0.0,4.5,4.5,3.375,2.25,ONE
+Eddie Alvarez,False,1.0,3.0,4.0,3.25,2.5,Bellator UFC
+Luke Rockhold,False,1.0,3.0,4.0,3.25,2.5,Strikeforce UFC
+Alexander Shlemenko,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Brock Lesnar,False,3.0,0.0,3.0,3.0,3.0,UFC
+Deiveson Figueiredo,False,3.0,0.0,3.0,3.0,3.0,UFC
+Douglas Lima,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Dricus du Plessis,False,3.0,0.0,3.0,3.0,3.0,UFC
+Fedor Emelianenko,False,0.0,4.0,4.0,3.0,2.0,Pride
+Frankie Edgar,False,3.0,0.0,3.0,3.0,3.0,UFC
+Ilia Topuria,False,3.0,0.0,3.0,3.0,3.0,UFC
+Jens Pulver,False,3.0,0.0,3.0,3.0,3.0,UFC
+Johnny Eblen,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Joshua Van,False,3.0,0.0,3.0,3.0,3.0,UFC
+Leon Edwards,False,3.0,0.0,3.0,3.0,3.0,UFC
+Miguel Torres,False,0.0,4.0,4.0,3.0,2.0,WEC
+Pat Curran,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Rafael Carvalho,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Reinier de Ridder,False,0.0,4.0,4.0,3.0,2.0,ONE
+Rich Franklin,False,3.0,0.0,3.0,3.0,3.0,UFC
+Robbie Lawler,False,3.0,0.0,3.0,3.0,3.0,UFC
+Usman Nurmagomedov,False,0.0,4.0,4.0,3.0,2.0,Bellator
+Anthony Pettis,False,2.0,1.0,3.0,2.75,2.5,UFC WEC
+Emanuel Newton,False,0.0,3.5,3.5,2.625,1.75,Bellator
+Marat Gafurov,False,0.0,3.5,3.5,2.625,1.75,ONE
+Will Brooks,False,0.0,3.5,3.5,2.625,1.75,Bellator
+Brandon Moreno,False,2.5,0.0,2.5,2.5,2.5,UFC
+Conor McGregor,False,2.5,0.0,2.5,2.5,2.5,UFC
+Renan Barão,False,2.5,0.0,2.5,2.5,2.5,UFC
+Alistair Overeem,False,0.0,3.0,3.0,2.25,1.5,Dream Strikeforce
+Brandon Vera,False,0.0,3.0,3.0,2.25,1.5,ONE
+Dan Henderson,False,0.0,3.0,3.0,2.25,1.5,Pride Strikeforce
+Doug Marshall,False,0.0,3.0,3.0,2.25,1.5,WEC
+Eduard Folayang,False,0.0,3.0,3.0,2.25,1.5,ONE
+Gabe Ruediger,False,0.0,3.0,3.0,2.25,1.5,WEC
+Hermes França,False,0.0,3.0,3.0,2.25,1.5,WEC
+Hiroyuki Takaya,False,0.0,3.0,3.0,2.25,1.5,Dream
+Jamie Varner,False,0.0,3.0,3.0,2.25,1.5,WEC
+Mike Brown,False,0.0,3.0,3.0,2.25,1.5,WEC
+Sergio Pettis,False,0.0,3.0,3.0,2.25,1.5,Bellator
+Tang Kai,False,0.0,3.0,3.0,2.25,1.5,ONE
+Yoshitaka Naito,False,0.0,3.0,3.0,2.25,1.5,ONE
+Andrei Arlovski,False,2.0,0.0,2.0,2.0,2.0,UFC
+Charles Oliveira,False,2.0,0.0,2.0,2.0,2.0,UFC
+Ciryl Gane,False,2.0,0.0,2.0,2.0,2.0,UFC
+Francis Ngannou,False,2.0,0.0,2.0,2.0,2.0,UFC
+Jan Błachowicz,False,2.0,0.0,2.0,2.0,2.0,UFC
+Junior dos Santos,False,2.0,0.0,2.0,2.0,2.0,UFC
+Justin Gaethje,False,2.0,0.0,2.0,2.0,2.0,UFC
+Lyoto Machida,False,2.0,0.0,2.0,2.0,2.0,UFC
+Michael Bisping,False,2.0,0.0,2.0,2.0,2.0,UFC
+Murilo Bustamante,False,2.0,0.0,2.0,2.0,2.0,UFC
+Rafael dos Anjos,False,2.0,0.0,2.0,2.0,2.0,UFC
+Rampage Jackson,False,2.0,0.0,2.0,2.0,2.0,UFC
+Sean O'Malley,False,2.0,0.0,2.0,2.0,2.0,UFC
+Sean Sherk,False,2.0,0.0,2.0,2.0,2.0,UFC
+Sean Strickland,False,2.0,0.0,2.0,2.0,2.0,UFC
+Joe Warren,False,0.0,2.5,2.5,1.875,1.25,Bellator
+Patchy Mix,False,0.0,2.5,2.5,1.875,1.25,Bellator
+Thanh Le,False,0.0,2.5,2.5,1.875,1.25,ONE
+Antônio Rodrigo Nogueira,False,0.5,1.5,2.0,1.625,1.25,Pride UFC
+Andrey Koreshkov,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Bobby Southworth,False,0.0,2.0,2.0,1.5,1.0,Strikeforce
+Brian Olsen,False,0.0,2.0,2.0,1.5,1.0,WEC
+Chase Beebe,False,0.0,2.0,2.0,1.5,1.0,WEC
+Cole Escovedo,False,0.0,2.0,2.0,1.5,1.0,WEC
+Cole Konrad,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Daniel Straus,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Darrion Caldwell,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Fabrício Andrade,False,0.0,2.0,2.0,1.5,1.0,ONE
+Fabrício Werdum,False,1.5,0.0,1.5,1.5,1.5,UFC
+Frank Mir,False,1.5,0.0,1.5,1.5,1.5,UFC
+Frank Shamrock,False,0.0,2.0,2.0,1.5,1.0,Strikeforce WEC
+Héctor Lombard,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Jake Shields,False,0.0,2.0,2.0,1.5,1.0,Strikeforce
+James Irvin,False,0.0,2.0,2.0,1.5,1.0,WEC
+Kiamrian Abbasov,False,0.0,2.0,2.0,1.5,1.0,ONE
+Koji Oishi,False,0.0,2.0,2.0,1.5,1.0,ONE
+Liam McGeary,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Marius Zaromskis,False,0.0,2.0,2.0,1.5,1.0,Dream
+Mike Pyle,False,0.0,2.0,2.0,1.5,1.0,WEC
+Paulo Filho,False,0.0,2.0,2.0,1.5,1.0,WEC
+Rob McCullough,False,0.0,2.0,2.0,1.5,1.0,WEC
+Ron Waterman,False,0.0,2.0,2.0,1.5,1.0,WEC
+Ronaldo Souza,False,0.0,2.0,2.0,1.5,1.0,Strikeforce
+Rory MacDonald,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Scott Smith,False,0.0,2.0,2.0,1.5,1.0,WEC
+Takanori Gomi,False,0.0,2.0,2.0,1.5,1.0,Pride
+Vitaly Bigdash,False,0.0,2.0,2.0,1.5,1.0,ONE
+Vitaly Minakov,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Yaroslav Amosov,False,0.0,2.0,2.0,1.5,1.0,Bellator
+Yuya Wakamatsu,False,0.0,2.0,2.0,1.5,1.0,ONE
+Zebaztian Kadestam}},False,0.0,2.0,2.0,1.5,1.0,ONE
+Geje Eustaquio,False,0.0,1.5,1.5,1.125,0.75,ONE
+Jarred Brooks,False,0.0,1.5,1.5,1.125,0.75,ONE
+Kevin Belingon,False,0.0,1.5,1.5,1.125,0.75,ONE
+Belal Muhammad,False,1.0,0.0,1.0,1.0,1.0,UFC
+Carlos Newton,False,1.0,0.0,1.0,1.0,1.0,UFC
+Carlos Ulberg,False,1.0,0.0,1.0,1.0,1.0,UFC
+Cody Garbrandt,False,1.0,0.0,1.0,1.0,1.0,UFC
+Dave Menne,False,1.0,0.0,1.0,1.0,1.0,UFC
+Evan Tanner,False,1.0,0.0,1.0,1.0,1.0,UFC
+Forrest Griffin,False,1.0,0.0,1.0,1.0,1.0,UFC
+Glover Teixeira,False,1.0,0.0,1.0,1.0,1.0,UFC
+Jack Della Maddalena,False,1.0,0.0,1.0,1.0,1.0,UFC
+Jamahal Hill,False,1.0,0.0,1.0,1.0,1.0,UFC
+Jiří Procházka,False,1.0,0.0,1.0,1.0,1.0,UFC
+Johny Hendricks,False,1.0,0.0,1.0,1.0,1.0,UFC
+Josh Barnett,False,1.0,0.0,1.0,1.0,1.0,UFC
+Khamzat Chimaev,False,1.0,0.0,1.0,1.0,1.0,UFC
+Magomed Ankalaev,False,1.0,0.0,1.0,1.0,1.0,UFC
+Matt Serra,False,1.0,0.0,1.0,1.0,1.0,UFC
+Maurício Rua,False,1.0,0.0,1.0,1.0,1.0,UFC
+Rashad Evans,False,1.0,0.0,1.0,1.0,1.0,UFC
+Ricco Rodriguez,False,1.0,0.0,1.0,1.0,1.0,UFC
+Tom Aspinall,False,1.0,0.0,1.0,1.0,1.0,UFC
+Vitor Belfort,False,1.0,0.0,1.0,1.0,1.0,UFC
+A. J. McKee,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Alex Silva,False,0.0,1.0,1.0,0.75,0.5,ONE
+Alexander Volkov,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Arjan Bhullar,False,0.0,1.0,1.0,0.75,0.5,ONE
+Attila Vegh,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Avazbek Kholmirzaev,False,0.0,1.0,1.0,0.75,0.5,ONE
+Brandon Halsey,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Brent Primus,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Brian Bowles,False,0.0,1.0,1.0,0.75,0.5,WEC
+Brian Stann,False,0.0,1.0,1.0,0.75,0.5,WEC
+Chris Leben,False,0.0,1.0,1.0,0.75,0.5,WEC
+Christian M'Pumbu,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Clay Guida,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Corey Anderson,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Cung Le,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Dejdamrong Sor Amnuaysirichoke,False,0.0,1.0,1.0,0.75,0.5,ONE
+Eddie Wineland,False,0.0,1.0,1.0,0.75,0.5,WEC
+Elbek Alyshov,False,0.0,1.0,1.0,0.75,0.5,ONE
+Enkh-Orgil Baatarkhuu,False,0.0,1.0,1.0,0.75,0.5,ONE
+Honorio Banario,False,0.0,1.0,1.0,0.75,0.5,ONE
+Igor Svirid,False,0.0,1.0,1.0,0.75,0.5,ONE
+Jadamba Narantungalag,False,0.0,1.0,1.0,0.75,0.5,ONE
+Jason Jackson,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Jason Lambert,False,0.0,1.0,1.0,0.75,0.5,WEC
+Joachim Hansen,False,0.0,1.0,1.0,0.75,0.5,Dream
+Joe Riggs,False,0.0,1.0,1.0,0.75,0.5,WEC
+Joe Soto,False,0.0,1.0,1.0,0.75,0.5,Bellator
+John Lineker,False,0.0,1.0,1.0,0.75,0.5,ONE
+Josh Thomson,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Juan Archuleta,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Kairat Akhmetov,False,0.0,1.0,1.0,0.75,0.5,ONE
+Karo Parisyan,False,0.0,1.0,1.0,0.75,0.5,WEC
+Kotetsu Boku,False,0.0,1.0,1.0,0.75,0.5,ONE
+Kurt Pellegrino,False,0.0,1.0,1.0,0.75,0.5,WEC
+Kyoji Horiguchi,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Lodune Sincaid,False,0.0,1.0,1.0,0.75,0.5,WEC
+Lyman Good,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Marcos Galvão,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Mike Kyle,False,0.0,1.0,1.0,0.75,0.5,WEC
+Mike Serr,False,0.0,1.0,1.0,0.75,0.5,WEC
+Muhammed Lawal,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Nate Marquardt,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Nobutatsu Suzuki,False,0.0,1.0,1.0,0.75,0.5,ONE
+Ok Rae-yoon,False,0.0,1.0,1.0,0.75,0.5,ONE
+Oumar Kane,False,0.0,1.0,1.0,0.75,0.5,ONE
+Patricky Pitbull,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Phil Davis,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Rafael Cavalcante,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Rafael Lovato Jr.,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Ramazan Kuramagomedov,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Raufeon Stots,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Renato Sobral,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Richard Montoya,False,0.0,1.0,1.0,0.75,0.5,WEC
+Roger Gracie,False,0.0,1.0,1.0,0.75,0.5,ONE
+Shonie Carter,False,0.0,1.0,1.0,0.75,0.5,WEC
+Soo Chul Kim,False,0.0,1.0,1.0,0.75,0.5,ONE
+Steve Cantwell,False,0.0,1.0,1.0,0.75,0.5,WEC
+Tarec Saffiedine,False,0.0,1.0,1.0,0.75,0.5,Strikeforce
+Tye Ruotolo,False,0.0,1.0,1.0,0.75,0.5,ONE
+Yosuke Saruta,False,0.0,1.0,1.0,0.75,0.5,ONE
+Zach Makovsky,False,0.0,1.0,1.0,0.75,0.5,Bellator
+Colby Covington,False,0.5,0.0,0.5,0.5,0.5,UFC
+Dustin Poirier,False,0.5,0.0,0.5,0.5,0.5,UFC
+Robert Whittaker,False,0.5,0.0,0.5,0.5,0.5,UFC
+Shane Carwin,False,0.5,0.0,0.5,0.5,0.5,UFC
+Tony Ferguson,False,0.5,0.0,0.5,0.5,0.5,UFC
+Yair Rodríguez,False,0.5,0.0,0.5,0.5,0.5,UFC
+Logan Storley,False,0.0,0.5,0.5,0.375,0.25,Bellator
+Valentin Moldavsky,False,0.0,0.5,0.5,0.375,0.25,Bellator
+Cris Cyborg,True,3.0,13.0,16.0,12.75,9.5,Bellator Invicta Strikeforce UFC
+Amanda Nunes,True,11.0,0.0,11.0,11.0,11.0,UFC
+Valentina Shevchenko,True,11.0,0.0,11.0,11.0,11.0,UFC
+Ronda Rousey,True,6.0,2.0,8.0,7.5,7.0,Strikeforce UFC
+Joanna Jędrzejczyk,True,6.0,0.0,6.0,6.0,6.0,UFC
+Xiong Jing Nan,True,0.0,8.0,8.0,6.0,4.0,ONE
+Zhang Weili,True,6.0,0.0,6.0,6.0,6.0,UFC
+Angela Lee,True,0.0,6.0,6.0,4.5,3.0,ONE
+Rose Namajunas,True,4.0,0.0,4.0,4.0,4.0,UFC
+Ilima-Lei Macfarlane,True,0.0,5.0,5.0,3.75,2.5,Bellator
+Julia Budd,True,0.0,4.0,4.0,3.0,2.0,Bellator
+Liz Carmouche,True,0.0,4.0,4.0,3.0,2.0,Bellator
+Carla Esparza,True,2.0,1.0,3.0,2.75,2.5,Invicta UFC
+Jennifer Maia,True,0.0,3.5,3.5,2.625,1.75,Invicta
+Ayaka Hamasaki,True,0.0,3.0,3.0,2.25,1.5,Invicta
+Barb Honchak,True,0.0,3.0,3.0,2.25,1.5,Invicta
+Sarah Kaufman,True,0.0,3.0,3.0,2.25,1.5,Invicta Strikeforce
+Tonya Evinger,True,0.0,3.0,3.0,2.25,1.5,Invicta
+Julianna Peña,True,2.0,0.0,2.0,2.0,2.0,UFC
+Kayla Harrison,True,2.0,0.0,2.0,2.0,2.0,UFC
+Mackenzie Dern,True,2.0,0.0,2.0,2.0,2.0,UFC
+Miesha Tate,True,1.0,1.0,2.0,1.75,1.5,Strikeforce UFC
+Alesha Zappitella,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Angela Hill,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Danni McCormack,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Elisandra Ferreira,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Emily Ducote,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Jinh Yu Frey,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Juliana Velasquez,True,0.0,2.0,2.0,1.5,1.0,Bellator
+Karina Rodríguez,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Lívia Renata Souza,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Marloes Coenen,True,0.0,2.0,2.0,1.5,1.0,Strikeforce
+Michelle Waterson,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Talita Bernardo,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Taneisha Tennant,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Virna Jandiroba,True,0.0,2.0,2.0,1.5,1.0,Invicta
+Alexa Grasso,True,1.0,0.0,1.0,1.0,1.0,UFC
+Germaine de Randamie,True,1.0,0.0,1.0,1.0,1.0,UFC
+Holly Holm,True,1.0,0.0,1.0,1.0,1.0,UFC
+Jéssica Andrade,True,1.0,0.0,1.0,1.0,1.0,UFC
+Natália Silva,True,1.0,0.0,1.0,1.0,1.0,UFC
+Nicco Montaño,True,1.0,0.0,1.0,1.0,1.0,UFC
+Raquel Pennington,True,1.0,0.0,1.0,1.0,1.0,UFC
+Brianna Fortino,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Felicia Spencer,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Herica Tiburcio,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Jessica Penne,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Jillian DeCoursey,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Julija Stoliarenko,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Jéssica Delboni,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Kanako Murata,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Katja Kankaanpää,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Ketlen Souza,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Lauren Murphy,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Pam Sorenson,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Rayanne dos Santos,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Stamp Fairtex,True,0.0,1.0,1.0,0.75,0.5,ONE
+Valesca Machado,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Vanessa Porto,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Yana Kunitskaya,True,0.0,1.0,1.0,0.75,0.5,Invicta
+Zoila Frausto,True,0.0,1.0,1.0,0.75,0.5,Bellator
+Denice Zamboanga,True,0.0,0.5,0.5,0.375,0.25,ONE
+Megan Anderson,True,0.0,0.5,0.5,0.375,0.25,Invicta

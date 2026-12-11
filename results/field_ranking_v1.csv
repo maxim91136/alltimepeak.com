@@ -1,0 +1,441 @@
+field,rank,player,ident,X_mean,lists,settings,level_with_above
+Boxing,1,Alexis Argüello,arguello alexis,2.272734,1,6,
+Boxing,2,Canelo Álvarez,alvarez canelo,1.984815,1,6,
+Boxing,3,Floyd Mayweather Jr.,mayweather floyd,1.782206,1,6,
+Boxing,4,Julio César Chávez,chavez julio,1.376987,1,6,
+Boxing,5,Juan Carlos Gómez,gomez juan,0.843804,1,6,
+Boxing,6,Naoya Inoue,inoue naoya,0.491903,1,6,
+Boxing,7,Bernard Hopkins,hopkins bernard,-0.009289,1,6,
+Boxing,8,Roy Jones Jr.,jones roy,-0.062608,1,6,yes
+Boxing,9,Pernell Whitaker,whitaker pernell,-0.115926,1,6,yes
+Boxing,10,Ricardo López,lopez ricardo,-0.201235,1,6,yes
+"Tennis, men",1,Roger Federer,federer roger,2.173631,1,6,
+"Tennis, men",2,Novak Djokovic,djokovic novak,2.079526,1,6,yes
+"Tennis, men",3,Pete Sampras,sampras pete,1.711471,1,6,
+"Tennis, men",4,Rafael Nadal,nadal rafael,1.203305,1,6,
+"Tennis, men",5,Bjorn Borg,borg bjorn,0.948176,1,6,
+"Tennis, men",6,Ivan Lendl,lendl ivan,0.778787,1,6,
+"Tennis, men",7,Jimmy Connors,connors jimmy,0.527841,1,6,
+"Tennis, men",8,John McEnroe,mcenroe john,0.180699,1,6,
+"Tennis, men",9,Rod Laver,laver rod,-0.07443,1,6,
+"Tennis, men",10,Boris Becker,becker boris,-0.256366,1,6,
+"Tennis, women",1,Serena Williams,williams serena,2.05896,1,6,
+"Tennis, women",2,Steffi Graf,graf steffi,1.835514,1,6,
+"Tennis, women",3,Chris Evert,evert chris,1.701122,1,6,
+"Tennis, women",4,Martina Navratilova,navratilova martina,1.492249,1,6,
+"Tennis, women",5,Margaret Court,court margaret,1.286613,1,6,
+"Tennis, women",6,Justine Henin,henin justine,0.538554,1,6,
+"Tennis, women",7,Iga Swiatek,swiatek iga,0.305392,1,6,
+"Tennis, women",8,Monica Seles,seles monica,-0.008728,1,6,
+"Tennis, women",9,Venus Williams,williams venus,-0.368185,1,6,
+"Tennis, women",10,Maria Sharapova,sharapova maria,-0.37952,1,6,yes
+"Cricket, Test batting",1,Don Bradman,bradman don,3.897368,3,18,
+"Cricket, Test batting",2,Jack Hobbs,hobbs jack,0.308212,3,18,
+"Cricket, Test batting",3,Ken Barrington,barrington ken,0.278213,3,18,yes
+"Cricket, Test batting",4,Everton Weekes,weekes everton,0.241023,3,18,yes
+"Cricket, Test batting",5,Herbert Sutcliffe,sutcliffe herbert,0.157259,3,18,yes
+"Cricket, Test batting",6,Garfield Sobers,sobers garfield,0.129879,3,18,yes
+"Cricket, Test batting",7,Clyde Walcott,walcott clyde,0.060863,3,18,yes
+"Cricket, Test batting",8,George Headley,headley george,0.0243,3,18,yes
+"Cricket, Test batting",9,Graeme Pollock,pollock graeme,0.01152,3,18,yes
+"Cricket, Test batting",10,Len Hutton,hutton len,-0.000376,3,18,yes
+"Baseball, batters",1,Babe Ruth,ruth babe,2.87245,3,18,
+"Baseball, batters",2,Ted Williams,williams ted,2.4884,3,18,
+"Baseball, batters",3,Barry Bonds,bonds barry,0.937429,3,18,
+"Baseball, batters",4,Lou Gehrig,gehrig lou,0.68632,3,18,
+"Baseball, batters",5,Rogers Hornsby,hornsby rogers,0.449981,3,18,
+"Baseball, batters",6,Dan Brouthers,brouthers dan,0.257956,3,18,
+"Baseball, batters",7,Ty Cobb,cobb ty,0.125016,3,18,
+"Baseball, batters",8,Mickey Mantle,mantle mickey,0.125016,3,18,yes
+"Baseball, batters",9,Jimmie Foxx,foxx jimmie,-0.007924,3,18,
+"Baseball, batters",10,Shoeless Joe Jackson,jackson shoeless,-0.044266,3,18,yes
+"Baseball, pitchers",1,Pedro Martinez,martinez pedro,1.795568,3,18,
+"Baseball, pitchers",2,Walter Johnson,johnson walter,1.360322,3,18,
+"Baseball, pitchers",3,Clayton Kershaw,kershaw clayton,0.787105,3,18,
+"Baseball, pitchers",4,Ed Walsh,walsh ed,0.717345,3,18,yes
+"Baseball, pitchers",5,Mordecai Brown,brown mordecai,0.410694,3,18,
+"Baseball, pitchers",6,Lefty Grove,grove lefty,0.265788,3,18,
+"Baseball, pitchers",7,Hoyt Wilhelm,wilhelm hoyt,0.244094,3,18,yes
+"Baseball, pitchers",8,Roger Clemens,clemens roger,-0.051193,3,18,
+"Baseball, pitchers",9,Rich Gossage,gossage rich,-0.264946,3,18,
+"Baseball, pitchers",10,Sandy Koufax,koufax sandy,-0.36371,3,18,yes
+"Wrestling, men",1,Aleksandr Karelin,karelin aleksandr,2.444543,3,18,
+"Wrestling, men",2,Mijaín López,lopez mijain,1.514086,3,18,
+"Wrestling, men",3,Aleksandr Medved,medved aleksandr,1.18103,3,18,
+"Wrestling, men",4,Buvaisar Saitiev,saitiev buvaisar,0.465455,3,18,
+"Wrestling, men",5,Valery Rezantsev,rezantsev valery,0.125061,3,18,
+"Wrestling, men",6,Sergei Beloglazov,beloglazov sergei,-0.165191,3,18,
+"Wrestling, men",7,Arsen Fadzaev,fadzaev arsen,-0.165191,3,18,yes
+"Wrestling, men",8,Abdulrashid Sadulaev,sadulaev abdulrashid,-0.165191,3,18,yes
+"Wrestling, men",9,Valentin Yordanov,yordanov valentin,-0.165191,3,18,yes
+"Wrestling, men",10,Hamid Sourian,sourian hamid,-0.377852,3,18,
+"Wrestling, women",1,Saori Yoshida,yoshida saori,3.009778,3,18,
+"Wrestling, women",2,Kaori Icho,icho kaori,2.28716,3,18,
+"Wrestling, women",3,Risako Kawai,kawai risako,0.552297,3,18,
+"Wrestling, women",4,Hitomi Obara,obara hitomi,0.267088,3,18,
+"Wrestling, women",5,Yayoi Urano,urano yayoi,0.074985,3,18,
+"Wrestling, women",6,Christine Nordhagen,nordhagen christine,-0.025502,3,18,
+"Wrestling, women",7,Adeline Gray,gray adeline,-0.082007,3,18,yes
+"Wrestling, women",8,Yui Susaki,susaki yui,-0.082007,3,18,yes
+"Wrestling, women",9,Shoko Yoshimura,yoshimura shoko,-0.123031,3,18,yes
+"Wrestling, women",10,Xiue Zhong,zhong xiue,-0.123031,3,18,yes
+"Alpine skiing, men",1,Ingemar Stenmark,stenmark ingemar,2.150524,3,18,
+"Alpine skiing, men",2,Alberto Tomba,tomba alberto,1.011668,3,18,
+"Alpine skiing, men",3,Marcel Hirscher,hirscher marcel,0.98288,3,18,yes
+"Alpine skiing, men",4,Hermann Maier,maier hermann,0.59857,3,18,
+"Alpine skiing, men",5,Marco Odermatt,odermatt marco,0.367041,3,18,
+"Alpine skiing, men",6,Jean-Claude Killy,killy jeanclaude,0.195165,3,18,
+"Alpine skiing, men",7,Marc Girardelli,girardelli marc,0.119281,3,18,yes
+"Alpine skiing, men",8,Benjamin Raich,raich benjamin,-0.121936,3,18,
+"Alpine skiing, men",9,Pirmin Zurbriggen,zurbriggen pirmin,-0.127859,3,18,yes
+"Alpine skiing, men",10,Gustav Thöni,thoni gustav,-0.488729,3,18,
+"Alpine skiing, women",1,Mikaela Shiffrin,shiffrin mikaela,2.313212,3,18,
+"Alpine skiing, women",2,Vreni Schneider,schneider vreni,0.946164,3,18,
+"Alpine skiing, women",3,Lindsey Vonn,vonn lindsey,0.92113,3,18,yes
+"Alpine skiing, women",4,Annemarie Moser-Pröll,moserproll annemarie,0.802425,3,18,
+"Alpine skiing, women",5,Katja Seizinger,seizinger katja,0.301073,3,18,
+"Alpine skiing, women",6,Renate Götschl,gotschl renate,-0.170941,3,18,
+"Alpine skiing, women",7,Hanni Wenzel,wenzel hanni,-0.173112,3,18,yes
+"Alpine skiing, women",8,Lara Gut-Behrami,gutbehrami lara,-0.17611,3,18,yes
+"Alpine skiing, women",9,Anja Pärson,parson anja,-0.284624,3,18,
+"Alpine skiing, women",10,Marlies Schild,schild marlies,-0.442432,3,18,
+"Cross-country skiing, men",1,Johannes Høsflot Klæbo,klbo johannes,3.016446,3,18,
+"Cross-country skiing, men",2,Bjørn Dæhlie,dhlie bjrn,1.958245,3,18,
+"Cross-country skiing, men",3,Gunde Svan,svan gunde,0.601646,3,18,
+"Cross-country skiing, men",4,Dario Cologna,cologna dario,0.367181,3,18,
+"Cross-country skiing, men",5,Vladimir Smirnov,smirnov vladimir,0.266384,3,18,
+"Cross-country skiing, men",6,Petter Northug,northug petter,0.036934,3,18,
+"Cross-country skiing, men",7,Thomas Alsgaard,alsgaard thomas,-0.03275,3,18,yes
+"Cross-country skiing, men",8,Martin Johnsrud Sundby,sundby martin,-0.159776,3,18,
+"Cross-country skiing, men",9,Alexander Bolshunov,bolshunov alexander,-0.178183,3,18,yes
+"Cross-country skiing, men",10,Torgny Mogren,mogren torgny,-0.293802,3,18,
+"Cross-country skiing, women",1,Marit Bjørgen,bjrgen marit,3.025414,3,18,
+"Cross-country skiing, women",2,Therese Johaug,johaug therese,1.613784,3,18,
+"Cross-country skiing, women",3,Yelena Välbe,valbe yelena,0.728337,3,18,
+"Cross-country skiing, women",4,Bente Skari,skari bente,0.261062,3,18,
+"Cross-country skiing, women",5,Justyna Kowalczyk-Tekieli,kowalczyktekieli justyna,0.135854,3,18,
+"Cross-country skiing, women",6,Stefania Belmondo,belmondo stefania,0.02182,3,18,
+"Cross-country skiing, women",7,Larisa Lazutina,lazutina larisa,-0.081499,3,18,
+"Cross-country skiing, women",8,Manuela Di Centa,centa manuela,-0.219629,3,18,
+"Cross-country skiing, women",9,Jessie Diggins,diggins jessie,-0.26284,3,18,yes
+"Cross-country skiing, women",10,Marja-Liisa Kirvesniemi,kirvesniemi marjaliisa,-0.41745,3,18,
+"Biathlon, men",1,Ole Einar Bjørndalen,bjrndalen ole,2.492985,3,18,
+"Biathlon, men",2,Martin Fourcade,fourcade martin,2.20295,3,18,
+"Biathlon, men",3,Johannes Thingnes Bø,b johannes,1.919233,3,18,
+"Biathlon, men",4,Emil Hegle Svendsen,svendsen emil,0.354698,3,18,
+"Biathlon, men",5,Raphaël Poirée,poiree raphael,0.151951,3,18,
+"Biathlon, men",6,Sven Fischer,fischer sven,0.086613,3,18,yes
+"Biathlon, men",7,Frank Ullrich,ullrich frank,-0.212643,3,18,
+"Biathlon, men",8,Eirik Kvalfoss,kvalfoss eirik,-0.374771,3,18,
+"Biathlon, men",9,Frank-Peter Roetsch,roetsch frankpeter,-0.39545,3,18,yes
+"Biathlon, men",10,Vladimir Drachev,drachev vladimir,-0.459816,3,18,yes
+"Biathlon, women",1,Magdalena Forsberg,forsberg magdalena,1.737531,3,18,
+"Biathlon, women",2,Darya Domracheva,domracheva darya,1.677372,3,18,yes
+"Biathlon, women",3,Magdalena Neuner,neuner magdalena,1.16762,3,18,
+"Biathlon, women",4,Uschi Disl,disl uschi,0.750594,3,18,
+"Biathlon, women",5,Tiril Eckhoff,eckhoff tiril,0.289792,3,18,
+"Biathlon, women",6,Tora Berger,berger tora,0.12163,3,18,
+"Biathlon, women",7,Kaisa Mäkäräinen,makarainen kaisa,0.057019,3,18,yes
+"Biathlon, women",8,Elena Golovina,golovina elena,-0.162357,3,18,
+"Biathlon, women",9,Liv Grete Skjelbreid,skjelbreid liv,-0.405604,3,18,
+"Biathlon, women",10,Sanna Grønlid,grnlid sanna,-0.581059,3,18,
+"Road cycling, men",1,Eddy Merckx,merckx eddy,3.0579,2,12,
+"Road cycling, men",2,Bernard Hinault,hinault bernard,1.480811,2,12,
+"Road cycling, men",3,Tadej Pogačar,pogacar tadej,0.885479,2,12,
+"Road cycling, men",4,Fausto Coppi,coppi fausto,0.819096,2,12,yes
+"Road cycling, men",5,Alfredo Binda,binda alfredo,0.090997,2,12,
+"Road cycling, men",6,Gino Bartali,bartali gino,-0.065524,2,12,
+"Road cycling, men",7,Felice Gimondi,gimondi felice,-0.222046,2,12,
+"Road cycling, men",8,Costante Girardengo,girardengo costante,-0.366337,2,12,
+"Road cycling, men",9,Roger De Vlaeminck,vlaeminck roger,-0.366337,2,12,yes
+"Road cycling, men",10,Sean Kelly,kelly sean,-0.444598,2,12,yes
+Chess,1,Magnus Carlsen,carlsen magnus,2.851752,1,6,
+Chess,2,Viswanathan Anand,anand viswanathan,1.538555,1,6,
+Chess,3,Vladimir Kramnik,kramnik vladimir,1.454637,1,6,yes
+Chess,4,Garry Kasparov,kasparov garry,1.302679,1,6,
+Chess,5,Veselin Topalov,topalov veselin,0.859276,1,6,
+Chess,6,Fabiano Caruana,caruana fabiano,0.852472,1,6,yes
+Chess,7,Levon Aronian,aronian levon,0.204946,1,6,
+Chess,8,Ding Liren,liren ding,-0.18289,1,6,
+Chess,9,Shakhriyar Mamedyarov,mamedyarov shakhriyar,-0.262271,1,6,yes
+Chess,10,Hikaru Nakamura,nakamura hikaru,-0.341653,1,6,yes
+Football,1,Lionel Messi,messi lionel,2.971271,1,6,
+Football,2,Robert Lewandowski,lewandowski robert,1.980032,1,6,
+Football,3,Cristiano Ronaldo,ronaldo cristiano,1.38844,1,6,
+Football,4,Kylian Mbappé,mbappe kylian,0.950118,1,6,
+Football,5,Luis Suárez,suarez luis,0.606336,1,6,
+Football,6,Harry Kane,kane harry,0.349932,1,6,
+Football,7,Mo Salah,salah mo,0.315554,1,6,yes
+Football,8,Zlatan Ibrahimović,ibrahimovic zlatan,0.127906,1,6,
+Football,9,Édinson Cavani,cavani edinson,-0.125634,1,6,
+Football,10,Sergio Agüero,aguero sergio,-0.414984,1,6,
+"Judo, men",1,Teddy Riner,riner teddy,3.066922,2,12,
+"Judo, men",2,Tadahiro Nomura,nomura tadahiro,1.137243,2,12,
+"Judo, men",3,Hifumi Abe,abe hifumi,0.689537,2,12,
+"Judo, men",4,David Douillet,douillet david,0.496569,2,12,
+"Judo, men",5,Shohei Ono,ono shohei,0.303601,2,12,
+"Judo, men",6,Lukáš Krpálek,krpalek lukas,0.110633,2,12,
+"Judo, men",7,Wim Ruska,ruska wim,0.110633,2,12,yes
+"Judo, men",8,Naohisa Takato,takato naohisa,-0.098008,2,12,
+"Judo, men",9,Yasuhiro Yamashita,yamashita yasuhiro,-0.098008,2,12,yes
+"Judo, men",10,Ilias Iliadis,iliadis ilias,-0.290976,2,12,
+"Judo, women",1,Ryoko Tani,tani ryoko,1.031916,2,12,
+"Judo, women",2,Tong Wen,wen tong,0.745968,2,12,
+"Judo, women",3,Masae Ueno,ueno masae,0.679528,2,12,yes
+"Judo, women",4,Uta Abe,abe uta,0.460021,2,12,
+"Judo, women",5,Clarisse Agbegnenou,agbegnenou clarisse,0.460021,2,12,yes
+"Judo, women",6,Ingrid Berghmans,berghmans ingrid,0.174073,2,12,
+"Judo, women",7,Noriko Anno,anno noriko,-0.111875,2,12,
+"Judo, women",8,Kye Sun-hui,sunhui kye,-0.111875,2,12,yes
+"Judo, women",9,Lucie Décosse,decosse lucie,-0.397823,2,12,
+"Judo, women",10,Driulis González,gonzalez driulis,-0.397823,2,12,yes
+"Weightlifting, men",1,Naim Süleymanoğlu,suleymanoglu naim,2.48445,1,6,
+"Weightlifting, men",2,Lasha Talakhadze,talakhadze lasha,2.48445,1,6,yes
+"Weightlifting, men",3,Vasily Alekseyev,alekseyev vasily,0.872331,1,6,
+"Weightlifting, men",4,John Davis,davis john,0.872331,1,6,yes
+"Weightlifting, men",5,Tommy Kono,kono tommy,0.872331,1,6,yes
+"Weightlifting, men",6,Halil Mutlu,mutlu halil,0.872331,1,6,yes
+"Weightlifting, men",7,Lü Xiaojun,xiaojun lu,0.872331,1,6,yes
+"Weightlifting, men",8,Yurik Vardanyan,vardanyan yurik,0.066271,1,6,
+"Weightlifting, men",9,Arkady Vorobyov,vorobyov arkady,0.066271,1,6,yes
+"Weightlifting, men",10,Kakhi Kakhiashvili,kakhiashvili kakhi,-0.739788,1,6,
+"Weightlifting, women",1,Kuo Hsing-chun,hsingchun kuo,2.349177,1,6,
+"Weightlifting, women",2,Deng Wei,wei deng,2.349177,1,6,yes
+"Weightlifting, women",3,Tatiana Kashirina,kashirina tatiana,1.093535,1,6,
+"Weightlifting, women",4,Wang Mingjuan,mingjuan wang,1.093535,1,6,yes
+"Weightlifting, women",5,Jang Mi-ran,miran jang,1.093535,1,6,yes
+"Weightlifting, women",6,Li Hongling,hongling li,-0.162107,1,6,
+"Weightlifting, women",7,Jiang Huihua,huihua jiang,-0.162107,1,6,yes
+"Weightlifting, women",8,Li Wenwen,wenwen li,-0.162107,1,6,yes
+"Weightlifting, women",9,Chen Xiaomin,xiaomin chen,-0.162107,1,6,yes
+"Weightlifting, women",10,Chen Yanqing,yanqing chen,-0.162107,1,6,yes
+"MMA, men",1,Jon Jones,jones jon,2.795047,1,6,
+"MMA, men",2,Demetrious Johnson,johnson demetrious,1.982275,1,6,
+"MMA, men",3,Georges St-Pierre,stpierre georges,1.57589,1,6,
+"MMA, men",4,Anderson Silva,silva anderson,0.966311,1,6,
+"MMA, men",5,Bibiano Fernandes,fernandes bibiano,0.610724,1,6,
+"MMA, men",6,José Aldo,aldo jose,0.458329,1,6,
+"MMA, men",7,Patrício Pitbull,pitbull patricio,0.458329,1,6,yes
+"MMA, men",8,Matt Hughes,hughes matt,0.15354,1,6,
+"MMA, men",9,Alexander Volkanovski,volkanovski alexander,0.15354,1,6,yes
+"MMA, men",10,Israel Adesanya,adesanya israel,-0.456038,1,6,
+"MMA, women",1,Cris Cyborg,cyborg cris,2.563933,1,6,
+"MMA, women",2,Amanda Nunes,nunes amanda,2.008125,1,6,
+"MMA, women",3,Valentina Shevchenko,shevchenko valentina,2.008125,1,6,yes
+"MMA, women",4,Ronda Rousey,rousey ronda,0.896509,1,6,
+"MMA, women",5,Joanna Jędrzejczyk,jedrzejczyk joanna,0.420102,1,6,
+"MMA, women",6,Xiong Jing Nan,nan xiong,0.420102,1,6,yes
+"MMA, women",7,Zhang Weili,weili zhang,0.420102,1,6,yes
+"MMA, women",8,Angela Lee,lee angela,-0.056305,1,6,
+"MMA, women",9,Rose Namajunas,namajunas rose,-0.215108,1,6,
+"MMA, women",10,Ilima-Lei Macfarlane,macfarlane ilimalei,-0.294509,1,6,yes
+"Golf, men",1,Jack Nicklaus,nicklaus jack,3.103269,1,6,
+"Golf, men",2,Tiger Woods,woods tiger,2.307735,1,6,
+"Golf, men",3,Ben Hogan,hogan ben,0.716667,1,6,
+"Golf, men",4,Gary Player,player gary,0.716667,1,6,yes
+"Golf, men",5,Tom Watson,watson tom,0.451489,1,6,
+"Golf, men",6,Arnold Palmer,palmer arnold,0.186311,1,6,
+"Golf, men",7,Sam Snead,snead sam,0.186311,1,6,yes
+"Golf, men",8,Nick Faldo,faldo nick,-0.078867,1,6,
+"Golf, men",9,Phil Mickelson,mickelson phil,-0.078867,1,6,yes
+"Golf, men",10,Lee Trevino,trevino lee,-0.078867,1,6,yes
+"Golf, women",1,Mickey Wright,wright mickey,3.251142,1,6,
+"Golf, women",2,Annika Sörenstam,sorenstam annika,1.880414,1,6,
+"Golf, women",3,Betsy Rawls,rawls betsy,0.966596,1,6,
+"Golf, women",4,Juli Inkster,inkster juli,0.509686,1,6,
+"Golf, women",5,Inbee Park,park inbee,0.509686,1,6,yes
+"Golf, women",6,Karrie Webb,webb karrie,0.509686,1,6,yes
+"Golf, women",7,Pat Bradley,bradley pat,0.052777,1,6,
+"Golf, women",8,Betsy King,king betsy,0.052777,1,6,yes
+"Golf, women",9,Louise Suggs,suggs louise,0.052777,1,6,yes
+"Golf, women",10,Kathy Whitworth,whitworth kathy,0.052777,1,6,yes
+"Darts, men",1,Phil Taylor,taylor phil,3.886418,1,6,
+"Darts, men",2,Eric Bristow,bristow eric,0.787109,1,6,
+"Darts, men",3,Raymond van Barneveld,barneveld raymond,0.505353,1,6,
+"Darts, men",4,Michael van Gerwen,gerwen michael,0.223598,1,6,
+"Darts, men",5,John Lowe,lowe john,0.223598,1,6,yes
+"Darts, men",6,John Part,part john,0.153159,1,6,yes
+"Darts, men",7,Martin Adams,adams martin,0.012281,1,6,
+"Darts, men",8,Glen Durrant,durrant glen,0.012281,1,6,yes
+"Darts, men",9,Adrian Lewis,lewis adrian,-0.058157,1,6,yes
+"Darts, men",10,Dennis Priestley,priestley dennis,-0.058157,1,6,yes
+"Squash, men",1,Jahangir Khan,khan jahangir,2.844681,1,6,
+"Squash, men",2,Jansher Khan,khan jansher,2.366134,1,6,
+"Squash, men",3,Geoff Hunt,hunt geoff,1.409038,1,6,
+"Squash, men",4,Nick Matthew,matthew nick,0.451942,1,6,
+"Squash, men",5,David Palmer,palmer david,0.451942,1,6,yes
+"Squash, men",6,Ali Farag,farag ali,0.212668,1,6,
+"Squash, men",7,Ramy Ashour,ashour ramy,-0.026606,1,6,
+"Squash, men",8,Grégory Gaultier,gaultier gregory,-0.026606,1,6,yes
+"Squash, men",9,Amr Shabana,shabana amr,-0.026606,1,6,yes
+"Squash, men",10,Mohamed El Shorbagy,shorbagy mohamed,-0.026606,1,6,yes
+"Squash, women",1,Nicol David,david nicol,2.293944,1,6,
+"Squash, women",2,Susan Devoy,devoy susan,2.030197,1,6,
+"Squash, women",3,Nour El Sherbini,sherbini nour,2.030197,1,6,yes
+"Squash, women",4,Michelle Martin,martin michelle,1.238958,1,6,
+"Squash, women",5,Sarah Fitz-Gerald,fitzgerald sarah,0.711466,1,6,
+"Squash, women",6,Vicki Cardwell,cardwell vicki,0.183973,1,6,
+"Squash, women",7,Rachael Grinham,grinham rachael,0.183973,1,6,yes
+"Squash, women",8,Nouran Gohar,gohar nouran,-0.079774,1,6,
+"Squash, women",9,Heather McKay,mckay heather,-0.079774,1,6,yes
+"Squash, women",10,Laura Massaro,massaro laura,-0.34352,1,6,
+Sumo,1,Hakuhō Shō,sho hakuho,2.85013,1,6,
+Sumo,2,Taihō Kōki,koki taiho,1.647544,1,6,
+Sumo,3,Chiyonofuji Mitsugu,mitsugu chiyonofuji,1.555038,1,6,yes
+Sumo,4,Asashoryu Akinori,akinori asashoryu,0.999998,1,6,
+Sumo,5,Kitanoumi Toshimitsu,toshimitsu kitanoumi,0.907491,1,6,yes
+Sumo,6,Takanohana Koji,koji takanohana,0.722478,1,6,
+Sumo,7,Wajima Hiroshi,hiroshi wajima,-0.017575,1,6,
+Sumo,8,Musashimaru Koyo,koyo musashimaru,-0.202588,1,6,
+Sumo,9,Akebono Tarō,taro akebono,-0.295094,1,6,yes
+Sumo,10,Kitanofuji Katsuaki,katsuaki kitanofuji,-0.387601,1,6,yes
+"Table tennis, men",1,Ma Long,long ma,3.164298,1,6,
+"Table tennis, men",2,Zhang Jike,jike zhang,1.10052,1,6,
+"Table tennis, men",3,Wang Liqin,liqin wang,1.10052,1,6,yes
+"Table tennis, men",4,Jan-Ove Waldner,waldner janove,1.10052,1,6,yes
+"Table tennis, men",5,Zhuang Zedong,zedong zhuang,1.10052,1,6,yes
+"Table tennis, men",6,Fan Zhendong,zhendong fan,1.10052,1,6,yes
+"Table tennis, men",7,Liu Guoliang,guoliang liu,0.068632,1,6,
+"Table tennis, men",8,Jiang Jialiang,jialiang jiang,0.068632,1,6,yes
+"Table tennis, men",9,Kong Linghui,linghui kong,0.068632,1,6,yes
+"Table tennis, men",10,Guo Yuehua,yuehua guo,0.068632,1,6,yes
+"Table tennis, women",1,Deng Yaping,yaping deng,2.599207,1,6,
+"Table tennis, women",2,Wang Nan,nan wang,1.757047,1,6,
+"Table tennis, women",3,Ding Ning,ning ding,1.757047,1,6,yes
+"Table tennis, women",4,Zhang Yining,yining zhang,1.757047,1,6,yes
+"Table tennis, women",5,Kimiyo Matsuzaki,matsuzaki kimiyo,0.072728,1,6,
+"Table tennis, women",6,Chen Meng,meng chen,0.072728,1,6,yes
+"Table tennis, women",7,Li Xiaoxia,xiaoxia li,0.072728,1,6,yes
+"Table tennis, women",8,Cao Yanhua,yanhua cao,0.072728,1,6,yes
+"Table tennis, women",9,Sun Yingsha,yingsha sun,0.072728,1,6,yes
+"Table tennis, women",10,Pak Yung-sun,yungsun pak,0.072728,1,6,yes
+"Karate, men",1,Rafael Aghayev,aghayev rafael,2.558598,1,6,
+"Karate, men",2,Ryo Kiyuna,kiyuna ryo,2.558598,1,6,yes
+"Karate, men",3,Steven Da Costa,costa steven,1.399261,1,6,
+"Karate, men",4,Douglas Brose,brose douglas,0.239923,1,6,
+"Karate, men",5,Luigi Busà,busa luigi,0.239923,1,6,yes
+"Karate, men",6,José Manuel Egea,egea jose,0.239923,1,6,yes
+"Karate, men",7,Michaël Milon,milon michael,0.239923,1,6,yes
+"Karate, men",8,Wayne Otto,otto wayne,0.239923,1,6,yes
+"Karate, men",9,Tsuguo Sakamoto,sakamoto tsuguo,0.239923,1,6,yes
+"Karate, men",10,Luca Valdesi,valdesi luca,0.239923,1,6,yes
+"Karate, women",1,Yuki Mimura,mimura yuki,2.0548,1,6,
+"Karate, women",2,Guusje van Mourik,mourik guusje,2.0548,1,6,yes
+"Karate, women",3,Atsuko Wakai,wakai atsuko,2.0548,1,6,yes
+"Karate, women",4,Elisa Au,au elisa,0.664777,1,6,
+"Karate, women",5,Mie Nakayama,nakayama mie,0.664777,1,6,yes
+"Karate, women",6,Jovana Preković,prekovic jovana,0.664777,1,6,yes
+"Karate, women",7,Sandra Sánchez,sanchez sandra,0.664777,1,6,yes
+"Karate, women",8,Irina Zaretska,zaretska irina,0.664777,1,6,yes
+"Karate, women",9,Alexandra Recchia,recchia alexandra,-0.725246,1,6,
+"Karate, women",10,Ahlam Youssef,youssef ahlam,-0.725246,1,6,yes
+"Road cycling, women",1,Annemiek van Vleuten,vleuten annemiek,2.675247,1,6,
+"Road cycling, women",2,Demi Vollering,vollering demi,1.980898,1,6,
+"Road cycling, women",3,Anna van der Breggen,breggen anna,1.633724,1,6,
+"Road cycling, women",4,Lotte Kopecky,kopecky lotte,0.939375,1,6,
+"Road cycling, women",5,Marianne Vos,vos marianne,0.939375,1,6,yes
+"Road cycling, women",6,Elisa Longo Borghini,borghini elisa,0.245026,1,6,
+"Road cycling, women",7,Fabiana Luperini,luperini fabiana,0.245026,1,6,yes
+"Road cycling, women",8,Lizzie Deignan,deignan lizzie,-0.102148,1,6,
+"Road cycling, women",9,Judith Arndt,arndt judith,-0.449323,1,6,
+"Road cycling, women",10,Edita Pučinskaitė,pucinskaite edita,-0.449323,1,6,yes
+"Ice hockey, forwards",1,Wayne Gretzky,gretzky wayne,2.978846,1,6,
+"Ice hockey, forwards",2,Gordie Howe,howe gordie,1.982531,1,6,
+"Ice hockey, forwards",3,Mario Lemieux,lemieux mario,1.281339,1,6,
+"Ice hockey, forwards",4,Sidney Crosby,crosby sidney,0.85086,1,6,
+"Ice hockey, forwards",5,Phil Esposito,esposito phil,0.449227,1,6,
+"Ice hockey, forwards",6,Connor McDavid,mcdavid connor,0.407067,1,6,yes
+"Ice hockey, forwards",7,Jean Beliveau,beliveau jean,0.373783,1,6,yes
+"Ice hockey, forwards",8,Maurice Richard,richard maurice,0.040938,1,6,
+"Ice hockey, forwards",9,Bobby Hull,hull bobby,0.027624,1,6,yes
+"Ice hockey, forwards",10,Jaromir Jagr,jagr jaromir,-0.030069,1,6,yes
+"Ice hockey, defencemen",1,Bobby Orr,orr bobby,3.315385,1,6,
+"Ice hockey, defencemen",2,Paul Coffey,coffey paul,1.694289,1,6,
+"Ice hockey, defencemen",3,Red Kelly,kelly red,0.859121,1,6,
+"Ice hockey, defencemen",4,Doug Harvey,harvey doug,0.807988,1,6,yes
+"Ice hockey, defencemen",5,Pierre Pilote,pilote pierre,0.711404,1,6,yes
+"Ice hockey, defencemen",6,Eddie Shore,shore eddie,0.558006,1,6,
+"Ice hockey, defencemen",7,Nicklas Lidstrom,lidstrom nicklas,0.253104,1,6,
+"Ice hockey, defencemen",8,Denis Potvin,potvin denis,0.220909,1,6,yes
+"Ice hockey, defencemen",9,Raymond Bourque,bourque raymond,0.101599,1,6,
+"Ice hockey, defencemen",10,Erik Karlsson,karlsson erik,-0.04233,1,6,
+"Ice hockey, goalkeepers",1,Dominik Hasek,hasek dominik,3.310784,1,6,
+"Ice hockey, goalkeepers",2,Patrick Roy,roy patrick,2.211382,1,6,
+"Ice hockey, goalkeepers",3,Tim Thomas,thomas tim,0.675601,1,6,
+"Ice hockey, goalkeepers",4,Ed Belfour,belfour ed,0.380172,1,6,
+"Ice hockey, goalkeepers",5,Tuukka Rask,rask tuukka,0.354238,1,6,yes
+"Ice hockey, goalkeepers",6,Carey Price,price carey,0.214416,1,6,
+"Ice hockey, goalkeepers",7,Martin Brodeur,brodeur martin,0.188481,1,6,yes
+"Ice hockey, goalkeepers",8,John Vanbiesbrouck,vanbiesbrouck john,0.151271,1,6,yes
+"Ice hockey, goalkeepers",9,Tom Barrasso,barrasso tom,-0.003209,1,6,
+"Ice hockey, goalkeepers",10,Roberto Luongo,luongo roberto,-0.057334,1,6,yes
+Basketball,1,Michael Jordan,jordan michael,2.416488,1,6,
+Basketball,2,LeBron James,james lebron,2.233778,1,6,
+Basketball,3,Magic Johnson,johnson magic,1.558252,1,6,
+Basketball,4,Larry Bird,bird larry,1.31352,1,6,
+Basketball,5,Stephen Curry,curry stephen,0.567592,1,6,
+Basketball,6,Kareem Abdul-Jabbar,abduljabbar kareem,0.562563,1,6,yes
+Basketball,7,James Harden,harden james,0.109977,1,6,
+Basketball,8,John Stockton,stockton john,0.034546,1,6,yes
+Basketball,9,Julius Erving,erving julius,-0.191747,1,6,
+Basketball,10,Tim Duncan,duncan tim,-0.307408,1,6,
+"American football, quarterbacks",1,Peyton Manning,manning peyton,2.511163,2,12,
+"American football, quarterbacks",2,Tom Brady,brady tom,1.358326,2,12,
+"American football, quarterbacks",3,Patrick Mahomes,mahomes patrick,1.313073,2,12,yes
+"American football, quarterbacks",4,Drew Brees,brees drew,0.719603,2,12,
+"American football, quarterbacks",5,Steve Young,young steve,0.447681,2,12,
+"American football, quarterbacks",6,Johnny Unitas,unitas johnny,0.195667,2,12,
+"American football, quarterbacks",7,Joe Montana,montana joe,0.043444,2,12,
+"American football, quarterbacks",8,Otto Graham,graham otto,-0.335422,2,12,
+"American football, quarterbacks",9,Fran Tarkenton,tarkenton fran,-0.421682,2,12,yes
+"American football, quarterbacks",10,Roger Staubach,staubach roger,-0.458892,2,12,yes
+Formula 1,1,Michael Schumacher,schumacher michael,2.329453,1,6,
+Formula 1,2,Lewis Hamilton,hamilton lewis,1.681559,1,6,
+Formula 1,3,Juan Fangio,fangio juan,1.565084,1,6,
+Formula 1,4,Max Verstappen,verstappen max,1.388551,1,6,
+Formula 1,5,Alain Prost,prost alain,1.146501,1,6,
+Formula 1,6,Ayrton Senna,senna ayrton,0.824374,1,6,
+Formula 1,7,Sebastian Vettel,vettel sebastian,0.525906,1,6,
+Formula 1,8,Jackie Stewart,stewart jackie,0.207419,1,6,
+Formula 1,9,Fernando Alonso,alonso fernando,-0.31854,1,6,
+Formula 1,10,Niki Lauda,lauda niki,-0.398616,1,6,yes
+"Athletics, men",1,Carl Lewis,lewis carl,2.173098,2,12,
+"Athletics, men",2,Usain Bolt,bolt usain,2.042049,2,12,
+"Athletics, men",3,Ray Ewry,ewry ray,1.659723,2,12,
+"Athletics, men",4,Mo Farah,farah mo,0.70591,2,12,
+"Athletics, men",5,Paavo Nurmi,nurmi paavo,0.538393,2,12,
+"Athletics, men",6,Michael Johnson,johnson michael,0.318174,2,12,
+"Athletics, men",7,Kenenisa Bekele,bekele kenenisa,0.103366,2,12,
+"Athletics, men",8,Robert Korzeniowski,korzeniowski robert,0.061486,2,12,yes
+"Athletics, men",9,Hicham El Guerrouj,guerrouj hicham,-0.326251,2,12,
+"Athletics, men",10,Ezekiel Kemboi,kemboi ezekiel,-0.326251,2,12,yes
+"Athletics, women",1,Tirunesh Dibaba,dibaba tirunesh,1.258982,2,12,
+"Athletics, women",2,Faith Kipyegon,kipyegon faith,1.258982,2,12,yes
+"Athletics, women",3,Anita Włodarczyk,wodarczyk anita,0.856151,2,12,
+"Athletics, women",4,Shelly-Ann Fraser-Pryce,fraserpryce shellyann,0.756463,2,12,yes
+"Athletics, women",5,Jackie Joyner-Kersee,joynerkersee jackie,0.353633,2,12,
+"Athletics, women",6,Valerie Adams,adams valerie,-0.049198,2,12,
+"Athletics, women",7,Gail Devers,devers gail,-0.049198,2,12,yes
+"Athletics, women",8,Vivian Cheruiyot,cheruiyot vivian,-0.452029,2,12,
+"Athletics, women",9,Allyson Felix,felix allyson,-0.452029,2,12,yes
+"Athletics, women",10,Liu Hong,hong liu,-0.452029,2,12,yes
+"Swimming, men",1,Michael Phelps,phelps michael,3.796279,2,12,
+"Swimming, men",2,Sun Yang,yang sun,0.536234,2,12,
+"Swimming, men",3,Léon Marchand,marchand leon,0.358418,2,12,
+"Swimming, men",4,Caeleb Dressel,dressel caeleb,0.346113,2,12,yes
+"Swimming, men",5,Alexander Popov,popov alexander,0.168297,2,12,
+"Swimming, men",6,Aaron Peirsol,peirsol aaron,0.155992,2,12,yes
+"Swimming, men",7,Ryan Lochte,lochte ryan,0.136795,2,12,yes
+"Swimming, men",8,Ian Thorpe,thorpe ian,-0.034129,2,12,
+"Swimming, men",9,Grant Hackett,hackett grant,-0.148386,2,12,
+"Swimming, men",10,Adam Peaty,peaty adam,-0.243447,2,12,yes
+"Swimming, women",1,Katie Ledecky,ledecky katie,3.459066,2,12,
+"Swimming, women",2,Sarah Sjöström,sjostrom sarah,0.841795,2,12,
+"Swimming, women",3,Krisztina Egerszegi,egerszegi krisztina,0.556475,2,12,
+"Swimming, women",4,Kaylee McKeown,mckeown kaylee,0.464588,2,12,yes
+"Swimming, women",5,Inge de Bruijn,bruijn inge,0.370769,2,12,yes
+"Swimming, women",6,Katinka Hosszú,hosszu katinka,0.278882,2,12,yes
+"Swimming, women",7,Summer McIntosh,mcintosh summer,0.278882,2,12,yes
+"Swimming, women",8,Yana Klochkova,klochkova yana,0.27695,2,12,yes
+"Swimming, women",9,Kornelia Ender,ender kornelia,-0.190213,2,12,
+"Swimming, women",10,Federica Pellegrini,pellegrini federica,-0.291166,2,12,

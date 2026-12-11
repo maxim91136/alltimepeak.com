@@ -1,0 +1,63 @@
+# Prüfsteine (Steve 08.12.2026): Namen, die Kenner eines Sports weit oben erwarten. Sie rechnen NICHT mit; scripts/plausibility.py prüft nur, ob sie im Hauptmaß ihres Feldes unter den ersten N stehen.
+# Eine Abweichung ist erlaubt, wenn sie in der Spalte „erklärt“ mit einer benannten Grenze begründet ist; sonst ist sie ein Befund, der vor dem Push erklärt werden muss.
+# Herkunft: Claudes Allgemeinwissen über verbreitete Bestenlisten, keine übernommene Liste; wird mit Steve ergänzt.
+# feld	name	top_n	erklärt
+Swimming, men	Michael Phelps	3	
+Swimming, men	Mark Spitz	10	Schwimm-WM erst ab 1973; Spitz zählt nur mit Olympia (benannte Grenze)
+Swimming, women	Katie Ledecky	3	
+Athletics, men	Usain Bolt	5	
+Athletics, men	Carl Lewis	5	
+Athletics, men	Jesse Owens	15	Leichtathletik-WM erst ab 1983; frühe Athleten nur mit Olympia (benannte Grenze)
+Gymnastics, women	Simone Biles	3	
+Gymnastics, women	Larisa Latynina	5	
+Tennis, men	Novak Djokovic	3	
+Tennis, men	Roger Federer	3	
+Tennis, men	Rafael Nadal	5	
+Tennis, women	Serena Williams	3	
+Tennis, women	Steffi Graf	3	
+Tennis, women	Martina Navratilova	5	
+Chess	Garry Kasparov	3	Daten erst ab 2001 (Modell 1.4c); Kasparovs Spitzenjahre 1985–2000 sind eine benannte Lücke
+Chess	Magnus Carlsen	3	
+Golf, men	Jack Nicklaus	3	
+Golf, men	Tiger Woods	3	
+Boxing	Muhammad Ali	20	Elo nur über Kämpfe zwischen Weltmeistern; bevorzugt lange, späte Karrieren (benannt)
+Boxing	Sugar Ray Robinson	20	Viele Gegner ohne WM-Titel; zählen im Elo nicht (benannt)
+Boxing	Floyd Mayweather Jr.	5	
+Cricket, Test batting	Don Bradman	1	
+Cricket, Test batting	Sachin Tendulkar	20	Schnitt gegen Zeitgenossen, nicht Gesamt-Runs (benannte Messart)
+Road cycling, men	Eddy Merckx	1	
+Alpine skiing, men	Ingemar Stenmark	3	
+Alpine skiing, women	Mikaela Shiffrin	3	
+Cross-country skiing, women	Marit Bjørgen	3	
+Biathlon, men	Ole Einar Bjørndalen	3	
+Biathlon, men	Martin Fourcade	3	
+Judo, men	Teddy Riner	3	
+Wrestling, men	Aleksandr Karelin	5	
+Darts, men	Phil Taylor	1	
+Squash, men	Jahangir Khan	3	
+Table tennis, men	Ma Long	3	
+MMA, men	Jon Jones	5	
+Sumo	Hakuhō Shō	3	
+Baseball, batters	Babe Ruth	3	
+Baseball, batters	Ted Williams	5	
+Baseball, pitchers	Pedro Martínez	10	
+Ice hockey, forwards	Wayne Gretzky	1	
+Ice hockey, forwards	Mario Lemieux	5	
+Ice hockey, forwards	Gordie Howe	5	
+Ice hockey, defencemen	Bobby Orr	1	
+Ice hockey, defencemen	Nicklas Lidström	5	Verteidiger nur am Angriff gemessen (benannte Lücke K7)
+Ice hockey, goalkeepers	Dominik Hasek	3	
+Ice hockey, goalkeepers	Martin Brodeur	5	Fangquote misst Spitzenjahre, nicht lange Karrieren
+Basketball	Michael Jordan	1	
+Basketball	LeBron James	3	
+Basketball	Kareem Abdul-Jabbar	5	RAPTOR beginnt 1976/77, seine besten Jahre 1969–1976 liegen davor (benannte Lücke, Modell 1.4a)
+Basketball	Bill Russell	10	RAPTOR beginnt 1976/77 (benannte Lücke, Modell 1.4a)
+Basketball	Wilt Chamberlain	10	RAPTOR beginnt 1976/77 (benannte Lücke, Modell 1.4a)
+American football, quarterbacks	Tom Brady	3	Unser Maß ist der Vorsprung je Saison auf die anderen QBs (Regular Season); da lagen Manning, Young, Unitas weiter vorn. Bradys 7 Titel zählen pro Saison (T 15 %), Länge zu 20 % mit Deckel 15 Saisons. Externe Prüfung 08.12.2026: sauber erklärt, kein Rechenfehler.
+American football, quarterbacks	Peyton Manning	3	
+Formula 1	Michael Schumacher	3	
+Formula 1	Lewis Hamilton	3	
+Formula 1	Juan Fangio	5	
+Formula 1	Ayrton Senna	10	
+Football	Lionel Messi	1	
+Football	Cristiano Ronaldo	3	Ronaldos Saisons vor 2009-10 fehlen (Fenster ab 2009-10, benannt)

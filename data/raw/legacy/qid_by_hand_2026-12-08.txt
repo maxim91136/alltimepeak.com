@@ -1,0 +1,5 @@
+# Wikidata items for ranked athletes without an English Wikipedia article (RULES v1.80 point 6), found 2026-12-08 by name and sport (wbsearchentities, full-text search).
+# field|player|qid|check
+Karate, women|Mie Nakayama|Q59143001|label Mie Nakayama (中山三枝), Japanese karateka, female, born 1950
+Wrestling, women|Xiue Zhong|Q16620191|label Zhong Xiu'e (鐘秀娥), Chinese wrestler, female, born 1974
+# Not found (searched in English and Japanese; no item): Yuki Mimura (Karate, women), Tsuguo Sakamoto (Karate, men). They stay a gap (K6).

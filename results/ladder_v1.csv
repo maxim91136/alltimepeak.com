@@ -1,0 +1,142 @@
+level,player,where,value,measure
+GOAT,Michael Phelps,GOAT of individual sports (mean score 3.08; top 3 of the list in 97.8 % of 6480 runs),3.08,goat_score_mean
+Apex,Michael Phelps,one of the three kings of individual sports (mean score 3.08; top 3 of the list in 97.8 % of 6480 runs),3.08,goat_score_mean
+Apex,Don Bradman,one of the three kings of individual sports (mean score 2.893; top 3 of the list in 95.9 % of 6480 runs),2.893,goat_score_mean
+Apex,Katie Ledecky,one of the three kings of individual sports (mean score 2.698; top 3 of the list in 42.4 % of 6480 runs),2.698,goat_score_mean
+Alpha,Michael Phelps,top ten of individual sports (mean score 3.08),3.08,goat_score_mean
+Alpha,Don Bradman,top ten of individual sports (mean score 2.893),2.893,goat_score_mean
+Alpha,Katie Ledecky,top ten of individual sports (mean score 2.698),2.698,goat_score_mean
+Alpha,Phil Taylor,top ten of individual sports (mean score 2.452),2.452,goat_score_mean
+Alpha,Eddy Merckx,top ten of individual sports (mean score 2.375),2.375,goat_score_mean
+Alpha,Teddy Riner,top ten of individual sports (mean score 2.339),2.339,goat_score_mean
+Alpha,Ma Long,top ten of individual sports (mean score 2.281),2.281,goat_score_mean
+Alpha,Magnus Carlsen,top ten of individual sports (mean score 2.11),2.11,goat_score_mean
+Alpha,Marit Bjørgen,top ten of individual sports (mean score 2.082),2.082,goat_score_mean
+Alpha,Jack Nicklaus,top ten of individual sports (mean score 2.0),2.0,goat_score_mean
+GOAT,Lionel Messi,GOAT of team sports (mean score 2.577; top 3 of the list in 97.8 % of 6480 runs),2.577,goat_score_mean
+Apex,Lionel Messi,one of the three kings of team sports (mean score 2.577; top 3 of the list in 97.8 % of 6480 runs),2.577,goat_score_mean
+Apex,Bobby Orr,one of the three kings of team sports (mean score 2.365; top 3 of the list in 97.8 % of 6480 runs),2.365,goat_score_mean
+Apex,Dominik Hasek,one of the three kings of team sports (mean score 2.309; top 3 of the list in 68.6 % of 6480 runs),2.309,goat_score_mean
+Alpha,Lionel Messi,top ten of team sports (mean score 2.577),2.577,goat_score_mean
+Alpha,Bobby Orr,top ten of team sports (mean score 2.365),2.365,goat_score_mean
+Alpha,Dominik Hasek,top ten of team sports (mean score 2.309),2.309,goat_score_mean
+Alpha,Wayne Gretzky,top ten of team sports (mean score 2.124),2.124,goat_score_mean
+Alpha,Michael Jordan,top ten of team sports (mean score 1.755),1.755,goat_score_mean
+Alpha,Michael Schumacher,top ten of team sports (mean score 1.557),1.557,goat_score_mean
+Alpha,LeBron James,top ten of team sports (mean score 1.488),1.488,goat_score_mean
+Alpha,Robert Lewandowski,top ten of team sports (mean score 1.378),1.378,goat_score_mean
+Alpha,Peyton Manning,top ten of team sports (mean score 1.286),1.286,goat_score_mean
+Alpha,Patrick Roy,top ten of team sports (mean score 1.256),1.256,goat_score_mean
+Hunter,Ingemar Stenmark,"Alpine skiing, men",2.15,X_mean
+Elite,Alberto Tomba,"Alpine skiing, men",1.01,X_mean
+Hunter,Mikaela Shiffrin,"Alpine skiing, women",2.31,X_mean
+Hunter,Peyton Manning,"American football, quarterbacks",2.05,X_mean
+Elite,Patrick Mahomes,"American football, quarterbacks",1.01,X_mean
+Hunter,Usain Bolt,"Athletics, men",2.5,X_mean
+Elite,Carl Lewis,"Athletics, men",2.44,X_mean
+Elite,Ray Ewry,"Athletics, men",1.43,X_mean
+Hunter,Faith Kipyegon,"Athletics, women",1.65,X_mean
+Hunter,Tirunesh Dibaba,"Athletics, women",1.65,X_mean
+Elite,Shelly-Ann Fraser-Pryce,"Athletics, women",1.28,X_mean
+Hunter,Babe Ruth,"Baseball, batters",2.52,X_mean
+Elite,Ted Williams,"Baseball, batters",2.18,X_mean
+Hunter,Pedro Martinez,"Baseball, pitchers",1.58,X_mean
+Elite,Walter Johnson,"Baseball, pitchers",1.19,X_mean
+Hunter,Michael Jordan,Basketball,2.43,X_mean
+Elite,LeBron James,Basketball,2.25,X_mean
+Elite,Magic Johnson,Basketball,1.57,X_mean
+Hunter,Ole Einar Bjørndalen,"Biathlon, men",2.11,X_mean
+Elite,Martin Fourcade,"Biathlon, men",1.86,X_mean
+Elite,Johannes Thingnes Bø,"Biathlon, men",1.62,X_mean
+Hunter,Magdalena Forsberg,"Biathlon, women",1.47,X_mean
+Elite,Darya Domracheva,"Biathlon, women",1.42,X_mean
+Hunter,Alexis Argüello,Boxing,2.25,X_mean
+Elite,Canelo Álvarez,Boxing,1.96,X_mean
+Elite,Floyd Mayweather Jr.,Boxing,1.76,X_mean
+Hunter,Magnus Carlsen,Chess,3.15,X_mean
+Elite,Viswanathan Anand,Chess,1.7,X_mean
+Elite,Vladimir Kramnik,Chess,1.61,X_mean
+Hunter,Don Bradman,"Cricket, Test batting",4.02,X_mean
+Hunter,Johannes Høsflot Klæbo,"Cross-country skiing, men",3.01,X_mean
+Elite,Bjørn Dæhlie,"Cross-country skiing, men",1.95,X_mean
+Hunter,Marit Bjørgen,"Cross-country skiing, women",3.02,X_mean
+Elite,Therese Johaug,"Cross-country skiing, women",1.61,X_mean
+Hunter,Phil Taylor,"Darts, men",3.64,X_mean
+Hunter,Lionel Messi,Football,3.3,X_mean
+Elite,Robert Lewandowski,Football,2.2,X_mean
+Elite,Cristiano Ronaldo,Football,1.54,X_mean
+Hunter,Michael Schumacher,Formula 1,2.19,X_mean
+Elite,Lewis Hamilton,Formula 1,1.58,X_mean
+Elite,Juan Fangio,Formula 1,1.47,X_mean
+Hunter,Jack Nicklaus,"Golf, men",3.05,X_mean
+Elite,Tiger Woods,"Golf, men",2.27,X_mean
+Hunter,Mickey Wright,"Golf, women",3.19,X_mean
+Elite,Annika Sörenstam,"Golf, women",1.85,X_mean
+Hunter,Bobby Orr,"Ice hockey, defencemen",3.21,X_mean
+Elite,Paul Coffey,"Ice hockey, defencemen",1.64,X_mean
+Hunter,Wayne Gretzky,"Ice hockey, forwards",2.89,X_mean
+Elite,Gordie Howe,"Ice hockey, forwards",1.92,X_mean
+Elite,Mario Lemieux,"Ice hockey, forwards",1.24,X_mean
+Hunter,Dominik Hasek,"Ice hockey, goalkeepers",3.21,X_mean
+Elite,Patrick Roy,"Ice hockey, goalkeepers",2.14,X_mean
+Hunter,Teddy Riner,"Judo, men",3.38,X_mean
+Hunter,Ryoko Tani,"Judo, women",1.57,X_mean
+Elite,Tong Wen,"Judo, women",1.18,X_mean
+Hunter,Rafael Aghayev,"Karate, men",2.6,X_mean
+Hunter,Ryo Kiyuna,"Karate, men",2.6,X_mean
+Elite,Steven Da Costa,"Karate, men",1.42,X_mean
+Hunter,Atsuko Wakai,"Karate, women",2.09,X_mean
+Hunter,Guusje van Mourik,"Karate, women",2.09,X_mean
+Hunter,Yuki Mimura,"Karate, women",2.09,X_mean
+Hunter,Jon Jones,"MMA, men",2.77,X_mean
+Elite,Demetrious Johnson,"MMA, men",1.96,X_mean
+Elite,Georges St-Pierre,"MMA, men",1.56,X_mean
+Hunter,Cris Cyborg,"MMA, women",2.54,X_mean
+Elite,Amanda Nunes,"MMA, women",1.99,X_mean
+Elite,Valentina Shevchenko,"MMA, women",1.99,X_mean
+Hunter,Eddy Merckx,"Road cycling, men",3.32,X_mean
+Elite,Bernard Hinault,"Road cycling, men",1.3,X_mean
+Elite,Tadej Pogačar,"Road cycling, men",1.16,X_mean
+Hunter,Annemiek van Vleuten,"Road cycling, women",2.78,X_mean
+Elite,Demi Vollering,"Road cycling, women",2.06,X_mean
+Elite,Anna van der Breggen,"Road cycling, women",1.7,X_mean
+Hunter,Jahangir Khan,"Squash, men",2.5,X_mean
+Elite,Jansher Khan,"Squash, men",2.08,X_mean
+Elite,Geoff Hunt,"Squash, men",1.24,X_mean
+Hunter,Nicol David,"Squash, women",2.01,X_mean
+Elite,Nour El Sherbini,"Squash, women",1.78,X_mean
+Elite,Susan Devoy,"Squash, women",1.78,X_mean
+Hunter,Hakuhō Shō,Sumo,2.53,X_mean
+Elite,Taihō Kōki,Sumo,1.46,X_mean
+Elite,Chiyonofuji Mitsugu,Sumo,1.38,X_mean
+Hunter,Michael Phelps,"Swimming, men",4.16,X_mean
+Hunter,Katie Ledecky,"Swimming, women",3.81,X_mean
+Elite,Sarah Sjöström,"Swimming, women",1.32,X_mean
+Hunter,Ma Long,"Table tennis, men",3.35,X_mean
+Elite,Fan Zhendong,"Table tennis, men",1.16,X_mean
+Elite,Jan-Ove Waldner,"Table tennis, men",1.16,X_mean
+Elite,Wang Liqin,"Table tennis, men",1.16,X_mean
+Elite,Zhang Jike,"Table tennis, men",1.16,X_mean
+Elite,Zhuang Zedong,"Table tennis, men",1.16,X_mean
+Hunter,Deng Yaping,"Table tennis, women",2.75,X_mean
+Elite,Ding Ning,"Table tennis, women",1.86,X_mean
+Elite,Wang Nan,"Table tennis, women",1.86,X_mean
+Elite,Zhang Yining,"Table tennis, women",1.86,X_mean
+Hunter,Roger Federer,"Tennis, men",2.35,X_mean
+Elite,Novak Djokovic,"Tennis, men",2.25,X_mean
+Elite,Pete Sampras,"Tennis, men",1.85,X_mean
+Hunter,Serena Williams,"Tennis, women",2.23,X_mean
+Elite,Steffi Graf,"Tennis, women",1.98,X_mean
+Elite,Chris Evert,"Tennis, women",1.84,X_mean
+Hunter,Lasha Talakhadze,"Weightlifting, men",2.52,X_mean
+Hunter,Naim Süleymanoğlu,"Weightlifting, men",2.52,X_mean
+Hunter,Deng Wei,"Weightlifting, women",2.39,X_mean
+Hunter,Kuo Hsing-chun,"Weightlifting, women",2.39,X_mean
+Elite,Jang Mi-ran,"Weightlifting, women",1.11,X_mean
+Elite,Tatiana Kashirina,"Weightlifting, women",1.11,X_mean
+Elite,Wang Mingjuan,"Weightlifting, women",1.11,X_mean
+Hunter,Aleksandr Karelin,"Wrestling, men",2.45,X_mean
+Elite,Mijaín López,"Wrestling, men",1.52,X_mean
+Elite,Aleksandr Medved,"Wrestling, men",1.18,X_mean
+Hunter,Saori Yoshida,"Wrestling, women",3.01,X_mean
+Elite,Kaori Icho,"Wrestling, women",2.29,X_mean

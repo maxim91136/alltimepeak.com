@@ -1,0 +1,20 @@
+season,team,starts,champ_pos,points,points_all_drivers,points_share,wins,win_share,quali_p1,race_h2h,quali_h2h,teammates,field_drivers,flags
+1991,Benetton;Jordan,6,14,4.0,403.0,0.0099,0,0.0,,2-3,,Piquet; de Cesaris,37,no qualifying data before 1994
+1992,Benetton,16,3,53.0,416.0,0.1274,1,0.05,,8-6,,Brundle,36,no qualifying data before 1994
+1993,Benetton,16,4,52.0,416.0,0.125,1,0.05,,8-7,,Patrese,35,no qualifying data before 1994
+1994,Benetton,14,1,92.0,416.0,0.2212,8,0.4,5,12-1,12-0,Herbert; Järvilehto; Verstappen,46,
+1995,Benetton,17,1,102.0,442.0,0.2308,9,0.4286,4,11-5,15-1,Herbert,35,
+1996,Ferrari,16,3,59.0,416.0,0.1418,3,0.1579,2,11-5,6-1,Irvine,24,
+1997,Ferrari,17,D,78.0,442.0,0.1765,5,0.25,2,11-4,9-0,Irvine,26,excluded from 1997 championship (classification D)
+1998,Ferrari,16,2,86.0,416.0,0.2067,6,0.3158,0,12-3,6-1,Irvine,23,
+1999,Ferrari,10,5,44.0,416.0,0.1058,2,0.1053,0,6-4,3-0,Irvine,24,
+2000,Ferrari,17,1,108.0,442.0,0.2443,9,0.45,1,11-4,3-1,Barrichello,23,
+2001,Ferrari,17,1,123.0,442.0,0.2783,9,0.45,1,12-3,1-0,Barrichello,26,
+2002,Ferrari,17,1,144.0,442.0,0.3258,11,0.55,2,12-3,2-0,Barrichello,23,
+2003,Ferrari,16,1,93.0,624.0,0.149,6,0.375,5,11-5,10-6,Barrichello,24,
+2004,Ferrari,18,1,148.0,702.0,0.2108,13,0.7222,8,14-4,13-5,Barrichello,25,
+2005,Ferrari,19,3,62.0,738.0,0.084,1,0.0455,1,12-7,12-7,Barrichello,27,
+2006,Ferrari,18,2,121.0,702.0,0.1724,7,0.3333,4,13-5,13-5,Massa,27,
+2010,Mercedes,19,9,72.0,1919.0,0.0375,0,0.0,0,3-14,5-14,Rosberg,27,
+2011,Mercedes,19,8,76.0,1919.0,0.0396,0,0.0,0,5-12,3-14,Rosberg,28,
+2012,Mercedes,20,13,49.0,2020.0,0.0243,0,0.0,1,9-9,9-10,Rosberg,25,

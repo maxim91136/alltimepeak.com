@@ -1,0 +1,301 @@
+rank,player,noc,gender,olympic_gold,world_gold,gold,silver,bronze,medals
+1,Usain Bolt,Jamaica,M,6,7,13,1,1,15
+2,Carl Lewis,United States,M,7,5,12,2,1,15
+3,Mo Farah,Great Britain,M,4,6,10,2,0,12
+4,Michael Johnson,United States,M,3,6,9,0,0,9
+5,Faith Kipyegon,Kenya,W,3,5,8,4,0,12
+6,Shelly-Ann Fraser-Pryce,Jamaica,W,2,6,8,3,2,13
+7,Tirunesh Dibaba,Ethiopia,W,3,5,8,1,3,12
+8,Kenenisa Bekele,Ethiopia,M,3,5,8,1,1,10
+9,Ray Ewry,United States,M,8,0,8,0,0,8
+10,Jackie Joyner-Kersee,United States,W,3,4,7,1,2,10
+11,Robert Korzeniowski,Poland,M,4,3,7,0,1,8
+12,Anita Włodarczyk,Poland,W,3,4,7,0,0,7
+13,Ezekiel Kemboi,Kenya,M,2,4,6,3,0,9
+14,Hicham El Guerrouj,Morocco,M,2,4,6,3,0,9
+15,Paavo Nurmi,Finland,M,6,0,6,3,0,9
+16,Haile Gebrselassie,Ethiopia,M,2,4,6,2,1,9
+17,Valerie Adams,New Zealand,W,2,4,6,2,1,9
+18,Gail Devers,United States,W,2,4,6,2,0,8
+19,Jan Železný,Czechoslovakia,M,3,3,6,1,2,9
+20,Ryan Crouser,United States,M,3,3,6,1,0,7
+21,Christian Taylor,United States,M,2,4,6,0,0,6
+22,Sergey Bubka,,M,0,6,6,0,0,6
+23,Allyson Felix,United States,W,1,4,5,4,3,12
+24,Vivian Cheruiyot,Kenya,W,1,4,5,3,1,9
+25,Liu Hong,China,W,1,4,5,2,1,8
+26,Brittney Reese,United States,W,1,4,5,2,0,7
+27,Joshua Cheptegei,Uganda,M,2,3,5,2,0,7
+28,Sifan Hassan,Netherlands,W,3,2,5,1,6,12
+29,Barbora Špotáková,Czech Republic,W,2,3,5,1,1,7
+30,Armand Duplantis,Sweden,M,2,3,5,1,0,6
+31,Nafissatou Thiam,Belgium,W,3,2,5,1,0,6
+32,Yelena Isinbayeva,Russia,W,2,3,5,0,2,7
+33,Caster Semenya,South Africa,W,2,3,5,0,1,6
+34,Lars Riedel,,M,0,5,5,0,1,6
+35,Noah Lyles,,M,0,5,5,0,1,6
+36,Marie-José Pérec,France,W,3,2,5,0,0,5
+37,Paweł Fajdek,,M,0,5,5,0,0,5
+38,Justin Gatlin,United States,M,1,3,4,5,2,11
+39,Mutaz Essa Barshim,Qatar,M,1,3,4,3,2,9
+40,Veronica Campbell-Brown,Jamaica,W,2,2,4,2,3,9
+41,Meseret Defar,Ethiopia,W,2,2,4,2,2,8
+42,Sandra Perković,Croatia,W,2,2,4,2,1,7
+43,Soufiane El Bakkali,Morocco,M,2,2,4,2,1,7
+44,Tatyana Lebedeva,Russia,W,1,3,4,2,1,7
+45,Virgilijus Alekna,Lithuania,M,2,2,4,2,1,7
+46,Jakob Ingebrigtsen,Norway,M,2,2,4,2,0,6
+47,Beatrice Chebet,Kenya,W,2,2,4,1,1,6
+48,Gabriela Szabo,Romania,W,1,3,4,1,1,6
+49,Ashton Eaton,United States,M,2,2,4,1,0,5
+50,Emil Zátopek,Czechoslovakia,M,4,0,4,1,0,5
+51,Félix Sánchez,Dominican Republic,M,2,2,4,1,0,5
+52,Sydney McLaughlin-Levrone,United States,W,2,2,4,1,0,5
+53,Allen Johnson,,M,0,4,4,0,1,5
+54,Dwight Phillips,,M,0,4,4,0,1,5
+55,Edwin Moses,United States,M,2,2,4,0,1,5
+56,Yulimar Rojas,,W,0,4,4,0,1,5
+57,Al Oerter,United States,M,4,0,4,0,0,4
+58,Alvin Kraenzlein,United States,M,4,0,4,0,0,4
+59,David Rudisha,Kenya,M,2,2,4,0,0,4
+60,Elaine Thompson,Jamaica,W,4,0,4,0,0,4
+61,Hannes Kolehmainen,Finland,M,4,0,4,0,0,4
+62,Iván Pedroso,,M,0,4,4,0,0,4
+63,Lasse Virén,Finland,M,4,0,4,0,0,4
+64,María Pérez,,W,0,4,4,0,0,4
+65,Maurice Greene,,M,0,4,4,0,0,4
+66,Gong Lijiao,China,W,1,2,3,3,5,11
+67,Ville Ritola,Finland,M,3,0,3,3,0,6
+68,Caterine Ibargüen,Colombia,W,1,2,3,2,2,7
+69,Ralph Rose,United States,M,3,0,3,2,1,6
+70,Maria Mutola,,W,0,3,3,1,1,5
+71,Tetyana Samolenko,Soviet Union,W,1,2,3,1,1,5
+72,Cathy Freeman,Australia,W,1,2,3,1,0,4
+73,Christine Ohuruogu,Great Britain,W,1,2,3,1,0,4
+74,Daniel Ståhl,,M,0,3,3,1,0,4
+75,Harry Hillman,United States,M,3,0,3,1,0,4
+76,Jefferson Pérez,,M,0,3,3,1,0,4
+77,John Flanagan,United States,M,3,0,3,1,0,4
+78,Moses Kiptanui,,M,0,3,3,1,0,4
+79,Myer Prinstein,United States,M,3,0,3,1,0,4
+80,Robert Harting,,M,0,3,3,1,0,4
+81,Tamara Press,Soviet Union,W,3,0,3,1,0,4
+82,Viktor Saneyev,Soviet Union,M,3,0,3,1,0,4
+83,Yipsi Moreno,,W,0,3,3,1,0,4
+84,Martin Sheridan,United States,M,3,0,3,0,1,4
+85,Ugo Frigerio,Italy,M,3,0,3,0,1,4
+86,Archie Hahn,United States,M,3,0,3,0,0,3
+87,Asbel Kiprop,,M,0,3,3,0,0,3
+88,Astrid Kumbernuss,,W,0,3,3,0,0,3
+89,Betty Cuthbert,Australia,W,3,0,3,0,0,3
+90,Bud Houser,United States,M,3,0,3,0,0,3
+91,Carolina Klüft,,W,0,3,3,0,0,3
+92,Dan O'Brien,,M,0,3,3,0,0,3
+93,Eric Lemming,Sweden,M,3,0,3,0,0,3
+94,Fanny Blankers-Koen,Netherlands,W,3,0,3,0,0,3
+95,Franka Dietzsch,,W,0,3,3,0,0,3
+96,Grant Holloway,,M,0,3,3,0,0,3
+97,Greg Foster,,M,0,3,3,0,0,3
+98,Jesse Owens,United States,M,3,0,3,0,0,3
+99,Jessica Ennis-Hill,,W,0,3,3,0,0,3
+100,John Godina,,M,0,3,3,0,0,3
+101,Karsten Warholm,,M,0,3,3,0,0,3
+102,Noureddine Morceli,,M,0,3,3,0,0,3
+103,Peter Snell,New Zealand,M,3,0,3,0,0,3
+104,Tatyana Kazankina,Soviet Union,W,3,0,3,0,0,3
+105,Tomáš Dvořák,,M,0,3,3,0,0,3
+106,Werner Günthör,,M,0,3,3,0,0,3
+107,Wilson Kipketer,,M,0,3,3,0,0,3
+108,Soviet Union,,M,2,0,2,5,5,12
+109,Merlene Ottey,,W,0,2,2,3,5,10
+110,Bernard Lagat,,M,0,2,2,3,1,6
+111,Eunice Barber,,W,0,2,2,3,0,5
+112,Irving Baxter,United States,M,2,0,2,3,0,5
+113,LaShawn Merritt,,M,0,2,2,3,0,5
+114,Shericka Jackson,,W,0,2,2,2,3,7
+115,Irena Szewińska,Poland,W,2,0,2,2,2,6
+116,Robert Garrett,United States,M,2,0,2,2,2,6
+117,Conseslus Kipruto,,M,0,2,2,2,1,5
+118,Joe Kovacs,,M,0,2,2,2,1,5
+119,Walter Tewksbury,United States,M,2,0,2,2,1,5
+120,Blanka Vlašić,,W,0,2,2,2,0,4
+121,Javier Sotomayor,,M,0,2,2,2,0,4
+122,Kipchoge Keino,Kenya,M,2,0,2,2,0,4
+123,Pedro Pichardo,,M,0,2,2,2,0,4
+124,Sebastian Coe,Great Britain,M,2,0,2,2,0,4
+125,Dafne Schippers,,W,0,2,2,1,2,5
+126,Gudaf Tsegay,,W,0,2,2,1,2,5
+127,Heike Drechsler,East Germany,W,2,0,2,1,2,5
+128,Jonathan Edwards,,M,0,2,2,1,2,5
+129,Almaz Ayana,,W,0,2,2,1,1,4
+130,Colin Jackson,,M,0,2,2,1,1,4
+131,Eliud Kipchoge,Kenya,M,2,0,2,1,1,4
+132,Fiona May,,W,0,2,2,1,1,4
+133,Hellen Obiri,,W,0,2,2,1,1,4
+134,Renate Stecher,East Germany,W,2,0,2,1,1,4
+135,Volmari Iso-Hollo,Finland,M,2,0,2,1,1,4
+136,Volodymyr Holubnychy,Soviet Union,M,2,0,2,1,1,4
+137,Yargelis Savigne,,W,0,2,2,1,1,4
+138,Ana Fidelia Quirot,,W,0,2,2,1,0,3
+139,Anderson Peters,,M,0,2,2,1,0,3
+140,Armas Taipale,Finland,M,2,0,2,1,0,3
+141,Calvin Smith,,M,0,2,2,1,0,3
+142,Camryn Rogers,,W,0,2,2,1,0,3
+143,Catherine Ndereba,,W,0,2,2,1,0,3
+144,David Storl,,M,0,2,2,1,0,3
+145,Edna Kiplagat,,W,0,2,2,1,0,3
+146,Ellina Zvereva,,W,0,2,2,1,0,3
+147,Femke Bol,,W,0,2,2,1,0,3
+148,Florence Griffith Joyner,United States,W,2,0,2,1,0,3
+149,Huang Zhihong,,W,0,2,2,1,0,3
+150,Jeremy Wariner,,M,0,2,2,1,0,3
+151,Kimberly García,,W,0,2,2,1,0,3
+152,Malaika Mihambo,,W,0,2,2,1,0,3
+153,Mel Sheppard,United States,M,2,0,2,1,0,3
+154,Nezha Bidouane,,W,0,2,2,1,0,3
+155,Parry O'Brien,United States,M,2,0,2,1,0,3
+156,Pat McDonald,United States,M,2,0,2,1,0,3
+157,Rashid Ramzi,,M,0,2,2,1,0,3
+158,Sabine Braun,,W,0,2,2,1,0,3
+159,Sally Pearson,,W,0,2,2,1,0,3
+160,Szymon Ziółkowski,,M,0,2,2,1,0,3
+161,Tyson Gay,,M,0,2,2,1,0,3
+162,Wayde van Niekerk,,M,0,2,2,1,0,3
+163,Yuriy Sedykh,Soviet Union,M,2,0,2,1,0,3
+164,Shirley Strickland,Australia,W,2,0,2,0,3,5
+165,Billy Konchellah,,M,0,2,2,0,1,3
+166,Bob Richards,United States,M,2,0,2,0,1,3
+167,Danielle Williams,,W,0,2,2,0,1,3
+168,Derartu Tulu,Ethiopia,W,2,0,2,0,1,3
+169,Hassiba Boulmerka,,W,0,2,2,0,1,3
+170,Katarina Johnson-Thompson,,W,0,2,2,0,1,3
+171,Kelly Holmes,Great Britain,W,2,0,2,0,1,3
+172,Kerron Clement,,M,0,2,2,0,1,3
+173,Mal Whitfield,United States,M,2,0,2,0,1,3
+174,Marion Jones,,W,0,2,2,0,1,3
+175,Micheline Ostermeyer,France,W,2,0,2,0,1,3
+176,Mike Powell,,M,0,2,2,0,1,3
+177,Miruts Yifter,Ethiopia,M,2,0,2,0,1,3
+178,Nina Romashkova,,W,2,0,2,0,1,3
+179,Trine Solberg-Hattestad,,W,0,2,2,0,1,3
+180,Valeriy Borzov,Soviet Union,M,2,0,2,0,1,3
+181,Abebe Bikila,Ethiopia,M,2,0,2,0,0,2
+182,Abel Antón,,M,0,2,2,0,0,2
+183,Abel Kirui,,M,0,2,2,0,0,2
+184,Adhemar da Silva,Brazil,M,2,0,2,0,0,2
+185,Albert Hill,Great Britain,M,2,0,2,0,0,2
+186,Alberto Juantorena,Cuba,M,2,0,2,0,0,2
+187,Andreas Thorkildsen,Norway,M,2,0,2,0,0,2
+188,Andrey Abduvaliyev,,M,0,2,2,0,0,2
+189,Angelo Taylor,United States,M,2,0,2,0,0,2
+190,Bob Mathias,United States,M,2,0,2,0,0,2
+191,Bobby Morrow,United States,M,2,0,2,0,0,2
+192,Bärbel Eckert,East Germany,W,2,0,2,0,0,2
+193,Chase Ealey,,W,0,2,2,0,0,2
+194,Daley Thompson,Great Britain,M,2,0,2,0,0,2
+195,Douglas Lowe,Great Britain,M,2,0,2,0,0,2
+196,Eddie Tolan,United States,M,2,0,2,0,0,2
+197,Edwin Flack,Australia,M,2,0,2,0,0,2
+198,Eero Lehtonen,Finland,M,2,0,2,0,0,2
+199,Ellery Harding Clark,United States,M,2,0,2,0,0,2
+200,Ethan Katzberg,,M,0,2,2,0,0,2
+201,Evelin Schlaak,East Germany,W,2,0,2,0,0,2
+202,Françoise Mbango Etone,Cameroon,W,2,0,2,0,0,2
+203,George Larner,Great Britain,M,2,0,2,0,0,2
+204,Glenn Davis,United States,M,2,0,2,0,0,2
+205,Harold Osborn,United States,M,2,0,2,0,0,2
+206,Harrison Dillard,United States,M,2,0,2,0,0,2
+207,Hestrie Cloete,,W,0,2,2,0,0,2
+208,Iolanda Balaș,Romania,W,2,0,2,0,0,2
+209,Irina Press,Soviet Union,W,2,0,2,0,0,2
+210,Ismael Kirui,,M,0,2,2,0,0,2
+211,Ivan Tsikhan,,M,0,2,2,0,0,2
+212,Jaouad Gharib,,M,0,2,2,0,0,2
+213,Jarmila Kratochvílová,,W,0,2,2,0,0,2
+214,Jim Lightbody,United States,M,2,0,2,0,0,2
+215,Jim Thorpe,United States,M,2,0,2,0,0,2
+216,John Mikaelsson,Sweden,M,2,0,2,0,0,2
+217,Jonni Myyrä,Finland,M,2,0,2,0,0,2
+218,Józef Szmidt,Poland,M,2,0,2,0,0,2
+219,Katie Moon,,W,0,2,2,0,0,2
+220,Katrin Krabbe,,W,0,2,2,0,0,2
+221,Kelsey-Lee Barber,,W,0,2,2,0,0,2
+222,Kevin Mayer,,M,0,2,2,0,0,2
+223,Lee Calhoun,United States,M,2,0,2,0,0,2
+224,Mariya Lasitskene,,W,0,2,2,0,0,2
+225,Marjorie Jackson,Australia,W,2,0,2,0,0,2
+226,Mary Decker,,W,0,2,2,0,0,2
+227,Maryam Yusuf Jamal,,W,0,2,2,0,0,2
+228,Maurizio Damilano,,M,0,2,2,0,0,2
+229,Melissa Jefferson-Wooden,,W,0,2,2,0,0,2
+230,Michelle Perry,,W,0,2,2,0,0,2
+231,Miltiadis Tentoglou,Greece,M,2,0,2,0,0,2
+232,Muktar Edris,,M,0,2,2,0,0,2
+233,Olimpiada Ivanova,,W,0,2,2,0,0,2
+234,Osleidys Menéndez,,W,0,2,2,0,0,2
+235,Pat O'Callaghan,Ireland,M,2,0,2,0,0,2
+236,Percy Williams,Canada,M,2,0,2,0,0,2
+237,Ralph Craig,United States,M,2,0,2,0,0,2
+238,Roger Kingdom,United States,M,2,0,2,0,0,2
+239,Ruth Fuchs,East Germany,W,2,0,2,0,0,2
+240,Saif Saaeed Shaheen,,M,0,2,2,0,0,2
+241,Sam Kendricks,,M,0,2,2,0,0,2
+242,Sergey Litvinov,,M,0,2,2,0,0,2
+243,Silke Gladisch-Möller,,W,0,2,2,0,0,2
+244,Stacy Dragila,,W,0,2,2,0,0,2
+245,Stefka Kostadinova,,W,0,2,2,0,0,2
+246,Svetlana Masterkova,Russia,W,2,0,2,0,0,2
+247,Tatyana Tomashova,,W,0,2,2,0,0,2
+248,Thomas Burke,United States,M,2,0,2,0,0,2
+249,Tomasz Majewski,Poland,M,2,0,2,0,0,2
+250,Toshikazu Yamanishi,,M,0,2,2,0,0,2
+251,Trey Hardee,,M,0,2,2,0,0,2
+252,Ulrike Meyfarth,West Germany,W,2,0,2,0,0,2
+253,Valarie Allman,United States,W,2,0,2,0,0,2
+254,Valerie Brisco-Hooks,United States,W,2,0,2,0,0,2
+255,Vladimir Kuts,Soviet Union,M,2,0,2,0,0,2
+256,Waldemar Cierpinski,East Germany,M,2,0,2,0,0,2
+257,Wilma Rudolph,United States,W,2,0,2,0,0,2
+258,Wyomia Tyus,United States,W,2,0,2,0,0,2
+259,Zhanna Pintusevich-Block,,W,0,2,2,0,0,2
+260,Zuzana Hejnová,,W,0,2,2,0,0,2
+261,Álvaro Martín,,M,0,2,2,0,0,2
+262,Alain Mimoun,France,M,1,0,1,3,0,4
+263,Elmer Niklander,Finland,M,1,0,1,2,1,4
+264,James Brendan Connolly,United States,M,1,0,1,2,1,4
+265,Jared Tallent,Australia,M,1,0,1,2,1,4
+266,Konstantinos Tsiklitiras,Greece,M,1,0,1,2,1,4
+267,Mohammed Gammoudi,Tunisia,M,1,0,1,2,1,4
+268,Arthur Wint,Jamaica,M,1,0,1,2,0,3
+269,Charley Paddock,United States,M,1,0,1,2,0,3
+270,Gyula Zsivótzky,Hungary,M,1,0,1,2,0,3
+271,Matt McGrath,United States,M,1,0,1,2,0,3
+272,Sara Simeoni,Italy,W,1,0,1,2,0,3
+273,Taoufik Makhloufi,Algeria,M,1,0,1,2,0,3
+274,Andre De Grasse,Canada,M,1,0,1,1,2,4
+275,Don Quarrie,Jamaica,M,1,0,1,1,1,3
+276,Galina Zybina,,W,1,0,1,1,1,3
+277,John Ljunggren,Sweden,M,1,0,1,1,1,3
+278,Jānis Lūsis,Soviet Union,M,1,0,1,1,1,3
+279,Kirani James,Grenada,M,1,0,1,1,1,3
+280,Ludvík Daněk,Czechoslovakia,M,1,0,1,1,1,3
+281,Mamo Wolde,Ethiopia,M,1,0,1,1,1,3
+282,Nadezhda Chizhova,Soviet Union,W,1,0,1,1,1,3
+283,Olga Rypakova,Kazakhstan,W,1,0,1,1,1,3
+284,Ralph Boston,United States,M,1,0,1,1,1,3
+285,Adam Nelson,United States,M,1,0,1,1,0,2
+286,Adolfo Consolini,Italy,M,1,0,1,1,0,2
+287,Allan Wells,Great Britain,M,1,0,1,1,0,2
+288,Andy Stanfield,United States,M,1,0,1,1,0,2
+289,Ann Packer,Great Britain,W,1,0,1,1,0,2
+290,Annegret Richter,West Germany,W,1,0,1,1,0,2
+291,Babe Didrikson,United States,W,1,0,1,1,0,2
+292,Bill Nieder,United States,M,1,0,1,1,0,2
+293,Bob Seagren,United States,M,1,0,1,1,0,2
+294,Brimin Kipruto,Kenya,M,1,0,1,1,0,2
+295,Bronisław Malinowski,Poland,M,1,0,1,1,0,2
+296,Bryan Clay,United States,M,1,0,1,1,0,2
+297,Carlos Lopes,Portugal,M,1,0,1,1,0,2
+298,Charles Bennett,Great Britain,M,1,0,1,1,0,2
+299,Dalilah Muhammad,United States,W,1,0,1,1,0,2
+300,Dana Zátopková,Czechoslovakia,W,1,0,1,1,0,2
