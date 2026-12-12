@@ -567,6 +567,7 @@ A result = composite score + range + tier + list of flags and gaps + data versio
 
 ## Changelog
 
+- H1.9 · 2026-12-12 · Historical figures: grouped by the century of the main work (biggest idea), fallback birth + 40 at most death; lists show 10 first, then more and all (Steve).
 - H1.7 · 2026-12-11 · Historical figures: the biggest idea (strongest own idea by sitelinks) as its own list, display only (Steve).
 - H1.8 · 2026-12-12 · Historical figures: breadth and peak, the biggest idea enters the field score at 50 %, never counted twice (Steve).
 - H1.6 · 2026-12-11 · Historical figures: physics also takes persons without the occupation who have a named physical law or constant (Newton).
@@ -825,3 +826,11 @@ Result H1.3: physics 9,429 persons (18 left out), 1,200 ranked; mathematics 13,3
 5. Ranked is whoever has any counted trace in breadth or peak (H1.3).
 6. The pillar views (H1.4) show breadth counts without the peak; the H1.7 view shows the peak. Universal minds (H1.2) are unchanged.
 7. *Attributions that do not hold up* (Steve: wrong data is not shown). Before going live every person shown in a top five was checked; where Wikidata credits a person with an idea that the standard encyclopaedic account gives to someone else (Hooke with Newton's law of gravitation, Copernicus with the Tusi couple, van Ceulen with pi …), that person-idea pair is removed from the peak, listed with reason and source in data/raw/hist/idea_corrections.json. The person's next counted idea takes its place if Wikidata records one; otherwise the peak stays empty (a gap, not an estimate). The list is open and grows only by the same test.
+
+**H1.9 · 2026-12-12, century of the main work instead of birth (Steve: "Jahr des Hauptwerks … das ist die Schaffenshöhe … und dann gehört er da rein, historisch, und nicht, wenn er geboren wurde"; asked why Einstein, born 1879, stands in the 19th century; written before the new grouping was computed).** Display grouping only: scores, shares and the window of contemporaries (born within 50 years before or after, H1.1) stay exactly as before; ranks are recomputed inside the new groups with the same level rule (less than 0.1 points apart counts as level).
+1. *Main work* = the person's biggest idea or work in the field (H1.7, the peak of H1.8). Universal minds (H1.2) have no field peak: their main work is their biggest idea in any of the three field lists, the one with the most sitelinks.
+2. *Year of the main work* = the earliest year Wikidata (CC0) records for that item as discovery date (P575), publication date (P577) or inception (P571), with precision year or finer, and only if it lies between the person's 10th year and the year of death (a later date, such as a posthumous naming or edition, is not the person's work date). Fetched 2026-12-12 (`data/raw/hist/idea_dates.json`, `scripts/hist_year_fetch.py`).
+3. *Without such a year* (no peak, or no date that passes point 2): the prime = birth + 40, at most the year of death (Steve: some died young; Galois 1832, Raphael 1520). Named as a fallback, not as a work date; the page names the year of the main work only where it is recorded.
+4. *Century* = the century of that year. Script `scripts/hist_year.py`, run after the scores and before the page.
+5. Rejected: century of birth (puts the work of the young into a century in which they were children: Einstein, 21 in 1900); the middle of life (moves the long-lived later although their work was early). Named limits: a broad concept named after a person carries the date of the concept, not always of the person's own paper; what Wikidata does not date falls back to point 3.
+6. *Checked for wrong attributions* (H1.8 point 7): the first ten of every list shown by default. Lists opened further with "show more" or "show all" are shown as computed and say that ranks below ten are unchecked.

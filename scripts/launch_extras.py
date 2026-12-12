@@ -10,7 +10,7 @@ Idempotent: earlier output between the atp markers is replaced. Usage: python3 s
 import html, json, re
 
 BASE = "https://alltimepeak.com"
-UPDATED = "2026-12-11"
+UPDATED = "2026-12-12"
 
 PAGES = {   # path: (file, DE title, EN title, DE description)
     "/": ("site/index.html", "AllTimePeak.com", "AllTimePeak.com",
@@ -25,6 +25,10 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-12", "hauptwerk",
+     "Geschichte: mehr Namen, Jahrhundert des Hauptwerks", "History: more names, century of the main work",
+     "Je Jahrhundert stehen jetzt 10 Namen, auf Wunsch mehr oder alle. Und jede Person steht im Jahrhundert ihres Hauptwerks, nicht ihrer Geburt: Einstein im 20. Jahrhundert (RULES H1.9).",
+     "Each century now shows 10 names, more or all on request. And each person stands in the century of their main work, not their birth: Einstein in the 20th century (RULES H1.9).", "/history/"),
     ("2026-12-12", "groesste-idee",
      "Geschichte: Größte Idee", "History: Biggest idea",
      "Neue Ansicht in Physik, Mathematik und Malerei: die bekannteste einzelne Idee oder das bekannteste Werk einer Person, gemessen an den Seiten in Wikipedia und Schwesterprojekten über die Idee selbst. Eine Idee statt vieler; die Gesamtwertung bleibt (RULES H1.7).",
