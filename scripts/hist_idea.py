@@ -9,7 +9,7 @@ window +-50 years, at least 30 persons, no idea = not ranked).
 Output: results/hist_<field>_idea_v1.csv
 Usage: python3 scripts/hist_idea.py [field ...]
 """
-import bisect, csv, json, os, sys
+import bisect, csv, os, sys
 from collections import defaultdict
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
