@@ -65,7 +65,7 @@ def main():
             if q >= minq and v is not None:
                 by[(l, y)][p] = v
         ds = defaultdict(list)
-        for (l, y), d in sorted(by.items(), key=lambda kv: kv[0][1]):
+        for (_l, y), d in sorted(by.items(), key=lambda kv: kv[0][1]):
             for p, v in d.items():
                 ds[p].append((y, m.season_d(v, list(d.values()))))
         return {p: [d for _, d in sorted(v)] for p, v in ds.items()}
@@ -74,7 +74,7 @@ def main():
         o, lo = ops(s_), lops[(l, y)]
         bvals[(p, l, y)] = ((100 * o / lo) if (o is not None and lo) else None, s_["AB"] + s_["BB"] + s_["HBP"] + s_["SF"] + s_["SH"])
     pvals = {}
-    for (p, l, y), (er, outs, w) in pp.items():
+    for (p, l, y), (er, outs, _w) in pp.items():
         ler, lo = lp[(l, y)]
         pvals[(p, l, y)] = ((100 * (27 * ler / lo) / max(27 * er / outs, 27 / outs * 0.5)) if (outs and lo and ler) else None, outs / 3)
     bd, pd = seasons_d(bvals, 400), seasons_d(pvals, 100)

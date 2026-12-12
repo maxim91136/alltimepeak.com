@@ -43,13 +43,12 @@ def main():
             left_out.append(en)
     scen = {}                                    # (scenario) -> {(field, player): X_A}
     parts = {}
-    for en, de, lists in fields:
-        for vi, (fn, d) in enumerate(lists):
+    for en, _de, lists in fields:
+        for vi, (_fn, d) in enumerate(lists):
             for n in SIZES:
                 xl = x_part({p: v[0] for p, v in d.items()}, n)
                 xn = x_part({p: v[1] for p, v in d.items()}, n)
                 for w in WEIGHTS:
-                    key = (vi == 0, n, w, fn)
                     sc = scen.setdefault((vi, n, w), {})
                     for p in d:
                         sc[(en, p)] = w * xl[p] + (1 - w) * xn[p]

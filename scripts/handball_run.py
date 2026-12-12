@@ -2,7 +2,6 @@
 Data: data/seasons/handball_honours_v1.csv (competition, year, honour, player)."""
 import csv, os, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from alltimepeak import model as m
 
 SRC = "data/seasons/handball_honours_v1.csv"
 FIRST = 2004

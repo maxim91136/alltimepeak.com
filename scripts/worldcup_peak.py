@@ -149,7 +149,7 @@ def main():
             games.append((y, m["date"], length, e1, e2, side))
     # ---------- expected goals: one Poisson model, Elo slope shared, one level per World Cup ----------
     obs = []   # (year, x, goals)
-    for y, dt, L, e1, e2, side in games:
+    for y, _dt, _L, e1, e2, side in games:
         g1, g2 = len(side[0][2]), len(side[1][2])
         obs.append((y, (e1 - e2) / 400, g1)); obs.append((y, (e2 - e1) / 400, g2))
     lv = {y: math.log(max(0.3, mean(g for yy, _, g in obs if yy == y))) for y in years if any(o[0] == y for o in obs)}
@@ -164,7 +164,7 @@ def main():
     # ---------- per player and tournament ----------
     acc = defaultdict(lambda: defaultdict(float))
     info = {}
-    for y, dt, L, e1, e2, side in games:
+    for y, _dt, L, e1, e2, side in games:
         x1, x2 = xg(y, (e1 - e2) / 400), xg(y, (e2 - e1) / 400)
         mean_x = math.exp(lv[y])
         for i in (0, 1):
@@ -182,8 +182,7 @@ def main():
                 A["ga"] += sum(1 for (mi, *_r) in opp_goals if a <= mi <= b_)
                 A["gf"] += sum(1 for (mi, *_r) in goals if a <= mi <= b_)
                 A["own"] += sum((0.5 if pen else 1.0) * mean_x / xf for (mi, nm, pen, og) in goals if not og and norm(nm) and len(norm(nm) & p[0]) >= 1 and a <= mi <= b_)
-    out = {}
-    tcount = defaultdict(lambda: defaultdict(int))
+    defaultdict(lambda: defaultdict(int))
     vals = defaultdict(dict)   # (pos, year) -> key -> rate
     for (key, y), A in acc.items():
         pos = max(info[key]["pos"], key=info[key]["pos"].get)

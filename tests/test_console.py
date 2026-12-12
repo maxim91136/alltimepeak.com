@@ -30,14 +30,14 @@ class ConsoleMatchesFieldRanking(unittest.TestCase):
         self.assertGreaterEqual(len(blk), 10)   # model 1.6: the ten fields built from the four blocks
         for f, rows in blk.items():   # the block path at the main weights gives the published ranking
             self.assertEqual([p for p, _ in rows][:5], [p for p, _ in got[f]][:5], f)
-            for (_, x), (_, y) in zip(rows, got[f]):
+            for (_, x), (_, y) in zip(rows, got[f], strict=False):
                 self.assertLessEqual(abs(x - y), 0.0201, f)
         pub = {}
         for row in csv.DictReader(open(os.path.join(ROOT, "results", "field_ranking_v1.csv"), encoding="utf-8")):
             pub.setdefault(row["field"], []).append(float(row["X_mean"]))
         self.assertGreater(len(got), 40)
         for f, rows in got.items():   # to the hundredth (both sides rounded, so allow one unit)
-            for (_, x), y in zip(rows, pub[f]):
+            for (_, x), y in zip(rows, pub[f], strict=False):
                 self.assertLessEqual(abs(x - y), 0.0101, f)
         page = {e["f"]: e["top"] for s in json.loads(open(os.path.join(ROOT, "site", "data.js"), encoding="utf-8").read().split("DATA=", 1)[1].split(",COLS_DE=", 1)[0]) for e in s["fields"] if e["st"] == "ok"}
         for f, rows in got.items():

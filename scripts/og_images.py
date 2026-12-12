@@ -1,10 +1,9 @@
 """Link previews (plan phase 1, RULES v1.67): one share page and one preview image per athlete card and per featured duel, plus the
 general preview. Pages live at site/a/<slug>/ and site/d/<slug>--<slug>/ and forward to the card or duel on the main page; crawlers read
 their own title, text and image. Only numbers already published (build_site.athletes). Usage: python3 scripts/og_images.py"""
-import csv, json, math, os, re, sys, unicodedata, urllib.parse
+import csv, json, math, os, re, sys, tempfile, unicodedata
 from PIL import Image, ImageDraw, ImageFont
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from build_site_v13 import athletes
 
 W, H = 1200, 630
 # Design "Gipfel" (2026-12-07): the page's palette and its typeface Archivo (SIL OFL, site/fonts), condensed for names.
@@ -12,7 +11,7 @@ BG, PANEL, INK, MUTE, GOLD, BLUE, VIOLET, LINE = "#0A1120", "#111C31", "#EEF2F7"
 INTER = "/usr/share/fonts/opentype/inter/Inter-{}.otf"
 SITE = "https://alltimepeak.com"
 AXES = ["Dominance", "Robustness", "Aura sport", "Aura world", "Impact sport", "Impact world"]
-FD = "/tmp/atp_ogfonts"
+FD = os.path.join(tempfile.gettempdir(), "atp_ogfonts")
 STY = {"Head": (800, 70), "Bold": (700, 100), "SemiBold": (600, 100), "Medium": (500, 100), "Regular": (400, 100)}
 _CMAP, _CACHE = None, {}
 

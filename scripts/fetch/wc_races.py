@@ -52,7 +52,7 @@ def grid(table):
     for row in re.findall(r"<tr.*?</tr>", table, re.S):
         cs = re.findall(r"<t([dh])([^>]*)>(.*?)</t[dh]>", row, re.S)
         line, col = [], 0
-        def fill():
+        def fill(line=line):
             nonlocal col
             while col in carry:
                 txt, left = carry[col]
@@ -169,7 +169,7 @@ def main():
     jobs = [(sp, t, se) for sp, L in SEASONS.items() for t, se in L]
     rows, problems = [], []
     with cf.ThreadPoolExecutor(4) as ex:
-        for (sp, t, se), (rr, pb) in zip(jobs, ex.map(lambda j: races(*j), jobs)):
+        for (_sp, t, _se), (rr, pb) in zip(jobs, ex.map(lambda j: races(*j), jobs), strict=False):
             rows += rr
             if pb:
                 problems.append(pb)

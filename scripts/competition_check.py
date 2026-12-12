@@ -31,7 +31,7 @@ def spearman(a, b):
             i = j + 1
         return r
     ra, rb = rk(a), rk(b); n = len(a); ma, mb = sum(ra) / n, sum(rb) / n
-    cov = sum((x - ma) * (y - mb) for x, y in zip(ra, rb)); va = sum((x - ma) ** 2 for x in ra); vb = sum((y - mb) ** 2 for y in rb)
+    cov = sum((x - ma) * (y - mb) for x, y in zip(ra, rb, strict=False)); va = sum((x - ma) ** 2 for x in ra); vb = sum((y - mb) ** 2 for y in rb)
     return cov / math.sqrt(va * vb)
 
 def main():

@@ -8,5 +8,5 @@
     { "pattern": "alltimepeak.com", "custom_domain": true },
     { "pattern": "www.alltimepeak.com", "custom_domain": true }
   ],
-  "assets": { "directory": "./site" }
+  "assets": { "directory": "./site", "not_found_handling": "404-page" }
 }

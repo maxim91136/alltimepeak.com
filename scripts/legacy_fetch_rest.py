@@ -9,9 +9,9 @@ from legacy_fetch_more import SPORT, NEW, UA
 
 
 def fetch(url):
-    for i in range(8):
+    for _i in range(8):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:  # nosec B310  -- fixed https addresses only
                 return r.read().decode()
         except urllib.error.HTTPError as e:
             if e.code == 404:

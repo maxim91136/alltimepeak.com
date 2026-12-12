@@ -56,7 +56,7 @@ def fetch(skip_works=False):
       FILTER NOT EXISTS {{ ?p wdt:P31 ?bad. VALUES ?bad {{ {OUT_P31} }} }}"""
     for prop in () if skip_works else ("P800", "P61"):
         rows = []
-        for lo, hi in zip(SLICES, SLICES[1:]):
+        for lo, hi in zip(SLICES, SLICES[1:], strict=False):
             link = "?p wdt:P800 ?w." if prop == "P800" else "?w wdt:P61 ?p."
             s = f"""SELECT ?p ?w (MIN(YEAR(?b)) AS ?by) WHERE {{ {link} {person} FILTER(YEAR(?b) >= {lo} && YEAR(?b) < {hi}) }} GROUP BY ?p ?w"""
             part = [{"p": v(r, "p"), "w": v(r, "w"), "by": int(float(r["by"]["value"]))} for r in q(s)]
@@ -90,7 +90,6 @@ def fetch(skip_works=False):
     roots = set(WRITTEN.split()) | set(LIT_GENRES.split())
     for f in FIELDS.values(): roots |= set(f[1].split()) | set(f[2].split())
     anc = defaultdict(set)
-    rv = " ".join("wd:" + r for r in sorted(roots))
     subj = {o for fa in facts.values() for o in fa["P921"] if re.fullmatch(r"Q\d+", o or "")}
     other = {o for fa in facts.values() for k in ("P31", "P136") for o in fa[k] if re.fullmatch(r"Q\d+", o or "")}
     failed = []

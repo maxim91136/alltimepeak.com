@@ -33,7 +33,7 @@ def q(s, tries=5):
         try:
             req = urllib.request.Request(EP, data=urllib.parse.urlencode({"query": s, "format": "json"}).encode(),
                                          headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
-            return json.load(urllib.request.urlopen(req, timeout=150))["results"]["bindings"]
+            return json.load(urllib.request.urlopen(req, timeout=150))["results"]["bindings"]  # nosec B310  -- fixed https addresses only
         except Exception as e:
             print("  retry", k + 1, type(e).__name__, str(e)[:90], file=sys.stderr); time.sleep(30 * (k + 1))
     raise SystemExit("query failed")
@@ -55,7 +55,7 @@ def population(field, max_birth=None):
     if max_birth:   # large population: fetch in birth-year slices so each query stays under the service limit
         rows = []
         cuts = [-5000, 1400, 1500, 1550, 1600, 1650, 1700, 1750, max_birth]
-        for lo, hi in zip(cuts, cuts[1:]):
+        for lo, hi in zip(cuts, cuts[1:], strict=False):
             rows += _pop(field, f"FILTER(YEAR(?b) >= {lo} && YEAR(?b) < {hi})", hi); time.sleep(5)
         uniq = {}
         for r in rows:   # a person with two birth dates can fall into two slices: keep the earliest

@@ -73,7 +73,16 @@ def main():
                 f'<body><main><a class="top" href="{href}">{back}</a><h1>{title}</h1>{body}</main></body></html>\n')
         os.makedirs(os.path.dirname(f"site/{path}") or "site", exist_ok=True)
         open(f"site/{path}", "w", encoding="utf-8").write(html)
-    print("legal pages:", ", ".join(PAGES))
+    # page for unknown addresses, both languages (served with status 404 via not_found_handling in wrangler.jsonc)
+    nf = ('<!DOCTYPE html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
+          '<meta name="robots" content="noindex"><title>Seite nicht gefunden · AllTimePeak.com</title><link rel="icon" href="/favicon.ico">'
+          f'<style>{CSS}main{{text-align:center;padding-top:18vh}}h1{{font-size:34px}}</style></head><body><main>'
+          '<h1>Diese Seite gibt es nicht.</h1><p>Vielleicht hat sich die Adresse geändert.</p>'
+          '<p><a href="/">Zur Startseite</a> · <a href="/sport/">Sport</a> · <a href="/economy/">Wirtschaft</a> · <a href="/history/">Geschichte</a></p>'
+          '<h2 lang="en" style="margin-top:40px">This page does not exist.</h2><p lang="en"><a href="/?lang=en">Back to AllTimePeak.com</a></p>'
+          '</main></body></html>\n')
+    open("site/404.html", "w", encoding="utf-8").write(nf)
+    print("legal pages:", ", ".join(PAGES), "+ 404.html")
 
 
 if __name__ == "__main__":

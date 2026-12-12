@@ -3,7 +3,7 @@ Wikipedia language editions with an article (sitelinks), read his year of birth 
 most active editors, the distinct main-namespace articles that link to his article directly or through a redirect (Special:WhatLinksHere,
 links only, uselang=en so the page text is the same everywhere).
 Writes data/raw/legacy/multi_<date>.tsv; resumes where it stopped. Usage: python3 scripts/legacy_multi_fetch.py   (network, slow on purpose)"""
-import concurrent.futures as cf, csv, datetime, html, json, os, re, sys, threading, time, urllib.error, urllib.parse, urllib.request
+import concurrent.futures as cf, html, json, os, re, sys, threading, time, urllib.error, urllib.parse, urllib.request
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 UA = "AllTimePeak-research/1.0 (https://alltimepeak.com)"
@@ -28,7 +28,7 @@ def get(url, tries=8):
             time.sleep(wait)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=90) as r:  # nosec B310  -- fixed https addresses only
                 return r.geturl(), r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 404:

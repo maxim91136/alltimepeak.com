@@ -95,7 +95,7 @@ def main():
             continue
         f, n, c, _via = line.rstrip("\n").split("|")
         wd[(f, n)] = same.get(c, c) or None
-    for key, label, fn, col, flt in (("football", "Football", "football_full_v1", "player", None), ("tennis_m", "Tennis, men", "tennis_atp_v1", "player", None),
+    for key, label, fn, col, _flt in (("football", "Football", "football_full_v1", "player", None), ("tennis_m", "Tennis, men", "tennis_atp_v1", "player", None),
                                       ("tennis_w", "Tennis, women", "tennis_wta_v1", "player", None), ("basketball", "Basketball", "nba_raptor_v2", "player", None),
                                       ("chess", "Chess", "chess_v4", "player", None), ("boxing", "Boxing", "boxing_wiki_elo_main", "boxer", None),   # RULES v1.80: main lists
                                       ("nfl", "American football, quarterbacks", "nfl_qb_v3", "player", None), ("handball", "Handball", "handball_v1", "player", None)):

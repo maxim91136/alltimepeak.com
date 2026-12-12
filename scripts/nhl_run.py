@@ -2,7 +2,7 @@
 Usage: python3 scripts/nhl_run.py   -> results/nhl_v1.csv
 Data: data/raw/nhl/wikipedia_scoring_leaders_1917_2025.txt (season start year;player;team;GP;G;A),
       data/raw/nhl/wikipedia_awards.txt (HART and ROSS by season start year, CUP by final year)."""
-import csv, os, re, sys, unicodedata
+import csv, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alltimepeak import model as m
 
@@ -51,7 +51,7 @@ def compute(rows, aw, a):
     seasons, names = {}, {}
     for y, rs in sorted(by_y.items()):
         vals = [(r["g"] + a * r["a"]) / r["gp"] for r in rs]
-        for r, v in zip(rs, vals):
+        for r, v in zip(rs, vals, strict=False):
             seasons.setdefault(r["k"], []).append((y, m.season_d(v, vals, field_n=len(vals)), r))
             names[r["k"]] = min(names.get(r["k"], r["name"]), r["name"], key=len)   # shortest spelling as display name
     pop, ds_by, tit, extra = {}, {}, {}, {}

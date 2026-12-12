@@ -92,7 +92,7 @@ def head(path, de_title, desc):
         ld.update({"@type": "WebPage", "name": f"AllTimePeak.com – {de_title}", "url": url, "inLanguage": ["de", "en"], "description": desc,
                    "isPartOf": {"@type": "WebSite", "name": "AllTimePeak.com", "url": BASE + "/"}, "publisher": person, "author": person})
     j = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-    return ("<!--atp:head-->" + '<script src="/frisch.js" defer></script><script src="/top.js" defer></script><meta name="apple-mobile-web-app-title" content="AllTimePeak">' + '<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">' + f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">'
+    return ("<!--atp:head-->" + '<script src="/frisch.js" defer></script><script src="/top.js" defer></script><script src="/dl360.js" data-domain="alltimepeak.com" defer></script><meta name="apple-mobile-web-app-title" content="AllTimePeak">' + '<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">' + f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">'
             '<meta property="og:site_name" content="AllTimePeak.com"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_GB">'
             '<link rel="alternate" type="application/atom+xml" title="AllTimePeak.com: Was ist neu" href="/feed.xml">'
             f'<script type="application/ld+json">{j}</script>' + CSS + "<!--/atp:head-->")

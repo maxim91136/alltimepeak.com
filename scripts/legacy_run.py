@@ -8,12 +8,12 @@ from statistics import mean, pstdev
 def read(pat):
     src = sorted(glob.glob(pat))[-1]
     lines = [l.rstrip("\n").split("\t") for l in open(src, encoding="utf-8") if not l.startswith("#")]
-    return src, [dict(zip(lines[0], l)) for l in lines[1:]]
+    return src, [dict(zip(lines[0], l, strict=False)) for l in lines[1:]]
 
 
 def line_fit(xs, ys):
     mx, my = mean(xs), mean(ys)
-    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys, strict=False)) / sum((x - mx) ** 2 for x in xs)
     return b, my - b * mx
 
 
@@ -24,11 +24,11 @@ def z(vals):
 
 def scale(rows, key):
     """Half against the field's ranked athletes, half against all (v1.58, v1.59)."""
-    world = dict(zip(range(len(rows)), z([r[key] for r in rows])))
+    world = dict(zip(range(len(rows)), z([r[key] for r in rows]), strict=False))
     sport = {}
     for f in {r["field"] for r in rows}:
         idx = [i for i, r in enumerate(rows) if r["field"] == f]
-        for i, v in zip(idx, z([rows[i][key] for i in idx])):
+        for i, v in zip(idx, z([rows[i][key] for i in idx]), strict=False):
             sport[i] = v
     return sport, world
 
@@ -53,7 +53,7 @@ def main():
     for l in lines:
         if l.startswith("#") or l.startswith("field\t"):
             continue
-        r = dict(zip(hdr, l.split("\t")))
+        r = dict(zip(hdr, l.split("\t"), strict=False))
         if (r["field"], r["player"]) not in keep:
             continue
         if r["status"] != "ok" or not r["editions"] or not r["born"]:
@@ -69,7 +69,6 @@ def main():
         fit[k] = (b, a)
         for r in rows:
             r[k + "_c"] = r[k] - (a + b * r["born"])           # v1.60 era correction
-    out = {}
     for var, sfx in (("", "_c"), ("_raw", "")):
         aS, aW = scale(rows, "lnL" + sfx)
         iS, iW = scale(rows, "lnI" + sfx)

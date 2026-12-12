@@ -1,5 +1,5 @@
 """All-Time Peak alpine skiing and road cycling (RULES v1.24; adjusted wins v1.26). Usage: python3 scripts/ski_cycling_run.py"""
-import csv, os, re, sys
+import os, re, sys
 from statistics import median
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))

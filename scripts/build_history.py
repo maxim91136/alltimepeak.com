@@ -298,11 +298,12 @@ def main():
     dj = ("const HIST=" + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"
           + "const WORKS=" + json.dumps(works(shown_ids(D)), ensure_ascii=False, separators=(",", ":")) + ";\n")
     open("site/history/hist-data.js", "w", encoding="utf-8").write(dj)
-    open("site/history/hist.js", "w", encoding="utf-8").write(JS)
+    js = "/* global HIST, WORKS -- defined in hist-data.js, loaded first */\n" + JS
+    open("site/history/hist.js", "w", encoding="utf-8").write(js)
     h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:10]
     robots = "" if getattr(bs, "LAUNCH", False) else '<meta name="robots" content="noindex, nofollow">\n'
     page = (HTML.replace("__FONTS__", fonts).replace("__CSS__", CSS).replace("__LOGO__", logo).replace("__ROBOTS__", robots)
-            .replace("__VD__", h(dj)).replace("__VJ__", h(JS)))
+            .replace("__VD__", h(dj)).replace("__VJ__", h(js)))
     open("site/history/index.html", "w", encoding="utf-8").write(page)
     print("history page:", {k: D[k].get("ranked", D[k]["n"]) for k in D}, "data", len(dj) // 1024, "KB")
 

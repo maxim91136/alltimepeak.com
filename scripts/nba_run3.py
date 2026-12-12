@@ -1,7 +1,6 @@
 """All-Time Peak NBA helpers (playoff series and team lists from English Wikipedia, CC BY-SA 4.0). RULES v1.81: the NBA.com season values and the runs 1 to 3 built on them are removed; this file keeps only the open-data helpers used by nba_raptor_run.py."""
-import csv, os, sys, unicodedata
+import os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from alltimepeak import model as m
 
 RAW = "data/raw/nba"
 MIN_SERIES = 3

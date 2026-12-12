@@ -4,7 +4,7 @@ cross-country skiing. Output has the same columns as data/raw/open/olympics_gall
 scripts only change their input path. athlete_id = the athlete's Wikipedia article title (one person, one id across events).
 Usage: python3 scripts/olympics_wikipedia.py <dir with the pages saved as <title>.html via index.php?action=render>
 """
-import csv, gzip, os, re, sys
+import csv, gzip, os, re, sys, tempfile
 from bs4 import BeautifulSoup
 
 PAGES = {   # page title -> (discipline as in the old dataset, type, gender of the page or None)
@@ -135,4 +135,4 @@ def main(src):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "/tmp/wpol")
+    main(sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), "wpol"))

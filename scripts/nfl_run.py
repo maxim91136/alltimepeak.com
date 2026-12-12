@@ -46,7 +46,7 @@ for y, rows in sorted(by_season.items()):
                                 "td": f(r, "passing_tds") / att, "int": -f(r, "interceptions") / att, "ypg": f(r, "passing_yards") / max(1, f(r, "games"))}
         names[r["player_id"]] = r["player_display_name"]
     ids = list(comp)
-    z = {k: dict(zip(ids, m.zscores([comp[i][k] for i in ids]))) for k in W}
+    z = {k: dict(zip(ids, m.zscores([comp[i][k] for i in ids]), strict=False)) for k in W}
     mv = {i: sum(W[k] * z[k][i] for k in W) for i in ids}
     vals = list(mv.values())
     for i in ids:

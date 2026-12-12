@@ -67,7 +67,7 @@ def main():
     for p in master:
         key_to_ids.setdefault(r1.key(names[p]), []).append(p)
     career = {}
-    for (p, y), e in sk.items():
+    for (p, _y), e in sk.items():
         career[p] = career.get(p, 0) + e["g"] + e["a"]
     def pid(k, y):
         c = [p for p in key_to_ids.get(k, []) if (p, y) in sk] or key_to_ids.get(k, [])

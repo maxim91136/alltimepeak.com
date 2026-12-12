@@ -128,10 +128,10 @@ def main():
         if r and r[0] == "BDO":
             bdo.setdefault(full_ident(r[2]), set()).add(int(r[1]))
     shown = {}
-    for (lg, s), d in g.items():
+    for _key, d in g.items():
         for k in d:
             shown.setdefault(k, names.get(k, spelled.get(k, k)))
-    for (lg, s), d in a.items():
+    for _key, d in a.items():
         for k in d:
             shown.setdefault(k, names.get(k, spelled.get(k, k)))
     rows = run(g, a, team, 0.62, 0.38, "results/football_v6.csv", shown, ls, champ, bdo)

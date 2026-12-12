@@ -45,8 +45,8 @@ for line in open(SRC, encoding="utf-8"):
     names = sorted(set(G) | set(A))
     if len(names) < 3:
         continue
-    zg = dict(zip([n for n in names if n in G], m.zscores([G[n][0] for n in names if n in G])))
-    za = dict(zip([n for n in names if n in A], m.zscores([A[n][0] for n in names if n in A]))) if A else {}
+    zg = dict(zip([n for n in names if n in G], m.zscores([G[n][0] for n in names if n in G]), strict=False))
+    za = dict(zip([n for n in names if n in A], m.zscores([A[n][0] for n in names if n in A]), strict=False)) if A else {}
     mv = {}
     for n in names:
         parts = [(0.62, zg[n])] if n in zg else []

@@ -40,7 +40,7 @@ def field_value(lists, use=None, ns=NS, starts=STARTS):
 def main():
     adm = ia.run(write=False) if "write" in ia.run.__code__.co_varnames else ia.run()
     out = []
-    for f, de, vs in cs.FIELDS:
+    for f, _de, vs in cs.FIELDS:
         if not adm.get(f):
             continue
         lists = [cs.read(*v) for v in vs]

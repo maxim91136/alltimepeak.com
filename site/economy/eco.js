@@ -1,3 +1,4 @@
+/* global ECO -- defined in eco-data.js, loaded first */
 
 'use strict';
 // ---------- share bar (scripts/share_js.py)

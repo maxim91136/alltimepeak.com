@@ -3,7 +3,7 @@ Usage: python3 scripts/chess_run.py [v1|v2]   -> results/chess_v1.csv or chess_v
 Data: data/raw/chess/olimpbase_top20_1967_2001.txt (OlimpBase, non-commercial, cite source),
       data/raw/chess/wikidata_elo_january_2001_2026.txt (Wikidata P1087, CC0).
 """
-import csv, os, re, sys, unicodedata
+import csv, os, sys, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alltimepeak import model as m
 

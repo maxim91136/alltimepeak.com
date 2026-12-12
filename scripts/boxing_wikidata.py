@@ -1,7 +1,7 @@
 """Boxing pool (RULES v1.80 point 5): Wikidata item (CC0) of every pool article, with sex (P21), country for sport (P1532) and citizenship (P27),
 so that the men's field holds men only (women's boxing is a named gap, RULES v1.70) and breadth has countries (K3, v1.78: P1532, else P27 if exactly one).
 Writes data/raw/boxing/wiki_2026-12-08/wikidata.tsv; resumes. Usage: python3 scripts/boxing_wikidata.py   (network)"""
-import concurrent.futures as cf, json, os, re, sys, threading
+import concurrent.futures as cf, json, os, sys, threading
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import legacy_multi_fetch as lm
 from legacy_multi_fetch import get, qid_of

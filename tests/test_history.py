@@ -1,5 +1,5 @@
 """Historical figures (RULES H1.0-H1.5): the result files keep the rules, and /history/ shows exactly what they hold."""
-import csv, json, os, re, sys, unittest
+import csv, json, os, sys, unittest
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
@@ -65,7 +65,7 @@ class Page(unittest.TestCase):
         for f in ("physics", "mathematics", "painting"):
             R = [r for r in rows(f) if r["rank_in_century"]]
             self.assertEqual(self.H[f]["ranked"], len(R))
-            for c, n, w, ct, nr, early, top in self.H[f]["c"]:
+            for c, n, _w, ct, _nr, _early, top in self.H[f]["c"]:
                 firsts = sorted(r["id"] for r in R if int(r["century"]) == c and r["rank_in_century"] == "1")
                 self.assertEqual(sorted(p[-1] for p in top if p[7] == 1), firsts[:5], (f, c))
                 self.assertEqual(sum(ct.values()), n)

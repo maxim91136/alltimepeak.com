@@ -7,7 +7,6 @@ import csv, html, json, os, re, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import build_site_v13 as old
 import cross_sport_run as cs
-import competition_check as cc
 import roles
 
 ROLE_FIRST = {"Ice hockey, forwards": 0, "Ice hockey, defencemen": 1, "Ice hockey, goalkeepers": 2,   # Steve 09.12.: the big names first
@@ -261,6 +260,7 @@ def main():
     data_js = (f"const CARDS={show_names(json.dumps(C, ensure_ascii=False))},DATA={show_names(json.dumps(data, ensure_ascii=False))},"
                f"COLS_DE={json.dumps(old.COLS_DE, ensure_ascii=False)},MODEL={json.dumps(MODEL, ensure_ascii=False)},NOK={n_ok},NSP={n_sp};\n")
     open("site/data.js", "w", encoding="utf-8").write(data_js)
+    code = "/* global CARDS, DATA, COLS_DE, MODEL -- defined in data.js, loaded first */\n" + code
     open("site/app.js", "w", encoding="utf-8").write(code)
     v = lambda t: hashlib.sha256(t.encode()).hexdigest()[:10]
     page = head.replace("__SCRIPTS__", f'<script src="/data.js?v={v(data_js)}"></script><script src="/app.js?v={v(code)}"></script>') + "</body></html>\n"

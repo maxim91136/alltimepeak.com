@@ -119,7 +119,7 @@ def mean_order(keys, per_scen):
     mv = {k: sum(d[k] for d in per_scen) / len(per_scen) for k in keys}
     order = sorted(keys, key=lambda k: (-round(mv[k], 9), str(k)))
     level = {order[0]: False}
-    for a, b in zip(order, order[1:]):
+    for a, b in zip(order, order[1:], strict=False):
         level[b] = sum(d[b] > d[a] for d in per_scen) >= len(per_scen) / 3
     return order, mv, level
 
@@ -250,8 +250,6 @@ def king(pooled, listed, display, mi, overall):
         w = csv.DictWriter(fh, fieldnames=list(fair[0])); w.writeheader(); w.writerows(fair)
     D = []
     for kd in ("individual", "team"):
-        lst = [r for r in rows if r["list"] == kd]
-        lead = max(lst, key=lambda r: r["K"])
         sub = list(csv.DictReader(open(f"results/cross_sport_pool_{kd}_v1.csv", encoding="utf-8")))
         D.append({"list": kd, "leader": sub[0]["player"], "field": sub[0]["field"], "X": sub[0]["X_mean"], "rank_range_in_list": f"{sub[0]['rank_best']}–{sub[0]['rank_worst']}",
                   "second_in_list": sub[1]["player"], "second_X": sub[1]["X_mean"], "lead": round(float(sub[0]["X_mean"]) - float(sub[1]["X_mean"]), 2), "level": "yes" if sub[1]["level_with_above"] else "",

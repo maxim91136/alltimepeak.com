@@ -1,20 +1,20 @@
 """Probe 2026-12-11: recordings per work in MusicBrainz (peak = most-recorded part, two levels of parts deep), famous vs obscure works of Bach, Mozart, Beethoven. Run from /tmp/h with q.py; results in docs/HIST_COVERAGE.md."""
-import json,time,urllib.request,sys
+import json,time,urllib.request
 from q import q
 UA={"User-Agent":"AllTimePeak-probe/0.1 (kontakt@dreierlabs.com)"}
 def mb(path):
     for k in range(6):
         try:
             time.sleep(1.1)
-            return json.load(urllib.request.urlopen(urllib.request.Request("https://musicbrainz.org/ws/2/"+path,headers=UA),timeout=30))
-        except Exception as e:
+            return json.load(urllib.request.urlopen(urllib.request.Request("https://musicbrainz.org/ws/2/"+path,headers=UA),timeout=30))  # nosec B310  -- fixed https addresses only
+        except Exception:
             time.sleep(3*(k+1))
     return None
 def rec(mbid): d=mb(f"recording?work={mbid}&limit=1&fmt=json"); return d["recording-count"] if d else -1
 def parts(mbid):
     d=mb(f"work/{mbid}?inc=work-rels&fmt=json")
     return [r["work"]["id"] for r in (d or {}).get("relations",[]) if r["type"]=="parts" and r["direction"]=="forward"]
-def peak(mbid,depth=0,budget=[0]):
+def peak(mbid,depth=0):
     best=rec(mbid)
     if depth<2:
         for p in parts(mbid)[:25]:

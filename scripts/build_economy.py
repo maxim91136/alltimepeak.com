@@ -297,6 +297,7 @@ def main():
     open("site/economy/eco-data.js", "w", encoding="utf-8").write(dj)
     from share_js import SHARE_JS, SHARE_CSS
     js = JS.replace("'use strict';", "'use strict';" + SHARE_JS, 1)
+    js = "/* global ECO -- defined in eco-data.js, loaded first */\n" + js
     open("site/economy/eco.js", "w", encoding="utf-8").write(js)
     h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:10]
     robots = "" if getattr(bs, "LAUNCH", False) else '<meta name="robots" content="noindex, nofollow">\n'

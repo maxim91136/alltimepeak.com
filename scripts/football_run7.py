@@ -66,7 +66,7 @@ def main():
     print("run-6 names:", len({k for d in list(g6.values()) + list(a6.values()) for k in d}), "joined to run 5:", len(join),
           "ambiguous (two run-5 players):", sum(1 for v in votes.values() if len(v) > 1))
     spelled = {}
-    for (lg, s), d in list(g6.items()) + list(a6.items()):
+    for _key, d in list(g6.items()) + list(a6.items()):
         for k in d:
             spelled.setdefault(k, k)
     disp = dict(names)

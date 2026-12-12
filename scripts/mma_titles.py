@@ -35,7 +35,6 @@ def parse(page, prom):
     d = json.load(open(f"data/raw/mma/{page}.json", encoding="utf-8"))["parse"]
     w = re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>", "", d["wikitext"], flags=re.S)
     out, heads = [], {}
-    pos = 0
     for sec in re.split(r"^(==+[^=\n].*?==+)\s*$", w, flags=re.M):
         h = re.match(r"^(==+)\s*(.*?)\s*==+$", sec)
         if h:

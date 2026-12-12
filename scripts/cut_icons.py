@@ -20,7 +20,7 @@ def main():
         else: rows.append([s])
     order = [s for r in rows for s in sorted(r, key=lambda s: s[1].start)]
     print(len(order), "icons found for", len(names), "names")
-    for s, nm in zip(order, names):
+    for s, nm in zip(order, names, strict=False):
         y0, y1, x0, x1 = s[0].start, s[0].stop, s[1].start, s[1].stop
         c = a[y0:y1, x0:x1]; dd = np.abs(c - bg).sum(2)
         al = np.clip((dd - 30) / 80, 0, 1)[..., None]
