@@ -22,7 +22,7 @@ const T={de:{
   mathematics:'Zitate, Lehrbücher, Bedeutung über die Bekanntheit hinaus. Doktoranden gibt es erst, seit es Promotionen gibt; sie begünstigen Professoren großer Universitäten. Wer nie studieren oder lehren durfte, hinterlässt hier kaum Spuren.',
   painting:'Fresken und Werke am Ort (das Abendmahl, die Sixtinische Kapelle), Museen ohne offene Daten (Louvre, Uffizien, Prado), Bedeutung über die Bekanntheit hinaus. Die fünf Museen liegen in den USA und den Niederlanden; was sie sammelten, prägt das Bild. Nach 1800 reichen die offenen Daten nicht, darum endet die Liste dort.',
   breadth:'Die Tiefe in einem Feld (fünf Felder mit je einer Spur zählen wie fünf Felder mit vielen), Ämter ohne verzeichnetes Werk, Hobbys ohne verzeichnetes Werk. Wikidata verzeichnet Gemälde und Romane dichter als Fachschriften; frühe und außereuropäische Gelehrte sind darum untererfasst. Vor 1800 waren die Felder weniger getrennt.'},
- cH:'Größter Vorsprung je Jahrhundert',
+ cH:'Größter Vorsprung je Geburtsjahrhundert',
  cL:{physics:'Nach Geburtsjahrhundert. Der Wert sagt, wie viel Prozent der Zeitgenossen jemand hinter sich lässt. Weniger als 0,1 Punkte Abstand gilt als gleichauf (=).',mathematics:'Nach Geburtsjahrhundert. Der Wert sagt, wie viel Prozent der Zeitgenossen jemand hinter sich lässt. Weniger als 0,1 Punkte Abstand gilt als gleichauf (=).',painting:'Nach Geburtsjahrhundert. Der Wert sagt, wie viel Prozent der Zeitgenossen jemand hinter sich lässt. Weniger als 0,1 Punkte Abstand gilt als gleichauf (=).',breadth:'Nach Geburtsjahrhundert, geordnet nach Zahl der Felder, dann der Säulen. Daneben: wie viel Prozent der Zeitgenossen mit mindestens einer Spur weniger Felder haben.'},
  a:{physics:[['Begriff','Begriffe'],['Doktorand','Doktoranden']],mathematics:[['Begriff','Begriffe'],['Doktorand','Doktoranden']],painting:[['Gemälde','Gemälde'],['Museum','Museen']]},
  persons:n=>n===1?'1 Person':`${n} Personen`,ranked:'{n} mit Spuren',minds:'{n} Universalgeister',
@@ -40,7 +40,8 @@ const T={de:{
  lH:'Grenzen der Daten',
  lim:['Wikidata ist für Europa und Nordamerika und für die letzten zwei Jahrhunderte dichter. Das Bild ist schief; das wird benannt, nicht geschätzt.','Frauen sind vor 1800 in allen Feldern selten erfasst. Viele durften nicht studieren, lehren oder in Zünfte eintreten. Die Tabelle oben zeigt den Anteil je Jahrhundert.','Für Met und National Gallery of Art zählen deren eigene offene Daten. Art Institute of Chicago und Cleveland Museum of Art veröffentlichen ohne Verknüpfung der Künstler mit Wikidata, die offenen Daten des Rijksmuseums waren beim Abruf nicht erreichbar: Für diese drei gilt der Eintrag in Wikidata.','Komposition ist geplant, aber noch nicht gerechnet: Aufnahmen (MusicBrainz) und erhaltene Quellen (RISM) brauchen eine Abfrage je Person.','Größte Idee: Eine geteilte Entdeckung zählt für jede eingetragene Person voll. Ein breites Thema mit nur einem eingetragenen Entdecker (Gravitation bei Newton) misst die Reichweite des Themas, nicht den eigenen Anteil. Was Wikidata nicht verzeichnet, zählt nicht.','Ein Ergebnis ist ein Modell, kein Beweis.'],
  src:'Daten: Wikidata (CC0); Metropolitan Museum of Art und National Gallery of Art, Open Access (CC0); bekannte Werke: Wikidata P800 (CC0); Stand 10. und 11. Dezember 2026. Ein Ergebnis ist ein Modell, kein Beweis.',
- wd:'Eintrag in Wikidata',wk:'Bekannt für'},
+ wd:'Eintrag in Wikidata',wk:'Bekannt für',
+ bY:'geboren {y}',mS:'Mehr zeigen (bis {n})',aS:'Alle {n} zeigen',lS:'Weniger zeigen',ofS:'{k} von {n}'},
 en:{
  ti:'AllTimePeak.com – Who was ahead of their contemporaries? Historical figures',ds:'Physics, mathematics, painting before 1800 and universal minds: who was furthest ahead of their contemporaries, century by century, measured by the traces in open data and only against their own contemporaries.',
  sport:'Sport',eco:'Economy',hist:'History',imp:'Legal notice',dat:'Privacy',
@@ -57,7 +58,7 @@ en:{
   mathematics:'Citations, textbooks, importance beyond how widely known. Doctoral students exist only since there are doctorates; they favour professors at large universities. Whoever was never allowed to study or teach leaves few traces here.',
   painting:'Frescoes and works in place (The Last Supper, the Sistine Chapel), museums without open data (Louvre, Uffizi, Prado), importance beyond how widely known. The five museums are in the US and the Netherlands; what they collected shapes the picture. After 1800 the open data do not reach far enough, so the list ends there.',
   breadth:'Depth in a field (five fields with one trace each count like five fields with many), offices without a recorded work, hobbies without a recorded work. Wikidata records paintings and novels more densely than scholarly writing, so early and non-European scholars are undercounted. Before 1800 the fields were less separate.'},
- cH:'Biggest lead in each century',
+ cH:'Biggest lead by century of birth',
  cL:{physics:'By century of birth. The value is the share of contemporaries someone leaves behind. Less than 0.1 points apart counts as level (=).',mathematics:'By century of birth. The value is the share of contemporaries someone leaves behind. Less than 0.1 points apart counts as level (=).',painting:'By century of birth. The value is the share of contemporaries someone leaves behind. Less than 0.1 points apart counts as level (=).',breadth:'By century of birth, ordered by number of fields, then pillars. Beside it: the share of contemporaries with at least one trace who have fewer fields.'},
  a:{physics:[['concept','concepts'],['doctoral student','doctoral students']],mathematics:[['concept','concepts'],['doctoral student','doctoral students']],painting:[['painting','paintings'],['museum','museums']]},
  persons:n=>n===1?'1 person':`${n} persons`,ranked:'{n} with traces',minds:'{n} universal minds',
@@ -75,7 +76,8 @@ en:{
  lH:'Limits of the data',
  lim:['Wikidata is denser for Europe and North America and for the last two centuries. The picture is skewed; that is named, not estimated.','Women are rarely recorded before 1800 in every field. Many were not allowed to study, teach or join guilds. The table above shows the share per century.','For the Met and the National Gallery of Art their own open data count. The Art Institute of Chicago and the Cleveland Museum of Art publish without linking artists to Wikidata, and the Rijksmuseum’s open data could not be reached at retrieval: for these three, Wikidata’s record counts.','Composition is planned but not computed yet: recordings (MusicBrainz) and surviving sources (RISM) need one request per person.','Biggest idea: a shared discovery counts in full for each recorded person. A broad subject with one recorded discoverer (gravity: Newton) measures the subject’s reach, not the person’s share. What Wikidata does not record cannot count.','A result is a model, not a proof.'],
  src:'Data: Wikidata (CC0); Metropolitan Museum of Art and National Gallery of Art, Open Access (CC0); notable works: Wikidata P800 (CC0); as of 10 and 11 December 2026. A result is a model, not a proof.',
- wd:'Wikidata entry',wk:'Known for'}};
+ wd:'Wikidata entry',wk:'Known for',
+ bY:'born {y}',mS:'Show more (up to {n})',aS:'Show all {n}',lS:'Show fewer',ofS:'{k} of {n}'}};
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]),num=(x,d=1)=>{const s=(+x).toFixed(d);return lang==='de'?s.replace('.',','):s},
  int=x=>(+x).toLocaleString(lang==='de'?'de-DE':'en-GB'),yrs=(b,d)=>(b<0?(lang==='de'?`${-b} v. Chr.`:`${-b} BC`):b)+'–'+(d<0?(lang==='de'?`${-d} v. Chr.`:`${-d} BC`):d),
  nm=p=>lang==='de'?p[1]:p[0],KS=['eu','as','af','am','oc','sv','un'];
@@ -84,18 +86,44 @@ function views(){const t=T[lang];return `<div class="views" role="group">${Objec
 function bar(c,n){return `<div class="bar">${KS.filter(k=>c[k]).map(k=>`<i class="k-${k}" style="width:${(100*c[k]/n).toFixed(2)}%" title="${T[lang].k[k]} ${c[k]}"></i>`).join('')}</div>`}
 function wk(p){const W=WORKS[p[p.length-1]];return W?`<small class="wk">${T[lang].wk}: ${W.map(w=>`<i>${esc(lang==='de'?w[1]:w[0])}</i>`).join(' · ')}</small>`:''}
 function person(p){return `<a href="https://www.wikidata.org/wiki/${esc(p[p.length-1])}" rel="noopener" title="${T[lang].wd}">${esc(nm(p))}</a>`}
+const SHOW=10,STEP=[10,25,50,100],SH={},HX=window.HX=window.HX||{},LOAD={};
+const crow=c=>(f==='breadth'?HIST.breadth:HIST[f]).c.find(r=>r[0]===c);
+// one list = the current view (combined, pillar 1, pillar 2, biggest idea) of one century; full lists come from hist-all-<field>.js on demand
+function full(c){if(f==='breadth')return crow(c)[4];const X=HX[f]&&HX[f][c];if(X)return [X.L,X.A,X.B,X.I][pv]||[];
+ return pv?(((HIST[f].pil[c]||[])[pv-1])||[]):crow(c)[6]}
+function total(c){if(f==='breadth')return crow(c)[1];return pv?((HIST[f].pn[c]||[])[pv-1]||0):crow(c)[4]}
+const key=c=>f+'|'+pv+'|'+c;
+function rowsHTML(c,LL){const t=T[lang],A=t.a[f];
+ if(f==='breadth'){const L0=LL[0];return LL.map((p,i)=>`<li${i===0||p[4]===L0[4]&&p[5]===L0[5]?' class="f"':''}><span class="n">${p[4]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])} · ${fill(t.fields,{f:p[4],p:p[5]})}${p[7]?' · '+t.unr:''}</small>${wk(p)}<span class="chips">${p[8].map(x=>`<i>${t.fName[x[0]]} ${x[1]}</i>`).join('')}</span></span><span class="v">${fill(t.behind,{v:num(p[6])})}</span></li>`)}
+ const all=full(c);
+ if(pv===3){const top=all[0][8],tie=k=>all.filter(x=>x[8]===k).length>1;
+  return LL.map(p=>`<li${p[8]===top?' class="f"':''}><span class="n">${tie(p[8])?'='+p[8]:p[8]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])}</small><small class="wk"><i>${esc((lang==='de'?p[6]:p[5])||t.noT)}</i> · ${fill(t.sl,{n:int(p[4])})}</small></span><span class="v">${fill(t.behind,{v:num(p[7])})}</span></li>`)}
+ const top=all[0][7],tie=k=>all.filter(x=>x[7]===k).length>1;
+ return LL.map(p=>`<li${p[7]===top?' class="f"':''}><span class="n">${tie(p[7])?'='+p[7]:p[7]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])} · ${int(p[4])} ${A[0][+(p[4]!==1)]} · ${int(p[5])} ${A[1][+(p[5]!==1)]}</small>${wk(p)}</span><span class="v">${fill(t.behind,{v:num(p[6])})}</span></li>`)}
+function listHTML(c){const t=T[lang],N=total(c),k=Math.min(SH[key(c)]||SHOW,N),LL=full(c).slice(0,k);
+ let b='';if(N>SHOW){const nx=STEP.find(x=>x>k);
+  if(k<N&&nx&&nx<N)b+=`<button data-m="${c}" data-k="${nx}">${fill(t.mS,{n:nx})}</button>`;
+  if(k<N)b+=`<button data-m="${c}" data-k="${N}">${fill(t.aS,{n:int(N)})}</button>`;
+  if(k>SHOW)b+=`<button data-m="${c}" data-k="${SHOW}">${t.lS}</button>`;
+  b=`<p class="mr"><span>${fill(t.ofS,{k:int(k),n:int(N)})}</span>${b}</p>`}
+ return `<ol>${rowsHTML(c,LL).join('')}</ol>${b}`}
+function load(g){if(g==='breadth'||HX[g])return Promise.resolve();if(LOAD[g])return LOAD[g];
+ return LOAD[g]=new Promise((ok,no)=>{const s=document.createElement('script');s.src=`/history/hist-all-${g}.js?v=${HIST.v[g]}`;
+  s.onload=()=>{const R=HX[g],E={};for(const c in R){const X=R[c],P=X.P.map(p=>[p[0],p[1]||p[0],p[2],p[3],p[4],p[5],p[6]]),
+   ex=L=>(L||[]).map(([i,v,r])=>{const p=P[i];return [p[0],p[1],p[2],p[3],p[4],p[5],v,r,p[6]]});
+   E[c]={L:ex(X.L),A:ex(X.A),B:ex(X.B),I:X.I||[]}}HX[g]=E;ok()};
+  s.onerror=()=>{LOAD[g]=null;no()};document.head.appendChild(s)})}
+const born=c=>{const t=T[lang],a=c,b=c+99;return fill(t.bY,{y:b<0?(lang==='de'?`${-a}–${-b} v. Chr.`:`${-a}–${-b} BC`):`${a}–${b}`})};
 function cents(){const t=T[lang],D=HIST[f];
- if(f==='breadth')return D.c.slice().reverse().map(([c,n,w,ct,L],k)=>`<details class="cc"${k?'':' open'}><summary><h3>${t.cen(c)}<small>${fill(t.minds,{n:int(n)})}</small></h3>${L.length?`<span class="top"><b>${esc(nm(L[0]))}</b> · ${fill(t.fields,{f:L[0][4],p:L[0][5]})}</span>`:''}</summary><ol>${L.map((p,i)=>`<li${i===0||p[4]===L[0][4]&&p[5]===L[0][5]?' class="f"':''}><span class="n">${p[4]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])} · ${fill(t.fields,{f:p[4],p:p[5]})}${p[7]?' · '+t.unr:''}</small>${wk(p)}<span class="chips">${p[8].map(x=>`<i>${t.fName[x[0]]} ${x[1]}</i>`).join('')}</span></span><span class="v">${fill(t.behind,{v:num(p[6])})}</span></li>`).join('')}</ol>${n>L.length?`<p class="note">${fill(t.more,{n:n-L.length})}</p>`:''}</details>`).join('');
- const A=t.a[f],out=[];let run=[];const PL=HIST[f].pil;
+ if(f==='breadth')return D.c.slice().reverse().map(([c,n,w,ct,L],k)=>`<details class="cc"${k?'':' open'}><summary><h3>${t.cen(c)}<small>${born(c)} · ${fill(t.minds,{n:int(n)})}</small></h3>${L.length?`<span class="top"><b>${esc(nm(L[0]))}</b> · ${fill(t.fields,{f:L[0][4],p:L[0][5]})}</span>`:''}</summary><div class="lw" id="lw${c}">${listHTML(c)}</div></details>`).join('');
+ const out=[];let run=[];const PL=HIST[f].pil;
  const flush=()=>{if(!run.length)return;const n=run.reduce((a,r)=>a+r[1],0),e=run.reduce((a,r)=>a+r[5],0),c0=run[0][0],c1=run[run.length-1][0];
   out.push(`<div class="cc thin"><b>${c0===c1?t.cen(c0):t.cen(c0)+' – '+t.cen(c1)}</b> · ${t.persons(int(n))} · ${t.none}${e?' '+fill(t.early,{n:int(e)}):''}</div>`);run=[]};
  for(const r of D.c.slice().reverse()){const [c,n,w,ct,nr,early,L]=r;
   const LL=pv?(((PL[c]||[])[pv-1])||[]):L;if(!LL.length){run.push(r);continue}flush();
-  if(pv===3){const top=LL[0][8],tie=k=>LL.filter(x=>x[8]===k).length>1;
-   out.push(`<div class="cc"><h3>${t.cen(c)}<small>${t.persons(int(n))}</small></h3><ol>${LL.map(p=>`<li${p[8]===top?' class="f"':''}><span class="n">${tie(p[8])?'='+p[8]:p[8]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])}</small><small class="wk"><i>${esc((lang==='de'?p[6]:p[5])||t.noT)}</i> · ${fill(t.sl,{n:int(p[4])})}</small></span><span class="v">${fill(t.behind,{v:num(p[7])})}</span></li>`).join('')}</ol></div>`);continue}
-  const top=LL[0][7],tie=k=>LL.filter(x=>x[7]===k).length>1;
-  const lead=LL.filter(x=>x[7]===top);
-  out.push(`<details class="cc"${out.some(x=>x.startsWith('<details'))?'':' open'}><summary><h3>${t.cen(c)}<small>${t.persons(int(n))} · ${fill(t.ranked,{n:int(nr)})}</small></h3><span class="top"><b>${lead.map(x=>esc(nm(x))).join(', ')}</b> · ${fill(t.behind,{v:num(lead[0][6])})}</span></summary><ol>${LL.map(p=>`<li${p[7]===top?' class="f"':''}><span class="n">${tie(p[7])?'='+p[7]:p[7]}</span><span class="p">${person(p)}<small>${yrs(p[2],p[3])} · ${int(p[4])} ${A[0][+(p[4]!==1)]} · ${int(p[5])} ${A[1][+(p[5]!==1)]}</small>${wk(p)}</span><span class="v">${fill(t.behind,{v:num(p[6])})}</span></li>`).join('')}</ol>${early?`<p class="note">${fill(t.early,{n:int(early)})}</p>`:''}</details>`)}
+  if(pv===3){out.push(`<div class="cc"><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))}</small></h3><div class="lw" id="lw${c}">${listHTML(c)}</div></div>`);continue}
+  const top=LL[0][7],lead=LL.filter(x=>x[7]===top);
+  out.push(`<details class="cc"${out.some(x=>x.startsWith('<details'))?'':' open'}><summary><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))} · ${fill(t.ranked,{n:int(nr)})}</small></h3><span class="top"><b>${lead.map(x=>esc(nm(x))).join(', ')}</b> · ${fill(t.behind,{v:num(lead[0][6])})}</span></summary><div class="lw" id="lw${c}">${listHTML(c)}</div>${early?`<p class="note">${fill(t.early,{n:int(early)})}</p>`:''}</details>`)}
  flush();return out.join('')}
 function who(){const t=T[lang],D=HIST[f],rows=f==='breadth'?D.c.map(([c,n,w,ct])=>[c,n,w,ct]):D.c.map(([c,n,w,ct])=>[c,n,w,ct]);
  return `<div class="who"><table><thead><tr>${t.wC.map((h,i)=>`<th${i===2?' class="hm"':''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.slice().reverse().map(([c,n,w,ct])=>`<tr><td>${t.cen(c)}</td><td>${int(n)}</td><td class="hm">${num(100*w/n,0)} %</td><td class="b">${bar(ct,n)}</td></tr>`).join('')}</tbody></table></div>
@@ -112,5 +140,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.ti
 document.addEventListener('click',e=>{const l=e.target.closest('[data-l]');if(l){lang=l.dataset.l;try{localStorage.setItem('atp-lang',lang)}catch(x){}render();return}
  const b=e.target.closest('[data-f]');if(b){f=b.dataset.f;pv=0;history.replaceState(null,'','#f='+f);render();return}
  const q=e.target.closest('[data-p]');if(q){pv=+q.dataset.p;history.replaceState(null,'','#f='+f+(pv?'&p='+pv:''));render();document.getElementById('cent').scrollIntoView();return}
+ const m=e.target.closest('[data-m]');if(m){const c=+m.dataset.m,k=+m.dataset.k,g=f,v=pv,box=$('lw'+c);m.disabled=true;
+  load(f).then(()=>{if(g!==f||v!==pv)return;SH[key(c)]=k;box.innerHTML=listHTML(c);if(k===SHOW)box.closest('.cc').scrollIntoView({block:'nearest'})},()=>{m.disabled=false});return}
  if(e.target.closest('#th')){theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
 render();
