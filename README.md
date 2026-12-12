@@ -32,6 +32,8 @@ python3 scripts/economy_peak.py && python3 scripts/build_economy.py   # economy 
 python3 scripts/build_site.py && python3 scripts/build_hub.py         # pages only
 ```
 
+The site is served from this repository: every push to `main` deploys `site/` to alltimepeak.com (Cloudflare Workers, `wrangler.jsonc`, no build step on the server).
+
 ## Run the tests
 
 ```
