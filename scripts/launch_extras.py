@@ -20,11 +20,15 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
     "/economy/": ("site/economy/index.html", "Wirtschaft", "Economy",
                   "Der Anteil jedes Landes an der Weltwirtschaft, Jahr für Jahr: wann war sein Gipfel, und wo steht es heute? Daten: Weltbank."),
     "/history/": ("site/history/index.html", "Geschichte", "History",
-                  "Physik, Mathematik, Malerei vor 1800 und Universalgeister: die Stärksten jedes Jahrhunderts, nur gegen die eigenen Zeitgenossen."),
+                  "Physik, Mathematik, Malerei vor 1800 und Universalgeister: wer seinen Zeitgenossen am weitesten voraus war, je Jahrhundert, nur gegen die eigenen Zeitgenossen."),
 }
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-12", "groesste-idee",
+     "Geschichte: Größte Idee", "History: Biggest idea",
+     "Neue Ansicht in Physik, Mathematik und Malerei: die bekannteste einzelne Idee oder das bekannteste Werk einer Person, gemessen an den Seiten in Wikipedia und Schwesterprojekten über die Idee selbst. Eine Idee statt vieler; die Gesamtwertung bleibt (RULES H1.7).",
+     "New view in physics, mathematics and painting: a person's best-known single idea or work, measured by the pages in Wikipedia and its sister projects about the idea itself. One idea instead of many; the combined score stays (RULES H1.7).", "/history/"),
     ("2026-12-11", "start",
      "Start als öffentliche Beta", "Public beta",
      "AllTimePeak.com ist offen: Sport, Wirtschaft und Geschichte, gemessen aus frei zugänglichen Daten. Regeln können sich noch ändern.",
@@ -163,7 +167,7 @@ LLMS = """# AllTimePeak.com
 - [Start](https://alltimepeak.com/): the three areas
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
-- [History](https://alltimepeak.com/history/): the strongest of every birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
+- [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 
