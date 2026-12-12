@@ -26,7 +26,7 @@ def q(s, tries=6):
         try:
             req = urllib.request.Request(EP, data=urllib.parse.urlencode({"query": s, "format": "json"}).encode(),
                                          headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
-            return json.load(urllib.request.urlopen(req, timeout=180))["results"]["bindings"]
+            return json.load(urllib.request.urlopen(req, timeout=180))["results"]["bindings"]  # nosec B310  -- fixed https addresses only
         except Exception as e:
             print("  retry", k + 1, type(e).__name__, str(e)[:80], file=sys.stderr); time.sleep(15 * (k + 1))
     raise SystemExit("query failed")
