@@ -1,0 +1,4 @@
+{
+  "_note": "Display labels only, never scores. Used where the fetched Wikidata label was vandalised on the fetch date (2026-12-12). Each entry gives the reason; the title follows the item's own German label and its English Wikipedia article.",
+  "Q311243": {"labels": ["Wanderer above the Sea of Fog", "Wanderer über dem Nebelmeer", ""], "reason": "English label vandalised on 2026-12-12 (text appended to the title)"}
+}

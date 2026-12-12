@@ -74,8 +74,14 @@ class Page(unittest.TestCase):
         pc = self.H["physics"]["pil"]["1800"][0]
         self.assertIn("Q937", [p[-1] for p in pc if p[7] == 1])
         for f in ("physics", "mathematics", "painting"):
-            for c, (A, B) in self.H[f]["pil"].items():
+            for c, (A, B, *I) in self.H[f]["pil"].items():
+                I = I[0] if I else []   # centuries without a ranked idea have no third list
                 self.assertTrue(all(p[4] > 0 for p in A) and all(p[5] > 0 for p in B), (f, c))
+                self.assertTrue(len(I) <= 5 and all(p[4] > 0 for p in I), (f, c))   # H1.7: only counted ideas
+        # H1.7: Newton (H1.6 entrant) leads physics of his century by his biggest idea; no software by name
+        I17 = [p for p in self.H["physics"]["pil"]["1600"][2] if p[8] == 1]
+        self.assertIn("Q935", [p[-1] for p in I17])
+        self.assertNotIn("Leonardo AI", [p[5] for c in self.H["mathematics"]["pil"].values() for p in (c[2] if len(c) > 2 else [])])
 
     def test_notable_works(self):
         # H1.5: display only, at most 3, only for people shown, only from the fetched Wikidata file
