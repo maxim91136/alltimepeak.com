@@ -168,6 +168,10 @@ class Page(unittest.TestCase):
             self.assertIn(must, js)
         # Steve 12.12.: every century folded at first, in all four views and the universal minds
         self.assertNotIn("' open'", js)
+        # unranked blocks name the reason: no trace, under 30 people to compare with, or none of the ranked has this pillar
+        for must in ("Niemand mit gezählter Spur.", "jeweils unter 30 Vergleichspersonen", "Gewertet sind hier nur Personen ohne {p}.",
+                     "Nobody with a counted trace.", "in Wikidata ohne deutschen oder englischen Namen"):
+            self.assertIn(must, js)
         self.assertEqual(js.count('<details class="cc">'), 3)
 
     def test_rules_of_the_page(self):
