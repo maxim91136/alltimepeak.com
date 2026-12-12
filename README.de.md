@@ -34,6 +34,8 @@ python3 scripts/economy_peak.py && python3 scripts/build_economy.py   # nur Wirt
 python3 scripts/build_site.py && python3 scripts/build_hub.py         # nur Seiten
 ```
 
+Die Seite wird aus diesem Repository ausgeliefert: Jeder Push auf `main` bringt `site/` auf alltimepeak.com (Cloudflare Workers, `wrangler.jsonc`, kein Build-Schritt auf dem Server).
+
 ## Tests
 
 ```
