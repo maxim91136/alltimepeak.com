@@ -1,5 +1,4 @@
 """All-Time Peak football: club Elo algorithm (METRICS v2.28). RULES v1.82: the engsoccerdata input and its main() are removed; football_run5.py feeds run() with the schochastics results (ODC-By 1.0)."""
-import csv, gzip
 from statistics import mean
 
 K, HFA, START = 20.0, 60.0, 1500.0

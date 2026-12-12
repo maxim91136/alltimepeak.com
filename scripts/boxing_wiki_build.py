@@ -1,7 +1,7 @@
 """Boxing from English Wikipedia only (RULES v1.80 point 5): turn the records read by boxing_wiki_fetch.py into the inputs of the Elo run
 (METRICS v2.21): pool bouts between two pool boxers, active years, world title bouts and the weight class per year.
 Writes data/raw/boxing/wiki_2026-12-08/{pool_bouts.txt, activity.txt, titles.tsv, classes.tsv, checks.txt}. Usage: python3 scripts/boxing_wiki_build.py"""
-import datetime, gzip, re
+import gzip, re
 from collections import defaultdict
 
 D = "data/raw/boxing/wiki_2026-12-08"

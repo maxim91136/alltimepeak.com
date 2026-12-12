@@ -2,7 +2,7 @@
 in Wikidata (CC0) as in v1.78 K3: the athlete's English Wikipedia article (plain name, then the sport's disambiguation), a human item whose
 occupation (P106) names the sport; country = P1532 where set, else P27 if exactly one. Appends to data/raw/wikidata/countries_v180_2026-12-08.txt.
 Input: lines "field<TAB>name". Usage: python3 scripts/countries_v180.py names.tsv   (network)"""
-import json, os, re, sys
+import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import legacy_multi_fetch as lm
 lm.SPACING = 0.25

@@ -99,7 +99,6 @@ def b2(pairs):
 
 def main():
     # countries exactly as breadth_run.py takes them: run its field list, then attach times by position
-    import types
     captured = {}
     orig = br.eff
     def eff_capture(cs):
@@ -108,7 +107,6 @@ def main():
     br.eff = eff_capture
     br.main()
     br.eff = orig
-    labels = [r["field"] for r in csv.DictReader(open("results/breadth_v1.csv", encoding="utf-8"))]
     # breadth_run sorts its output; rebuild the unsorted order of its field list from the source of main()
     order = FIELD_ORDER
     oy = olympic_years()
@@ -146,8 +144,8 @@ def main():
             ts = [(r["player"], cy.get(r["player"])) for r in rows(fn)][:50]
         else:
             ts = times(fn, ncol)[:50]
-        pairs = [(c, t) for c, (_, t) in zip(cs, ts)]
-        DETAIL[label] = [(nm, c, t) for c, (nm, t) in zip(cs, ts)]   # model 1.5: era hints per athlete (era_hints.py)
+        pairs = [(c, t) for c, (_, t) in zip(cs, ts, strict=False)]
+        DETAIL[label] = [(nm, c, t) for c, (nm, t) in zip(cs, ts, strict=False)]   # model 1.5: era hints per athlete (era_hints.py)
         with_c = sum(1 for c in cs if c)
         with_t = sum(1 for c, t in pairs if c and t is not None)
         e = br.eff(cs)[0]

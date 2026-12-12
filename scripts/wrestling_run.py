@@ -1,6 +1,6 @@
 """All-Time Peak wrestling (RULES v1.17): world-level golds (Olympics + World Championships), variant Olympic golds only.
 Usage: python3 scripts/wrestling_run.py"""
-import csv, sys, os
+import sys, os
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runlib as rl
 

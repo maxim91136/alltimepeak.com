@@ -41,7 +41,7 @@ class Economy(unittest.TestCase):
     def test_published_file_matches(self):
         pub = list(csv.DictReader(open("results/economy_v1.csv", encoding="utf-8")))
         self.assertEqual(len(pub), len(self.res))
-        for a, b in zip(pub, self.res):
+        for a, b in zip(pub, self.res, strict=False):
             self.assertEqual(a["iso3"], b["iso3"]); self.assertAlmostEqual(float(a["weight_today"]), b["weight_today"], places=4)
 
 

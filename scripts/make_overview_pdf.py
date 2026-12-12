@@ -86,7 +86,7 @@ def cover(pdf):
     y = 0.84
     fig.text(0.06, y, "Liste", fontsize=10, color=INK2, weight="bold"); fig.text(0.42, y, "Spitze (Platz 1 · 2 · 3)", fontsize=10, color=INK2, weight="bold")
     y -= 0.035
-    for title, _, path, namecol, lo, hi in LISTS:
+    for title, _, path, namecol, _lo, _hi in LISTS:
         rs = rows(path)[:3]
         fig.text(0.06, y, title, fontsize=11, color=INK)
         fig.text(0.40, y, " · ".join(nice(r[namecol]) for r in rs), fontsize=9.5, color=INK)

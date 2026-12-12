@@ -6,7 +6,6 @@ Section 5: season bootstrap and weight sensitivity.
 """
 from __future__ import annotations
 
-import math
 import random
 from statistics import mean, pstdev
 
@@ -83,7 +82,7 @@ def block_E(elos, best=D_BEST):
 def block_S(ds, fields, best=D_BEST):
     """RULES v1.5: competition = mean rival strength (top-10 Elo of the season without the athlete)
     in the athlete's `best` seasons by d."""
-    pairs = [(d, f) for d, f in zip(ds, fields) if d is not None and f is not None]
+    pairs = [(d, f) for d, f in zip(ds, fields, strict=False) if d is not None and f is not None]
     if len(pairs) < best:
         return None
     return mean(f for _, f in sorted(pairs, key=lambda x: -x[0])[:best])
@@ -122,7 +121,7 @@ def composite(population, weights=WEIGHTS, norm="z", ref=None):
         else:
             rv = [population[n][k] for n in refn]
             sc = [sum(1 for v in rv if v < x) / max(1, len(rv) - 1) for x in vals]
-        for n, s in zip(names, sc):
+        for n, s in zip(names, sc, strict=False):
             out[n] += w * s
     return out
 

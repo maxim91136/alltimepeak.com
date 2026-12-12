@@ -12,7 +12,7 @@ def sig(ids):
       OPTIONAL {{ ?w wdt:P4969 ?d }} OPTIONAL {{ ?e wdt:P2860 ?w }}
       OPTIONAL {{ ?w wdt:P1343 ?f OPTIONAL {{ ?f wdt:P577 ?fd BIND(YEAR(?fd) AS ?fy) }} }} }} GROUP BY ?w ?wl"""
     for r in q(s):
-        g=lambda k:r.get(k,{}).get("value","")
+        g=lambda k,r=r:r.get(k,{}).get("value","")
         print(f'{g("wl")[:38]:38} based {g("based"):>4} insp {g("insp"):>3} depicts {g("dep"):>3} deriv {g("deriv"):>3} cites {g("cites"):>4} descr {g("descr"):>3} {g("y0")}-{g("y1")}')
 print("FAMOUS");sig(famous)
 # comparison: other works by Leonardo and Rembrandt, and random paintings in Rijksmuseum/Met

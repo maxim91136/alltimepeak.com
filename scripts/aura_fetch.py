@@ -1,7 +1,7 @@
 """Legacy, block Aura = reach (RULES v1.57, renamed v1.58a): match every ranked athlete to his English Wikipedia article and count the Wikipedia
 language editions with an article on him (Wikidata sitelinks of the group "wikipedia").
 Writes data/raw/legacy/reach_<date>.tsv. Usage: python3 scripts/aura_fetch.py   (network, slow on purpose)"""
-import csv, json, time, datetime, urllib.request, urllib.parse
+import csv, json, os, tempfile, time, datetime, urllib.request, urllib.parse
 
 UA = "AllTimePeak-research/1.0 (https://alltimepeak.com)"
 SUFFIX = {"Football": ["footballer"], "Football, women": ["footballer"], "Boxing": ["boxer"], "Tennis": ["tennis"], "Cricket": ["cricketer"],
@@ -13,9 +13,9 @@ SUFFIX = {"Football": ["footballer"], "Football, women": ["footballer"], "Boxing
 
 
 def get(url, tries=6):
-    for i in range(tries):
+    for _i in range(tries):
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=60) as r:  # nosec B310  -- fixed https addresses only
                 return json.loads(r.read().decode())
         except Exception as e:
             if "429" in str(e) or "Too Many" in str(e):
@@ -84,7 +84,7 @@ def main():
             hit = second.get(f"{n} ({s})")
             if hit and hit[1] and not hit[2]:
                 match[(f, n)] = (hit[0], hit[1], f"suffix ({s})"); break
-    json.dump({f"{f}|{n}": m for (f, n), m in match.items()}, open("/tmp/aura_match.json", "w"))   # cache of the slow step
+    json.dump({f"{f}|{n}": m for (f, n), m in match.items()}, open(os.path.join(tempfile.gettempdir(), "aura_match.json"), "w"))   # cache of the slow step
     titles = sorted({m[0] for m in match.values()})
     counts = langcount(titles)
     day = datetime.date.today().isoformat()

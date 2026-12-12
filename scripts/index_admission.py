@@ -29,7 +29,7 @@ LICENCE = {   # K5: licence of the sources of each field's main measure (data/SO
 def run(write=True):
     br = {r["field"]: r for r in csv.DictReader(open("results/breadth_v2.csv", encoding="utf-8"))}
     rows, adm = [], {}
-    for f, de, vs in cs.FIELDS:
+    for f, _de, vs in cs.FIELDS:
         n = len(cs.read(*vs[0]))
         b = br.get(f, {})
         top = int(b.get("athletes") or 0)

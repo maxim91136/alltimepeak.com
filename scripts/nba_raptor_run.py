@@ -16,7 +16,7 @@ OUT = "results/nba_raptor_v2.csv"
 def main():
     db = n4.load_db()
     by_name = {}
-    for (p, y), e in db.items():
+    for (p, _y), e in db.items():
         by_name.setdefault(n4.norm(e["name"]), set()).add(p)
     team = {(p, y): e["team"] for (p, y), e in db.items()}
     E = n4.elo_file()

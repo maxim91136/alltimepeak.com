@@ -3,8 +3,6 @@ import os, sys, unicodedata
 from statistics import mean, pstdev
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runlib as rl
-import nba_run3 as r3
-from alltimepeak import model as m
 
 DB = "data/raw/open/databasebasketball/"
 W = {"pts": .25, "ts": .15, "ast": .20, "reb": .15, "def": .25}

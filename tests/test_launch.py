@@ -84,3 +84,19 @@ class PullToRefresh(unittest.TestCase):
         self.assertTrue(os.path.exists("site/frisch.css"))
         for p in ("site/index.html", "site/sport/index.html", "site/economy/index.html", "site/history/index.html"):
             self.assertEqual(open(p, encoding="utf-8").read().count('<script src="/frisch.js" defer></script>'), 1, p)
+
+
+class Dl360Seal(unittest.TestCase):
+    """The Dreier Labs 360 seal in the footer, as on every Dreier Labs project: own copy of the picture, no outside request."""
+    def test_seal_script_on_every_area_page(self):
+        for p in PAGES:
+            self.assertEqual(rd(*p.split("/")).count('<script src="/dl360.js" data-domain="alltimepeak.com" defer></script>'), 1, p)
+            self.assertIn("<footer", rd(*p.split("/")), p)
+
+    def test_seal_picture_is_a_local_plain_svg(self):
+        svg = rd("dl360.svg")
+        self.assertTrue(svg.startswith("<svg "))
+        self.assertNotRegex(svg.lower(), r"<script|javascript:|on[a-z]+=|<foreignobject")
+        js = rd("dl360.js")
+        self.assertIn('"/dl360.svg"', js)
+        self.assertNotIn("fetch(", js)

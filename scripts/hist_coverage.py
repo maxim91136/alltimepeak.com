@@ -33,7 +33,7 @@ def q(sparql, tries=3):
     for k in range(tries):
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/sparql-results+json"})
-            return json.load(urllib.request.urlopen(req, timeout=90))["results"]["bindings"]
+            return json.load(urllib.request.urlopen(req, timeout=90))["results"]["bindings"]  # nosec B310  -- fixed https addresses only
         except Exception as e:
             print("  retry", k + 1, type(e).__name__, str(e)[:80], file=sys.stderr); time.sleep(65)
     return None

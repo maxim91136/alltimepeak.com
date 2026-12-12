@@ -6,7 +6,7 @@ Usage:
 Writes results/tennis_{atp,wta}_v1.csv or _v2.csv.
 Data: Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0 (https://github.com/JeffSackmann), via the archival mirror.
 """
-import csv, glob, os, sys
+import csv, glob, os, sys, tempfile
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alltimepeak import model as m
 
@@ -102,14 +102,14 @@ def run(folder, tour, version="v1"):
               r.get("E"), r.get("S"), r["score"], (r["rank_p5"], r["rank_p95"]), "w", (r["rank_weights_best"], r["rank_weights_worst"]), "old", r.get("rank_without_elo"))
     field = {}
     for ss in seasons.values():
-        for y, d, v, f in ss:
+        for y, _d, v, _f in ss:
             field.setdefault(y, []).append(v)
     print("top-10 mean Elo by year:", " ".join(f"{y}:{round(sum(sorted(v)[-10:]) / 10)}" for y, v in sorted(field.items()) if y % 3 == 0))
     return out
 
 
 if __name__ == "__main__":
-    folder = sys.argv[1] if len(sys.argv) > 1 else "/tmp/tennis_raw"
+    folder = sys.argv[1] if len(sys.argv) > 1 else os.path.join(tempfile.gettempdir(), "tennis_raw")
     version = sys.argv[2] if len(sys.argv) > 2 else "v1"
     for tour in ("atp", "wta"):
         res = run(folder, tour, version)

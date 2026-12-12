@@ -76,7 +76,7 @@ def load():
         c["keys"] |= keys(r["years"], r["type"]); c["apps"] += int(r["apps"]); c["goals"] += int(r["goals"])
     for r in rows("data/seasons/football_career_titles_v1.csv"):
         car[r["player"]]["titles"] = int(r["titles"])
-    for n, c in car.items():
+    for _n, c in car.items():
         ys = [k[1] for k in c["keys"]]
         c["seasons"] = len(c["keys"]); c["era"] = era((min(ys) + max(ys)) / 2); c["span"] = f"{min(ys)}–{max(ys)}"
     return car
@@ -86,15 +86,15 @@ def score(car, titles, goals, weights=WEIGHTS, marg=None):
     names = sorted(car)
     ts = {n: titles[n] / car[n]["seasons"] for n in names}
     gm = {n: goals[n] / car[n]["apps"] for n in names}
-    zt = dict(zip(names, m.zscores([ts[n] for n in names])))
+    zt = dict(zip(names, m.zscores([ts[n] for n in names]), strict=False))
     zg = {}
     for e in {car[n]["era"] for n in names}:
         grp = [n for n in names if car[n]["era"] == e]
-        zg.update(zip(grp, m.zscores([gm[n] for n in grp])))
+        zg.update(zip(grp, m.zscores([gm[n] for n in grp]), strict=False))
     zm = {}
     if marg and "M" in weights:
         have = [n for n in names if n in marg]
-        zm = dict(zip(have, m.zscores([marg[n] for n in have])))
+        zm = dict(zip(have, m.zscores([marg[n] for n in have]), strict=False))
     sc = {}
     for n in names:
         if n in zm:

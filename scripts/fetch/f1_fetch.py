@@ -7,7 +7,7 @@ def get(path):
     for attempt in range(4):
         try:
             r=urllib.request.Request(BASE+path, headers={"User-Agent":"eraless-research/0.1 (private, non-commercial)"})
-            d=json.load(urllib.request.urlopen(r, timeout=60)); break
+            d=json.load(urllib.request.urlopen(r, timeout=60)); break  # nosec B310  -- fixed https addresses only
         except Exception as e:
             print("retry",path,e, file=sys.stderr); time.sleep(10*(attempt+1))
     else: raise SystemExit("failed "+path)

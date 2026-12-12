@@ -6,7 +6,7 @@ import cross_sport_run as cs
 L = ["# Field measures (written by scripts/field_measures.py; do not edit by hand)", "",
      "Main variant first; further variants are scenarios (RULES v1.22). Team fields per RULES v1.27 and later.", "",
      "| Field | List | Main: results file, column | Variants |", "|---|---|---|---|"]
-for f, de, vs in cs.FIELDS:
+for f, _de, vs in cs.FIELDS:
     fn, col, flt = vs[0]
     var = "; ".join(f"{v[0]}.{v[1]}" + (f" ({v[2]})" if v[2] else "") for v in vs[1:]) or "–"
     L.append(f"| {f} | {'team' if f in cs.TEAM_FIELDS else 'individual'} | results/{fn}.csv, {col}" + (f" (gender {flt})" if flt else "") + f" | {var} |")

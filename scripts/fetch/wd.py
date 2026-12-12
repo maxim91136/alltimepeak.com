@@ -13,10 +13,10 @@ SELECT ?article ?item ?label ?birth ?death (GROUP_CONCAT(DISTINCT ?ctryL; separa
 """
 url = "https://query.wikidata.org/sparql?format=json&query=" + urllib.parse.quote(q)
 req = urllib.request.Request(url, headers={"User-Agent": "eraless-research/0.1 (private, non-commercial)"})
-d = json.load(urllib.request.urlopen(req, timeout=60))
+d = json.load(urllib.request.urlopen(req, timeout=60))  # nosec B310  -- fixed https addresses only
 out = []
 for b in d["results"]["bindings"]:
-    g = lambda k: b.get(k, {}).get("value", "")
+    g = lambda k, b=b: b.get(k, {}).get("value", "")
     out.append({"article": urllib.parse.unquote(g("article").rsplit("/",1)[1]), "qid": g("item").rsplit("/",1)[1], "label": g("label"),
                 "birth": g("birth")[:10], "death": g("death")[:10], "sport_country": g("countries")})
 json.dump(out, open(sys.argv[1], "w"), ensure_ascii=False, indent=1)

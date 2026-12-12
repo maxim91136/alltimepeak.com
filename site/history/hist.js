@@ -1,3 +1,4 @@
+/* global HIST, WORKS -- defined in hist-data.js, loaded first */
 
 'use strict';
 const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));

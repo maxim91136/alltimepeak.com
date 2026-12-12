@@ -3,7 +3,7 @@ Reads the Wikipedia pages in data/raw/women/ (read 2026-12-06) and writes data/r
 counted by honours_run.py, plus data/raw/honours/countries_women.txt (player|flag) for breadth_run.py.
 Names: English Wikipedia article titles, redirects followed (data/raw/women/redirects_2026-12-06.json), disambiguation removed.
 Usage: python3 scripts/women_more.py"""
-import glob, json, os, re
+import json, re
 from collections import Counter
 
 D = "data/raw/women/"

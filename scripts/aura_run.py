@@ -15,7 +15,7 @@ def main():
     for f, rs in by.items():
         ln = [math.log(int(r["editions"])) for r in rs]
         mu, sd = mean(ln), pstdev(ln) or 1.0
-        for r, x in zip(rs, ln):
+        for r, x in zip(rs, ln, strict=False):
             out.append({"player": r["player"], "field": f, "editions": int(r["editions"]), "aura": round((x - mu) / sd, 2),
                         "field_median_editions": sorted(int(q["editions"]) for q in rs)[len(rs) // 2], "article": r["article"]})
     out.sort(key=lambda r: (-r["aura"], -r["editions"], r["player"]))

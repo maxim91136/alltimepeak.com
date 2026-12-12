@@ -137,11 +137,10 @@ def main():
     fx = field_x_rest if rest else field_x
     out_file = "results/cross_sport_rest_v1.csv" if rest else OUT
     data = {f: [read(*v) for v in vs] for f, _, vs in FIELDS}
-    de = {f: d for f, d, _ in FIELDS}
     nv = max(len(v) for v in data.values())
     scen = [(k, n) for k in range(nv) for n in (10, 20)]   # RULES v1.80: five rivals dropped
     main_k = scen.index((0, 10))
-    pooled, display, field_of = [], {}, {}
+    pooled, display, _field_of = [], {}, {}
     for k, n in scen:
         xs = {}
         for f, lists in data.items():

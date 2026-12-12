@@ -1,3 +1,4 @@
+/* global CARDS, DATA, COLS_DE, MODEL -- defined in data.js, loaded first */
 
 // ---------- share bar (scripts/share_js.py)
 const SH={de:{l:'Teilen:',n:'Teilen …',c:'Link kopieren',ok:'Link kopiert. Füg ihn ein, wo du willst.'},

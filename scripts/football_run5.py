@@ -2,7 +2,6 @@
 league strength from a new club Elo over 1.3 million results to 2025.
 Usage: python3 scripts/football_run5.py -> data/seasons/football_league_strength_v2.csv, results/football_v5.csv"""
 import csv, gzip, os, re, sys, unicodedata
-from statistics import mean
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runlib as rl
 import football_elo as fe
@@ -118,7 +117,7 @@ def main():
     run3 = load_run3()
     # --- cross-checks
     n = same = 0
-    for (lg, s), (champ, rows) in run3.items():
+    for (lg, s), (_champ, rows) in run3.items():
         if s > LAST_FULL or (lg, s) not in goals or not rows:
             continue
         n += 1
@@ -153,7 +152,7 @@ def main():
     print("name links learnt:", len(alias), sorted(alias.items())[:10])
     key2 = lambda n_: alias.get(key(n_), key(n_))
     # --- seasons: goals file to 2023-24, Wikipedia tables from 2024-25
-    vals, team, lg_of = {}, {}, {}
+    vals, _team, lg_of = {}, {}, {}
     for (lg, s), d in goals.items():
         vals[(lg, s)] = d
     for (lg, s), (c, rows) in run3.items():
@@ -190,7 +189,6 @@ def main():
         tit[p] = (b + 0.5 * lt, len(ys))
         extra[p] = {"leagues": ",".join(sorted({lg_of[(p, y)] for y in ys})), "goals": sum(vals[(lg_of[(p, y)], y)].get(p, 0) for y in ys),
                     "ballon_dor": b, "league_titles": lt}
-        last = {}
         fields[p] = []
         for y in ys:
             lg = "EPL" if lg_of[(p, y)] == "EPL" else lg_of[(p, y)]

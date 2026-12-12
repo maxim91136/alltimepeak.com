@@ -1,4 +1,4 @@
-import json, os, sys, glob, csv
+import json, os, sys, csv
 D=sys.argv[1]; drv=sys.argv[2]; out=sys.argv[3]
 def load(pat): 
     races=[]

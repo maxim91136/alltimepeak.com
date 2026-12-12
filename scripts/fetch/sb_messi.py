@@ -5,7 +5,7 @@ def get(url, fn):
     if not os.path.exists(fn):
         for a in range(4):
             try:
-                urllib.request.urlretrieve(url, fn); break
+                urllib.request.urlretrieve(url, fn); break  # nosec B310  -- fixed https addresses only
             except Exception as e:
                 print("retry", url, e, flush=True); time.sleep(5*(a+1))
         else: raise SystemExit("fail "+url)

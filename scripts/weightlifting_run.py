@@ -71,7 +71,7 @@ def main():
             titles.append((g, p, noc, y, "Olympic"))
     print("golds read:", sum(1 for t in titles if t[4] == "World"), "World,", sum(1 for t in titles if t[4] == "Olympic"), "Olympic")
     names = {}
-    for g, (key, name, long_name), *_ in titles:
+    for g, (key, name, _long_name), *_ in titles:
         names.setdefault((g, name), set()).add(key)
     titles = [(g, long_name if len(names[(g, name)]) > 1 else name, noc, y, ev) for g, (key, name, long_name), noc, y, ev in titles]
     acc, seen = {}, set()

@@ -90,7 +90,7 @@ def breadth():
     for side in (-1, 1):
         pts = [(C + side * R * math.sin(math.radians(t)), C + R * math.cos(math.radians(t))) for t in range(25, 150)]
         d.line(pts, fill=255, width=24, joint="curve")
-        for i, t in enumerate(range(35, 150, 19)):
+        for _i, t in enumerate(range(35, 150, 19)):
             tt = math.radians(t)
             x, y = C + side * R * math.sin(tt), C + R * math.cos(tt)
             tang = math.atan2(-R * math.sin(tt), side * R * math.cos(tt))   # direction of growth (upwards)

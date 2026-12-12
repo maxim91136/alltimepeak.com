@@ -3,7 +3,7 @@ identity = the article, and each boxer's "Professional boxing record" table read
 Also reads the redirects to every pool article (Special:WhatLinksHere, redirects only), so that opponents linked through a redirect are found.
 Writes data/raw/boxing/wiki_2026-12-08/{pool.tsv, redirects.tsv, records.tsv.gz}; resumes where it stopped.
 Usage: python3 scripts/boxing_wiki_fetch.py   (network, slow on purpose)"""
-import gzip, html, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import gzip, html, os, re, time, urllib.error, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
 
 UA = "AllTimePeak-research/1.0 (https://alltimepeak.com)"
@@ -20,7 +20,7 @@ def get(url, tries=8):
         time.sleep(0.6)
         try:
             req = urllib.request.Request(url, headers={"User-Agent": UA})
-            with urllib.request.urlopen(req, timeout=90) as r:
+            with urllib.request.urlopen(req, timeout=90) as r:  # nosec B310  -- fixed https addresses only
                 return r.read().decode("utf-8", "replace")
         except urllib.error.HTTPError as e:
             if e.code == 404:
@@ -123,7 +123,7 @@ def rows_of(table):
         cells = tr.find_all(["td", "th"])
         if len(cells) < len(hdr) - 2:
             continue
-        def tx(k):
+        def tx(k, cells=cells):
             i = ix[k]
             if i is None or i >= len(cells):
                 return ""

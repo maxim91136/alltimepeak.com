@@ -128,10 +128,10 @@ class SitePage(unittest.TestCase):
         s = "".join(open(os.path.join(os.path.dirname(__file__), "..", "site", *x), encoding="utf-8").read() for x in (("index.html",), ("sport", "index.html"), ("economy", "index.html")))
         self.assertNotIn('noindex', s)   # public since Steve's start of 11.12.2026 (build_site.LAUNCH)
         # no external requests, no images; scripts only from the own origin, none inline (CSP script-src 'self')
-        for m in re.finditer(r'<(img|link|script)[^>]+(src|href)="([^"]+)"', s):
-            if m.group(0).startswith('<link rel="canonical"'):
+        for t in re.finditer(r'<(img|link|script)[^>]+(src|href)="([^"]+)"', s):
+            if t.group(0).startswith('<link rel="canonical"'):
                 continue   # the page's own public address, nothing is loaded from it
-            self.assertTrue(m.group(3).startswith("/") and not m.group(3).startswith("//"), m.group(0))
+            self.assertTrue(t.group(3).startswith("/") and not t.group(3).startswith("//"), t.group(0))
         self.assertNotIn("<script>", s)
         h = open(os.path.join(os.path.dirname(__file__), "..", "site", "_headers"), encoding="utf-8").read()
         self.assertIn("script-src 'self'", h)

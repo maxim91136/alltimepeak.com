@@ -12,7 +12,7 @@ def fetch(q):
     for k in range(8):
         try:
             req = urllib.request.Request("https://en.wikipedia.org/w/index.php?" + urllib.parse.urlencode(q), headers={"User-Agent": UA})
-            return urllib.request.urlopen(req, timeout=60).read().decode()
+            return urllib.request.urlopen(req, timeout=60).read().decode()  # nosec B310  -- fixed https addresses only
         except Exception:
             time.sleep(20 * (k + 1))
     raise RuntimeError(str(q)[:120])
@@ -24,7 +24,7 @@ def resolve(title):
         try:
             req = urllib.request.Request("https://en.wikipedia.org/w/rest.php/v1/page/" + urllib.parse.quote(title.replace(" ", "_"), safe="") + "/bare",
                                          headers={"User-Agent": UA})
-            d = json.loads(urllib.request.urlopen(req, timeout=60).read().decode())
+            d = json.loads(urllib.request.urlopen(req, timeout=60).read().decode())  # nosec B310  -- fixed https addresses only
             t = d.get("redirect_target")
             return urllib.parse.unquote(t.split("/page/")[1].split("/bare")[0]).replace("_", " ") if t else d["title"]
         except urllib.error.HTTPError as e:
@@ -45,7 +45,7 @@ def resolve_all(titles):
         for k in range(8):
             try:
                 req = urllib.request.Request("https://en.wikipedia.org/w/api.php", data=p, headers={"User-Agent": UA})
-                q = json.loads(urllib.request.urlopen(req, timeout=60).read().decode())["query"]
+                q = json.loads(urllib.request.urlopen(req, timeout=60).read().decode())["query"]  # nosec B310  -- fixed https addresses only
                 break
             except Exception:
                 time.sleep(30 * (k + 1))

@@ -5,7 +5,6 @@ Season metric per METRICS v2.1: points share 0.40, race head-to-head vs teammate
 Qualifying head-to-head is left out in this run (no qualifying data before 1994); weights rescaled.
 """
 import csv, json, os, sys
-from statistics import mean
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from alltimepeak import model as m
 
@@ -55,7 +54,7 @@ for y in range(1950, 2027):
     z = {d: {} for d in elig}
     for c in COMP:
         have = [d for d in elig if raw[d][c] is not None]
-        for d, s in zip(have, m.zscores([raw[d][c] for d in have])):
+        for d, s in zip(have, m.zscores([raw[d][c] for d in have]), strict=False):
             z[d][c] = s
     mval = {}
     for d in elig:
