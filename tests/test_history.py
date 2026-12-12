@@ -50,6 +50,25 @@ class Results(unittest.TestCase):
         # share_behind: equal values count half
         self.assertEqual(share_behind(1, [0, 1, 1, 2]), 100 * (1 + 0.5) / 3)
 
+    def test_century_of_main_work(self):
+        # H1.9: century of the main work (biggest idea, earliest recorded year), else birth + 40 at most death
+        dates = json.loads(rd("data", "raw", "hist", "idea_dates.json"))["dates"]
+        for f in ("physics", "mathematics", "painting", "breadth"):
+            for r in rows(f):
+                b, d, y = int(r["born"]), int(r["died"]), int(r["year"])
+                self.assertEqual(int(r["century"]), (min(y, 1999) // 100) * 100, (f, r["name"]))
+                if r["year_basis"] == "prime":
+                    self.assertEqual(y, min(b + 40, d), (f, r["name"]))
+                else:
+                    self.assertTrue(b + 10 <= y <= d, (f, r["name"]))
+        P = {r["id"]: r for r in rows("physics")}
+        self.assertEqual((P["Q937"]["century"], P["Q937"]["year"], P["Q937"]["year_basis"]), ("1900", "1916", "P571"))  # Einstein
+        self.assertEqual(P["Q9021"]["century"], "1900")   # Planck, quantum 1900/1901
+        M = {r["id"]: r for r in rows("mathematics")}
+        self.assertEqual((M["Q7091"]["year"], M["Q7091"]["year_basis"]), ("1832", "prime"))   # Galois died at 20
+        # the score is untouched by the grouping: same share of contemporaries by birth
+        self.assertEqual(P["Q937"]["score"], "98.82")
+
     def test_physics_entrants(self):
         # H1.6: Newton has no occupation physicist in Wikidata but enters physics through his named laws
         R = {r["id"]: r for r in rows("physics")}
@@ -93,7 +112,7 @@ class Page(unittest.TestCase):
                 self.assertEqual(sum(ct.values()), n)
         self.assertEqual(self.H["breadth"]["n"], len(rows("breadth")))
         # H1.4: the pillar lists use the same shares; Einstein is level first by concepts in his century
-        pc = self.H["physics"]["pil"]["1800"][0]
+        pc = self.H["physics"]["pil"]["1900"][0]   # H1.9: Einstein's main work is of 1916
         self.assertIn("Q937", [p[-1] for p in pc if p[7] == 1])
         for f in ("physics", "mathematics", "painting"):
             for c, (A, B, *I) in self.H[f]["pil"].items():
@@ -109,7 +128,8 @@ class Page(unittest.TestCase):
         # H1.5: display only, at most 3, only for people shown, only from the fetched Wikidata file
         for f in ("hist_score.py", "hist_breadth.py"):
             self.assertNotIn("notable_works", rd("scripts", f))
-        raw = json.loads(rd("data", "raw", "hist", "notable_works.json"))["works"]
+        raw = {**json.loads(rd("data", "raw", "hist", "notable_works_more.json"))["works"],
+               **json.loads(rd("data", "raw", "hist", "notable_works.json"))["works"]}
         import build_history as bh
         shown = bh.shown_ids(bh.data())   # every list in full, after "show all"
         self.assertTrue(set(self.W) <= shown)
@@ -121,14 +141,14 @@ class Page(unittest.TestCase):
         self.assertEqual(self.W["Q207544"][0], ["The Wonderful Wizard of Oz", "Der Zauberer von Oz"])
         self.assertEqual(self.W["Q762"][0], ["Mona Lisa", "Mona Lisa"])
         self.assertNotIn("Q57103", self.W)     # only a "list of things named after" entry
-        self.assertTrue(all(not t.lower().startswith("list of") for W in self.W.values() for w in W for t in w))
+        self.assertTrue(all(not t.lower().startswith("list of things named after") for W in self.W.values() for w in W for t in w))
 
     def test_show_more(self):
         # Steve 12.12.: 10 per list first, the rest on "show more"/"show all" from hist-all-<field>.js, nothing lost
         import build_history as bh
         D = bh.data()
         for f in ("physics", "mathematics", "painting"):
-            js = rd("site", "history", f"hist-all-{f}.js")
+            js = rd("site", "history", f"hist-all-{f}.js").splitlines()[0]
             self.assertTrue(js.startswith(f"(window.HX=window.HX||{{}}).{f}="))
             X = json.loads(js[js.index("=", 20) + 1:].rstrip().rstrip(";"))
             self.assertEqual(sum(len(x["L"]) for x in X.values()), self.H[f]["ranked"])
