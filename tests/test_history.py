@@ -13,6 +13,25 @@ def rd(*p):
     return open(os.path.join(ROOT, *p), encoding="utf-8").read()
 
 
+class NoDoubleCount(unittest.TestCase):
+    def test_peak_not_in_breadth(self):
+        # H1.8 point 2: the item counted as peak is left out of the breadth pillars
+        import hist_score as hs
+        from hist_idea import ideas
+        for f in ("physics", "mathematics", "painting"):
+            pop = [p for p in hs.load(f + "_pop") if hs.dates_ok(p["by"], p["dy"])][:3000]
+            best = ideas(f)
+            ids = [p["id"] for p in pop if p["id"] in best][:300]
+            sub = [p for p in pop if p["id"] in ids]
+            _, full = hs.pillars(f, sub)
+            _, cut = hs.pillars(f, sub, {i: best[i][1] for i in ids})
+            for i in ids:
+                self.assertLessEqual(full[i][0] - cut[i][0], 1, (f, i))
+                self.assertGreaterEqual(full[i][0] - cut[i][0], 0, (f, i))
+        # the corrections are applied: Hooke does not get Newton's law of gravitation
+        self.assertNotEqual(ideas("physics").get("Q46830", (0, ""))[1], "Q134465")
+
+
 class Results(unittest.TestCase):
     def test_dates_and_traces(self):
         from hist_score import dates_ok, share_behind
@@ -22,7 +41,10 @@ class Results(unittest.TestCase):
                 self.assertTrue(dates_ok(int(r["born"]), int(r["died"])), (f, r["name"]))   # H1.3 point 1
                 self.assertLessEqual(int(r["died"]), 2000)
                 if r["rank_in_century"]:   # H1.3 point 2: ranked only with a trace, window of at least 30
-                    self.assertGreater(int(r[a]) + int(r[b]), 0, (f, r["name"]))
+                    self.assertGreater(int(r[a]) + int(r[b]) + int(r["idea"]), 0, (f, r["name"]))   # H1.8 point 5
+                    # H1.8 point 3: half breadth (two pillars), half peak
+                    want = (float(r["pct_" + a]) + float(r["pct_" + b])) / 4 + float(r["pct_idea"]) / 2
+                    self.assertAlmostEqual(float(r["score"]), want, delta=0.02)
                     self.assertGreaterEqual(int(r["window_n"]), 30)
             self.assertFalse(any(int(r["century"]) >= 2000 for r in R), f)
         # share_behind: equal values count half
