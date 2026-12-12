@@ -11,6 +11,10 @@
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 
+## Method and licence
+
+The method for sport and historical figures is the Dreier Peak Index, an open model by Steve Dreier (Dreier Labs). Rules, texts and own results are CC BY 4.0; credit as: "Dreier Peak Index by Steve Dreier (Dreier Labs), AllTimePeak.com, CC BY 4.0". The names are not part of the licence. The economy area uses a plain measure (share of the world economy) and is not part of the index.
+
 ## How to cite
 
 Name the page and its date, for example: "AllTimePeak.com, sport, model 1.6a, as of 11 Dec 2026". Every page states its model and data date in the footer.

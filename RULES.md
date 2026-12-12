@@ -13,6 +13,10 @@ This holds for every area (sport, economy, and any area to come) and above every
 - Where the data are skewed (more attention to one language or region, groups barred from competing or from being recorded), we do not correct by guessing. We name the skew on the page, as plainly as the result.
 - A result is an approach from the data, not a claim of who is the greatest. Saying so openly, and naming every limit before a critic does, is what makes the page hard to attack.
 
+## Name of the method (v1.80, 2026-12-12, Steve: chose the naming scheme "Dreier" + what is measured; name only, no number changes)
+
+The method of sport (model 1.x) and historical figures (H1.x) is called the **Dreier Peak Index** (German: **Dreier-Peak-Index**), an open model by Steve Dreier (Dreier Labs). It replaces the older name "DL Peak Index" (v1.63), which named a formula that is no longer published. The economy area uses a plain measure (share of the world economy, percent of the own peak) and is not part of the index. Licence: CC BY 4.0, credit "Dreier Peak Index by Steve Dreier (Dreier Labs), AllTimePeak.com, CC BY 4.0"; the names are not part of the licence (LIZENZ.md).
+
 ## What we measure (v1.2)
 
 All-Time Peak does not ask who the best athlete is in absolute terms. Points, seconds, goals and knockouts cannot be compared across sports.
@@ -567,6 +571,7 @@ A result = composite score + range + tier + list of flags and gaps + data versio
 
 ## Changelog
 
+- v1.80 · 2026-12-12 · The method of sport and historical figures is named Dreier Peak Index (Dreier-Peak-Index); name only, no number changes (Steve).
 - H1.9 · 2026-12-12 · Historical figures: grouped by the century of the main work (biggest idea), fallback birth + 40 at most death; lists show 10 first, then more and all (Steve).
 - H1.7 · 2026-12-11 · Historical figures: the biggest idea (strongest own idea by sitelinks) as its own list, display only (Steve).
 - H1.8 · 2026-12-12 · Historical figures: breadth and peak, the biggest idea enters the field score at 50 %, never counted twice (Steve).

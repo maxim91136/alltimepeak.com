@@ -5,10 +5,12 @@ What in this repository is under which licence. A German summary is at the end. 
 | What | Licence |
 |---|---|
 | Programs and scripts (`scripts/`, `tests/`, the scripts in `site/`) | MIT, see [`LICENSE`](LICENSE) |
-| Texts, method and own data (`RULES.md`, `MODEL.md`, `HYPOTHESES.md`, `profiles/`, `docs/`, page texts, results in `results/` unless listed below) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [`LICENSE-TEXT.md`](LICENSE-TEXT.md); credit "AllTimePeak.com, Dreier Labs" |
+| Texts, method and own data (`RULES.md`, `MODEL.md`, `HYPOTHESES.md`, `profiles/`, `docs/`, page texts, results in `results/` unless listed below) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), see [`LICENSE-TEXT.md`](LICENSE-TEXT.md); credit "Dreier Peak Index by Steve Dreier (Dreier Labs), AllTimePeak.com, CC BY 4.0" |
 | Images in `assets/` and `site/` (pictures, coins, icons, logo, share previews) | All rights reserved |
 | Fonts in `site/fonts/` (Archivo, Barlow Condensed, IBM Plex) | SIL Open Font License 1.1 (licence files beside the fonts) |
 | Third-party data in `data/` | The terms of each source, below and in [`data/SOURCES.md`](data/SOURCES.md) |
+
+The method for sport and historical figures is called the **Dreier Peak Index** (German: Dreier-Peak-Index). The names "Dreier Peak Index", "AllTimePeak.com" and "Dreier Labs" are not covered by any licence here (CC BY 4.0 grants no trademark rights).
 
 ## Third-party data
 
@@ -38,10 +40,12 @@ Facts as such (who won, how many goals) are not protected by copyright; the lice
 
 ## Deutsch
 
+Das Verfahren für Sport und historische Figuren heißt **Dreier-Peak-Index**. Die Namen „Dreier-Peak-Index“, „AllTimePeak.com“ und „Dreier Labs“ sind von keiner Lizenz hier erfasst (CC BY 4.0 räumt keine Markenrechte ein).
+
 | Was | Lizenz |
 |---|---|
 | Programme und Skripte (`scripts/`, `tests/`, die Skripte in `site/`) | MIT, siehe [`LICENSE`](LICENSE) |
-| Texte, Methode und eigene Daten (Regeln, Modell, Hypothesen, Profile, `docs/`, Seitentexte, Ergebnisse in `results/`, soweit oben nicht anders genannt) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [`LICENSE-TEXT.md`](LICENSE-TEXT.md); Namensnennung „AllTimePeak.com, Dreier Labs“ |
+| Texte, Methode und eigene Daten (Regeln, Modell, Hypothesen, Profile, `docs/`, Seitentexte, Ergebnisse in `results/`, soweit oben nicht anders genannt) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.de), siehe [`LICENSE-TEXT.md`](LICENSE-TEXT.md); Namensnennung „Dreier-Peak-Index von Steve Dreier (Dreier Labs), AllTimePeak.com, CC BY 4.0“ |
 | Bilder in `assets/` und `site/` (Bilder, Münzen, Symbole, Logo, Vorschaubilder) | alle Rechte vorbehalten |
 | Schriften in `site/fonts/` (Archivo, Barlow Condensed, IBM Plex) | SIL Open Font License 1.1 (Lizenzdateien neben den Schriften) |
 | Daten aus fremden Quellen in `data/` | Bedingungen der jeweiligen Quelle (Tabelle oben, `data/SOURCES.md`) |
