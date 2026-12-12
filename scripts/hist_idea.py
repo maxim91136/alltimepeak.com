@@ -42,10 +42,11 @@ def concepts(field):
 def ideas(field):
     """Person -> (sitelinks, item, how) of the strongest idea."""
     raw = load(f"idea_{field}")
-    best = {p: (v[1], v[0], v[2]) for p, v in raw["best"].items()}
+    wrong = {(c["person"], c["idea"]) for c in load("idea_corrections")["pairs"]}   # H1.8 point 7
+    best = {p: (v[1], v[0], v[2]) for p, v in raw["best"].items() if (p, v[0]) not in wrong}
     ok = concepts(field)
     for p, x, s in raw.get("p138", []):
-        if (p, x) in ok and s > best.get(p, (0,))[0]:
+        if (p, x) in ok and (p, x) not in wrong and s > best.get(p, (0,))[0]:
             best[p] = (s, x, "P138")
     return best
 

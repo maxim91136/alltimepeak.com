@@ -1,7 +1,7 @@
 """Compute Historical figures field lists, rules H1.1 and H1.3 (RULES.md), from data/raw/hist/ (hist_fetch.py).
 
 Per person and pillar: the share of contemporaries (same field, born within 50 years before or after) the person
-leaves behind, in percent; ties count half. Field score = mean of the two pillars. Windows under 30 persons:
+leaves behind, in percent; ties count half. Field score = 50 % breadth (mean of the two pillars, without the peak) + 50 % peak (biggest idea, H1.8). Windows under 30 persons:
 unranked. No all-time order: the result is the strongest of each birth century.
 Output: results/hist_<field>_v1.csv (draft, not on the page).
 Usage: python3 scripts/hist_score.py [field ...]
@@ -27,14 +27,17 @@ def load(name):
         return json.load(f)
 
 
-def pillars(field, pop):
+def pillars(field, pop, drop=None):
+    """drop: person -> item counted as their biggest idea (H1.8), left out of pillars 1 and 2 so nothing counts twice."""
     ids = {p["id"] for p in pop}
+    drop = drop or {}
     if field in ("physics", "mathematics"):
         from hist_breadth import EXCLUDE   # places, buildings, prizes ... never count as concepts
         ctypes, excl = load("concept_types"), load("concept_type_excluded")
         bad = {x for x, ts in ctypes.items() if any(set(excl.get(t, [])) & set(EXCLUDE) for t in ts)}
         con = Counter(p for p, x in {(r["p"], r["x"]) for r in load(f"{field}_concepts")
-                                     if r["p"] in ids and r["root"] in FIELD_TYPES[field] and r["x"] not in bad})
+                                     if r["p"] in ids and r["root"] in FIELD_TYPES[field] and r["x"] not in bad
+                                     and drop.get(r["p"]) != r["x"]})
         stu = defaultdict(set)   # H1.1: every doctoral student with the field's occupation counts, alive or dead
         for r in load(f"{field}_students"):
             if r["a"] in ids and r["a"] != r["s"]:
@@ -46,10 +49,10 @@ def pillars(field, pop):
         own_m = {r["m"] for r in own}
         works, mus = defaultdict(set), defaultdict(set)
         for r in load("painting_museum_works"):   # Wikidata's record only for the museums without own data here
-            if r["c"] in ids and r["w"] in pt and r["m"] not in own_m:
+            if r["c"] in ids and r["w"] in pt and r["m"] not in own_m and drop.get(r["c"]) != r["w"]:
                 works[r["c"]].add(r["w"]); mus[r["c"]].add(r["m"])
         for r in own:
-            if r["c"] in ids:
+            if r["c"] in ids and drop.get(r["c"]) != r["w"]:
                 works[r["c"]].add(r["w"]); mus[r["c"]].add(r["m"])
         return ("paintings", "museums"), {i: (len(works[i]), len(mus[i])) for i in ids}
     raise SystemExit("no pillars for " + field)
@@ -88,10 +91,17 @@ def score(field):
     pop = [p for p in raw if dates_ok(p["by"], p["dy"])]
     dropped = len(raw) - len(pop)
     mul = load("labels_mul")   # language-neutral labels ("mul"), fetched 2026-12-11 for ranked persons without English
-    names, cnt = pillars(field, [p for p in pop if "_cnt" not in p])
+    from hist_idea import ideas   # H1.8: the biggest idea is the third pillar
+    best = ideas(field)
+    names, cnt = pillars(field, [p for p in pop if "_cnt" not in p], {k: v[1] for k, v in best.items()})
+    named = {(r[0], r[1]) for r in load(f"idea_{field}").get("p138", [])}
     for p in pop:
-        if "_cnt" in p:
-            cnt[p["id"]] = p["_cnt"]
+        if "_cnt" in p:   # H1.8: an entrant's idea named after them is already one of their counted concepts
+            c, st = p["_cnt"]
+            x = best.get(p["id"], (0, ""))[1]
+            cnt[p["id"]] = (c - ((p["id"], x) in named and c > 0), st)
+    names = tuple(names) + ("idea",)
+    cnt = {i: tuple(v) + (best.get(i, (0,))[0],) for i, v in cnt.items()}
     pop.sort(key=lambda p: p["by"])
     years = [p["by"] for p in pop]
     out = []
@@ -110,7 +120,7 @@ def score(field):
             sh = [share_behind(cnt[p["id"]][k], sorted(cnt[w["id"]][k] for w in win)) for k in range(len(names))]
             for k, nm in enumerate(names):
                 row["pct_" + nm] = round(sh[k], 2)
-            row["score"] = round(sum(sh) / len(sh), 2)
+            row["score"] = round((sh[0] + sh[1]) / 4 + sh[2] / 2, 2)   # H1.8: 50 % breadth (two pillars) + 50 % peak
             if not any(cnt[p["id"]]):   # H1.3: no counted trace, never named the strongest; stays in the windows
                 row["note"] = "no counted trace"
         out.append(row)

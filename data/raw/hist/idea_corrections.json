@@ -1,0 +1,13 @@
+{
+  "_note": "H1.8 point 7: open list of Wikidata attributions that do not hold up. Each entry removes one person-idea pair from the biggest-idea measure and from nothing else. Only clear cases where the standard encyclopaedic account names someone else as originator; the person's next counted idea takes its place if one is recorded. Checked 2026-12-12 for every person shown in the top five.",
+  "pairs": [
+    {"person": "Q46830", "idea": "Q134465", "who": "Robert Hooke", "what": "Newton's law of universal gravitation", "reason": "Formulated and published by Isaac Newton (Principia, 1687); Hooke suggested an inverse-square attraction in letters but did not formulate the law.", "source": "https://en.wikipedia.org/wiki/Newton%27s_law_of_universal_gravitation"},
+    {"person": "Q619", "idea": "Q1035674", "who": "Nicolaus Copernicus", "what": "Tusi couple", "reason": "Devised by Nasir al-Din al-Tusi (1247); Copernicus used it.", "source": "https://en.wikipedia.org/wiki/Tusi_couple"},
+    {"person": "Q310771", "idea": "Q167", "who": "Ludolph van Ceulen", "what": "pi", "reason": "Van Ceulen computed digits of pi, which some languages name after him; the constant is not his idea.", "source": "https://en.wikipedia.org/wiki/Ludolph_van_Ceulen"},
+    {"person": "Q159592", "idea": "Q82435", "who": "John Napier", "what": "Euler's number", "reason": "The constant was first identified by Jacob Bernoulli (1683); Napier's logarithms only imply it.", "source": "https://en.wikipedia.org/wiki/E_(mathematical_constant)"},
+    {"person": "Q310767", "idea": "Q164321", "who": "Lazare Carnot", "what": "law of cosines", "reason": "Known from Euclid and stated in trigonometric form by al-Kashi; the French name honours Carnot, the law is not his.", "source": "https://en.wikipedia.org/wiki/Law_of_cosines"},
+    {"person": "Q134085", "idea": "Q6203", "who": "Jean-Baptiste Perrin", "what": "Avogadro constant", "reason": "Perrin proposed the name and measured it; the quantity goes back to Avogadro's hypothesis and Loschmidt's estimate.", "source": "https://en.wikipedia.org/wiki/Avogadro_constant"},
+    {"person": "Q181685", "idea": "Q179380", "who": "Nicolas Carnot", "what": "first law of thermodynamics", "reason": "Established by Mayer, Joule, Helmholtz and Clausius; Carnot's work underlies the second law.", "source": "https://en.wikipedia.org/wiki/First_law_of_thermodynamics"},
+    {"person": "Q1375268", "idea": "Q644936", "who": "Jan Wildens", "what": "The Rape of the Daughters of Leucippus", "reason": "A painting by Peter Paul Rubens; Wildens is recorded only as a collaborator.", "source": "https://en.wikipedia.org/wiki/The_Rape_of_the_Daughters_of_Leucippus"}
+  ]
+}
