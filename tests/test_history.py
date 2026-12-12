@@ -166,6 +166,9 @@ class Page(unittest.TestCase):
         js = rd("site", "history", "hist.js")
         for must in ("Alle {n} zeigen", "Show all {n}", "Weniger zeigen", "Show fewer"):
             self.assertIn(must, js)
+        # Steve 12.12.: every century folded at first, in all four views and the universal minds
+        self.assertNotIn("' open'", js)
+        self.assertEqual(js.count('<details class="cc">'), 3)
 
     def test_rules_of_the_page(self):
         page, js = rd("site", "history", "index.html"), rd("site", "history", "hist.js")

@@ -116,15 +116,16 @@ function load(g){if(g==='breadth'||HX[g])return Promise.resolve();if(LOAD[g])ret
 const wy=p=>{const y=p[p.length-2];return y?' · '+fill(T[lang].wY,{y:y<0?(lang==='de'?`${-y} v. Chr.`:`${-y} BC`):y}):''};
 const born=c=>{const t=T[lang],a=c,b=c+99;return fill(t.bY,{y:b<0?(lang==='de'?`${-a}–${-b} v. Chr.`:`${-a}–${-b} BC`):`${a}–${b}`})};
 function cents(){const t=T[lang],D=HIST[f];
- if(f==='breadth')return D.c.slice().reverse().map(([c,n,w,ct,L],k)=>`<details class="cc"${k?'':' open'}><summary><h3>${t.cen(c)}<small>${born(c)} · ${fill(t.minds,{n:int(n)})}</small></h3>${L.length?`<span class="top"><b>${esc(nm(L[0]))}</b> · ${fill(t.fields,{f:L[0][4],p:L[0][5]})}</span>`:''}</summary><div class="lw" id="lw${c}">${listHTML(c)}</div></details>`).join('');
+ if(f==='breadth')return D.c.slice().reverse().map(([c,n,w,ct,L])=>`<details class="cc"><summary><h3>${t.cen(c)}<small>${born(c)} · ${fill(t.minds,{n:int(n)})}</small></h3>${L.length?`<span class="top"><b>${esc(nm(L[0]))}</b> · ${fill(t.fields,{f:L[0][4],p:L[0][5]})}</span>`:''}</summary><div class="lw" id="lw${c}">${listHTML(c)}</div></details>`).join('');
  const out=[];let run=[];const PL=HIST[f].pil;
  const flush=()=>{if(!run.length)return;const n=run.reduce((a,r)=>a+r[1],0),e=run.reduce((a,r)=>a+r[5],0),c0=run[0][0],c1=run[run.length-1][0];
   out.push(`<div class="cc thin"><b>${c0===c1?t.cen(c0):t.cen(c0)+' – '+t.cen(c1)}</b> · ${t.persons(int(n))} · ${t.none}${e?' '+fill(t.early,{n:int(e)}):''}</div>`);run=[]};
  for(const r of D.c.slice().reverse()){const [c,n,w,ct,nr,early,L]=r;
   const LL=pv?(((PL[c]||[])[pv-1])||[]):L;if(!LL.length){run.push(r);continue}flush();
-  if(pv===3){out.push(`<div class="cc"><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))}</small></h3><div class="lw" id="lw${c}">${listHTML(c)}</div></div>`);continue}
+  if(pv===3){const lead=LL.filter(x=>x[8]===LL[0][8]);
+   out.push(`<details class="cc"><summary><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))}</small></h3><span class="top"><b>${lead.map(x=>esc(nm(x))).join(', ')}</b>${lead.length>1?'':' · '+esc((lang==='de'?lead[0][6]:lead[0][5])||t.noT)} · ${fill(t.behind,{v:num(lead[0][7])})}</span></summary><div class="lw" id="lw${c}">${listHTML(c)}</div></details>`);continue}
   const top=LL[0][7],lead=LL.filter(x=>x[7]===top);
-  out.push(`<details class="cc"${out.some(x=>x.startsWith('<details'))?'':' open'}><summary><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))} · ${fill(t.ranked,{n:int(nr)})}</small></h3><span class="top"><b>${lead.map(x=>esc(nm(x))).join(', ')}</b> · ${fill(t.behind,{v:num(lead[0][6])})}</span></summary><div class="lw" id="lw${c}">${listHTML(c)}</div>${early?`<p class="note">${fill(t.early,{n:int(early)})}</p>`:''}</details>`)}
+  out.push(`<details class="cc"><summary><h3>${t.cen(c)}<small>${born(c)} · ${t.persons(int(n))} · ${fill(t.ranked,{n:int(nr)})}</small></h3><span class="top"><b>${lead.map(x=>esc(nm(x))).join(', ')}</b> · ${fill(t.behind,{v:num(lead[0][6])})}</span></summary><div class="lw" id="lw${c}">${listHTML(c)}</div>${early?`<p class="note">${fill(t.early,{n:int(early)})}</p>`:''}</details>`)}
  flush();return out.join('')}
 function who(){const t=T[lang],D=HIST[f],rows=f==='breadth'?D.c.map(([c,n,w,ct])=>[c,n,w,ct]):D.c.map(([c,n,w,ct])=>[c,n,w,ct]);
  return `<div class="who"><table><thead><tr>${t.wC.map((h,i)=>`<th${i===2?' class="hm"':''}>${h}</th>`).join('')}</tr></thead><tbody>${rows.slice().reverse().map(([c,n,w,ct])=>`<tr><td>${t.cen(c)}</td><td>${int(n)}</td><td class="hm">${num(100*w/n,0)} %</td><td class="b">${bar(ct,n)}</td></tr>`).join('')}</tbody></table></div>
