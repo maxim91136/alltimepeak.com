@@ -150,7 +150,7 @@ HTML = """<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name=
 <meta name="description" content="Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Drei Fenster aus offenen Daten: Bücher seit 1800, KI-Chats, Websuche. Das Gesprochene bleibt eine offene Lücke.">
 __ROBOTS__<meta property="og:title" content="AllTimePeak.com – Welche Frage stand vorn?"><meta property="og:description" content="Die meistgestellten Fragen in Büchern seit 1800, an KI-Chats und in der Websuche, jedes Fenster für sich. Aus offenen Daten."><meta property="og:image" content="https://alltimepeak.com/og.png"><link rel="icon" href="/favicon.ico"><style>__FONTS____CSS__</style></head><body>
 <header><div class="wrap"><a class="brand" href="/" aria-label="AllTimePeak.com">__LOGO__<span>AllTimePeak<i>.com</i></span></a>
-<nav class="area" aria-label="Bereiche"><a href="/sport/" id="aSport">Sport</a><a href="/economy/" id="aEco">Wirtschaft</a><a href="/history/" id="aHist">Geschichte</a><a href="/questions/" aria-current="page" id="aQ">Fragen</a></nav>
+<nav class="area" aria-label="Bereiche"><a href="/sport/" id="aSport">Sport</a><a href="/economy/" id="aEco">Wirtschaft</a><a href="/history/" id="aHist">Geschichte</a><a href="/questions/" aria-current="page" id="aQ">Fragen</a><a href="/books/" id="aBk">Bücher</a></nav>
 <span class="sp"></span><button class="tb" data-l="de">DE</button><button class="tb" data-l="en">EN</button><button class="tb" id="th" aria-label="Hell oder dunkel">☾</button></div></header>
 <main id="m"></main>
 <footer><a href="/impressum.html" id="fImp">Impressum</a><a href="/datenschutz.html" id="fDat">Datenschutz</a><p id="fSrc"></p><p class="dl"><a href="https://dreierlabs.com" rel="noopener">A Dreier Labs™ project</a></p></footer>
@@ -288,7 +288,7 @@ function wv(i){const t=T[lang],r=(k,x,no)=>`<em>${k}</em><strong${no?' class="no
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
  if(!bc)bc=Q.b[lang]?lang:'en';if(!cc)cc=Object.keys(Q.c).find(k=>NAME2[k]===lang)||'English';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
- $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
+ $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=lang==='de'?'Bücher':'Books';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div>
  <div class="gap"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div>
  <div class="wins">${t.w.map((w,i)=>`<a href="${w[2]}"><span class="n">${i+1}</span><b>${w[0]}</b><span>${w[1]}</span><span class="wv">${wv(i)}</span></a>`).join('')}</div></section>
