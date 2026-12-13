@@ -232,7 +232,8 @@ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({
 let lang='de',theme='dark',f='physics',pv=0;
 try{const q=new URLSearchParams(location.search).get('lang');if(q==='de'||q==='en')localStorage.setItem('atp-lang',q);lang=localStorage.getItem('atp-lang')||((navigator.language||'de').slice(0,2)==='de'?'de':'en');theme=localStorage.getItem('atp-theme')||'dark'}catch(e){}
 if(lang!=='de'&&lang!=='en')lang='en';
-{const q=new URLSearchParams(location.hash.slice(1)),h=q.get('f');if(h&&HIST[h])f=h;const v=+q.get('p');if(v>=0&&v<=3)pv=v}
+function fromHash(){const q=new URLSearchParams(location.hash.slice(1)),h=q.get('f');if(h&&HIST[h])f=h;const v=+q.get('p');pv=v>=1&&v<=3&&f!=='breadth'?v:0}
+fromHash();
 const T={de:{
  ti:'AllTimePeak.com – Wer war seinen Zeitgenossen voraus? Historische Figuren',ds:'Physik, Mathematik, Malerei vor 1800 und Universalgeister: wer seinen Zeitgenossen am weitesten voraus war, je Jahrhundert, gemessen an den Spuren in offenen Daten und nur gegen die eigenen Zeitgenossen.',
  sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',imp:'Impressum',dat:'Datenschutz',
@@ -372,7 +373,16 @@ document.addEventListener('click',e=>{const l=e.target.closest('[data-l]');if(l)
  const m=e.target.closest('[data-m]');if(m){const c=+m.dataset.m,k=+m.dataset.k,g=f,v=pv,box=$('lw'+c);m.disabled=true;
   load(f).then(()=>{if(g!==f||v!==pv)return;SH[key(c)]=k;box.innerHTML=listHTML(c);if(k===SHOW)box.closest('.cc').scrollIntoView({block:'nearest'})},()=>{m.disabled=false});return}
  if(e.target.closest('#th')){theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
-render();
+// name search (search_index.py): #f=<field>&c=<century>&q=<Wikidata id> unfolds the century, shows enough rows and marks the person
+function seek(){const q=new URLSearchParams(location.hash.slice(1)),id=q.get('q'),c=+q.get('c');if(!id||!q.has('c'))return;
+ const box=$('lw'+c);if(!box)return;const d=box.closest('details');if(d)d.open=true;const g=f,v=pv;
+ const go=()=>{if(g!==f||v!==pv)return;const i=full(c).findIndex(p=>p[p.length-1]===id);
+  if((i<0||i>=SHOW)&&f!=='breadth'&&!HX[f])return load(f).then(go,()=>{});
+  const k=SH[key(c)]||SHOW;if(i>=k){SH[key(c)]=STEP.find(x=>x>i)||total(c);box.innerHTML=listHTML(c)}
+  const a=box.querySelector(`a[href$="/${id}"]`),li=a&&a.closest('li');if(li){li.classList.add('hit');requestAnimationFrame(()=>li.scrollIntoView({block:'center'}))}else (d||box).scrollIntoView()};
+ go()}
+addEventListener('hashchange',()=>{fromHash();render();seek()});
+render();seek();
 """
 
 
