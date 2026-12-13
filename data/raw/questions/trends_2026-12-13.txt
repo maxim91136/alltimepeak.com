@@ -1,0 +1,5 @@
+# Google Trends, worldwide, web search, 2004-01 to 2026-12 (Dec partial), retrieved 2026-12-13, mean of 276 monthly values ("<1" = 0)
+en|q1|what to eat=15.59|who are you=10.52|how are you=40.50|what can you do=19.68
+de|q1|was essen=32.07|kannst du deutsch=0.34|sprichst du deutsch=0.00|hallo wie geht es dir=0.50
+en|q2|what to eat=8.70|why not=31.79|what happened=24.00|do you understand=0.63
+de|q2|was essen=7.58|warum nicht=11.10|was ist passiert=2.75|was ist das=26.09

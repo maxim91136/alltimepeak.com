@@ -25,10 +25,16 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
                   "Der Anteil jedes Landes an der Weltwirtschaft, Jahr für Jahr: wann war sein Gipfel, und wo steht es heute? Daten: Weltbank."),
     "/history/": ("site/history/index.html", "Geschichte", "History",
                   "Physik, Mathematik, Malerei vor 1800 und Universalgeister: wer seinen Zeitgenossen am weitesten voraus war, je Jahrhundert, nur gegen die eigenen Zeitgenossen."),
+    "/questions/": ("site/questions/index.html", "Fragen", "Questions",
+                    "Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Drei Fenster aus offenen Daten: Bücher seit 1800, KI-Chats, Websuche. Das Gesprochene bleibt eine offene Lücke."),
 }
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-13", "fragen",
+     "Neuer Bereich: Fragen", "New area: Questions",
+     "Welche Frage stand in ihrer Zeit am weitesten vorn? Drei Fenster aus offenen Daten, jedes für sich: Bücher seit 1800, KI-Chats und Websuche. Das Gesprochene bleibt eine offene Lücke (RULES Q1.0).",
+     "Which question stood furthest ahead in its time? Three windows from open data, each on its own: books since 1800, AI chats and web search. The spoken word stays an open gap (RULES Q1.0).", "/questions/"),
     ("2026-12-13", "namenssuche",
      "Namenssuche", "Name search",
      "Oben in der Leiste: einen Namen tippen und direkt an seinen Platz springen, in Sport und Geschichte. Akzente und kleine Tippfehler sind egal; die Suche läuft im Browser und speichert nichts.",
@@ -82,6 +88,8 @@ CSS = ("<style>/*atp:launch*/:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=
        # phone: the extra button must not push the theme switch out of the bar (fits from 360 px; Steve's check width is 390)
        "@media (max-width:420px){header .wrap{gap:3px!important}.atp-sb{padding:7px 6px!important}.atp-sb svg{width:14px;height:14px}header nav.area a{padding-left:4px!important;padding-right:4px!important}}"
        "@media (max-width:379px){header nav.area a{font-size:11.5px!important;padding-left:3px!important;padding-right:3px!important}}"
+       # four areas (Questions, 13.12.): on phones only the button of the other language shows, it switches; frees the room for the fourth link
+       "@media (max-width:480px){header .tb[data-l][aria-pressed=true]{display:none!important}}"
        ".atp-sp{position:fixed;left:0;right:0;top:58px;bottom:0;z-index:21;background:rgba(5,8,18,.55);padding:10px 10px 0;overflow:hidden}.atp-sp[hidden]{display:none}"
        ".atp-sw{max-width:640px;margin:0 auto;background:var(--surf,#1f2a48);border:1px solid var(--line,#36466f);border-radius:16px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);"
        "font:15px/1.4 var(--sans,system-ui);color:var(--ink,#f3f5fa);text-align:left;max-height:calc(100% - 20px);display:flex;flex-direction:column}"
@@ -200,14 +208,15 @@ def sitemap():
 
 LLMS = """# AllTimePeak.com
 
-> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in three areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) and historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in four areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, each window on its own; spoken questions are a named gap). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
 
 ## Pages
 
-- [Start](https://alltimepeak.com/): the three areas
+- [Start](https://alltimepeak.com/): the four areas
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
+- [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, first questions in AI chats (WildChat-1M, ODC-BY, distinct users), a cross-check in Google Trends; never added up; spoken questions are a named gap
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 

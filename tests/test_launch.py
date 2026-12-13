@@ -3,7 +3,7 @@ import json, os, re, unittest
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.join(os.path.dirname(__file__), "..")
-PAGES = ("index.html", "sport/index.html", "economy/index.html", "history/index.html")
+PAGES = ("index.html", "sport/index.html", "economy/index.html", "history/index.html", "questions/index.html")
 
 
 def rd(*p):
@@ -37,7 +37,7 @@ class Launch(unittest.TestCase):
             self.assertEqual(len(re.findall(r"<script>", s)), 0, p)   # no inline script besides the data block
 
     def test_no_goat_or_all_time_claim_in_page_texts(self):
-        texts = "".join(rd(*p.split("/")) for p in PAGES) + rd("hub.js") + rd("economy", "eco.js") + rd("history", "hist.js") \
+        texts = "".join(rd(*p.split("/")) for p in PAGES) + rd("hub.js") + rd("economy", "eco.js") + rd("history", "hist.js") + rd("questions", "q.js") \
             + rd("de", "index.html") + rd("en", "index.html") + rd("llms.txt") + rd("feed.xml")
         js = rd("app.js")
         visible = re.sub(r"\b[a-z_]*goat[a-z_0-9]*\b", "", js)   # internal keys (goat_first …) are not text
@@ -51,7 +51,7 @@ class Launch(unittest.TestCase):
         self.assertNotIn("Disallow: /\n", r)
         self.assertIn("Sitemap: https://alltimepeak.com/sitemap.xml", r)
         locs = [e.text for e in ET.fromstring(rd("sitemap.xml")).iter("{http://www.sitemaps.org/schemas/sitemap/0.9}loc")]
-        for u in ("/", "/sport/", "/economy/", "/history/"):
+        for u in ("/", "/sport/", "/economy/", "/history/", "/questions/"):
             self.assertIn("https://alltimepeak.com" + u, locs)
         f = ET.fromstring(rd("feed.xml"))
         self.assertGreaterEqual(len(f.findall("{http://www.w3.org/2005/Atom}entry")), 1)
@@ -82,7 +82,7 @@ class PullToRefresh(unittest.TestCase):
         self.assertIn("display-mode: standalone", js)          # does nothing in the normal browser
         self.assertIn("location.reload()", js)
         self.assertTrue(os.path.exists("site/frisch.css"))
-        for p in ("site/index.html", "site/sport/index.html", "site/economy/index.html", "site/history/index.html"):
+        for p in ("site/index.html", "site/sport/index.html", "site/economy/index.html", "site/history/index.html", "site/questions/index.html"):
             self.assertEqual(open(p, encoding="utf-8").read().count('<script src="/frisch.js" defer></script>'), 1, p)
 
 
