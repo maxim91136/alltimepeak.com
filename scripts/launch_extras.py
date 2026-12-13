@@ -5,12 +5,16 @@
   Person like on dreierlabs.com, no Organization, no ™ in structured data).
 - "Was ist neu" / "What's new" on the start page and /feed.xml from one list (NEWS below).
 - /sitemap.xml and /llms.txt.
+- Name search (Steve 2026-12-13): a search button in the bar of every area page; index and box from scripts/search_index.py.
 Language: both texts are in the page; CSS shows the one that matches <html lang>, which every page sets when the language switches.
 Idempotent: earlier output between the atp markers is replaced. Usage: python3 scripts/launch_extras.py (after legal_pages.py)"""
-import html, json, re
+import html, json, os, re, sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 BASE = "https://alltimepeak.com"
-UPDATED = "2026-12-12"
+UPDATED = "2026-12-13"
+SEARCH_V = ""   # version of site/search.js, set in main()
 
 PAGES = {   # path: (file, DE title, EN title, DE description)
     "/": ("site/index.html", "AllTimePeak.com", "AllTimePeak.com",
@@ -25,6 +29,10 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-13", "namenssuche",
+     "Namenssuche", "Name search",
+     "Oben in der Leiste: einen Namen tippen und direkt an seinen Platz springen, in Sport und Geschichte. Akzente und kleine Tippfehler sind egal; die Suche läuft im Browser und speichert nichts.",
+     "In the top bar: type a name and jump straight to its place, in sport and history. Accents and small typos do not matter; the search runs in the browser and stores nothing.", "/"),
     ("2026-12-12", "hauptwerk",
      "Geschichte: mehr Namen, Jahrhundert des Hauptwerks", "History: more names, century of the main work",
      "Je Jahrhundert stehen jetzt 10 Namen, auf Wunsch mehr oder alle. Und jede Person steht im Jahrhundert ihres Hauptwerks, nicht ihrer Geburt: Einstein im 20. Jahrhundert (RULES H1.9).",
@@ -67,7 +75,31 @@ CSS = ("<style>/*atp:launch*/:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=
        ".atp-news time{display:block;font:600 12px/1.2 var(--mono,monospace);color:var(--mute,#bcc6da);margin-bottom:4px}"
        ".atp-news a{font-weight:600}.atp-news p{margin:4px 0 0;color:var(--mute,#bcc6da)}.atp-news .feed{text-align:center;margin-top:12px;font-size:14px;color:var(--mute,#bcc6da)}"
        "@media (max-width:480px){header .wrap{position:relative}/* phone: off the ibex logo (Steve 11.12.), a small quiet tag hanging under the bar on the right */.atp-beta,header:not(.solid) .atp-beta{position:absolute;right:14px;top:calc(100% + 6px);margin:0;font-size:9px;letter-spacing:.14em;padding:3px 7px;background:rgba(10,15,30,.45);color:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.35)}.atp-scrolled .atp-beta{display:none}.atp-note,.atp-news{margin-top:40px}}"
-       ".atp-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;width:44px;height:44px;border-radius:50%;border:1px solid var(--line,rgba(255,255,255,.2));background:var(--surf,#1c2742);color:var(--gold,#f2c46d);font:700 20px/1 var(--sans,system-ui);box-shadow:0 8px 22px rgba(0,0,0,.35);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}.atp-top.on{opacity:1;pointer-events:auto;transform:none}@media (prefers-reduced-motion:reduce){.atp-top{transition:none}}</style>")
+       ".atp-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;width:44px;height:44px;border-radius:50%;border:1px solid var(--line,rgba(255,255,255,.2));background:var(--surf,#1c2742);color:var(--gold,#f2c46d);font:700 20px/1 var(--sans,system-ui);box-shadow:0 8px 22px rgba(0,0,0,.35);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}.atp-top.on{opacity:1;pointer-events:auto;transform:none}@media (prefers-reduced-motion:reduce){.atp-top{transition:none}}"
+       # name search (search_index.py): button in the bar, panel under the bar, marked row at the target
+       ".atp-sb{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.atp-sb[hidden]{display:none}.atp-sb svg{display:block;flex:none}"
+       "@media (max-width:640px){.atp-sb span{display:none}.atp-sb{padding:7px 9px!important}}"
+       # phone: the extra button must not push the theme switch out of the bar (fits from 360 px; Steve's check width is 390)
+       "@media (max-width:420px){header .wrap{gap:3px!important}.atp-sb{padding:7px 6px!important}.atp-sb svg{width:14px;height:14px}header nav.area a{padding-left:4px!important;padding-right:4px!important}}"
+       "@media (max-width:379px){header nav.area a{font-size:11.5px!important;padding-left:3px!important;padding-right:3px!important}}"
+       ".atp-sp{position:fixed;left:0;right:0;top:58px;bottom:0;z-index:21;background:rgba(5,8,18,.55);padding:10px 10px 0;overflow:hidden}.atp-sp[hidden]{display:none}"
+       ".atp-sw{max-width:640px;margin:0 auto;background:var(--surf,#1f2a48);border:1px solid var(--line,#36466f);border-radius:16px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.45);"
+       "font:15px/1.4 var(--sans,system-ui);color:var(--ink,#f3f5fa);text-align:left;max-height:calc(100% - 20px);display:flex;flex-direction:column}"
+       ".atp-sf{position:relative;flex:none}.atp-sf input{box-sizing:border-box;width:100%;font:500 17px/1.2 var(--sans,system-ui);padding:12px 44px 12px 14px;border-radius:12px;"
+       "border:1px solid var(--line,#36466f);background:var(--bg,#0f1730);color:var(--ink,#f3f5fa);-webkit-appearance:none;appearance:none}"
+       ".atp-sf input:focus{outline:2px solid var(--goldf,#f2c46d);outline-offset:1px}.atp-sf input::-webkit-search-cancel-button{display:none}"
+       ".atp-sx{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:34px;height:34px;border:0;border-radius:50%;background:none;color:var(--mute,#bcc6da);font:400 24px/1 var(--sans,system-ui);cursor:pointer}"
+       ".atp-so{overflow:auto;margin-top:8px;-webkit-overflow-scrolling:touch}.atp-so ul{list-style:none;margin:0;padding:0}"
+       ".atp-so a{display:block;padding:9px 12px;border-radius:10px;text-decoration:none;color:inherit}.atp-so li[aria-selected=true] a,.atp-so a:hover{background:var(--surf2,rgba(255,255,255,.07));box-shadow:inset 3px 0 0 var(--goldf,#f2c46d)}"
+       ".atp-so b{font-weight:700}.atp-so i{font-style:normal;color:var(--mute,#bcc6da);font-size:14px}.atp-so small{display:block;font:500 13px/1.35 var(--sans,system-ui);color:var(--mute,#bcc6da);margin-top:2px}"
+       ".atp-sk{float:right;margin:2px 0 0 10px;font:700 10px/1.6 var(--mono,monospace);letter-spacing:.1em;text-transform:uppercase;color:var(--gold,#f2c46d)}"
+       ".atp-sh{margin:6px 4px 4px;color:var(--mute,#bcc6da);font-size:14px}"
+       "li.hit,tr.hit td{background:rgba(226,167,59,.3)!important}li.hit{box-shadow:inset 3px 0 0 var(--goldf,#f2c46d);border-radius:6px}tr.hit td:first-child{box-shadow:inset 3px 0 0 var(--goldf,#f2c46d)}</style>")
+
+
+SEARCH_BTN = ('<!--atp:search--><button class="tb atp-sb" id="atpS" type="button" aria-label="Name suchen" aria-haspopup="dialog" aria-expanded="false" hidden>'
+              '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/>'
+              '<path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg><span>Suchen</span></button><!--/atp:search-->')
 
 
 def both(de, en, tag="span"):
@@ -100,7 +132,7 @@ def head(path, de_title, desc):
         ld.update({"@type": "WebPage", "name": f"AllTimePeak.com – {de_title}", "url": url, "inLanguage": ["de", "en"], "description": desc,
                    "isPartOf": {"@type": "WebSite", "name": "AllTimePeak.com", "url": BASE + "/"}, "publisher": person, "author": person})
     j = json.dumps(ld, ensure_ascii=False).replace("</", "<\\/")
-    return ("<!--atp:head-->" + '<script src="/frisch.js" defer></script><script src="/top.js" defer></script><script src="/dl360.js" data-domain="alltimepeak.com" defer></script><meta name="apple-mobile-web-app-title" content="AllTimePeak">' + '<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">' + f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">'
+    return ("<!--atp:head-->" + f'<script src="/search.js?v={SEARCH_V}" defer></script>' + '<script src="/frisch.js" defer></script><script src="/top.js" defer></script><script src="/dl360.js" data-domain="alltimepeak.com" defer></script><meta name="apple-mobile-web-app-title" content="AllTimePeak">' + '<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">' + f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">'
             '<meta property="og:site_name" content="AllTimePeak.com"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_GB">'
             '<link rel="alternate" type="application/atom+xml" title="AllTimePeak.com: Was ist neu" href="/feed.xml">'
             f'<script type="application/ld+json">{j}</script>' + CSS + "<!--/atp:head-->")
@@ -131,6 +163,10 @@ def page(path, fn, de_title, en_title, desc):
     assert m, fn
     tag = '<!--atp:tag--><a class="atp-beta" href="#beta" title="Beta" aria-label="Beta">BETA</a><!--/atp:tag-->'
     s = s[:m.end()] + tag + s[m.end():]
+    # name search: a button before the language switch, shown by search.js (hidden without script)
+    lb = '<button class="tb" data-l="de">'
+    assert s.count(lb) == 1, fn
+    s = s.replace(lb, SEARCH_BTN + lb, 1)
     block = (news() if path == "/" else "") + note()
     wrapped = block.replace("<!--atp:note-->", '<!--atp:note--><div class="wrap">', 1).replace("<!--/atp:note-->", "</div><!--/atp:note-->", 1)
     if path == "/":
@@ -190,12 +226,15 @@ Errors and questions: kontakt@alltimepeak.com. AllTimePeak.com is an independent
 
 
 def main():
+    global SEARCH_V
+    import search_index
+    SEARCH_V, n, size = search_index.build()
     for path, (fn, de_t, en_t, desc) in PAGES.items():
         page(path, fn, de_t, en_t, desc)
     feed()
     sitemap()
     open("site/llms.txt", "w", encoding="utf-8").write(LLMS)
-    print("launch extras:", len(PAGES), "pages,", len(NEWS), "news entries, feed.xml, sitemap.xml, llms.txt")
+    print("launch extras:", len(PAGES), "pages,", len(NEWS), "news entries, feed.xml, sitemap.xml, llms.txt, search", n, "names", size // 1024, "KB")
 
 
 if __name__ == "__main__":

@@ -179,13 +179,18 @@ function cardHTML(p,q){const C=CARDS[p],t=T[lang],ct=t.card,e=fieldOf(C.f),de=L(
 function ovShow(){const m=location.hash.match(/^#(a|d)=(.+)$/);const ov=$('ov');if(!m){ov.hidden=true;ov.innerHTML='';return}
  const [p,q]=decodeURIComponent(m[2]).split('|');if(!CARDS[p]){ov.hidden=true;return}ov.innerHTML=cardHTML(p,q);ov.hidden=false;ov.querySelector('[data-close]').focus()}
 // ---------- render and events
+// name search (search_index.py): #s=<sport>&l=<list>&n=<name> unfolds that list and marks the row
+function seekRow(sp){const h=new URLSearchParams(location.hash.slice(1)),i=h.get('l'),n=h.get('n');if(i==null||!n||!sp.lists[+i])return;
+ const d=document.querySelector(`details.ls[data-i="${+i}"]`);if(!d)return;const slot=d.querySelector('.tb-slot');if(!slot.innerHTML)slot.innerHTML=tableHTML(sp.lists[+i]);d.open=true;
+ const tr=[...slot.querySelectorAll('tbody tr')].find(r=>[...r.cells].some(c=>c.textContent===n));if(tr){tr.classList.add('hit');requestAnimationFrame(()=>tr.scrollIntoView({block:'center'}))}else d.scrollIntoView()}
 function render(){benchFromURL();document.documentElement.lang=lang;$('aEco').textContent=lang==='de'?'Wirtschaft':'Economy';$('aHist').textContent=lang==='de'?'Geschichte':'History';document.documentElement.dataset.theme=theme;$('th').textContent=theme==='dark'?'☀':'☾';$('th').setAttribute('aria-label',lang==='de'?(theme==='dark'?'Helle Ansicht':'Dunkle Ansicht'):(theme==='dark'?'Light view':'Dark view'));const t=T[lang];
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('allf').textContent=fill(t.allB,{n:FIELDS().length});
- const m=location.hash.match(/^#s=(.+)$/),cm=decodeURIComponent(location.hash).match(/^#(?:a|d)=([^|]+)/),cn=cm&&CARDS[cm[1]],s=(m&&DATA.find(x=>x.g===decodeURIComponent(m[1])))||(cn&&DATA.find(x=>x.g===cn.s));
+ const m=location.hash.match(/^#s=([^&]+)/),cm=decodeURIComponent(location.hash).match(/^#(?:a|d)=([^|]+)/),cn=cm&&CARDS[cm[1]],s=(m&&DATA.find(x=>x.g===decodeURIComponent(m[1])))||(cn&&DATA.find(x=>x.g===cn.s));
  if(cn&&s&&!SEL[s.g])SEL[s.g]=cn.f;
  let sp=s;if(!sp&&/^#r=/.test(location.hash)&&fieldOf(HERO)){sp=sportOf(fieldOf(HERO));SEL[sp.g]=HERO}
  $('m').innerHTML=sp?sportHTML(sp):homeHTML();$('ft').innerHTML=sourcesHTML()+'<p>'+esc(MODEL[L()]+' '+t.model)+` · <a href="/${lang==='de'?'impressum':'en/legal'}.html">${t.imp}</a> · <a href="/${lang==='de'?'datenschutz':'en/privacy'}.html">${t.dsg}</a></p><p><a href="https://dreierlabs.com" rel="noopener">A Dreier Labs™ project</a></p>`;
  if(sp)document.querySelectorAll('details.ls').forEach(d=>d.addEventListener('toggle',()=>{const slot=d.querySelector('.tb-slot');if(d.open&&!slot.innerHTML)slot.innerHTML=tableHTML(s.lists[+d.dataset.i])}));
+ if(sp)seekRow(sp);
  if(!$('pn').hidden)$('pn').innerHTML=panelHTML();
  document.title=(sp?(L()?sp.gd:sp.g)+' – ':'')+'AllTimePeak.com';ovShow()}
 document.addEventListener('input',e=>{const r=e.target;if(r.dataset&&r.dataset.k==='w'){const box=r.closest('.wq'),ins=[...box.querySelectorAll('input')],sw=ins.reduce((x,i)=>x+ +i.value,0)||1;ins.forEach(i=>i.nextElementSibling.textContent=Math.round(100*i.value/sw)+' %')}});
