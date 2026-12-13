@@ -1,0 +1,555 @@
+id,list,title_de,title_en,year,year_source,epoch,wikipedias,volumes,series,folded_into,author_de,author_en,rank
+Q1845,single,Bibel,Bible,400,missing,0,275,,,,,,1
+Q428,single,Koran,Qur’an,631,wikidata,500,210,,,,,,1
+Q18813,single,Neues Testament,New Testament,100,wikidata,0,164,,,Q1845,,,
+Q19786,single,Altes Testament,Old Testament,,,,155,,,Q1845,,,
+Q8275,single,Ilias,Iliad,-800,wikidata,0,153,,,,Homer,Homer,2
+Q8276,single,Mahabharata,Mahabharata,-400,missing,0,147,,,,,,3
+Q34274,single,Evangelium,Gospel,,,,144,,,Q1845,,,
+Q9184,single,1. Mose,Book of Genesis,-500,wikidata,0,143,,,Q83367,,,
+Q8258,single,Tausendundeine Nacht,One Thousand and One Nights,850,missing,500,139,,,,,,2
+Q35160,single,Odyssee,Odyssey,-800,wikidata,0,135,,,,Homer,Homer,4
+Q8337,series,Harry Potter,Harry Potter,1997,wikidata,1950,135,7,,,Joanne K. Rowling,J. K. Rowling,1
+Q34990,single,Tora,Torah,,,,129,,,Q83367,,,
+Q392302,single,Matthäus,Gospel of Matthew,,,,128,,,Q1845,Matthäus,Matthew the Apostle,
+Q480,single,Don Quijote,Don Quixote,1605,wikidata,1500,124,,,,Miguel de Cervantes,Miguel de Cervantes,1
+Q37293,single,Ramayana,Ramayana,-500,missing,0,122,,,,Walmiki,Valmiki,5
+Q9190,single,2. Mose,Exodus,1958,wikidata,1950,121,,,Q1845,,,
+Q15228,series,Der Herr der Ringe,The Lord of the Rings,1954,wikidata,1950,120,3,,,J. R. R. Tolkien,J. R. R. Tolkien,2
+Q25338,single,Der kleine Prinz,The Little Prince,1943,wikidata,1900,120,,,,Antoine de Saint-Exupéry,Antoine de Saint-Exupéry,1
+Q8272,single,Gilgamesch-Epos,Epic of Gilgamesh,-2100,wikidata,0,119,,,,,,6
+Q8279,single,Schāhnāme,Shahnameh,1000,wikidata,500,119,,,,Firdausi; Daqīqī,Ferdowsi; Abu-Mansur Daqiqi,3
+Q36766,single,Johannes,Gospel of John,,,,118,,,Q1845,Johannes der Evangelist,John the Evangelist,
+Q459842,single,Buch Mormon,Book of Mormon,1830,wikidata,1800,118,,,,Joseph Smith,Joseph Smith,1
+Q107388,single,Markusevangelium,Gospel of Mark,,,,113,,,Q1845,Markus,Mark the Evangelist,
+Q39939,single,Lukas,Gospel of Luke,85,wikidata,0,110,,,Q1845,Lukas der Evangelist,Luke the Evangelist,
+Q8265,single,Der Traum der Roten Kammer,Dream of the Red Chamber,1792,wikidata,1500,110,,,,Cao Xueqin,Cao Xueqin,2
+Q41490,single,3. Mose,Leviticus,,,,108,,,Q83367,,,
+Q8251,single,Die Kunst des Krieges,The Art of War,-500,missing,0,108,,,,Sunzi,Sun Tzu,7
+Q8269,single,Genji Monogatari,The Tale of Genji,1010,wikidata,500,108,,,,Murasaki Shikibu,Murasaki Shikibu,4
+Q40591,single,Manifest der Kommunistischen Partei,The Communist Manifesto,1848,wikidata,1800,107,,,,Karl Marx; Friedrich Engels,Karl Marx; Friedrich Engels,2
+Q40185,single,Göttliche Komödie,The Divine Comedy,1320,wikidata,500,106,,,,Dante Alighieri,Dante Alighieri,5
+Q41064,single,Psalmen,Psalms,,,,105,,,Q83367,,,
+Q46802,single,Bhagavad Gita,Bhagavad Gita,-200,missing,0,105,,,,,,8
+Q40309,single,Apostelgeschichte,Acts of the Apostles,,,,104,,,Q1845,Lukas der Evangelist,Luke the Evangelist,
+Q42040,single,Offenbarung,Book of Revelation,,,,104,,,Q1845,Johannes von Patmos,John of Patmos,
+Q43099,single,4. Mose,Book of Numbers,,,,104,,,Q83367,,,
+Q42614,single,5. Mose,Deuteronomy,,,,103,,,Q83367,,,
+Q208460,single,1984,Nineteen Eighty-Four,1949,wikidata,1900,101,,,,George Orwell,George Orwell,2
+Q92640,single,Alice im Wunderland,Alice's Adventures in Wonderland,1865,wikidata,1800,101,,,,Lewis Carroll,Lewis Carroll,3
+Q727413,single,Rigveda,Rigveda,-1500,wikidata,0,100,,,,,,9
+Q1396889,single,Farm der Tiere,Animal Farm,1945,wikidata,1900,98,,,,George Orwell,George Orwell,3
+Q74287,single,Der Hobbit,The Hobbit,1937,wikidata,1900,98,,,,J. R. R. Tolkien,J. R. R. Tolkien,4
+Q43290,single,Talmud,Talmud,500,missing,500,96,,,,,,6
+Q60220,single,Aeneis,Aeneid,-100,wikidata,0,95,,,,Vergil,Virgil,10
+Q6113985,single,Upanishaden,Upanishads,-700,missing,0,95,,,,,,11
+Q47680,single,Josua,Joshua,,,,93,,,Q83367,,,
+Q81240,single,Richter,Judges,,,,93,,,Q83367,,,
+Q83367,single,Tanach,Tanakh,100,missing,0,92,,,,,,12
+Q80038,single,Rut,Book of Ruth,,,,90,,,Q83367,,,
+Q123397,single,Politeia,The Republic,-375,wrong,0,89,,,,Platon,Plato,13
+Q48203,single,Römer,Epistle to the Romans,57,wikidata,0,89,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q83426,single,Avesta,Avesta,400,missing,0,89,,,,Zarathustra,Zoroaster,14
+Q43361,single,Harry Potter und der Stein der Weisen,Harry Potter and the Philosopher's Stone,1997,wikidata,1950,88,,Q8337,,Joanne K. Rowling,J. K. Rowling,1
+Q80355,single,1. Korinther,First Epistle to the Corinthians,54,wikidata,0,87,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q147787,single,Anna Karenina,Anna Karenina,1877,wikidata,1800,86,,,,Lew Nikolajewitsch Tolstoi,Leo Tolstoy,4
+Q178869,single,Hundert Jahre Einsamkeit,One Hundred Years of Solitude,1967,wikidata,1950,86,,,,Gabriel García Márquez,Gabriel García Márquez,2
+Q483034,single,Robinson Crusoe,Robinson Crusoe,1719,wikidata,1500,86,,,,Daniel Defoe,Daniel Defoe,3
+Q48328,single,Beowulf,Beowulf,700,missing,500,86,,,,,,7
+Q128620,single,Galater,Epistle to the Galatians,48,wikidata,0,85,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131072,single,Kohelet,Ecclesiastes,,,,85,,,Q83367,,,
+Q47228,single,Kamasutra,Kama Sutra,250,missing,0,85,,,,Vatsyayana Mallanaga,Vātsyāyana,15
+Q47209,single,Harry Potter und die Kammer des Schreckens,Harry Potter and the Chamber of Secrets,1998,wikidata,1950,84,,Q8337,,Joanne K. Rowling,J. K. Rowling,3
+Q48244,single,Mein Kampf,Mein Kampf,1925,wikidata,1900,84,,,,,,5
+Q80115,single,Daniel,Book of Daniel,-200,wikidata,0,84,,,Q83367,,,
+Q123808,single,2. Korinther,Second Epistle to the Corinthians,56,wikidata,0,83,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q130924,single,Kalevala,Kalevala,1835,wikidata,1800,83,,,,Elias Lönnrot,Elias Lönnrot,5
+Q131104,single,Philemon,Epistle to Philemon,57,wikidata,0,83,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q161531,single,Krieg und Frieden,War and Peace,1869,wikidata,1800,83,,,,Lew Nikolajewitsch Tolstoi,Leo Tolstoy,6
+Q165318,single,Schuld und Sühne,Crime and Punishment,1866,wikidata,1800,83,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,7
+Q408673,single,Epheser,Epistle to the Ephesians,62,wikidata,0,83,,,Q1845,,,
+Q4579,single,Sprüche,Proverbs,,,,83,,,Q1845,,,
+Q51670,single,Hoheslied,Song of Songs,,,,83,,,Q83367,,,
+Q128608,single,Hebräer,Epistle to the Hebrews,63,wikidata,0,82,,,Q1845,,,
+Q131458,single,Jesaja,Isaiah,,,,82,,,Q83367,,,
+Q131068,single,Ester,Book of Esther,,,,81,,,Q83367,,,
+Q131097,single,Jakobus,Epistle of James,,,,81,,,Q1845,Jakobus der Gerechte,James the Just,
+Q131719,single,Der Fürst,The Prince,1532,wikidata,1500,81,,,,Niccolò Machiavelli,Niccolò Machiavelli,4
+Q26505,single,Der alte Mann und das Meer,The Old Man and the Sea,1952,wikidata,1950,81,,,,Ernest Hemingway,Ernest Hemingway,4
+Q45735,single,Wilbur und Charlotte,Charlotte's Web,1952,wikidata,1950,81,,,,Elwyn Brooks White,E. B. White,5
+Q47598,single,Harry Potter und der Gefangene von Askaban,Harry Potter and the Prisoner of Azkaban,1999,wikidata,1950,81,,Q8337,,Joanne K. Rowling,J. K. Rowling,6
+Q51613,single,Brief des Paulus an die Philipper,Epistle to the Philippians,54,wikidata,0,81,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131119,single,1. Petrus,First Epistle of Peter,,,,80,,,Q1845,Petrus; Peter,Saint Peter; Peter,
+Q131178,single,2. Petrus,Second Epistle of Peter,,,,80,,,Q1845,Petrus; Peter,Saint Peter; Peter,
+Q46751,single,Harry Potter und der Feuerkelch,Harry Potter and the Goblet of Fire,2000,wikidata,2000,80,,Q8337,,Joanne K. Rowling,J. K. Rowling,1
+Q131095,single,Kolosser,Epistle to the Colossians,60,wikidata,0,79,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q172891,single,Euklids Elemente,Elements,-300,wikidata,0,79,,,,Euklid,Euclid,16
+Q178390,single,Ezechiel,Ezekiel,,,,79,,,Q83367,,,
+Q4577,single,Buch Hiob,Book of Job,-500,wikidata,0,79,,,Q83367,,,
+Q45875,series,Das Lied von Eis und Feuer,A Song of Ice and Fire,1996,wikidata,1950,79,5,,,George R. R. Martin,George R. R. Martin,3
+Q46887,single,Harry Potter und der Halbblutprinz,Harry Potter and the Half-Blood Prince,2005,wikidata,2000,79,,Q8337,,Joanne K. Rowling,J. K. Rowling,2
+Q131115,single,1. Thessalonicher,First Epistle to the Thessalonians,50,wikidata,0,78,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131180,single,1. Timotheus,First Epistle to Timothy,64,wikidata,0,78,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131489,single,2. Timotheus,Second Epistle to Timothy,64,wikidata,0,78,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131493,single,Titus,Epistle to Titus,63,wikidata,0,78,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131590,single,Jeremia,Jeremiah,,,,78,,,Q83367,,,
+Q178076,single,Micha,Book of Micah,,,,78,,,Q1845,,,
+Q20124,single,Über die Entstehung der Arten,On the Origin of Species,1859,wikidata,1800,78,,,,Charles Darwin,Charles Darwin,8
+Q46758,single,Harry Potter und die Heiligtümer des Todes,Harry Potter and the Deathly Hallows,2007,wikidata,2000,78,,Q8337,,Joanne K. Rowling,J. K. Rowling,3
+Q131107,single,2. Thessalonicher,Second Epistle to the Thessalonians,50,wikidata,0,77,,,Q1845,Paulus von Tarsus,Paul the Apostle,
+Q131466,single,Judas,Epistle of Jude,100,wikidata,0,77,,,Q1845,Judas Thaddäus,Jude the Apostle,
+Q131635,single,Esra,Book of Ezra,,,,77,,,Q1845,,,
+Q174596,single,Moby-Dick,Moby-Dick,1851,wikidata,1800,77,,,,Herman Melville,Herman Melville,9
+Q6511,single,Ulysses,Ulysses,1922,wikidata,1900,77,,,,James Joyce,James Joyce,6
+Q80817,single,Harry Potter und der Orden des Phönix,Harry Potter and the Order of the Phoenix,2003,wikidata,2000,77,,Q8337,,Joanne K. Rowling,J. K. Rowling,4
+Q131640,single,Nehemia,Book of Nehemiah,,,,76,,,Q1845,,,
+Q134425,single,Daodejing,Tao Te Ching,-400,missing,0,76,,,,Laozi,Laozi,17
+Q174677,single,Amos,Amos,,,,76,,,Q1845,,,
+Q179058,single,Klagelieder,Lamentations,,,,76,,,Q83367,,,
+Q58784,single,Das Kapital,Capital: A Critique of Political Economy,1867,wikidata,1800,76,,,,Karl Marx,Karl Marx,10
+Q131643,single,Joel,Book of Joel,,,,75,,,Q1845,Prophet Joel,Joel,
+Q150827,single,Frankenstein,"Frankenstein; or, The Modern Prometheus",1818,wikidata,1800,75,,,,Mary Shelley,Mary Shelley,11
+Q163297,single,Der Fremde,The Stranger,1942,wikidata,1900,75,,,,Albert Camus,Albert Camus,7
+Q170583,single,Stolz und Vorurteil,Pride and Prejudice,1813,wikidata,1800,75,,,,Jane Austen,Jane Austen,12
+Q140527,single,Die drei Musketiere,The Three Musketeers,1844,wikidata,1800,74,,,,Alexandre Dumas der Ältere,Alexandre Dumas,13
+Q178819,single,Jona,Book of Jonah,,,,74,,,Q1845,,,
+Q179021,single,Der Alchimist,The Alchemist,1988,wikidata,1950,74,,,,Paulo Coelho,Paulo Coelho,7
+Q180736,single,Die Elenden,Les Misérables,1862,wikidata,1800,74,,,,Victor Hugo,Victor Hugo,14
+Q181488,single,Gullivers Reisen,Gulliver's Travels,1726,wikidata,1500,74,,,,Jonathan Swift,Jonathan Swift,5
+Q8065468,single,Die Abenteuer des Pinocchio,The Adventures of Pinocchio,1883,wikidata,1800,74,,,,Carlo Collodi,Carlo Collodi,15
+Q164974,single,Oliver Twist,Oliver Twist,1839,wikidata,1800,73,,,,Charles Dickens,Charles Dickens,16
+Q174753,single,Obadja,Book of Obadiah,,,,73,,,Q1845,Obadja,Obadiah,
+Q179755,single,Nahum,Book of Nahum,,,,73,,,Q1845,,,
+Q179760,single,Habakuk,Book of Habakkuk,,,,73,,,Q1845,Habakuk,Habakkuk,
+Q184030,single,Hosea,Book of Hosea,,,,73,,,Q1845,"Hosea, Sohn des Beeri",Hosea,
+Q483412,series,Die Chroniken von Narnia-Heptalogie,The Chronicles of Narnia,1950,wikidata,1950,73,7,,,C. S. Lewis,C. S. Lewis,4
+Q51675,single,Maleachi,Book of Malachi,,,,73,,,Q1845,Maleachi,Malachi,
+Q81689,single,Sakrileg,The Da Vinci Code,2003,wikidata,2000,73,,,,Dan Brown,Dan Brown,5
+Q183157,single,Die Brüder Karamasow,The Brothers Karamazov,1880,wikidata,1800,72,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,17
+Q19871,single,Warten auf Godot,Waiting for Godot,1952,wikidata,1950,72,,,,Samuel Beckett,Samuel Beckett,8
+Q205921,single,Philosophiae Naturalis Principia Mathematica,Philosophiæ Naturalis Principia Mathematica,1687,wikidata,1500,72,,,,Isaac Newton,Isaac Newton,6
+Q6911,single,Das Tagebuch der Anne Frank,Diary of Anne Frank,1947,wikidata,1900,72,,,,Anne Frank,Anne Frank,8
+Q70784,single,Die Reise nach Westen,Journey to the West,1592,wikidata,1500,72,,,,Wu Cheng’en; Li Chunfang,Wu Cheng'en; Li Chunfang,7
+Q1321432,single,Tripitaka,Tripitaka,-29,missing,0,71,,,,,,18
+Q179769,single,Sacharja,Book of Zechariah,,,,71,,,Q1845,Sacharja,Zechariah,
+Q183883,single,Der Fänger im Roggen,The Catcher in the Rye,1951,wikidata,1950,71,,,,J. D. Salinger,J. D. Salinger,9
+Q184222,single,Die Verwandlung,The Metamorphosis,1915,wikidata,1900,71,,,,Franz Kafka,Franz Kafka,9
+Q188563,single,Zefanja,Book of Zephaniah,,,,71,,,Q1845,,,
+Q214371,single,Der große Gatsby,The Great Gatsby,1925,wikidata,1900,71,,,,F. Scott Fitzgerald,F. Scott Fitzgerald,10
+Q178338,single,Haggai,Book of Haggai,,,,70,,,Q1845,Haggai,Haggai,
+Q41542,single,Dracula,Dracula,1897,wikidata,1800,70,,,,Bram Stoker,Bram Stoker,18
+Q203249,single,Adi Granth,Guru Granth Sahib,1604,missing,1500,69,,,,,,8
+Q127149,single,Lolita,Lolita,1955,wikidata,1950,68,,,,Vladimir Nabokov,Vladimir Nabokov,10
+Q16438,single,Decamerone,The Decameron,1353,wikidata,500,68,,,,Giovanni Boccaccio,Giovanni Boccaccio,8
+Q184742,single,Metamorphosen,Metamorphoses,1,wikidata,0,67,,,,Ovid,Ovid,19
+Q185118,single,Die Schatzinsel,Treasure Island,1883,wikidata,1800,67,,,,Robert Louis Stevenson,Robert Louis Stevenson,19
+Q28754,single,Paradise Lost,Paradise Lost,1667,wikidata,1500,66,,,,John Milton,John Milton,9
+Q1219561,single,Reise um die Erde in 80 Tagen,Around the World in Eighty Days,1872,wikidata,1800,65,,,,Jules Verne,Jules Verne,20
+Q155980,single,Jesus Sirach,Sirach,-200,wikidata,0,65,,,Q1845,Ben Sira,Ben Sira,
+Q156498,single,Theogonie,Theogony,-700,wikidata,0,65,,,,Hesiod,Hesiod,20
+Q183565,single,20.000 Meilen unter dem Meer,Twenty Thousand Leagues Under the Sea,1869,wikidata,1800,65,,,,Jules Verne,Jules Verne,21
+Q185427,single,Rolandslied,The Song of Roland,1100,wikidata,500,65,,,,Turold,Turold,9
+Q1975029,single,1. Samuel,First Book of Samuel,,,,65,,,Q83367,,,
+Q70806,single,Die Geschichte der Drei Reiche,The Romance of the Three Kingdoms,1350,wikidata,500,65,,,,Luo Guanzhong; Jiang Daqi,Luo Guanzhong; Jiang Daqi,10
+Q181937,single,I Ging,I Ching,-800,missing,0,64,,,,,,21
+Q191663,single,Canterbury-Erzählungen,The Canterbury Tales,1387,wikidata,500,64,,,,Geoffrey Chaucer,Geoffrey Chaucer,11
+Q202975,single,Sturmhöhe,Wuthering Heights,1847,wikidata,1800,64,,,,Emily Brontë,Emily Brontë,22
+Q215410,single,Die Abenteuer des Huckleberry Finn,Adventures of Huckleberry Finn,1884,wikidata,1800,64,,,,Mark Twain,Mark Twain,23
+Q236226,single,Samaveda,Samaveda,-1000,missing,0,64,,,,,,22
+Q131066,single,1. Könige,First Book of Kings,,,,63,,,Q83367,,,
+Q191380,single,Der Glöckner von Notre-Dame,The Hunchback of Notre Dame,1831,wikidata,1800,63,,,,Victor Hugo,Victor Hugo,24
+Q191838,single,Der Graf von Monte Christo,The Count of Monte Cristo,1845,wikidata,1800,63,,,,Alexandre Dumas der Ältere; Auguste Maquet,Alexandre Dumas; Auguste Maquet,25
+Q193417,single,Madame Bovary,Madame Bovary,1857,wikidata,1800,63,,,,Gustave Flaubert,Gustave Flaubert,26
+Q202129,single,Buch Judit,Book of Judith,,,,63,,,Q1845,,,
+Q62879,single,Weihnachtslied. Eine Gespenstergeschichte.,A Christmas Carol,1843,wikidata,1800,63,,,,Charles Dickens,Charles Dickens,27
+Q199774,single,Also sprach Zarathustra,Thus Spoke Zarathustra,1885,wikidata,1800,62,,,,Friedrich Nietzsche,Friedrich Nietzsche,28
+Q209746,single,2. Könige,Second Book of Kings,,,,62,,,Q83367,,,
+Q326914,single,Die Abenteuer des Tom Sawyer,The Adventures of Tom Sawyer,1876,wikidata,1800,62,,,,Mark Twain,Mark Twain,29
+Q36097,single,Der Process,The Trial,1925,wikidata,1900,62,,,,Franz Kafka,Franz Kafka,11
+Q131554,single,Nibelungenlied,Nibelungenlied,1200,wikidata,500,61,,,,,,12
+Q155952,single,Almagest,Almagest,148,wikidata,0,61,,,,Claudius Ptolemäus,Ptolemy,23
+Q182961,single,Jane Eyre,Jane Eyre,1847,wikidata,1800,61,,,,Charlotte Brontë,Charlotte Brontë,30
+Q188538,single,Der Meister und Margarita,The Master and Margarita,1928,wikidata,1900,61,,,,Michail Bulgakow,Mikhail Bulgakov,12
+Q189509,single,Das Dschungelbuch,The Jungle Book,1894,wikidata,1800,61,,,,Rudyard Kipling,Rudyard Kipling,31
+Q189811,single,David Copperfield,David Copperfield,1850,wikidata,1800,61,,,,Charles Dickens,Charles Dickens,32
+Q82464,single,Das Bildnis des Dorian Gray,The Picture of Dorian Gray,1890,wikidata,1800,61,,,,Oscar Wilde,Oscar Wilde,33
+Q1023470,single,Sahīh al-Buchārī,Sahih al-Bukhari,900,wikidata,500,60,,,Q310756,Al-Buchārī,Muḥammad ibn Ismā‘īl al-Bukhārī,
+Q209719,single,2. Samuel,Second Book of Samuel,,,,60,,,Q83367,,,
+Q215983,single,Früchte des Zorns,The Grapes of Wrath,1939,wikidata,1900,60,,,,John Steinbeck,John Steinbeck,13
+Q22738,single,Höhlengleichnis,Allegory of the Cave,-400,wikidata,0,60,,,Q123397,Platon,Plato,
+Q26193,single,Protokolle der Weisen von Zion,The Protocols of the Elders of Zion,1903,wikidata,1900,60,,,,Matwei Wassiljewitsch Golowinski,Matvei Golovinski,14
+Q50948,single,Eugen Onegin,Eugene Onegin,1825,wikidata,1800,60,,,,Alexander Sergejewitsch Puschkin,Alexander Pushkin,34
+Q813031,single,Kojiki,Kojiki,712,wikidata,500,60,,,,Hieda no Are; Ō no Yasumaro,Hieda no Are; Ō no Yasumaro,13
+Q131737,single,Buch Tobit,Book of Tobit,,,,59,,,Q1845,,,
+Q162062,single,Pentateuch,Pentateuch,,,,59,,,Q1845,,,
+Q181620,single,Bücher Samuel,Books of Samuel,,,,59,,,Q83367,,,
+Q190192,single,Der Wüstenplanet,Dune,1965,wikidata,1950,59,,,,Frank Herbert,Frank Herbert,11
+Q191949,single,Schöne neue Welt,Brave New World,1932,wikidata,1900,59,,,,Aldous Huxley,Aldous Huxley,15
+Q202135,single,Buch der Weisheit,Book of Wisdom,,,,59,,,Q1845,,,
+Q233562,single,Der Wohlstand der Nationen,The Wealth of Nations,1776,wikidata,1500,59,,,,Adam Smith,Adam Smith,10
+Q29478,series,Faust,Faust,1808,wikidata,1800,59,2,,,Johann Wolfgang von Goethe,Johann Wolfgang von Goethe,1
+Q865902,single,Äsops Fabeln,Aesop's Fables,,,,59,,,,Äsop,Aesop,
+Q172850,single,Der Name der Rose,The Name of the Rose,1980,wikidata,1950,58,,,,Umberto Eco,Umberto Eco,12
+Q191288,single,Die satanischen Verse,The Satanic Verses,1988,wikidata,1950,58,,,,Salman Rushdie,Salman Rushdie,13
+Q200920,single,Wem die Stunde schlägt,For Whom the Bell Tolls,1940,wikidata,1900,58,,,,Ernest Hemingway,Ernest Hemingway,16
+Q212340,single,Wer die Nachtigall stört,To Kill a Mockingbird,1960,wikidata,1950,58,,,,Harper Lee,Harper Lee,14
+Q4224666,single,Buch der Könige,Books of Kings,,,,58,,,Q83367,,,
+Q174361,single,Totenbuch,Book of the Dead,-1550,missing,0,57,,,,,,24
+Q1751870,single,A Game of Thrones,A Game of Thrones,1996,wikidata,1950,57,,Q45875,,George R. R. Martin,George R. R. Martin,15
+Q219552,single,Große Erwartungen,Great Expectations,1861,wikidata,1800,57,,,,Charles Dickens,Charles Dickens,35
+Q2222,single,Onkel Toms Hütte,Uncle Tom's Cabin,1852,wikidata,1800,57,,,,Harriet Beecher Stowe,Harriet Beecher Stowe,36
+Q22726,single,Der Rabe,The Raven,1845,wikidata,1800,57,,,,Edgar Allan Poe,Edgar Allan Poe,37
+Q233780,single,Panchatantra,Panchatantra,-300,wikidata,0,57,,,,Vishnu Sharma,Vishnu Sharma,25
+Q79762,single,Das Silmarillion,The Silmarillion,1977,wikidata,1950,57,,,,J. R. R. Tolkien,J. R. R. Tolkien,16
+Q130295,single,Der Zauberer von Oz,The Wonderful Wizard of Oz,1900,wikidata,1900,56,,,,Lyman Frank Baum,L. Frank Baum,17
+Q161953,single,Bücher der Chronik,Books of Chronicles,,,,56,,,Q83367,,,
+Q210784,single,Der Idiot,The Idiot,1869,wikidata,1800,56,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,38
+Q212746,single,Angelsächsische Chronik,Anglo-Saxon Chronicle,800,wikidata,500,56,,,,,,14
+Q215685,single,Pali-Kanon,Pāli Canon,-29,missing,0,56,,,,,,26
+Q220890,single,Äthiopisches Henochbuch,Book of Enoch,-200,missing,0,56,,,,,,27
+Q138174,single,Das Leben ist ein Traum,Life is a Dream,1635,wikidata,1500,55,,,,Pedro Calderón de la Barca,Pedro Calderón de la Barca,11
+Q182502,single,Illuminati,Angels & Demons,2000,wikidata,2000,55,,,,Dan Brown,Dan Brown,6
+Q192551,single,Nestorchronik,Primary Chronicle,1200,wikidata,500,55,,,,Nestor von Kiew,Nestor the Chronicler,15
+Q205874,single,Liederedda,Poetic Edda,1260,wikidata,500,55,,,,Sæmundur fróði,Sæmundr fróði,16
+Q207332,single,Im Westen nichts Neues,All Quiet on the Western Front,1928,wikidata,1900,55,,,,Erich Maria Remarque,Erich Maria Remarque,18
+Q213019,single,Der Krieg der Welten,The War of the Worlds,1897,wikidata,1800,55,,,,H. G. Wells,H. G. Wells,39
+Q271764,single,Herr der Fliegen,Lord of the Flies,1954,wikidata,1950,55,,,,William Golding,William Golding,17
+Q308918,single,Eine Geschichte aus zwei Städten,A Tale of Two Cities,1859,wikidata,1800,55,,,,Charles Dickens,Charles Dickens,40
+Q44523,series,Twilight,Twilight,2005,wikidata,2000,55,4,,,Stephenie Meyer,Stephenie Meyer,1
+Q457977,single,Von Mäusen und Menschen,Of Mice and Men,1937,wikidata,1900,55,,,,John Steinbeck,John Steinbeck,19
+Q47504,single,Igorlied,The Tale of Igor's Campaign,1185,wikidata,500,55,,,,,,17
+Q106199,single,De bello Gallico,Commentarii de Bello Gallico,-58,wikidata,0,54,,,,Aulus Hirtius; Gaius Iulius Caesar,Aulus Hirtius; Julius Caesar,28
+Q131546,single,Thomasevangelium,Gospel of Thomas,100,wikidata,0,54,,,,,,29
+Q200306,single,Gray’s Anatomy,Gray's Anatomy,1858,wikidata,1800,54,,,,Henry Gray,Henry Gray,41
+Q205882,single,Snorra-Edda,Prose Edda,1225,wikidata,500,54,,,,Snorri Sturluson,Snorri Sturluson,18
+Q208002,single,Die Gefährten,The Fellowship of the Ring,1954,wikidata,1950,54,,Q15228,,J. R. R. Tolkien,J. R. R. Tolkien,18
+Q235193,single,Kampf der Kulturen,Clash of Civilizations,1996,wikidata,1950,54,,,,Samuel Phillips Huntington,Samuel P. Huntington,19
+Q235795,single,In einem andern Land,A Farewell to Arms,1929,wikidata,1900,54,,,,Ernest Hemingway,Ernest Hemingway,20
+Q45192,single,Der Hund von Baskerville,The Hound of the Baskervilles,1902,wikidata,1900,54,,,,Arthur Conan Doyle,Arthur Conan Doyle,21
+Q471726,single,Eine kurze Geschichte der Zeit,A Brief History of Time,1988,wikidata,1950,54,,,,Stephen Hawking,Stephen Hawking,20
+Q70827,single,Die Räuber vom Liang-Schan-Moor,Water Margin,1400,wikidata,500,54,,,,Shi Nai'an; Shi Hui,Shi Nai'an; Shi Hui,19
+Q161985,single,1. Buch der Makkabäer,1 Maccabees,-200,wikidata,0,53,,,Q1845,,,
+Q189378,single,Bis(s) zum Morgengrauen,Twilight,2005,wikidata,2000,53,,Q44523,,Stephenie Meyer,Stephenie Meyer,7
+Q191825,single,Mischna,Mishnah,200,missing,0,53,,,,Jehuda ha-Nasi,Judah ha-Nasi,30
+Q206400,single,Der Kaufmann von Venedig,The Merchant of Venice,1600,wikidata,1500,53,,,,William Shakespeare,William Shakespeare,12
+Q211746,single,Baruch,Book of Baruch,,,,53,,,Q1845,,,
+Q2870,single,Vom Winde verweht,Gone with the Wind,1936,wikidata,1900,53,,,,Margaret Mitchell,Margaret Mitchell,22
+Q442,single,Naturalis historia,Natural History,74,wikidata,0,53,,,,Plinius der Ältere,Pliny the Elder,31
+Q668439,single,Jataka,Jātaka,-300,missing,0,53,,,,,,32
+Q11678,single,Die Tribute von Panem – Tödliche Spiele,The Hunger Games,2008,wikidata,2000,52,,Q11679,,Suzanne Collins,Suzanne Collins,8
+Q165068,single,Die Märchen von Beedle dem Barden,The Tales of Beedle the Bard,2008,wikidata,2000,52,,,,Joanne K. Rowling,J. K. Rowling,9
+Q193034,single,Leviathan,Leviathan,1651,wikidata,1500,52,,,,Thomas Hobbes,Thomas Hobbes,13
+Q201410,single,Deuterokanonisch,deuterocanonical books,,,,52,,,Q1845,,,
+Q202009,single,Fahrenheit 451,Fahrenheit 451,1953,wikidata,1950,52,,,,Ray Bradbury,Ray Bradbury,21
+Q217352,single,Der seltsame Fall des Dr. Jekyll und Mr. Hyde,Strange Case of Dr Jekyll and Mr Hyde,1886,wikidata,1800,52,,,,Robert Louis Stevenson,Robert Louis Stevenson,42
+Q369944,single,Der Archipel Gulag,The Gulag Archipelago,1973,wikidata,1950,52,,,,Alexander Issajewitsch Solschenizyn,Aleksandr Solzhenitsyn,22
+Q485093,single,Der König von Narnia,"The Lion, the Witch, and the Wardrobe",1950,wikidata,1950,52,,Q483412,,C. S. Lewis,C. S. Lewis,23
+Q151883,single,Die Leiden des jungen Werthers,The Sorrows of Young Werther,1774,wikidata,1500,51,,,,Johann Wolfgang von Goethe,Johann Wolfgang von Goethe,14
+Q194424,single,Phantastische Tierwesen & wo sie zu finden sind,Fantastic Beasts and Where to Find Them,2001,wikidata,2000,51,,,,Joanne K. Rowling,J. K. Rowling,10
+Q208190,single,Ketuvim,Ketuvim,,,,51,,,Q83367,,,
+Q220002,single,Kritik der reinen Vernunft,Critique of Pure Reason,1781,wikidata,1500,51,,,,Immanuel Kant,Immanuel Kant,15
+Q220331,single,Alice hinter den Spiegeln,Through the Looking-Glass,1871,wikidata,1800,51,,,,Lewis Carroll,Lewis Carroll,43
+Q272530,single,Shiji,Records of the Grand Historian,-90,wikidata,0,51,,,,Sima Qian,Sima Qian,33
+Q276015,single,Gespräche des Konfuzius,Analects,-480,wikidata,0,51,,,,,,34
+Q320372,single,Die Pest,The Plague,1947,wikidata,1900,51,,,,Albert Camus,Albert Camus,23
+Q332388,single,Die Zwei Türme,The Two Towers,1954,wikidata,1950,51,,Q15228,,J. R. R. Tolkien,J. R. R. Tolkien,24
+Q470098,single,Das andere Geschlecht,The Second Sex,1949,wikidata,1900,51,,,,Simone de Beauvoir,Simone de Beauvoir,24
+Q637839,single,Drachenläufer,The Kite Runner,2003,wikidata,2000,51,,,,Khaled Hosseini,Khaled Hosseini,11
+Q9813916,single,1. Chronik,First Book of Chronicles,,,,51,,,Q83367,,,
+Q112015,single,Die Bremer Stadtmusikanten,Town Musicians of Bremen,1819,wikidata,1800,50,,,,Wilhelm Grimm; Jacob Grimm,Wilhelm Grimm; Jacob Grimm,44
+Q129778,single,Herz der Finsternis,Heart of Darkness,1899,wikidata,1800,50,,,,Joseph Conrad,Joseph Conrad,45
+Q206870,single,Doktor Schiwago,Doctor Zhivago,1957,wikidata,1950,50,,,,Boris Leonidowitsch Pasternak,Boris Pasternak,25
+Q209748,single,2. Buch der Makkabäer,2 Maccabees,-1,wikidata,0,50,,,Q1845,,,
+Q215894,single,Candide oder der Optimismus,Candide,1759,wikidata,1500,50,,,,Voltaire,Voltaire,16
+Q219457,single,Die Reise zum Mittelpunkt der Erde,A Journey to the Centre of the Earth,1864,wikidata,1800,50,,,,Jules Verne,Jules Verne,46
+Q271697,single,Heidi,Heidi,1880,wikidata,1800,50,,,,Johanna Spyri,Johanna Spyri,47
+Q274744,single,Verstand und Gefühl,Sense and Sensibility,1811,wikidata,1800,50,,,,Jane Austen,Jane Austen,48
+Q323133,single,Arthashastra,Arthashastra,-300,wikidata,0,50,,,,Chanakya,Chanakya,35
+Q457289,single,Siddhartha,Siddhartha,1922,wikidata,1900,50,,,,Hermann Hesse,Hermann Hesse,25
+Q464928,series,Auf der Suche nach der verlorenen Zeit,In Search of Lost Time,1913,wrong,1900,50,7,,,Marcel Proust,Marcel Proust,1
+Q466605,single,Charlie und die Schokoladenfabrik,Charlie and the Chocolate Factory,1964,wikidata,1950,50,,,,Roald Dahl,Roald Dahl,26
+Q627333,single,Die Zeitmaschine,The Time Machine,1895,wikidata,1800,50,,,,H. G. Wells,H. G. Wells,49
+Q748878,single,Dhammapada,Dhammapada,-250,missing,0,50,,,,,,36
+Q185129,single,Judasevangelium,Gospel of Judas,200,wikidata,0,49,,,,,,37
+Q206063,single,Enūma eliš,Enûma Eliš,-1100,missing,0,49,,,,,,38
+Q209720,single,2. Chronik,Second Book of Chronicles,,,,49,,,Q83367,,,
+Q223131,single,Eine Studie in Scharlachrot,A Study in Scarlet,1887,wikidata,1800,49,,,,Arthur Conan Doyle,Arthur Conan Doyle,50
+Q240617,single,Vater Goriot,Père Goriot,1835,wikidata,1800,49,,,,Honoré de Balzac,Honoré de Balzac,51
+Q61324,single,Sofies Welt,Sophie's World,1991,wikidata,1950,49,,,,Jostein Gaarder,Jostein Gaarder,27
+Q647379,single,Die toten Seelen,Dead Souls,1842,wikidata,1800,49,,,,Nikolai Wassiljewitsch Gogol,Nikolai Gogol,52
+Q682958,single,Bhagavatapurana,Bhagavata Purana,900,wrong,500,49,,,,,,20
+Q690174,single,Manas,Epic of Manas,1885,wikidata,1800,49,,,,,,53
+Q746583,single,Historien des Herodot,Histories,-440,wikidata,0,49,,,,Herodot,Herodotus,39
+Q886659,single,Sahīh Muslim,Ṣaḥīḥ Muslim,900,wikidata,500,49,,,Q310756,Muslim ibn al-Haddschādsch,Muslim ibn al-Ḥajjāj,
+Q185449,single,Eragon - Das Vermächtnis der Drachenreiter,Eragon,2003,wikidata,2000,48,,,,Christopher Paolini,Christopher Paolini,12
+Q192258,single,Quidditch im Wandel der Zeiten,Quidditch Through the Ages,2001,wikidata,2000,48,,,,Joanne K. Rowling,J. K. Rowling,13
+Q220264,single,Popol Vuh,Popol Vuh,1554,wikidata,1500,48,,,,,,17
+Q243556,single,Der Pate,The Godfather,1969,wikidata,1950,48,,,,Mario Puzo,Mario Puzo,28
+Q264714,single,Poetik,Poetics,-335,missing,0,48,,,,Aristoteles,Aristotle,40
+Q392147,single,Die Abenteuer des Sherlock Holmes,The Adventures of Sherlock Holmes,1892,wikidata,1800,48,,,,Arthur Conan Doyle,Arthur Conan Doyle,54
+Q493574,single,Der letzte Mohikaner,The Last of the Mohicans,1824,wikidata,1800,48,,,,James Fenimore Cooper,James Fenimore Cooper,55
+Q1068646,single,Yogasutra,Yoga Sutras of Patanjali,400,missing,0,47,,,,Patanjali,Patanjali,41
+Q11866,single,Des Kaisers neue Kleider,The Emperor's New Clothes,1837,wikidata,1800,47,,,,Hans Christian Andersen,Hans Christian Andersen,56
+Q11876,single,Das kleine Mädchen mit den Schwefelhölzern,The Little Match Girl,1845,wikidata,1800,47,,,,Hans Christian Andersen,Hans Christian Andersen,57
+Q154483,single,Confessio Augustana,Augsburg Confession,1530,wikidata,1500,47,,,,Philipp Melanchthon,Philipp Melanchthon,18
+Q191540,single,Bis(s) zur Mittagsstunde,New Moon,2006,wikidata,2000,47,,Q44523,,Stephenie Meyer,Stephenie Meyer,14
+Q210752,single,Didache,Didache,100,wrong,0,47,,,,,,42
+Q214132,single,Und dann gabs keines mehr,And Then There Were None,1939,wikidata,1900,47,,,,Agatha Christie,Agatha Christie,26
+Q217073,single,Der Steppenwolf,Steppenwolf,1927,wikidata,1900,47,,,,Hermann Hesse,Hermann Hesse,27
+Q261281,single,Solaris,Solaris,1961,wikidata,1950,47,,,,Stanisław Lem,Stanisław Lem,29
+Q273668,single,Apologie,Apology,-395,wikidata,0,47,,,,Platon,Plato,43
+Q332581,single,Die Rückkehr des Königs,The Return of the King,1955,wikidata,1950,47,,Q15228,,J. R. R. Tolkien,J. R. R. Tolkien,30
+Q471005,single,Die geheimnisvolle Insel,The Mysterious Island,1874,wikidata,1800,47,,,,Jules Verne,Jules Verne,58
+Q474537,single,Nikomachische Ethik,Nicomachean Ethics,-340,missing,0,47,,,,Aristoteles,Aristotle,44
+Q476871,single,Ruf der Wildnis,The Call of the Wild,1903,wikidata,1900,47,,,,Jack London,Jack London,28
+Q501351,single,Fiesta,The Sun Also Rises,1926,wikidata,1900,47,,,,Ernest Hemingway,Ernest Hemingway,29
+Q673156,single,Madschnūn Lailā,Layla and Majnun,1188,missing,500,47,,,,Nezāmi,Nizami Ganjavi,21
+Q692557,single,Uhrwerk Orange,A Clockwork Orange,1962,wikidata,1950,47,,,,Anthony Burgess,Anthony Burgess,31
+Q845889,single,Mord im Orient-Express,Murder on the Orient Express,1934,wikidata,1900,47,,,,Agatha Christie,Agatha Christie,30
+Q161138,single,Blaubart,Bluebeard,1697,wikidata,1500,46,,,,Charles Perrault,Charles Perrault,19
+Q192649,single,Rot und Schwarz,The Red and the Black,1830,wikidata,1800,46,,,,Stendhal,Stendhal,59
+Q204208,single,Der Recke im Tigerfell,The Knight in the Panther's Skin,1180,wikidata,500,46,,,,Schota Rustaweli,Shota Rustaveli,22
+Q217100,single,Kalevipoeg,Kalevipoeg,1857,wikidata,1800,46,,,,Friedrich Reinhold Kreutzwald,Friedrich Reinhold Kreutzwald,60
+Q218950,single,Prinz Kaspian von Narnia,Prince Caspian,1951,wikidata,1950,46,,Q483412,,C. S. Lewis,C. S. Lewis,32
+Q245248,single,Zwölfprophetenbuch,Twelve Minor Prophets,,,,46,,,Q1845,,,
+Q245265,single,Der Gotteswahn,The God Delusion,2006,wikidata,2000,46,,,,Richard Dawkins,Richard Dawkins,15
+Q29270,single,Systema Naturæ,Systema Naturae,1735,wikidata,1500,46,,,,Carl von Linné,Carl Linnaeus,20
+Q329989,single,Die Dämonen,Demons,1871,wikidata,1800,46,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,61
+Q36393,single,Worte des Vorsitzenden Mao Tsetung,Quotations from Chairman Mao Tse-tung,1964,wikidata,1950,46,,,,Mao Zedong,Mao Zedong,33
+Q212473,single,Bis(s) zum Abendrot,Eclipse,2007,wikidata,2000,45,,Q44523,,Stephenie Meyer,Stephenie Meyer,16
+Q223688,single,Der Spieler,The Gambler,1867,wikidata,1800,45,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,62
+Q224078,single,Alibi,The Murder of Roger Ackroyd,1926,wikidata,1900,45,,,,Agatha Christie,Agatha Christie,31
+Q326909,single,Buddenbrooks,Buddenbrooks,1901,wikidata,1900,45,,,,Thomas Mann,Thomas Mann,32
+Q469930,single,Die geheime Geschichte der Mongolen,The Secret History of the Mongols,1240,wikidata,500,45,,,,,,23
+Q4845793,single,Inferno,Inferno,2013,wikidata,2000,45,,,,Dan Brown,Dan Brown,17
+Q494235,single,Diamant-Sutra,Diamond Sutra,868,wikidata,500,45,,,,,,24
+Q499396,single,Die Liebe in den Zeiten der Cholera,Love in the Time of Cholera,1985,wikidata,1950,45,,,,Gabriel García Márquez,Gabriel García Márquez,34
+Q500930,single,Organon,Organon,-350,missing,0,45,,,,Aristoteles,Aristotle,45
+Q523076,single,Little Women,Little Women,1868,wikidata,1800,45,,,,Louisa May Alcott,Louisa May Alcott,63
+Q53945,single,Bis(s) zum Ende der Nacht,Breaking Dawn,2008,wikidata,2000,45,,Q44523,,Stephenie Meyer,Stephenie Meyer,18
+Q11835640,series,Geralt-Saga,The Witcher,1990,wrong,1950,44,9,,,Andrzej Sapkowski,Andrzej Sapkowski,5
+Q1541914,single,Der Report der Magd,The Handmaid's Tale,1985,wikidata,1950,44,,,,Margaret Atwood,Margaret Atwood,35
+Q202531,single,Meteor,Deception Point,2001,wikidata,2000,44,,,,Dan Brown,Dan Brown,19
+Q205388,single,Zohar,Zohar,1280,wikidata,500,44,,,,Mosche de Leon; Schimon ben Jochai,Moshé de León; Shimon bar Yochai,25
+Q208622,single,Die Abenteuer des braven Soldaten Schwejk,The Good Soldier Švejk,1921,wikidata,1900,44,,,,Jaroslav Hašek,Jaroslav Hašek,33
+Q212318,single,De civitate Dei,The City of God,,,,44,,,,Augustinus von Hippo,Augustine of Hippo,
+Q334896,single,Das Schwarzbuch des Kommunismus,The Black Book of Communism,1997,wikidata,1950,44,,,,Stéphane Courtois; Nicolas Werth,Stéphane Courtois; Nicolas Werth,36
+Q44701,single,Die Herrin von Wildfell Hall,The Tenant of Wildfell Hall,1848,wikidata,1800,44,,,,Anne Brontë,Anne Brontë,64
+Q465108,single,Buch der Lieder,Classic of Poetry,-700,wikidata,0,44,,,,,,46
+Q466060,single,Kanon der Medizin,Canon of Medicine,1025,wikidata,500,44,,,,Avicenna,Avicenna,26
+Q486727,single,Symposion,Symposium,-385,missing,0,44,,,,Platon,Plato,47
+Q600461,single,Weiße Nächte,White Nights,1848,wikidata,1800,44,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,65
+Q625764,single,Mitternachtskinder,Midnight's Children,1981,wikidata,1950,44,,,,Salman Rushdie,Salman Rushdie,37
+Q658375,single,Das Schicksal ist ein mieser Verräter,The Fault in Our Stars,2012,wikidata,2000,44,,,,John Green,John Green,20
+Q695116,single,Aufzeichnungen aus dem Kellerloch,Notes from Underground,1864,wikidata,1800,44,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,66
+Q73112,single,Anabasis,Anabasis,-370,wrong,0,44,,,,Xenophon,Xenophon,48
+Q837283,single,Fight Club,Fight Club,1996,wikidata,1950,44,,,,Chuck Palahniuk,Chuck Palahniuk,38
+Q917055,single,Die unerträgliche Leichtigkeit des Seins,The Unbearable Lightness of Being,1984,wikidata,1950,44,,,,Milan Kundera,Milan Kundera,39
+Q973053,single,Der Kater mit Hut,The Cat in the Hat,1957,wikidata,1950,44,,,,Dr. Seuss,Dr. Seuss,40
+Q1152283,single,Selbstbetrachtungen,Meditations,200,wikidata,0,43,,,,Mark Aurel,Marcus Aurelius,49
+Q11679,series,Die Tribute von Panem,The Hunger Games,2008,wikidata,2000,43,5,,,Suzanne Collins,Suzanne Collins,2
+Q117293,single,Arme Leute,Poor Folk,1846,wikidata,1800,43,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,67
+Q11870,single,Däumelinchen,Thumbelina,1835,wikidata,1800,43,,,,Hans Christian Andersen,Hans Christian Andersen,68
+Q12411055,single,Eine kurze Geschichte der Menschheit,Sapiens: A Brief History of Humankind,2011,wikidata,2000,43,,,,Yuval Noah Harari,Yuval Noah Harari,21
+Q211006,single,Das verlorene Symbol,The Lost Symbol,2009,wikidata,2000,43,,,,Dan Brown,Dan Brown,22
+Q212898,single,Der Zauberberg,The Magic Mountain,1924,wikidata,1900,43,,,,Thomas Mann,Thomas Mann,34
+Q216578,single,Les Fleurs du Mal,Les Fleurs du mal,1857,wikidata,1800,43,,,,Charles Baudelaire,Charles Baudelaire,69
+Q272506,single,Das Phantom der Oper,The Phantom of the Opera,1910,wikidata,1900,43,,,,Gaston Leroux,Gaston Leroux,35
+Q309061,single,Liber Pontificalis,Liber Pontificalis,,,,43,,,,Anonymous (Book of pontiffs),Anonymous (Book of pontiffs),
+Q404158,single,Utopia,Utopia,1516,wikidata,1500,43,,,,Thomas Morus,Thomas More,21
+Q459592,single,Dubliner,Dubliners,1914,wikidata,1900,43,,,,James Joyce,James Joyce,36
+Q471066,single,Der Revisor,The Government Inspector,1836,wikidata,1800,43,,,,Nikolai Wassiljewitsch Gogol,Nikolai Gogol,70
+Q477831,single,Das Wunder von Narnia,The Magician's Nephew,1955,wikidata,1950,43,,Q483412,,C. S. Lewis,C. S. Lewis,41
+Q557867,single,Fifty Shades of Grey – Geheimes Verlangen,Fifty Shades of Grey,2011,wikidata,2000,43,,,,E. L. James,E. L. James,23
+Q565911,single,Anne auf Green Gables,Anne of Green Gables,1908,wikidata,1900,43,,,,Lucy Maud Montgomery,Lucy Maud Montgomery,37
+Q595950,single,Mortal Engines. Krieg der Städte,Mortal Engines,2001,wikidata,2000,43,,Q7239605,,Philip Reeve,Philip Reeve,24
+Q602288,single,Es,It,1986,wikidata,1950,43,,,,Stephen King,Stephen King,42
+Q622868,single,Herz-Sutra,Heart Sutra,,,,43,,,,Siddhartha Gautama,The Buddha,
+Q667285,single,Werke und Tage,Works and Days,-800,wikidata,0,43,,,,Hesiod,Hesiod,50
+Q722678,single,Historia Augusta,Augustan History,,,,43,,,,Aelius Lampridius,Aelius Lampridius,
+Q757370,single,Suttapitaka,Sutta Pitaka,,,,43,,,Q1321432,,,
+Q840974,single,Ivanhoe,Ivanhoe,1819,wikidata,1800,43,,,,Walter Scott,Walter Scott,71
+Q107790,single,Das Grüne Buch,The Green Book,1975,wikidata,1950,42,,,,Muammar al-Gaddafi,Muammar Gaddafi,43
+Q152267,single,Wolfsblut,White Fang,1906,wikidata,1900,42,,,,Jack London,Jack London,38
+Q163027,single,Grimms Märchen,Grimms' fairy tales,1812,wikidata,1800,42,,,,Jacob Grimm; Wilhelm Grimm,Jacob Grimm; Wilhelm Grimm,72
+Q207964,single,Diabolus,Digital Fortress,1998,wikidata,1950,42,,,,Dan Brown,Dan Brown,44
+Q244161,single,Phaidon,Phaedo,-360,wikidata,0,42,,,,Platon,Plato,51
+Q278208,single,Catch-22,Catch-22,1961,wikidata,1950,42,,,,Joseph Heller,Joseph Heller,45
+Q300370,single,A Clash of Kings,A Clash of Kings,1998,wikidata,1950,42,,Q45875,,George R. R. Martin,George R. R. Martin,46
+Q374204,single,Schiffbruch mit Tiger,Life of Pi,2001,wikidata,2000,42,,,,Yann Martel,Yann Martel,25
+Q472228,single,Das fehlende Glied in der Kette,The Mysterious Affair at Styles,1920,wikidata,1900,42,,,,Agatha Christie,Agatha Christie,39
+Q500688,single,Das Zeichen der Vier,The Sign of Four,1890,wikidata,1800,42,,,,Arthur Conan Doyle,Arthur Conan Doyle,73
+Q569869,single,Lob der Torheit,In Praise of Folly,1511,wikidata,1500,42,,,,Erasmus von Rotterdam,Erasmus,22
+Q604981,single,Evangelium der Maria,Gospel of Mary,200,wikidata,0,42,,,,,,52
+Q661655,single,Metaphysik,Metaphysics,-400,wikidata,0,42,,,,Aristoteles,Aristotle,53
+Q726254,single,Die wunderbare Reise des kleinen Nils Holgersson mit den Wildgänsen,The Wonderful Adventures of Nils,1906,wikidata,1900,42,,,,Selma Lagerlöf,Selma Lagerlöf,40
+Q743180,single,Unterwegs,On the Road,1957,wikidata,1950,42,,,,Jack Kerouac,Jack Kerouac,47
+Q750670,single,Lady Chatterley,Lady Chatterley's Lover,1928,wikidata,1900,42,,,,D. H. Lawrence,D. H. Lawrence,41
+Q756866,single,DinoPark,Jurassic Park,1990,wikidata,1950,42,,,,Michael Crichton,Michael Crichton,48
+Q843946,single,Buch der Jubiläen,Book of Jubilees,-150,wikidata,0,42,,,,,,54
+Q846905,single,Han Shu,Book of Han,200,wikidata,0,42,,,,Ban Gu; Ban Zhao,Ban Gu; Ban Zhao,55
+Q860633,single,Tausend strahlende Sonnen,A Thousand Splendid Suns,2007,wikidata,2000,42,,,,Khaled Hosseini,Khaled Hosseini,26
+Q1213902,single,Die Kinder des Kapitän Grant,In Search of the Castaways,1864,wikidata,1800,41,,,,Jules Verne,Jules Verne,74
+Q125469,single,Ruhnama,Ruhnama,2001,wikidata,2000,41,,,,Saparmyrat Nyýazow,Saparmurat Niyazov,27
+Q129493,single,Legenda aurea,Golden Legend,1298,wikidata,500,41,,,,Jacobus de Voragine,Jacobus de Voragine,27
+Q212495,single,Die Dreigroschenoper,The Threepenny Opera,1928,wikidata,1900,41,,,,Bertolt Brecht; Elisabeth Hauptmann,Bertolt Brecht; Elisabeth Hauptmann,42
+Q216383,single,Nevi’im,Nevi'im,,,,41,,,Q83367,,,
+Q238693,single,Historia Regum Britanniae,The History of the Kings of Britain,1136,wikidata,500,41,,,,Geoffrey von Monmouth,Geoffrey of Monmouth,28
+Q310756,single,Al-Kutub as-sitta,Al-Kutub al-Sittah,,,,41,,,,,,
+Q335315,single,Quo Vadis,Quo Vadis,1896,wikidata,1800,41,,,,Henryk Sienkiewicz,Henryk Sienkiewicz,75
+Q393018,single,"Ich, der Robot","I, Robot",1950,wikidata,1950,41,,,,Isaac Asimov,Isaac Asimov,49
+Q465360,single,Ein Porträt des Künstlers als junger Mann,A Portrait of the Artist as a Young Man,1918,wikidata,1900,41,,,,James Joyce,James Joyce,43
+Q471894,single,Siddur,siddur,860,missing,500,41,,,,,,29
+Q550599,single,Natya Shastra,Natya Shastra,,,,41,,,,Bharata Muni,Bharata Muni,
+Q612688,single,Der ewige Quell,The Fountainhead,1943,wikidata,1900,41,,,,Ayn Rand,Ayn Rand,44
+Q645882,single,Pyramidentexte,Pyramid Texts,1894,wikidata,1800,41,,,,,,76
+Q664162,single,Periplus Maris Erythraei,Periplus of the Erythraean Sea,100,wikidata,0,41,,,,Arrian,Arrian,56
+Q682733,single,Das Schloss,The Castle,1926,wikidata,1900,41,,,,Franz Kafka,Franz Kafka,45
+Q726382,single,Die Traumdeutung,The Interpretation of Dreams,1900,wikidata,1900,41,,,,Sigmund Freud,Sigmund Freud,46
+Q747720,single,Frühlings- und Herbstannalen,Spring and Autumn Annals,-480,missing,0,41,,,,Konfuzius,Confucius,57
+Q751348,single,Naokos Lächeln,Norwegian Wood,1987,wikidata,1950,41,,,,Haruki Murakami,Haruki Murakami,50
+Q75840,single,Der stille Don,And Quiet Flows the Don,1928,wikidata,1900,41,,,,Michail Alexandrowitsch Scholochow,Mikhail Sholokhov,47
+Q820862,single,Tod eines Handlungsreisenden,Death of a Salesman,1949,wikidata,1900,41,,,,Arthur Miller,Arthur Miller,48
+Q83799,single,Wir,We,1924,wikidata,1900,41,,,,Jewgeni Iwanowitsch Samjatin,Yevgeny Zamyatin,49
+Q849701,single,Jenseits von Eden,East of Eden,1952,wikidata,1950,41,,,,John Steinbeck,John Steinbeck,51
+Q898808,single,Der Hirte des Hermas,The Shepherd of Hermas,150,missing,0,41,,,,Hermas,Hermas,58
+Q907568,single,Der scharlachrote Buchstabe,The Scarlet Letter,1850,wikidata,1800,41,,,,Nathaniel Hawthorne,Nathaniel Hawthorne,77
+Q939074,single,Gesta Danorum,Gesta Danorum,1300,wikidata,500,41,,,,Saxo Grammaticus,Saxo Grammaticus,30
+Q1125903,single,Der Mythos des Sisyphos,The Myth of Sisyphus,1942,wikidata,1900,40,,,,Albert Camus,Albert Camus,50
+Q1155892,single,Ab urbe condita,History of Rome,10,wikidata,0,40,,,,Titus Livius,Titus Livius,59
+Q137869,single,Germinal,Germinal,1885,wikidata,1800,40,,,,Émile Zola,Émile Zola,78
+Q144569,single,Die Hauptmannstochter,The Captain's Daughter,1836,wikidata,1800,40,,,,Alexander Sergejewitsch Puschkin,Alexander Pushkin,79
+Q1539509,single,Der Unsichtbare,The Invisible Man,1897,wikidata,1800,40,,,,H. G. Wells,H. G. Wells,80
+Q1564644,series,Foundation-Zyklus,Foundation series,1951,missing,1950,40,7,,,Isaac Asimov,Isaac Asimov,6
+Q213841,series,Eine Reihe betrüblicher Ereignisse,A Series of Unfortunate Events,1999,wrong,1950,40,13,,,Daniel Handler,Daniel Handler,7
+Q217835,single,Landnahmebuch,Landnámabók,1200,wikidata,500,40,,,,Ari Þorgilsson,Ari Þorgilsson,31
+Q223880,single,Emma,Emma,1815,wikidata,1800,40,,,,Jane Austen,Jane Austen,81
+Q29424,single,Väter und Söhne,Fathers and Sons,1862,wikidata,1800,40,,,,Iwan Sergejewitsch Turgenew,Ivan Turgenev,82
+Q333179,single,Überredung,Persuasion,1817,wikidata,1800,40,,,,Jane Austen,Jane Austen,83
+Q374098,single,Atlas wirft die Welt ab,Atlas Shrugged,1957,wikidata,1950,40,,,,Ayn Rand,Ayn Rand,52
+Q501514,single,Percy Jackson – Diebe im Olymp,The Lightning Thief,2005,wikidata,2000,40,,Q213167,,Rick Riordan,Rick Riordan,28
+Q53592,single,Von der Erde zum Mond,From the Earth to the Moon,1865,wikidata,1800,40,,,,Jules Verne,Jules Verne,84
+Q7239605,series,Predator Cities,Mortal Engines Quartet,2001,wikidata,2000,40,4,,,Philip Reeve,Philip Reeve,3
+Q75561,single,Katechismus der Katholischen Kirche,Catechism of the Catholic Church,1994,wikidata,1950,40,,,,,,53
+Q757010,single,Brief des Jeremia,Letter of Jeremiah,,,,40,,,Q1845,,,
+Q826428,single,Die Stadt der Blinden,Blindness,1995,wikidata,1950,40,,,,José Saramago,José Saramago,54
+Q828296,single,Der Tod in Venedig,Death in Venice,1912,wikidata,1900,40,,,,Thomas Mann,Thomas Mann,51
+Q829934,single,Was vom Tage übrigblieb,The Remains of the Day,1989,wikidata,1950,40,,,,Kazuo Ishiguro,Kazuo Ishiguro,55
+Q837140,single,Die Tribute von Panem – Gefährliche Liebe,Catching Fire,2009,wikidata,2000,40,,Q11679,,Suzanne Collins,Suzanne Collins,29
+Q842106,single,Endstation Sehnsucht,A Streetcar Named Desire,1947,wikidata,1900,40,,,,Tennessee Williams,Tennessee Williams,52
+Q864653,single,Amschaspand,Amesha Spenta,,,,40,,,,,,
+Q9702,single,Satanische Bibel,The Satanic Bible,1969,wikidata,1950,40,,,,Anton Szandor LaVey,Anton LaVey,56
+Q1044767,single,Metamorphosen,The Golden Ass,101,wikidata,0,39,,,,Apuleius,Apuleius,60
+Q129240,series,His Dark Materials,His Dark Materials,1995,wikidata,1950,39,3,,,Philip Pullman,Philip Pullman,8
+Q1317839,single,Martin Eden,Martin Eden,1909,wikidata,1900,39,,,,Jack London,Jack London,53
+Q157360,single,Der Ritt nach Narnia,The Horse and His Boy,1954,wikidata,1950,39,,Q483412,,C. S. Lewis,C. S. Lewis,57
+Q177359,single,Alexiade,Alexiad,1148,wikidata,500,39,,,,Anna Komnena,Anna Komnene,32
+Q300646,single,Verteidigung der Rechte der Frau,A Vindication of the Rights of Woman,1792,wikidata,1500,39,,,,Mary Wollstonecraft,Mary Wollstonecraft,23
+Q3107329,single,Per Anhalter durch die Galaxis,The Hitchhiker's Guide to the Galaxy,1979,wikidata,1950,39,,Q25169,,Douglas Adams,Douglas Adams,58
+Q313030,single,The History of the Decline and Fall of the Roman Empire,The History of the Decline and Fall of the Roman Empire,1776,wikidata,1500,39,,,,Edward Gibbon,Edward Gibbon,24
+Q331656,single,Die Reise auf der Morgenröte,The Voyage of the Dawn Treader,1952,wikidata,1950,39,,Q483412,,C. S. Lewis,C. S. Lewis,59
+Q331669,single,Der silberne Sessel,The Silver Chair,1953,wikidata,1950,39,,Q483412,,C. S. Lewis,C. S. Lewis,60
+Q371884,single,Timaios,Timaeus,-360,wikidata,0,39,,,,Platon,Plato,61
+Q381756,single,Der Tod auf dem Nil,Death on the Nile,1937,wikidata,1900,39,,,,Agatha Christie,Agatha Christie,54
+Q384635,single,Tagebuch einer Kammerzofe,The Diary of a Chambermaid,1900,wikidata,1900,39,,,,Octave Mirbeau,Octave Mirbeau,55
+Q431927,single,Sturm der Schwerter,A Storm of Swords,2000,wikidata,2000,39,,Q45875,,George R. R. Martin,George R. R. Martin,30
+Q4509219,single,Dantes Inferno,Inferno,1304,wikidata,500,39,,,Q40185,Dante Alighieri,Dante Alighieri,
+Q48922,single,Der rasende Roland,Orlando Furioso,1516,wikidata,1500,39,,,,Ludovico Ariosto,Ludovico Ariosto,25
+Q591623,single,Der stumme Frühling,Silent Spring,1962,wikidata,1950,39,,,,Rachel Carson,Rachel Carson,61
+Q605249,single,Träumen Androiden von elektrischen Schafen?,Do Androids Dream of Electric Sheep?,1968,wikidata,1950,39,,,,Philip K. Dick,Philip K. Dick,62
+Q642211,single,Rosenroman,Le Roman de la Rose,1300,wikidata,500,39,,,,Guillaume de Lorris; Jean de Meung,Guillaume de Lorris; Jean de Meun,33
+Q6507,single,Finnegans Wake,Finnegans Wake,1939,wikidata,1900,39,,,,James Joyce,James Joyce,56
+Q661541,single,Historia ecclesiastica gentis Anglorum,Ecclesiastical History of the English People,720,wikidata,500,39,,,,Beda Venerabilis,Bede,34
+Q749783,single,Das Orakel vom Berge,The Man in the High Castle,1962,wikidata,1950,39,,,,Philip K. Dick,Philip K. Dick,63
+Q774233,single,Reise ans Ende der Nacht,Journey to the End of the Night,1932,wikidata,1900,39,,,,Louis-Ferdinand Céline,Louis-Ferdinand Céline,57
+Q834321,single,Man’yōshū,Man'yōshū,759,wikidata,500,39,,,,,,35
+Q849308,single,Species Plantarum,Species Plantarum,1753,missing,1500,39,,,,Carl von Linné,Carl Linnaeus,26
+Q863534,single,Walden,Walden,1854,wikidata,1800,39,,,,Henry David Thoreau,Henry David Thoreau,85
+Q936276,single,Der Wind in den Weiden,The Wind in the Willows,1908,wikidata,1900,39,,,,Kenneth Grahame,Kenneth Grahame,58
+Q1050556,single,Al-Muwatta',al-Muwaṭṭaʼ,,,,38,,,Q310756,Mālik ibn Anas,Malik ibn Anas,
+Q1059358,single,Rubáiyát of Omar Khayyám,Rubáiyát of Omar Khayyám,1100,wikidata,500,38,,,,Omar Khayyām,Omar Khayyám,36
+Q1132408,single,"Der Oberst hat niemand, der ihm schreibt",No One Writes to the Colonel,1961,wikidata,1950,38,,,,Gabriel García Márquez,Gabriel García Márquez,64
+Q1161171,single,Aufzeichnungen aus einem Totenhaus,The House of the Dead,1862,wikidata,1800,38,,,,Fjodor Michailowitsch Dostojewski,Fyodor Dostoyevsky,86
+Q119709,single,Das Sein und das Nichts,Being and Nothingness,1943,wikidata,1900,38,,,,Jean-Paul Sartre,Jean-Paul Sartre,59
+Q1250822,single,Taras Bulba,Taras Bulba,1835,wikidata,1800,38,,,,Nikolai Wassiljewitsch Gogol,Nikolai Gogol,87
+Q1259616,single,Muqaddimah,Muqaddimah,1377,missing,500,38,,,,Ibn Chaldūn,Ibn Khaldun,37
+Q1764445,single,Krähenfest,A Feast for Crows,2005,wikidata,2000,38,,Q45875,,George R. R. Martin,George R. R. Martin,31
+Q213167,series,Percy Jackson,Percy Jackson & the Olympians,2005,wikidata,2000,38,7,,,Rick Riordan,Rick Riordan,4
+Q215806,single,Heimskringla,Heimskringla,1225,wikidata,500,38,,,,Snorri Sturluson,Snorri Sturluson,38
+Q247318,single,Chroniken der Drei Reiche,Records of the Three Kingdoms,280,wikidata,0,38,,,,Chen Shou,Chen Shou,62
+Q268211,single,The Pilgrim’s Progress,The Pilgrim’s Progress,1678,wikidata,1500,38,,,,John Bunyan,John Bunyan,27
+Q28306,single,Ein Tanz mit Drachen,A Dance with Dragons,2011,wikidata,2000,38,,Q45875,,George R. R. Martin,George R. R. Martin,32
+Q372941,single,Confessiones,Confessions,,,,38,,,,Augustinus von Hippo,Augustine of Hippo,
+Q428114,single,Germania,Germania,98,wikidata,0,38,,,,Tacitus,Tacitus,63
+Q478016,single,Die Fahrt zum Leuchtturm,To the Lighthouse,1927,wikidata,1900,38,,,,Virginia Woolf,Virginia Woolf,60
+Q555862,single,Phaidros,Phaedrus,-370,wikidata,0,38,,,,Platon,Plato,64
+Q579744,single,Kafka am Strand,Kafka on the Shore,2002,wikidata,2000,38,,,,Haruki Murakami,Haruki Murakami,33
+Q623394,single,Carrie,Carrie,1974,wikidata,1950,38,,,,Stephen King,Stephen King,65
+Q658288,single,Der Ekel,Nausea,1938,wikidata,1900,38,,,,Jean-Paul Sartre,Jean-Paul Sartre,61
+Q670350,single,Nachfolge Christi,The Imitation of Christ,1418,wikidata,500,38,,,,Thomas von Kempen,Thomas à Kempis,39
+Q752584,single,Mrs. Dalloway,Mrs Dalloway,1925,wikidata,1900,38,,,,Virginia Woolf,Virginia Woolf,62
+Q822290,series,Gargantua und Pantagruel,Gargantua and Pantagruel,1532,wikidata,1500,38,5,,,François Rabelais,François Rabelais,1
+Q842337,single,Parallelbiographien,Parallel Lives,110,wikidata,0,38,,,,Plutarch,Plutarch,65
+Q898795,single,Die Kameliendame,The Lady of the Camellias,1848,wikidata,1800,38,,,,Alexandre Dumas der Jüngere,Alexandre Dumas fils,88
+Q1137494,single,König Salomos Schatzkammer,King Solomon's Mines,1885,wikidata,1800,37,,,,H. Rider Haggard,H. Rider Haggard,89
+Q1345004,single,Hundeherz,The Heart of a Dog,1987,wikidata,1950,37,,,,Michail Bulgakow,Mikhail Bulgakov,66
+Q135515,single,Schall und Wahn,The Sound and the Fury,1929,wikidata,1900,37,,,,William Faulkner,William Faulkner,63
+Q1369122,single,Zabur,Zabur,,,,37,,,,,,
+Q146866,single,Auferstehung,Resurrection,1899,wikidata,1800,37,,,,Lew Nikolajewitsch Tolstoi,Leo Tolstoy,90
+Q25169,series,Per Anhalter durch die Galaxis-Pentalogie,The Hitchhiker's Guide to the Galaxy,1979,wikidata,1950,37,5,,,Douglas Adams; Eoin Colfer,Douglas Adams; Eoin Colfer,9
+Q265954,single,Schlachthof 5 oder Der Kinderkreuzzug,Slaughterhouse-Five,1969,wikidata,1950,37,,,,Kurt Vonnegut,Kurt Vonnegut,67
+Q267634,single,Kriton,Crito,-400,wikidata,0,37,,,,Platon,Plato,66
+Q279022,single,Arm und Reich,"Guns, Germs, and Steel",1997,wikidata,1950,37,,,,Jared Diamond,Jared Diamond,68
+Q289130,single,Der letzte Kampf,The Last Battle,1956,wikidata,1950,37,,Q483412,,C. S. Lewis,C. S. Lewis,69
+Q402673,single,Der Mantel,The Overcoat,1842,wikidata,1800,37,,,,Nikolai Wassiljewitsch Gogol,Nikolai Gogol,91
+Q463108,single,Die unendliche Geschichte,The Neverending Story,1979,wikidata,1950,37,,,,Michael Ende,Michael Ende,70
+Q470464,single,Rot ist mein Name,My Name Is Red,1998,wikidata,1950,37,,,,Orhan Pamuk,Orhan Pamuk,71
+Q470937,single,Shining,The Shining,1977,wikidata,1950,37,,,,Stephen King,Stephen King,72
+Q60867,single,Philippusevangelium,Gospel of Philip,300,wikidata,0,37,,,,,,67
+Q612836,single,Jahrmarkt der Eitelkeit,Vanity Fair,1848,wikidata,1800,37,,,,William Makepeace Thackeray,William Makepeace Thackeray,92
+Q648889,single,Euthyphron,Euthyphro,-400,wikidata,0,37,,,,Platon,Plato,68
+Q674439,single,Georgica,Georgics,-37,wikidata,0,37,,,,Vergil,Virgil,69
+Q731224,single,Discours de la méthode,Discourse on the Method,1637,wikidata,1500,37,,,,René Descartes,René Descartes,28
+Q753535,single,Jin Ping Mei,Jin Ping Mei,1610,wikidata,1500,37,,,,Lanling Xiaoxiao Sheng,Lanling Xiaoxiao Sheng,29
+Q756715,single,Sir Gawain and the Green Knight,Sir Gawain and the Green Knight,1301,wikidata,500,37,,,,Pearl-Dichter,Pearl poet,40
+Q770895,single,Lazarillo de Tormes,Lazarillo de Tormes,1554,wikidata,1500,37,,,,,,30
+Q817383,single,Bibliotheke des Apollodor,Bibliotheca,1,wikidata,0,37,,,,Pseudo-Apollodor,Pseudo-Apollodorus,70
+Q861212,single,Lotos-Sutra,Lotus Sutra,100,missing,0,37,,,,,,71
+Q869725,single,Der Prinz und der Bettelknabe,The Prince and the Pauper,1881,wikidata,1800,37,,,,Mark Twain,Mark Twain,93
+Q1140295,single,Die Straße,The Road,2006,wikidata,2000,36,,,,Cormac McCarthy,Cormac McCarthy,34
+Q11861,single,Die Prinzessin auf der Erbse,The Princess and the Pea,1835,wikidata,1800,36,,,,Hans Christian Andersen,Hans Christian Andersen,94
+Q208971,series,1Q84,1Q84,2009,wikidata,2000,36,3,,,Haruki Murakami,Haruki Murakami,5
+Q459303,single,Das Parfum,Perfume,1985,wikidata,1950,36,,,,Patrick Süskind,Patrick Süskind,73
+Q469690,single,Mansfield Park,Mansfield Park,1814,wikidata,1800,36,,,,Jane Austen,Jane Austen,95
+Q583705,single,La Celestina,La Celestina,1500,wikidata,1500,36,,,,Fernando de Rojas,Fernando de Rojas,31
+Q622634,single,Fünf Wochen im Ballon,Cinq Semaines en ballon,1863,wikidata,1800,36,,,,Jules Verne,Jules Verne,96
+Q662550,single,Shakespeares Sonette,Shakespeare's sonnets,1609,wikidata,1500,36,,,,William Shakespeare,William Shakespeare,32
+Q762206,single,Das verräterische Herz,The Tell-Tale Heart,1843,wikidata,1800,36,,,,Edgar Allan Poe,Edgar Allan Poe,97
+Q837934,single,Blumen für Algernon,Flowers for Algernon,1959,wikidata,1950,36,,,,Daniel Keyes,Daniel Keyes,74
+Q860577,single,Demian,Demian,1919,wikidata,1900,36,,,,Hermann Hesse,Hermann Hesse,64
+Q861986,single,De rerum natura,De rerum natura,-100,wikidata,0,36,,,,Lukrez,Lucretius,72
+Q899334,single,Die Blechtrommel,The Tin Drum,1959,wikidata,1950,36,,,,Günter Grass,Günter Grass,75
+Q11848,single,Der Wolf und die sieben jungen Geißlein,The Wolf and the Seven Young Goats,1812,wikidata,1800,35,,,,Jacob Grimm; Wilhelm Grimm,Jacob Grimm; Wilhelm Grimm,98
+Q190126,single,Vom Gesellschaftsvertrag oder Prinzipien des Staatsrechtes,The Social Contract,1762,wikidata,1500,35,,,,Jean-Jacques Rousseau,Jean-Jacques Rousseau,33
+Q230150,single,4. Buch Esra,2 Esdras,100,missing,0,35,,,,,,73
+Q430428,single,Hou Hanshu,Book of the Later Han,440,wikidata,0,35,,,,Fan Ye; Sima Biao,Fan Ye; Sima Biao,74
+Q459667,single,Der Doppelmord in der Rue Morgue,The Murders in the Rue Morgue,1841,wikidata,1800,35,,,,Edgar Allan Poe,Edgar Allan Poe,99
+Q579794,single,Jenseits von Gut und Böse,Beyond Good and Evil,1886,wikidata,1800,35,,,,Friedrich Nietzsche,Friedrich Nietzsche,100
+Q746253,single,Menon,Meno,-385,missing,0,35,,,,Platon,Plato,75
+Q862758,single,Buch der Riten,Book of Rites,-200,missing,0,35,,,,,,76
+Q875313,single,Buch der Urkunden,Book of Documents,-500,missing,0,35,,,,Konfuzius,Confucius,77
+Q913599,single,Emile oder über die Erziehung,"Emile, or On Education",1762,wikidata,1500,35,,,,Jean-Jacques Rousseau,Jean-Jacques Rousseau,34
+Q2342159,single,Rich Dad Poor Dad,Rich Dad Poor Dad,1997,wikidata,1950,34,,,,Robert Kiyosaki; Sharon Lechter,Robert Kiyosaki; Sharon Lechter,76
+Q373536,single,Die Möwe Jonathan,Jonathan Livingston Seagull,1970,wikidata,1950,34,,,,Richard Bach,Richard Bach,77
+Q923593,single,Taketori Monogatari,The Tale of the Bamboo Cutter,1000,wikidata,500,34,,,,,,41
+Q169632,single,Die Mutter,Mat',1907,wikidata,1900,33,,,,Maxim Gorki,Maxim Gorky,65
+Q264241,single,Gorgias,Gorgias,-380,missing,0,33,,,,Platon,Plato,78
+Q460583,single,Die Pickwickier,The Pickwick Papers,1836,wikidata,1800,33,,,,Charles Dickens,Charles Dickens,101
+Q465395,single,Der schwarze Kater,The Black Cat,1843,wikidata,1800,33,,,,Edgar Allan Poe,Edgar Allan Poe,102
+Q514727,single,Vom Geist der Gesetze,The Spirit of the Laws,1748,wikidata,1500,33,,,,"Charles de Secondat, Baron de Montesquieu",Montesquieu,35
+Q727408,single,Lord Jim,Lord Jim,1900,wikidata,1900,33,,,,Joseph Conrad,Joseph Conrad,66
+Q861527,single,Ecce homo,Ecce Homo,1888,wikidata,1800,33,,,,Friedrich Nietzsche,Friedrich Nietzsche,103
+Q1061693,single,Die fröhliche Wissenschaft,Gay Science,1882,wikidata,1800,32,,,,Friedrich Nietzsche,Friedrich Nietzsche,104
+Q1328064,single,Froschmäusekrieg,Batrachomyomachia,-600,wikidata,0,32,,,,Pseudo-Homeros; Homer,Pseudo-Homer; Homer,79
+Q739529,single,Argonautica,Argonautica,,,,32,,,,Apollonios von Rhodos,Apollonius of Rhodes,
+Q862816,single,"Ethica, ordine geometrico demonstrata",Ethics,1677,wikidata,1500,30,,,,Baruch de Spinoza,Benedictus de Spinoza,36
