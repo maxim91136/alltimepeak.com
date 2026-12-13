@@ -839,3 +839,33 @@ Result H1.3: physics 9,429 persons (18 left out), 1,200 ranked; mathematics 13,3
 4. *Century* = the century of that year. Script `scripts/hist_year.py`, run after the scores and before the page.
 5. Rejected: century of birth (puts the work of the young into a century in which they were children: Einstein, 21 in 1900); the middle of life (moves the long-lived later although their work was early). Named limits: a broad concept named after a person carries the date of the concept, not always of the person's own paper; what Wikidata does not date falls back to point 3.
 6. *Checked for wrong attributions* (H1.8 point 7): the first ten of every list shown by default. Lists opened further with "show more" or "show all" are shown as computed and say that ranks below ten are unchecked.
+
+# Questions (/questions/): Q1.0 · approved 2026-12-13 (Steve: go), fixed before computing
+
+Which question stood furthest ahead of all other questions in its window? Same idea as the other areas (lead over the rest of its own time), applied to questions people put in writing.
+
+## Q1. What can and cannot be measured
+- Most questions are spoken (at the table, at work, at home) and recorded nowhere. They are the largest part and a **named gap**. The guess "What's for dinner?" stays a guess; it is never shown as a result.
+- What open data record are three separate windows. Each is shown on its own and **never added up** across windows: books, AI chats, web search. They count different people, years and kinds of writing.
+
+## Q2. Window A: books (Google Books Ngram, corpora `en-2019` and `de-2019`, 1800–2019)
+- Licence: Ngram data may be used freely with credit to the Google Books Ngram Viewer and a link.
+- A question = a **whole sentence** of one to three words ending in "?": n-grams `_START_ w ?`, `_START_ w1 w2 ?`, `_START_ w1 w2 w3 ?` (the corpus stops at five tokens, so longer questions such as "What time is it?" cannot be counted as whole sentences; named limit).
+- Candidates (one wildcard per query, as the viewer allows): (1) `_START_ * ?`, top 10; (2) for each fixed question word W, `_START_ W * ?`, top 10; (3) for the 5 most frequent two-word questions of each W, `_START_ W X * ?`, top 10. Question words EN: What, How, Who, Where, When, Why, Which, Is, Are, Do, Does, Did, Can, Will, Shall, Have. DE: Was, Wie, Wer, Wo, Wann, Warum, Welche, Ist, Bist, Sind, Hast, Hat, Kann, Kannst, Willst, Gibt. Sentence-initial capital as printed; case variants are not merged.
+- Epochs: 1800–1849, 1850–1899, 1900–1949, 1950–1999, 2000–2019. Per epoch the candidate search runs again on that epoch.
+- Value = mean yearly relative frequency in the epoch (smoothing 0). Lead = value of first / value of second (shown as "×"). Ties within 1 % are shown as ties.
+- Books are mostly fiction and dialogue written by authors, not speech. Named skew.
+
+## Q3. Window B: AI chats (WildChat-1M, Allen Institute for AI, ODC-BY, April 2023 – April 2024)
+- First user message of each conversation, in English and in German (dataset language field).
+- A question = message of at most 12 words that ends with "?" or starts with a question word of Q2. Lower case, outer spaces and trailing punctuation removed, inner spaces collapsed.
+- Value = number of **distinct users** (field `hashed_ip`) who asked it, so one person repeating a prompt counts once. Lead = first / second.
+- Messages flagged toxic are left out. Users of a free chatbot demo are not the world (named skew: mostly English, technical users, one service).
+
+## Q4. Window C: web search (Google Trends, worldwide, 2004 – data date)
+- Trends gives no ranking of all searches, only relative interest (0–100) for terms one names. So it is a **cross-check**, not a ranking: the leaders of windows A and B (top 3 each, as search phrases in lower case) plus the hypothesis "what to eat" (DE "was essen") are compared per language. Window A means its epoch 2000–2019 (the one that overlaps Trends). Only candidates of at least two words (a single word such as "why" is not a question in a search box), question mark dropped. Trends compares at most five terms at once, so the hypothesis is the anchor in every query and the others are scaled to it; the strongest term is shown as 100. Mean of the monthly values. Credit: "Data source: Google Trends".
+- Closed estimates of absolute search volume (SEO tools) are not used.
+
+## Q5. Refresh and display
+- Refreshed once a year with a new data date; changes need a new Q version.
+- Page DE + EN; every number with source and data date; the gap (spoken questions) named at the top.
