@@ -114,7 +114,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.do
  if(!bc)bc=Q.b[lang]?lang:'en';if(!cc)cc=Object.keys(Q.c).find(k=>NAME2[k]===lang)||'English';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
- $('m').innerHTML=`<section class="hero wrap"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p>
+ $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div>
  <div class="gap"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div>
  <div class="wins">${t.w.map((w,i)=>`<a href="${w[2]}"><span class="n">${i+1}</span><b>${w[0]}</b><span>${w[1]}</span></a>`).join('')}</div></section>
  <section class="wrap" id="welt"><h2>${t.wH}</h2><p class="lead">${fill(t.wL,{m:Q.cmin})}</p>${world()}</section>
