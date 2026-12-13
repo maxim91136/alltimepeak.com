@@ -16,22 +16,27 @@ class Questions(unittest.TestCase):
     def test_rule_fixed_before_computing(self):
         r = rd("RULES.md")
         self.assertIn("# Questions (/questions/): Q1.0", r)
+        self.assertIn("## Q1.1", r)
         self.assertIn("never added up", r)
         self.assertIn("named gap", r)
 
     def test_results_exist_per_window(self):
         b = rows("questions_books_q1.csv")
+        langs = ("en", "de", "fr", "es", "it", "ru", "iw")   # Q1.1: seven corpora, Chinese is a named gap
         self.assertEqual({(x["lang"], x["epoch"]) for x in b if x["rank"] == "1"},
-                         {(l, e) for l in ("en", "de") for e in ("1800", "1850", "1900", "1950", "2000")})
+                         {(l, e) for l in langs for e in ("1800", "1850", "1900", "1950", "2000")})
         for x in b:
-            self.assertTrue(x["question"].startswith("_START_ ") is False and x["question"].endswith("?"), x)
+            self.assertTrue(x["question"].endswith("?") and "_START_" not in x["question"], x)
         c = rows("questions_chats_q1.csv")
-        self.assertEqual({x["lang"] for x in c}, {"en", "de"})
-        for lang in ("en", "de"):
+        for lang in {x["lang"] for x in c}:
             u = [int(x["users"]) for x in c if x["lang"] == lang]
             self.assertEqual(u, sorted(u, reverse=True))
+            top = [x for x in c if x["lang"] == lang and x["rank"] == "1"][0]
+            self.assertEqual(top["shown"] == "yes", int(top["users"]) >= 30, lang)   # threshold Q1.1
         s = rows("questions_search_q1.csv")
-        self.assertTrue(any(x["origin"] == "h" for x in s))   # the hypothesis is cross-checked, not shown as a result
+        self.assertEqual(len(s), 54)
+        self.assertEqual(len({x["lang"] for x in s}), 9)
+        self.assertTrue(any(x["ambiguous"] == "yes" for x in s))
 
     def test_page_names_gap_sources_and_no_sum(self):
         js = rd("site", "questions", "q.js")

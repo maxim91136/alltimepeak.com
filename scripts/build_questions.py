@@ -1,4 +1,4 @@
-"""AllTimePeak.com /questions/ (rules Q1.0, RULES.md section Questions): builds site/questions/index.html, q-data.js and q.js
+"""AllTimePeak.com /questions/ (rules Q1.0 and Q1.1, RULES.md section Questions): builds site/questions/index.html, q-data.js and q.js
 from results/questions_books_q1.csv, questions_chats_q1.csv and questions_search_q1.csv. Three windows, each on its own, never
 added up; the spoken questions are the named gap. No inline script (lab CSP).
 Usage: python3 scripts/build_questions.py (after questions_chats.py; books and search come from the Ngram Viewer and Google Trends, see RULES Q2, Q4)"""
@@ -23,18 +23,23 @@ def data():
             books.setdefault(r["lang"], {}).setdefault(r["epoch"], []).append([r["question"], float(r["per_million"])])
     for lang in books:
         assert set(books[lang]) == set(EPOCHS), (lang, books[lang].keys())
-    chats = {}
+    chats, below = {}, []
     for r in rd("questions_chats_q1"):
+        if r["shown"] != "yes":
+            if r["rank"] == "1":
+                below.append([r["lang"], int(r["users"])])
+            continue
         c = chats.setdefault(r["lang"], {"top": [], "q": int(r["questions_total"]), "u": int(r["users_total"])})
         if int(r["rank"]) <= TOP_CHATS:
             c["top"].append([r["question"], int(r["users"])])
-    search = {}
+    below.sort(key=lambda x: (-x[1], x[0]))
+    terms = []
     for r in rd("questions_search_q1"):
-        s = search.setdefault(r["lang"], {"terms": [], "from": r["from"], "to": r["to"]})
-        s["terms"].append([r["term"], float(r["mean_interest"]), r["origin"]])
-    for s in search.values():
-        s["terms"].sort(key=lambda t: -t[1])
-    return {"b": books, "e": {k: [int(k), v] for k, v in EPOCH_END.items()}, "c": chats, "s": search}
+        terms.append([r["lang"], r["term"], float(r["mean"]), r["ambiguous"] == "yes", json.loads(r["yearly"])])
+    terms.sort(key=lambda t: -t[2])
+    years = list(range(2004, 2004 + len(terms[0][4])))
+    return {"b": books, "e": {k: [int(k), v] for k, v in EPOCH_END.items()}, "c": chats, "cb": below, "cmin": 30,
+            "s": {"t": terms, "y": years, "to": rd("questions_search_q1")[0]["to"]}}
 
 
 CSS = r"""
@@ -84,6 +89,7 @@ ol.qb li.f .t span:first-child{color:var(--gold)}
 li.f .st i{background:var(--goldf)}
 .list{max-width:760px;margin:0 auto;background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:14px 22px}
 .list ol.qb li{display:grid;grid-template-columns:2em minmax(0,1fr);gap:8px;align-items:center;padding:9px 0}.list ol.qb .r{font:700 14px var(--mono);color:var(--mute)}
+.sk{font:600 12px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:6px 0 4px;text-align:center}
 .note{color:var(--mute);font-size:14px;margin:12px auto 0;max-width:760px;text-align:center}
 .how{max-width:760px;margin:0 auto}.how li{margin:0 0 10px}
 footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}footer a{margin:0 8px}footer p{max-width:760px;margin:10px auto}
@@ -91,6 +97,20 @@ footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}fo
 @media (max-width:640px){nav.area a{padding:7px 9px;font-size:13px}.brand span{display:none}.wins{gap:8px}.wins a{padding:12px 10px}.wins b{font-size:15px}.wins span{font-size:12px}.lead2{grid-template-columns:1fr}.ep{padding:12px 10px 8px}.ep h3{font-size:19px}ol.qb .t{font-size:13.5px}
  .gap{grid-template-columns:1fr;text-align:center}.gap .q{grid-row:auto}.list{padding:10px 14px}}
 @media (max-width:480px){header .wrap{gap:6px;padding:0 10px}nav.area{margin-left:2px;gap:0}nav.area a{padding:7px 6px!important;font-size:12.5px!important}.tb{padding:7px 8px;font-size:12px}.brand svg{width:26px}}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 auto 18px;max-width:900px}
+.chips button{border:1px solid var(--line);background:var(--surf);padding:8px 13px;border-radius:999px;font:600 14px/1 var(--sans)}.chips button[aria-pressed=true]{background:var(--gold);color:var(--on);border-color:var(--gold)}
+.world{max-width:900px;margin:0 auto;background:var(--surf);border:1px solid var(--line);border-radius:22px;padding:8px 20px}
+.wr{display:grid;grid-template-columns:1.1fr 1.2fr 1.618fr 1fr;gap:10px;padding:10px 0;border-top:1px solid var(--line);align-items:center;font-size:15px}
+.wr.h{border-top:0;font:600 12px var(--sans);letter-spacing:.08em;color:var(--mute);text-transform:uppercase}.wr .ln{font-weight:600}.wr b{font-weight:700}.wr b.g{color:var(--gold)}.mu{color:var(--mute);font-size:13px}
+.few{max-width:760px;margin:14px auto 0;color:var(--mute);font-size:14px;text-align:center}.few p{margin:6px 0}.fl{display:flex;flex-wrap:wrap;justify-content:center;gap:6px}
+.fl span{background:var(--surf);border:1px solid var(--line);border-radius:999px;padding:4px 10px}.fl i{font-style:normal;font-family:var(--mono);color:var(--ink)}
+.h3{font:800 26px/1.1 var(--disp);text-align:center;margin:34px 0 4px}
+.chart{width:100%;max-width:1000px;display:block;margin:0 auto;overflow:visible}.chart .ax{stroke:var(--line)}.chart .gr{stroke:var(--line);stroke-dasharray:2 5}.chart .gt{fill:var(--mute);font:600 11px var(--mono)}.chart .nm{font:700 15px var(--sans)}
+.two{display:grid;grid-template-columns:1.618fr 1fr;gap:12px;max-width:1000px;margin:24px auto 0}.two .list{max-width:none;margin:0;align-self:start}
+.list ol.qb:not(.rk) li{grid-template-columns:minmax(0,1fr)}.list small{color:var(--mute);font-weight:400}li.am .t span:first-child{color:var(--mute)}li.am .st i{background:repeating-linear-gradient(45deg,var(--line) 0 4px,transparent 4px 8px)}
+.sk{font:600 12px/1.4 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--mute);margin:6px 0 4px;text-align:center}
+@media (max-width:640px){.wr{grid-template-columns:1fr 1fr;gap:2px 10px;font-size:14px}.wr.h{display:none}.wr .ln{grid-column:1/-1;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mute)}
+ .wr span[data-k]:before{content:attr(data-k) ": ";display:block;font:600 11px var(--sans);letter-spacing:.06em;color:var(--mute)}.wr span:nth-child(4){grid-column:1/-1}.two{grid-template-columns:1fr}.world{padding:4px 14px}}
 """
 
 HTML = """<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -111,82 +131,119 @@ const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({
 let lang='de',theme='dark',bc=null,cc=null;
 try{const q=new URLSearchParams(location.search).get('lang');if(q==='de'||q==='en')localStorage.setItem('atp-lang',q);lang=localStorage.getItem('atp-lang')||((navigator.language||'de').slice(0,2)==='de'?'de':'en');theme=localStorage.getItem('atp-theme')||'dark'}catch(e){}
 if(lang!=='de'&&lang!=='en')lang='en';
+// language names: book corpora and search by code, chats by the dataset's English name
+const LN={en:['Englisch','English'],de:['Deutsch','German'],fr:['Französisch','French'],es:['Spanisch','Spanish'],it:['Italienisch','Italian'],ru:['Russisch','Russian'],iw:['Hebräisch','Hebrew'],pt:['Portugiesisch','Portuguese'],hi:['Hindi','Hindi'],ar:['Arabisch','Arabic'],id:['Indonesisch','Indonesian'],ja:['Japanisch','Japanese'],zh:['Chinesisch','Chinese']};
+const NAME2={English:'en',German:'de',French:'fr',Spanish:'es',Italian:'it',Russian:'ru',Hebrew:'iw',Portuguese:'pt',Hindi:'hi',Arabic:'ar',Indonesian:'id',Japanese:'ja',Chinese:'zh'};
+const XDE={Tswana:'Setswana',Sotho:'Sesotho',Persian:'Persisch',Korean:'Koreanisch',Ukrainian:'Ukrainisch',Macedonian:'Mazedonisch',Somali:'Somali',Vietnamese:'Vietnamesisch',Polish:'Polnisch',Czech:'Tschechisch',Turkish:'Türkisch',Dutch:'Niederländisch',Swedish:'Schwedisch',Romanian:'Rumänisch',Hungarian:'Ungarisch',Finnish:'Finnisch',Danish:'Dänisch',Belarusian:'Belarussisch',Basque:'Baskisch',Greek:'Griechisch',Bulgarian:'Bulgarisch',Serbian:'Serbisch',Croatian:'Kroatisch',Slovak:'Slowakisch',Slovenian:'Slowenisch',Latin:'Latein',Welsh:'Walisisch',Afrikaans:'Afrikaans',Esperanto:'Esperanto',Bokmal:'Norwegisch',Tagalog:'Tagalog',Thai:'Thailändisch',Malay:'Malaiisch',Kazakh:'Kasachisch',Uzbek:'Usbekisch'};
+const ln=c=>LN[c]?LN[c][lang==='de'?0:1]:c,lnName=n=>NAME2[n]?ln(NAME2[n]):(lang==='de'&&XDE[n]?XDE[n]:n);
 const T={de:{
  ti:'AllTimePeak.com – Welche Frage stand vorn? Fragen in Büchern, KI-Chats und Suche',
  sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',imp:'Impressum',dat:'Datenschutz',
- kick:'FRAGEN · DREI FENSTER',h1:'Welche Frage stand vorn?',
- sub:'Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Gemessen wird, was Menschen aufgeschrieben haben, in drei Fenstern. Jedes steht für sich, nichts wird zusammengezählt.',
+ kick:'FRAGEN · DREI FENSTER · VIELE SPRACHEN',h1:'Welche Frage stand vorn?',
+ sub:'Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Gemessen wird, was Menschen aufgeschrieben haben: in Büchern aus sieben Sprachen, in Chats mit einer KI und in der weltweiten Suche. Jedes Fenster steht für sich, nichts wird zusammengezählt.',
  gapB:'Die größte Lücke: das Gesprochene',gapP:'Die meisten Fragen fallen am Küchentisch, im Büro, im Bett und werden nirgends gespeichert. Ob „Was gibt’s zu essen?“ dort vorn liegt, kann niemand messen. Darum steht es hier nicht als Ergebnis.',
- w:[['Bücher','1800 bis 2019','#buecher'],['KI-Chats','2023 bis 2024','#chats'],['Websuche','2004 bis heute','#suche']],
+ w:[['Bücher','7 Sprachen · 1800 bis 2019','#buecher'],['KI-Chats','68 Sprachen · 2023 bis 2024','#chats'],['Websuche','9 Sprachen · 2004 bis heute','#suche']],
+ wH:'Weltübersicht',wL:'Je Sprache die führende Frage in Büchern (2000 bis 2019), die erste Frage an die KI (ab {m} Nutzern) und das stärkste eindeutige Fragewort in der Suche (mehrdeutige Wörter wie „was“ oder „como“ ausgenommen).',wB:'Bücher',wC:'KI-Chat',wS:'Suche',none:'–',few:'zu wenig Daten',
+ sumB:'„Warum?“ führt 2000 bis 2019 in {k} von {n} Sprachen.',
  bH:'Bücher',bL:'Ganze Fragesätze aus ein bis drei Wörtern, je Epoche neu gesucht. Bücher sind meist Romane: Das ist Dialog, den Autoren schreiben, nicht Sprache von der Straße.',
- en:'Englische Bücher',de:'Deutsche Bücher',chEn:'Englisch',chDe:'Deutsch',
- lead:'Vorn {a} bis {b}',ahead:'Vorsprung auf Platz 2',streak:'Vorn in {k} von {n} Epochen seit 1800.',before:'Davor vorn: {q} ({a} bis {b}).',bN:'Werte: Vorkommen je Million Wortfolgen gleicher Länge, Schnitt der Jahre. „Is there objection?“ stammt aus gedruckten Parlamentsprotokollen, auch das sind Bücher im Korpus.',
- cH:'KI-Chats',cL:'Die erste Frage, mit der Menschen ein Gespräch mit einem Chatbot beginnen. Gezählt werden verschiedene Nutzer, nicht Nachrichten.',
- cK:'Erste Frage an die Maschine',users:'{n} Nutzer',small:'Auf Deutsch ist die Menge klein: {n} Nutzer mit einer kurzen Frage. Das Ergebnis ist darum wacklig.',
+ lead:'Vorn {a} bis {b}',ahead:'Vorsprung auf Platz 2',streak:'Vorn in {k} von {n} Epochen seit 1800.',before:'Davor vorn: {q}.',
+ bN:'Werte: Vorkommen je Million Wortfolgen gleicher Länge, Schnitt der Jahre.',bNen:' „Is there objection?“ stammt aus gedruckten Parlamentsprotokollen, auch das sind Bücher im Korpus.',bNes:' Spanische Fragen beginnen mit „¿“, darum höchstens zwei Wörter.',
+ cH:'KI-Chats',cL:'Die erste Frage, mit der Menschen ein Gespräch mit einem Chatbot beginnen, in jeder Sprache gleich gezählt: Nachricht mit Fragezeichen am Ende, jeder Nutzer nur einmal.',
+ cK:'Erste Frage an die Maschine',users:'{n} Nutzer',
  cTot:'{q} verschiedene Fragen von {u} Nutzern. WildChat, April 2023 bis April 2024.',
- sH:'Websuche',sL:'Google zeigt keine Rangliste aller Suchen, nur das relative Interesse an Begriffen, die man vorgibt. Darum ist die Suche hier eine Gegenprobe: die Spitzenfragen aus Büchern und Chats und die Vermutung „Essen“ im direkten Vergleich.',
- sK:'Gegenprobe in der Suche',sN:'Relatives Interesse, Schnitt der Monate {a} bis {b}, weltweit. Der stärkste Begriff = 100. Google vergleicht höchstens fünf Begriffe auf einmal, darum steht die Vermutung in jeder Abfrage als Anker.',hyp:'Vermutung',fromB:'aus Büchern',fromC:'aus Chats',sNone:'Die Gegenprobe in der Websuche folgt.',
+ cMin:'Mindestgrenze: Eine Sprache wird nur gezeigt, wenn ihre führende Frage von mindestens {m} verschiedenen Nutzern kam. Darunter, mit der Zahl der Nutzer der führenden Frage:',
+ sH:'Websuche weltweit',sL:'Welches Fragewort steckt in den meisten Suchen der Welt? 54 Fragewörter aus neun Sprachen, verkettet über einen gemeinsamen Anker, Google Trends weltweit, 2004 bis heute.',
+ sK:'In den meisten Suchen',sAh:'Vorsprung auf Platz 2',sAmb:'mehrdeutig',sAmbT:'Grau: Wörter, die in ihrer Sprache auch etwas anderes heißen (wie = so wie, como = als). Sie zählen mit, können aber nicht Spitzenreiter sein.',
+ sTH:'Verlauf der fünf stärksten',sTL:'Jahresschnitt, stärkstes Wort im Schnitt aller Jahre = 100.',sLH:'Stärkstes eindeutiges Fragewort je Sprache',
+ sN:'Relatives Interesse bei Google, weltweit, Schnitt der Monate 2004 bis {to}, stärkstes Wort = 100. Google vergleicht höchstens fünf Begriffe auf einmal; „why“ steht in jeder Abfrage und verbindet alle. „<1“ heißt: zu selten für einen Wert.',
  howH:'So wird gemessen',how:[
  '<b>Vorsprung.</b> Wie bei Sport und Geschichte zählt der Abstand zum Rest der eigenen Zeit: der Wert der ersten Frage geteilt durch den der zweiten. Es gibt keine Liste über alle Zeiten.',
  '<b>Drei Fenster, nie addiert.</b> Bücher, Chats und Suche zählen verschiedene Menschen, Jahre und Arten zu schreiben. Jedes Fenster steht für sich.',
- '<b>Bücher.</b> Google Books Ngram, Korpus 2019. Eine Frage ist ein ganzer Satz aus ein bis drei Wörtern mit Fragezeichen. Längere Sätze wie „Wie spät ist es?“ sind im Korpus nicht als ganzer Satz zählbar (er endet bei fünf Bausteinen). Gesucht wird mit festen Fragewörtern, je Epoche neu. Wert: Anteil an allen Wortfolgen gleicher Länge, Schnitt der Jahre, je Million.',
- '<b>KI-Chats.</b> WildChat-1M (Allen Institute for AI): rund 838.000 echte Gespräche mit einem frei zugänglichen Chatbot. Gezählt wird die erste Nachricht, wenn sie eine Frage aus höchstens 12 Wörtern ist, und jeder Nutzer nur einmal.',
- '<b>Websuche.</b> Google Trends liefert nur relative Werte von 0 bis 100 für vorgegebene Begriffe. Geschlossene Schätzungen von Suchvolumen aus SEO-Werkzeugen werden nicht verwendet.',
- '<b>Regeln vorher.</b> Alles wurde vor dem Zählen festgelegt (RULES Q1.0, 13.12.2026). Auffrischung einmal im Jahr.'],
- limH:'Was das nicht zeigt',lim:['Das Gesprochene. Es ist der größte Teil aller Fragen und wird nirgends gespeichert.','Bücher sind gedruckte Sprache, vor allem Romane, und überwiegend aus Europa und Nordamerika.','Die Chat-Daten stammen von einem einzigen Dienst und vor allem von technisch interessierten Menschen. Sie sind nicht die Welt.','Suchmaschinen zeigen, was Menschen Maschinen fragen, nicht was sie Menschen fragen. Ein Suchbegriff wie „why not“ trifft auch Titel von Liedern oder Filmen.','Ein Ergebnis ist ein Modell, kein Beweis.'],
- src:'Daten: Google Books Ngram Viewer (frei nutzbar mit Quellenangabe, books.google.com/ngrams), WildChat-1M (Allen Institute for AI, ODC-BY), Data source: Google Trends. Abruf 13.12.2026. Regeln: RULES Q1.0.'},
+ '<b>Bücher.</b> Google Books Ngram, Korpus 2019, in Englisch, Deutsch, Französisch, Spanisch, Italienisch, Russisch und Hebräisch. Eine Frage ist ein ganzer Satz aus ein bis drei Wörtern mit Fragezeichen; längere Sätze sind als ganzer Satz nicht zählbar (der Korpus endet bei fünf Bausteinen). Gesucht wird mit acht festen Fragewörtern je Sprache und einem offenen Platzhalter für Ein-Wort-Fragen, je Epoche neu; einzelne Buchstaben und Zahlen vor dem Fragezeichen sind Seiten- oder Abkürzungszeichen und fallen weg. Chinesisch ist eine Lücke: Der Korpus kennt dort kein Satzende-Fragezeichen.',
+ '<b>KI-Chats.</b> WildChat-1M (Allen Institute for AI): rund 838.000 echte Gespräche mit einem frei zugänglichen Chatbot, 68 Sprachen. Gezählt wird die erste Nachricht, wenn sie mit einem Fragezeichen endet und höchstens 12 Wörter hat (40 Zeichen in Sprachen ohne Leerzeichen), jeder Nutzer nur einmal.',
+ '<b>Websuche.</b> Google Trends zählt jede Suche, die das Fragewort enthält, und liefert nur relative Werte. Alle Abfragen enthalten „why“ als Anker; jedes Wort wird über das Verhältnis der Anker-Mittelwerte auf eine Skala gebracht. Geschlossene Schätzungen aus SEO-Werkzeugen werden nicht verwendet.',
+ '<b>Regeln vorher.</b> Alles wurde vor dem Zählen festgelegt (RULES Q1.0 und Q1.1, 13.12.2026). Auffrischung einmal im Jahr.'],
+ limH:'Was das nicht zeigt',lim:['Das Gesprochene. Es ist der größte Teil aller Fragen und wird nirgends gespeichert.','Bücher sind gedruckte Sprache, vor allem Romane, und überwiegend aus Europa und Nordamerika. Chinesische Bücher fehlen.','Die Chat-Daten stammen von einem einzigen Dienst, vor allem auf Englisch und Chinesisch und von technisch interessierten Menschen. Sie sind nicht die Welt.','Die Suche zeigt Google. In China ist Google gesperrt, in Russland und Südkorea sind andere Suchmaschinen groß. Fragewörter haben oft eine zweite Bedeutung; Google zählt jede Suche mit dem Wort.','Ein Ergebnis ist ein Modell, kein Beweis.'],
+ src:'Daten: Google Books Ngram Viewer (frei nutzbar mit Quellenangabe, books.google.com/ngrams), WildChat-1M (Allen Institute for AI, ODC-BY), Data source: Google Trends. Abruf 13.12.2026. Regeln: RULES Q1.0, Q1.1.'},
  en:{
  ti:'AllTimePeak.com – Which question stood ahead? Questions in books, AI chats and search',
  sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',imp:'Legal notice',dat:'Privacy',
- kick:'QUESTIONS · THREE WINDOWS',h1:'Which question stood ahead?',
- sub:'Which question pulled furthest ahead of all others in its time? What is measured is what people wrote down, in three windows. Each stands on its own; nothing is added up.',
+ kick:'QUESTIONS · THREE WINDOWS · MANY LANGUAGES',h1:'Which question stood ahead?',
+ sub:'Which question pulled furthest ahead of all others in its time? What is measured is what people wrote down: in books in seven languages, in chats with an AI and in worldwide search. Each window stands on its own; nothing is added up.',
  gapB:'The biggest gap: the spoken word',gapP:'Most questions are asked at the table, at work, at home, and are stored nowhere. Whether “What’s for dinner?” leads there, nobody can measure. So it does not appear here as a result.',
- w:[['Books','1800 to 2019','#buecher'],['AI chats','2023 to 2024','#chats'],['Web search','2004 to today','#suche']],
+ w:[['Books','7 languages · 1800 to 2019','#buecher'],['AI chats','68 languages · 2023 to 2024','#chats'],['Web search','9 languages · 2004 to today','#suche']],
+ wH:'World overview',wL:'Per language: the leading question in books (2000 to 2019), the first question to the AI (from {m} users) and the strongest unambiguous question word in search (words with a second meaning, such as German „was“ or Portuguese „como“, left out).',wB:'Books',wC:'AI chat',wS:'Search',none:'–',few:'too few data',
+ sumB:'“Why?” leads in {k} of {n} languages, 2000 to 2019.',
  bH:'Books',bL:'Whole question sentences of one to three words, searched again for every epoch. Books are mostly novels: this is dialogue written by authors, not speech from the street.',
- en:'English books',de:'German books',chEn:'English',chDe:'German',
- lead:'Ahead {a} to {b}',ahead:'lead over number 2',streak:'Ahead in {k} of {n} epochs since 1800.',before:'Ahead before: {q} ({a} to {b}).',bN:'Values: occurrences per million word sequences of the same length, mean of the years. “Is there objection?” comes from printed parliamentary records, which are books in the corpus too.',
- cH:'AI chats',cL:'The first question people open a conversation with a chatbot with. Distinct users are counted, not messages.',
- cK:'First question to the machine',users:'{n} users',small:'In German the sample is small: {n} users with a short question. The result is shaky.',
+ lead:'Ahead {a} to {b}',ahead:'lead over number 2',streak:'Ahead in {k} of {n} epochs since 1800.',before:'Ahead before: {q}.',
+ bN:'Values: occurrences per million word sequences of the same length, mean of the years.',bNen:' “Is there objection?” comes from printed parliamentary records, which are books in the corpus too.',bNes:' Spanish questions open with “¿”, so at most two words.',
+ cH:'AI chats',cL:'The first question people open a chatbot conversation with, counted the same way in every language: a message ending in a question mark, each user once.',
+ cK:'First question to the machine',users:'{n} users',
  cTot:'{q} distinct questions from {u} users. WildChat, April 2023 to April 2024.',
- sH:'Web search',sL:'Google shows no ranking of all searches, only the relative interest in terms one names. So search is a cross-check here: the leading questions from books and chats and the hypothesis “food” side by side.',
- sK:'Cross-check in search',sN:'Relative interest, mean of the months {a} to {b}, worldwide. Strongest term = 100. Google compares at most five terms at once, so the hypothesis is the anchor in every query.',hyp:'hypothesis',fromB:'from books',fromC:'from chats',sNone:'The cross-check in web search follows.',
+ cMin:'Threshold: a language is shown only if its leading question came from at least {m} distinct users. Below it, with the number of users of the leading question:',
+ sH:'Worldwide web search',sL:'Which question word is in the most searches in the world? 54 question words from nine languages, chained through one common anchor, Google Trends worldwide, 2004 to today.',
+ sK:'In the most searches',sAh:'lead over number 2',sAmb:'ambiguous',sAmbT:'Grey: words that also mean something else in their language (wie = like, como = as). They are counted but cannot lead.',
+ sTH:'The five strongest over time',sTL:'Yearly mean, strongest word over all years = 100.',sLH:'Strongest unambiguous word per language',
+ sN:'Relative interest on Google, worldwide, mean of the months 2004 to {to}, strongest word = 100. Google compares at most five terms at once; “why” is in every query and links them all. “<1” means too rare for a value.',
  howH:'How it is measured',how:[
  '<b>Lead.</b> As in sport and history, what counts is the distance to the rest of its own time: the value of the first question divided by that of the second. There is no all-time list.',
  '<b>Three windows, never added.</b> Books, chats and search count different people, years and kinds of writing. Each window stands on its own.',
- '<b>Books.</b> Google Books Ngram, 2019 corpus. A question is a whole sentence of one to three words ending in a question mark. Longer sentences such as “What time is it?” cannot be counted as whole sentences (the corpus stops at five tokens). The search uses fixed question words, again for every epoch. Value: share of all word sequences of the same length, mean of the years, per million.',
- '<b>AI chats.</b> WildChat-1M (Allen Institute for AI): about 838,000 real conversations with a freely available chatbot. The first message counts if it is a question of at most 12 words, and each user only once.',
- '<b>Web search.</b> Google Trends gives only relative values from 0 to 100 for named terms. Closed estimates of search volume from SEO tools are not used.',
- '<b>Rules first.</b> Everything was fixed before counting (RULES Q1.0, 13 Dec 2026). Refreshed once a year.'],
- limH:'What this does not show',lim:['The spoken word. It is most of all questions and is stored nowhere.','Books are printed language, mostly novels, and mostly from Europe and North America.','The chat data come from a single service and mostly from technically minded people. They are not the world.','Search engines show what people ask machines, not what they ask each other. A term such as “why not” also matches titles of songs or films.','A result is a model, not a proof.'],
- src:'Data: Google Books Ngram Viewer (free to use with credit, books.google.com/ngrams), WildChat-1M (Allen Institute for AI, ODC-BY), Data source: Google Trends. Retrieved 13 Dec 2026. Rules: RULES Q1.0.'}};
+ '<b>Books.</b> Google Books Ngram, 2019 corpus, in English, German, French, Spanish, Italian, Russian and Hebrew. A question is a whole sentence of one to three words ending in a question mark; longer sentences cannot be counted whole (the corpus stops at five tokens). Eight fixed question words per language plus an open slot for one-word questions, again for every epoch; single letters and numbers before the question mark are page or abbreviation marks and are dropped. Chinese is a gap: that corpus has no sentence-final question mark.',
+ '<b>AI chats.</b> WildChat-1M (Allen Institute for AI): about 838,000 real conversations with a freely available chatbot, 68 languages. The first message counts if it ends in a question mark and has at most 12 words (40 characters in languages without spaces), each user once.',
+ '<b>Web search.</b> Google Trends counts every search containing the question word and gives only relative values. Every query holds “why” as anchor; each word is put on one scale by the ratio of the anchor’s means. Closed estimates from SEO tools are not used.',
+ '<b>Rules first.</b> Everything was fixed before counting (RULES Q1.0 and Q1.1, 13 Dec 2026). Refreshed once a year.'],
+ limH:'What this does not show',lim:['The spoken word. It is most of all questions and is stored nowhere.','Books are printed language, mostly novels, and mostly from Europe and North America. Chinese books are missing.','The chat data come from a single service, mostly in English and Chinese and from technically minded people. They are not the world.','Search means Google. Google is blocked in China; in Russia and South Korea other search engines are large. Question words often have a second meaning; Google counts every search with the word.','A result is a model, not a proof.'],
+ src:'Data: Google Books Ngram Viewer (free to use with credit, books.google.com/ngrams), WildChat-1M (Allen Institute for AI, ODC-BY), Data source: Google Trends. Retrieved 13 Dec 2026. Rules: RULES Q1.0, Q1.1.'}};
 const fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]),num=(x,d)=>{const s=x.toFixed(d);return lang==='de'?s.replace('.',','):s},
  int=n=>n.toLocaleString(lang==='de'?'de-DE':'en-GB'),cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
-const qs=s=>esc(s.replace(/ \?$/,'?'));
-const ratio=(a,b)=>b>0?a/b:0,xr=(a,b)=>{const r=ratio(a,b);return r<1.01?'=':num(r,r<10?1:0)+'×'};
-function bars(list,f,cls){const mx=list[0][1];return `<ol class="qb ${cls||''}">${list.map((r,i)=>`<li class="${i?'':'f'}">${cls==='rk'?`<span class="r">${i+1}</span>`:''}<div><div class="t"><span>${f(r[0])}</span><span>${r.v}</span></div><div class="st"><i style="width:${(100*r[1]/mx).toFixed(1)}%"></i></div></div></li>`).join('')}</ol>`}
-function books(){const t=T[lang],B=Q.b[bc],E=Object.keys(Q.e),le=E[E.length-1],top=B[le][0][0],st=E.filter(e=>B[e][0][0]===top),pre=E.filter(e=>B[e][0][0]!==top);
- const L=E.map(e=>{const l=B[e];return `<div class="ep"><h3>${Q.e[e][0]}–${Q.e[e][1]}</h3><p class="lx">${qs(l[0][0])} · ${xr(l[0][1],l[1][1])}</p>${bars(l.map(r=>Object.assign([r[0],r[1]],{v:num(r[1],2)})),qs)}</div>`}).join('');
- const before=pre.length?' '+fill(t.before,{q:[...new Set(pre.map(e=>qs(B[e][0][0])))].join(', '),a:Q.e[pre[0]][0],b:Q.e[pre[pre.length-1]][1]}):'';
- return `<div class="views">${['en','de'].map(k=>`<button data-bc="${k}" aria-pressed="${bc===k}">${t[k]}</button>`).join('')}</div>
- <div class="lead2"><div class="lc"><p class="k">${fill(t.lead,{a:Q.e[le][0],b:Q.e[le][1]}).toUpperCase()}</p><p class="big">${qs(top)}</p><p>${fill(t.streak,{k:st.length,n:E.length})}${before}</p></div>
- <div class="lc"><p class="x">${xr(B[le][0][1],B[le][1][1])}<small>${t.ahead} (${qs(B[le][1][0])})</small></p></div></div>
- <div class="eps">${L}</div><p class="note">${bc==='en'?t.bN:t.bN.split('. ')[0]+'.'}</p>`}
-function chats(){const t=T[lang],C=Q.c[cc],l=C.top;
- return `<div class="views"><button data-cc="en" aria-pressed="${cc==='en'}">${t.chEn}</button><button data-cc="de" aria-pressed="${cc==='de'}">${t.chDe}</button></div>
- <div class="lead2"><div class="lc"><p class="k">${t.cK.toUpperCase()}</p><p class="big">„${esc(cap(l[0][0]))}“</p><p>${fill(t.users,{n:int(l[0][1])})}</p></div>
+const qs=s=>esc(s);
+const xr=(a,b)=>{const r=b>0?a/b:0;return r<1.01?'=':num(r,r<10?1:0)+'×'};
+const BL=Object.keys(Q.b),EP=Object.keys(Q.e),LE=EP[EP.length-1];
+const isWhy=q=>/^(Why|Warum|Pourquoi|¿Por qué|Perché|Почему|למה|מדוע)\?$/.test(q);
+function bars(list,f,cls,dim){const mx=list[0][1];return `<ol class="qb ${cls||''}">${list.map((r,i)=>`<li class="${i?'':'f'}${dim&&dim(r)?' am':''}">${cls==='rk'?`<span class="r">${i+1}</span>`:''}<div><div class="t"><span>${f(r)}</span><span>${r.v}</span></div><div class="st"><i style="width:${Math.max(.5,100*r[1]/mx).toFixed(1)}%"></i></div></div></li>`).join('')}</ol>`}
+const chips=(k,list,cur,lab)=>`<div class="chips" role="group">${list.map(c=>`<button data-${k}="${c}" aria-pressed="${cur===c}">${lab(c)}</button>`).join('')}</div>`;
+function world(){const t=T[lang],S=Q.s.t,codes=['en','zh','es','pt','fr','de','ru','ar','hi','id','ja','it','iw'];
+ const chat=c=>{const n=Object.keys(Q.c).find(k=>NAME2[k]===c);if(n)return `„${esc(cap(Q.c[n].top[0][0]))}“`;const b=Q.cb.find(x=>NAME2[x[0]]===c);return b?`<span class="mu">${t.few} (${b[1]})</span>`:t.none};
+ const srch=c=>{const l=S.filter(x=>x[0]===c&&!x[3]);return l.length?esc(l[0][1]):t.none};
+ return `<div class="world"><div class="wr h"><span></span><span>${t.wB}</span><span>${t.wC}</span><span>${t.wS}</span></div>${codes.map(c=>`<div class="wr"><span class="ln">${ln(c)}</span><span class="wb" data-k="${t.wB}">${Q.b[c]?`<b class="${isWhy(Q.b[c][LE][0][0])?'g':''}">${qs(Q.b[c][LE][0][0])}</b>`:t.none}</span><span data-k="${t.wC}">${chat(c)}</span><span data-k="${t.wS}">${srch(c)}</span></div>`).join('')}</div>
+ <p class="note">${fill(t.sumB,{k:BL.filter(c=>isWhy(Q.b[c][LE][0][0])).length,n:BL.length})}</p>`}
+function books(){const t=T[lang],B=Q.b[bc],top=B[LE][0][0],st=EP.filter(e=>B[e][0][0]===top),pre=EP.filter(e=>B[e][0][0]!==top);
+ const L=EP.map(e=>{const l=B[e];return `<div class="ep"><h3>${Q.e[e][0]}–${Q.e[e][1]}</h3><p class="lx">${qs(l[0][0])} · ${xr(l[0][1],l[1][1])}</p>${bars(l.map(r=>Object.assign([r[0],r[1]],{v:num(r[1],2)})),r=>qs(r[0]))}</div>`}).join('');
+ const before=pre.length?' '+fill(t.before,{q:[...new Set(pre.map(e=>qs(B[e][0][0])+' ('+Q.e[e][0]+'–'+Q.e[e][1]+')'))].join(', ')}):'';
+ return chips('bc',BL,bc,ln)+`<div class="lead2"><div class="lc"><p class="k">${fill(t.lead,{a:Q.e[LE][0],b:Q.e[LE][1]}).toUpperCase()} · ${ln(bc).toUpperCase()}</p><p class="big">${qs(top)}</p><p>${fill(t.streak,{k:st.length,n:EP.length})}${before}</p></div>
+ <div class="lc"><p class="x">${xr(B[LE][0][1],B[LE][1][1])}<small>${t.ahead} (${qs(B[LE][1][0])})</small></p></div></div>
+ <div class="eps">${L}</div><p class="note">${t.bN}${bc==='en'?t.bNen:''}${bc==='es'?t.bNes:''}</p>`}
+function chats(){const t=T[lang],K=Object.keys(Q.c),C=Q.c[cc],l=C.top;
+ return chips('cc',K,cc,lnName)+`<div class="lead2"><div class="lc"><p class="k">${t.cK.toUpperCase()} · ${lnName(cc).toUpperCase()}</p><p class="big">„${esc(cap(l[0][0]))}“</p><p>${fill(t.users,{n:int(l[0][1])})}</p></div>
  <div class="lc"><p class="x">${xr(l[0][1],l[1][1])}<small>${t.ahead} („${esc(cap(l[1][0]))}“)</small></p></div></div>
- <div class="list">${bars(l.map(r=>Object.assign([r[0],r[1]],{v:int(r[1])})),s=>esc(cap(s)),'rk')}</div>
- <p class="note">${fill(t.cTot,{q:int(C.q),u:int(C.u)})}${l[0][1]<50?' '+fill(t.small,{n:int(C.u)}):''}</p>`}
-function search(){const t=T[lang],S=Q.s[lang]||Q.s.en;if(!S)return `<p class="note">${t.sNone}</p>`;const l=S.terms,mx=l[0][1],o={b:t.fromB,c:t.fromC,h:t.hyp};
- return `<div class="list">${bars(l.map(r=>Object.assign([r[0],100*r[1]/mx],{v:100*r[1]/mx<1?'<1':num(100*r[1]/mx,0)})),s=>{const r=l.find(x=>x[0]===s);return esc(s)+` <small style="color:var(--mute);font-weight:400">· ${o[r[2]]}</small>`},'rk')}</div>
- <p class="note">${fill(t.sN,{a:S.from,b:S.to})}</p>`}
+ <div class="list">${bars(l.map(r=>Object.assign([r[0],r[1]],{v:int(r[1])})),r=>esc(cap(r[0])),'rk')}</div>
+ <p class="note">${fill(t.cTot,{q:int(C.q),u:int(C.u)})}</p>
+ <div class="few"><p>${fill(t.cMin,{m:Q.cmin})}</p><p class="fl">${Q.cb.filter(x=>x[1]>=3).map(x=>`<span>${esc(lnName(x[0]))} <i>${x[1]}</i></span>`).join('')}</p></div>`}
+function chart(){const t=T[lang],S=Q.s.t,Y=Q.s.y,top=S.slice(0,5),mx=Math.max(...S.map(x=>x[2])),W=Math.min(1000,innerWidth-40),H=Math.round(W/1.618),P=36,R=W<600?70:96,B=H-28;
+ const vmax=Math.max(...top.flatMap(x=>x[4]))*1.08,X=i=>P+(W-P-R)*i/(Y.length-1),V=v=>B-(B-12)*v/vmax,cols=['var(--goldf)','var(--youf)','#e98fb3','#7fd1b0','#b9a3f0'];
+ let g='';for(const v of [25,50,75,100,125,150].filter(v=>v*mx/100<vmax))g+=`<line class="gr" x1="${P}" x2="${W-R}" y1="${V(v*mx/100)}" y2="${V(v*mx/100)}"/><text class="gt" x="${P-6}" y="${V(v*mx/100)+4}" text-anchor="end">${v}</text>`;
+ const ends=[];top.forEach((x,k)=>{g+=`<path fill="none" stroke="${cols[k]}" stroke-width="${k?2:3.2}" d="${x[4].map((v,i)=>(i?'L':'M')+X(i).toFixed(1)+' '+V(v).toFixed(1)).join('')}"/>`;ends.push([k,V(x[4][x[4].length-1])])});
+ ends.sort((a,b)=>a[1]-b[1]);for(let i=1;i<ends.length;i++)if(ends[i][1]-ends[i-1][1]<16)ends[i][1]=ends[i-1][1]+16;
+ for(const [k,y] of ends)g+=`<text class="nm" x="${X(Y.length-1)+8}" y="${y+5}" style="fill:${cols[k]}">${esc(top[k][1])}</text>`;
+ for(const [i,y] of Y.entries())if(i===0||i===Y.length-1||y%5===0&&i>2&&i<Y.length-3)g+=`<text class="gt" x="${X(i)}" y="${H-6}" text-anchor="middle">${y}</text>`;
+ return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.sTH)}"><line class="ax" x1="${P}" x2="${W-R}" y1="${B}" y2="${B}"/>${g}</svg>`}
+function search(){const t=T[lang],S=Q.s.t,mx=S[0][2],ok=S.filter(x=>!x[3]),L=ok[0],sec=ok[1];
+ const per=[...new Set(S.map(x=>x[0]))].map(c=>S.find(x=>x[0]===c&&!x[3])||S.find(x=>x[0]===c)).sort((a,b)=>b[2]-a[2]);
+ const v=x=>{const p=100*x[2]/mx;return p<1?'<1':num(p,0)};
+ return `<div class="lead2"><div class="lc"><p class="k">${t.sK.toUpperCase()} · 2004–${Q.s.to}</p><p class="big">${esc(L[1])}</p><p>${ln(L[0])}</p></div>
+ <div class="lc"><p class="x">${xr(L[2],sec[2])}<small>${t.sAh} (${esc(sec[1])})</small></p></div></div>
+ <h3 class="h3">${t.sTH}</h3><p class="lead">${t.sTL}</p>${chart()}
+ <div class="two"><div class="list"><p class="sk">TOP 15 · 54</p>${bars(S.slice(0,15).map(x=>Object.assign([x[1],x[2]],{v:v(x),a:x[3],l:x[0]})),r=>esc(r[0])+` <small>· ${ln(r.l)}${r.a?' · '+t.sAmb:''}</small>`,'rk',r=>r.a)}</div>
+ <div class="list"><p class="sk">${t.sLH}</p>${bars(per.map(x=>Object.assign([x[1],x[2]],{v:v(x),a:x[3],l:x[0]})),r=>`${ln(r.l)}: <b>${esc(r[0])}</b>`,'',r=>r.a)}</div></div>
+ <p class="note">${t.sAmbT} ${fill(t.sN,{to:Q.s.to})}</p>`}
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
- if(!bc)bc=lang;if(!cc)cc=Q.c[lang]&&Q.c[lang].top[0][1]>=50?lang:'en';
+ if(!bc)bc=Q.b[lang]?lang:'en';if(!cc)cc=Object.keys(Q.c).find(k=>NAME2[k]===lang)||'English';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p>
  <div class="gap"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div>
  <div class="wins">${t.w.map((w,i)=>`<a href="${w[2]}"><span class="n">${i+1}</span><b>${w[0]}</b><span>${w[1]}</span></a>`).join('')}</div></section>
+ <section class="wrap" id="welt"><h2>${t.wH}</h2><p class="lead">${fill(t.wL,{m:Q.cmin})}</p>${world()}</section>
  <section class="wrap" id="buecher"><h2>${t.bH}</h2><p class="lead">${t.bL}</p>${books()}</section>
  <section class="wrap" id="chats"><h2>${t.cH}</h2><p class="lead">${t.cL}</p>${chats()}</section>
  <section class="wrap" id="suche"><h2>${t.sH}</h2><p class="lead">${t.sL}</p>${search()}</section>
@@ -195,6 +252,7 @@ document.addEventListener('click',e=>{const b=e.target.closest('[data-bc]');if(b
  const c=e.target.closest('[data-cc]');if(c){cc=c.dataset.cc;const y=scrollY;render();scrollTo(0,y);return}
  const l=e.target.closest('[data-l]');if(l){lang=l.dataset.l;bc=null;cc=null;try{localStorage.setItem('atp-lang',lang)}catch(x){}render();return}
  if(e.target.closest('#th')){theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
+let RZ=0,LW=innerWidth;addEventListener('resize',()=>{clearTimeout(RZ);RZ=setTimeout(()=>{if(Math.abs(innerWidth-LW)>40){LW=innerWidth;const y=scrollY;render();scrollTo(0,y)}},150)});
 render();
 """
 
@@ -214,8 +272,8 @@ def main():
     page = (HTML.replace("__FONTS__", fonts).replace("__CSS__", CSS).replace("__LOGO__", logo).replace("__ROBOTS__", robots)
             .replace("__VD__", h(dj)).replace("__VJ__", h(js)))
     open("site/questions/index.html", "w", encoding="utf-8").write(page)
-    print("questions page:", {k: len(v) for k, v in D["b"].items()}, "epochs;", {k: len(v["top"]) for k, v in D["c"].items()}, "chat questions;",
-          {k: len(v["terms"]) for k, v in D["s"].items()}, "search terms")
+    print("questions page:", len(D["b"]), "book languages;", len(D["c"]), "chat languages shown,", len(D["cb"]), "below threshold;",
+          len(D["s"]["t"]), "search words")
 
 
 if __name__ == "__main__":
