@@ -31,6 +31,10 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-13", "fragen-wort-satz",
+     "Fragen: Wort oder Satz", "Questions: word or sentence",
+     "Der Bereich Fragen zeigt jetzt zwei Sieger je Fenster: das Fragewort und den Fragesatz ab drei Wörtern. In deutschen Büchern führen seit 2000 „Warum?“ und „Was ist passiert?“, an die KI geht zuerst „Who are you?“ (RULES Q1.2).",
+     "The questions area now shows two winners per window: the question word and the question sentence of three words or more. In English books since 2000 “Why?” and “What is it?” lead; the AI is first asked “Who are you?” (RULES Q1.2).", "/questions/"),
     ("2026-12-13", "fragen-welt",
      "Fragen: weltweit", "Questions: worldwide",
      "Der Bereich Fragen zählt jetzt in vielen Sprachen: Bücher in sieben Sprachen seit 1800, KI-Chats in jeder Sprache mit Mindestzahl und die Websuche weltweit in neun Sprachen seit 2004 (RULES Q1.1).",
