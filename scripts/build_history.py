@@ -180,7 +180,11 @@ def data():
 
 from build_economy import CSS as ECO_CSS   # one look for every area
 
-CSS = re.sub(r"\.pic\{.*?\.hero \.pic\{margin-top:-54px\}", "", ECO_CSS, flags=re.S) + r"""
+# same top band as sport and economy (Steve 13.12.: all four areas alike); own picture, summit pinned at the same pixel
+# (x 1565, row 442 of 2400 x 1260) as economy-2400.webp, so the economy rules apply unchanged
+# taller text block than economy: the picture's top edge shows inside the band, so a fade layer (rows 0-200) hides it
+FADE = "linear-gradient(180deg,#070b18,rgba(7,11,24,0)) left 0 bottom calc(590 * var(--iw) / 2400) / 100% calc(200 * var(--iw) / 2400) no-repeat,"
+CSS = ECO_CSS.replace(",url(/img/economy-", "," + FADE + "url(/img/history-").replace(".hero .pic{margin-top:-54px}", ".hero .pic{margin-top:-56px}") + r"""
 .hero{padding:56px 0 6px}.hero .sub{font-size:18px}.fem{max-width:680px;margin:16px auto 4px;padding:12px 16px;border:1px solid var(--line);border-left:4px solid var(--goldf);border-radius:12px;background:var(--surf);color:var(--ink);font-size:15px;line-height:1.55;text-align:left;text-wrap:pretty}.fem b{color:var(--goldf)}
 .views{flex-wrap:wrap;justify-content:center}/* own gold coins per field, drawn by scripts/history_coins.py */.views button img{width:26px;height:26px;vertical-align:middle;margin:-6px 7px -6px -6px}.fco{display:block;margin:0 auto 10px}
 .fx{max-width:760px;margin:18px auto 0;display:grid;grid-template-columns:1fr 1fr;gap:12px}
@@ -362,7 +366,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.ti
  $('th').textContent=theme==='dark'?'☀':'☾';document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=lang==='de'?'Fragen':'Questions';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
  const left=['physics','mathematics','painting'].reduce((a,k)=>a+HIST[k].left,0);
- $('m').innerHTML=`<section class="hero"><div class="wrap" style="text-align:center"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><p class="fem">${fill(t.fem,{p:num(100*HIST[f].c.reduce((a,r)=>a+r[2],0)/HIST[f].c.reduce((a,r)=>a+r[1],0))})}</p>${views()}
+ $('m').innerHTML=`<section class="hero"><div class="wrap" style="text-align:center"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div><p class="fem">${fill(t.fem,{p:num(100*HIST[f].c.reduce((a,r)=>a+r[2],0)/HIST[f].c.reduce((a,r)=>a+r[1],0))})}</p>${views()}
  <div class="fx"><div><h3>${t.mH}</h3><p>${t.m[f]}</p></div><div><h3>${t.nH}</h3><p>${t.n[f]}</p></div></div></div></section>
  <section id="cent"><div class="wrap">${icoH(f,'fco',72)}<h2>${t.cH}: ${t.fn[f]}</h2><p class="lead">${pv===3?fill(t.bL,{w:t.big[f]}):pv?fill(t.pL,{p:t.a[f][pv-1][1]}):t.cL[f]}</p>${f==='breadth'?'':`<div style="text-align:center"><div class="views" role="group">${[t.all,t.a[f][0][1],t.a[f][1][1],t.big[f]].map((x,i)=>`<button data-p="${i}" aria-pressed="${i===pv}">${i&&i<3?t.only+' '+x:x}</button>`).join('')}</div></div>`}<div class="cent">${cents()}</div></div></section>
  <section id="who"><div class="wrap"><details class="fold"><summary><h2>${t.wH}</h2></summary><p class="lead">${t.wL}</p>${who()}</details></div></section>

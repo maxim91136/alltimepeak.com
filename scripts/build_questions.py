@@ -42,6 +42,12 @@ def data():
             "s": {"t": terms, "y": years, "to": rd("questions_search_q1")[0]["to"]}}
 
 
+from build_economy import CSS as _ECO
+# same top band as sport and economy (Steve 13.12.: all four areas alike); own picture, summit pinned at the same pixel
+# (x 1565, row 442 of 2400 x 1260) as economy-2400.webp, so the economy rules apply unchanged
+# the picture's top edge can show inside the band (text block taller than economy): a fade layer (rows 0-200) hides it
+FADE = "linear-gradient(180deg,#070b18,rgba(7,11,24,0)) left 0 bottom calc(590 * var(--iw) / 2400) / 100% calc(200 * var(--iw) / 2400) no-repeat,"
+BAND = re.search(r"/\* one top band.*?\.hero \.pic\{margin-top:-54px\}", _ECO, re.S).group(0).replace(",url(/img/economy-", "," + FADE + "url(/img/questions-")
 CSS = r"""
 :root{--bg:#141c33;--bg2:#1a2440;--surf:#1f2a48;--surf2:#28365c;--line:#36466f;--ink:#f3f5fa;--mute:#bcc6da;--gold:#f2c46d;--goldf:#f2c46d;--you:#8cc8ff;--youf:#8cc8ff;--on:#141c33;--hdr:rgba(20,28,51,.9);
  --disp:"Barlow Condensed","Arial Narrow",sans-serif;--sans:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace;color-scheme:dark}
@@ -240,7 +246,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.do
  if(!bc)bc=Q.b[lang]?lang:'en';if(!cc)cc=Object.keys(Q.c).find(k=>NAME2[k]===lang)||'English';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
- $('m').innerHTML=`<section class="hero wrap"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p>
+ $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div>
  <div class="gap"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div>
  <div class="wins">${t.w.map((w,i)=>`<a href="${w[2]}"><span class="n">${i+1}</span><b>${w[0]}</b><span>${w[1]}</span></a>`).join('')}</div></section>
  <section class="wrap" id="welt"><h2>${t.wH}</h2><p class="lead">${fill(t.wL,{m:Q.cmin})}</p>${world()}</section>
@@ -269,7 +275,7 @@ def main():
     open("site/questions/q.js", "w", encoding="utf-8").write(js)
     h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:10]
     robots = "" if getattr(bs, "LAUNCH", False) else '<meta name="robots" content="noindex, nofollow">\n'
-    page = (HTML.replace("__FONTS__", fonts).replace("__CSS__", CSS).replace("__LOGO__", logo).replace("__ROBOTS__", robots)
+    page = (HTML.replace("__FONTS__", fonts).replace("__CSS__", CSS + BAND).replace("__LOGO__", logo).replace("__ROBOTS__", robots)
             .replace("__VD__", h(dj)).replace("__VJ__", h(js)))
     open("site/questions/index.html", "w", encoding="utf-8").write(page)
     print("questions page:", len(D["b"]), "book languages;", len(D["c"]), "chat languages shown,", len(D["cb"]), "below threshold;",
