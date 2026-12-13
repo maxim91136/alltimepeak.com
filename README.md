@@ -8,7 +8,7 @@ Who pulled furthest away from the rest? AllTimePeak.com measures it with open, d
 - **Economy** (`/economy/`): each country's share of the world economy since 1960, its peak and where it stands today.
 - **History** (`/history/`): physics, mathematics, painting before 1800 and universal minds: the strongest of each century, measured by the traces in open data and only against their own contemporaries.
 
-- **Questions** (`/questions/`): which question stood furthest ahead of all others in its window: whole question sentences in books since 1800 (Google Books Ngram), first questions to an AI chatbot (WildChat-1M) and a cross-check in Google Trends. Each window on its own, never added up; spoken questions are a named gap (rules Q1.x).
+- **Questions** (`/questions/`): which question stood furthest ahead of all others in its window: whole question sentences in books since 1800 (Google Books Ngram), in seven languages, first questions to an AI chatbot in every language (WildChat-1M) and question words in web search worldwide (Google Trends, nine languages). Each window on its own, never added up; spoken questions are a named gap (rules Q1.x).
 
 Every number has a source and a date, every rule is written down before anything is computed, and whatever open data cannot measure fairly stays a named gap. Results are models, not proof.
 

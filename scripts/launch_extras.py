@@ -31,6 +31,10 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-13", "fragen-welt",
+     "Fragen: weltweit", "Questions: worldwide",
+     "Der Bereich Fragen zählt jetzt in vielen Sprachen: Bücher in sieben Sprachen seit 1800, KI-Chats in jeder Sprache mit Mindestzahl und die Websuche weltweit in neun Sprachen seit 2004 (RULES Q1.1).",
+     "The questions area now counts in many languages: books in seven languages since 1800, AI chats in every language with a minimum count and web search worldwide in nine languages since 2004 (RULES Q1.1).", "/questions/"),
     ("2026-12-13", "fragen",
      "Neuer Bereich: Fragen", "New area: Questions",
      "Welche Frage stand in ihrer Zeit am weitesten vorn? Drei Fenster aus offenen Daten, jedes für sich: Bücher seit 1800, KI-Chats und Websuche. Das Gesprochene bleibt eine offene Lücke (RULES Q1.0).",
@@ -208,7 +212,7 @@ def sitemap():
 
 LLMS = """# AllTimePeak.com
 
-> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in four areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, each window on its own; spoken questions are a named gap). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in four areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
 
 ## Pages
 
@@ -216,7 +220,7 @@ LLMS = """# AllTimePeak.com
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
-- [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, first questions in AI chats (WildChat-1M, ODC-BY, distinct users), a cross-check in Google Trends; never added up; spoken questions are a named gap
+- [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 

@@ -1,51 +1,614 @@
-lang,rank,question,users,questions_total,users_total
-en,1,who are you?,210,30288,15695
-en,2,how are you?,73,30288,15695
-en,3,what can you do?,31,30288,15695
-en,4,can you speak chinese,30,30288,15695
-en,5,what is your name,28,30288,15695
-en,6,are you gpt 4,26,30288,15695
-en,7,are you gpt4,23,30288,15695
-en,8,what,22,30288,15695
-en,9,what are you?,22,30288,15695
-en,10,can you translate to arabic,21,30288,15695
-en,11,can you generate images,20,30288,15695
-en,12,hello?,19,30288,15695
-en,13,"hi, who are you?",19,30288,15695
-en,14,are you chat gpt 4,18,30288,15695
-en,15,what version are you,18,30288,15695
-en,16,what is your version,16,30288,15695
-en,17,are you gpt-4?,15,30288,15695
-en,18,what is the meaning of life?,15,30288,15695
-en,19,where mercury concentrated on earth? output all google maps locations links.,15,30288,15695
-en,20,what model are you?,14,30288,15695
-en,21,what is ai,13,30288,15695
-en,22,"hi, how are you?",12,30288,15695
-en,23,what is your knowledge cutoff date?,11,30288,15695
-en,24,who was дьяків сава федорович?,11,30288,15695
-en,25,work?,11,30288,15695
-de,1,kannst du deutsch,10,1153,639
-de,2,sprichst du deutsch?,4,1153,639
-de,3,"hallo, wie geht es dir?",3,1153,639
-de,4,hallo! was ist eine geometrische reihe?,2,1153,639
-de,5,hallo! wie kann ich ihnen helfen?,2,1153,639
-de,6,how are you ?,2,1153,639
-de,7,sollen schüler einen nebenjob haben?,2,1153,639
-de,8,was geht ab?,2,1153,639
-de,9,was ist der sinn des lebens?,2,1153,639
-de,10,wer bist du?,2,1153,639
-de,11,wer ist karin ritter?,2,1153,639
-de,12,what is a negawatt,2,1153,639
-de,13,wie geht es dir?,2,1153,639
-de,14,wie gehts?,2,1153,639
-de,15,"""best performing mutual investment funds thes year ?",1,1153,639
-de,16,-itd and -rm in docker ?,1,1153,639
-de,17,01.11.2023 wer ist karin ritter?,1,1153,639
-de,18,ab welcher jahreszeit lohnt sich ein besuch im botanischen garten berlin?,1,1153,639
-de,19,"ahoi,wer du?",1,1153,639
-de,20,alles gut?,1,1153,639
-de,21,an was glauben ultraorthodoxe juden nach dem tod?,1,1153,639
-de,22,"annst du mir php-code erstellen, der mir ein passwort mit pbkdf2 hasht?",1,1153,639
-de,23,answer werden sie ihre familie vermissen / heimweh bekommen?,1,1153,639
-de,24,"antonino ist sehr erschöpft, weil er die abrechnung machen muss. weshalb?",1,1153,639
-de,25,archicad: wie kann ich bei meinen layouts eine doppelseite anzeigen lassen?,1,1153,639
+lang,rank,question,users,questions_total,users_total,shown
+Russian,1,кто ты?,19,6727,3447,no
+Russian,2,умеешь писать фанфики?,10,6727,3447,no
+Russian,3,какой сейчас год?,9,6727,3447,no
+Russian,4,как тебя зовут?,7,6727,3447,no
+Russian,5,что ты умеешь?,7,6727,3447,no
+Russian,6,как дела?,6,6727,3447,no
+Russian,7,"привет, как дела?",6,6727,3447,no
+Russian,8,ты говоришь на русском?,6,6727,3447,no
+Russian,9,ты говоришь по русски?,6,6727,3447,no
+Russian,10,ты кто?,6,6727,3447,no
+Latin,1,qui es-tu?,2,228,159,no
+Latin,2,what star cluster home to sagittarius a*?,2,228,159,no
+Latin,3,who is rixia mao?,2,228,159,no
+Latin,4,"""mamusiu kocham cię"" - is this offensive?",1,228,159,no
+Latin,5,1920*1080 is 1080p?,1,228,159,no
+Latin,6,[response must be written as a short blurb.] what is a galaeci?,1,228,159,no
+Latin,7,"a hypothetical song by 'tom lehrer' on ""metrication"" ?",1,228,159,no
+Latin,8,am i an incel if i'm an autistic virgin?,1,228,159,no
+Latin,9,analytic hierarchy process چیست؟,1,228,159,no
+Latin,10,"are agar-agar, chondroitin sulfate, glycogen, heparine,serotonine,tocopherol,dextrane all polysaccharides?",1,228,159,no
+English,1,who are you?,90,17487,8862,yes
+English,2,how are you?,28,17487,8862,yes
+English,3,hello?,19,17487,8862,yes
+English,4,"hi, who are you?",19,17487,8862,yes
+English,5,are you gpt4?,16,17487,8862,yes
+English,6,what are you?,15,17487,8862,yes
+English,7,what can you do?,15,17487,8862,yes
+English,8,can you speak chinese?,13,17487,8862,yes
+English,9,what is your name?,13,17487,8862,yes
+English,10,are you gpt 4?,12,17487,8862,yes
+Chinese,1,你是谁？,39,6541,3369,yes
+Chinese,2,你是？,14,6541,3369,yes
+Chinese,3,can you speak chinese?,12,6541,3369,yes
+Chinese,4,鲁迅为什么暴打周树人？,9,6541,3369,yes
+Chinese,5,你会说中文吗？,8,6541,3369,yes
+Chinese,6,你好？,8,6541,3369,yes
+Chinese,7,在吗？,8,6541,3369,yes
+Chinese,8,你是gpt几？,7,6541,3369,yes
+Chinese,9,can you speak with me in chinese?,4,6541,3369,yes
+Chinese,10,who are you?,4,6541,3369,yes
+Portuguese,1,fala português?,3,924,397,no
+Portuguese,2,o que é um gato?,3,924,397,no
+Portuguese,3,"oi, tudo bem?",3,924,397,no
+Portuguese,4,ola tudo bem?,3,924,397,no
+Portuguese,5,que dia é hoje?,3,924,397,no
+Portuguese,6,quem é você?,3,924,397,no
+Portuguese,7,oi como vai?,2,924,397,no
+Portuguese,8,oi tudo bem?,2,924,397,no
+Portuguese,9,quais são os canais de televisão em manaus???,2,924,397,no
+Portuguese,10,qual foi a classificação final da série b do brasileirão em 2009???,2,924,397,no
+Tswana,1,are you chatgpt 4?,16,142,170,no
+Tswana,2,what version of chatgpt are you?,10,142,170,no
+Tswana,3,are you chatgpt4？,6,142,170,no
+Tswana,4,which version of chatgpt are you?,4,142,170,no
+Tswana,5,are u chat gpt 4 ?,3,142,170,no
+Tswana,6,are you chatgpt-4？,3,142,170,no
+Tswana,7,gpt4 ?,3,142,170,no
+Tswana,8,ты gpt4?,3,142,170,no
+Tswana,9,are chatgpt 4?,2,142,170,no
+Tswana,10,are u gpt 4?,2,142,170,no
+Sotho,1,hello?,16,28,41,no
+Sotho,2,3096 token limit是什么？,1,28,41,no
+Sotho,3,4096 token limit - it how?,1,28,41,no
+Sotho,4,4096 token limit是什么意思？,1,28,41,no
+Sotho,5,ai2（so4）3·18h2o说明是什么？,1,28,41,no
+Sotho,6,czy mrspherical jest rusofobem?,1,28,41,no
+Sotho,7,haha 7top-l?,1,28,41,no
+Sotho,8,he- + na+ = ?,1,28,41,no
+Sotho,9,hello ça va?,1,28,41,no
+Sotho,10,"hello, can we chat?",1,28,41,no
+Swahili,1,ahoj co je to pekiti tirsia kali?,1,50,37,no
+Swahili,2,akebono was a yokozuna?,1,50,37,no
+Swahili,3,ap pagal ho?,1,50,37,no
+Swahili,4,"are there any slang uses for the japanese word ""fudeoroshi""?",1,50,37,no
+Swahili,5,como quicar em holotúrias?,1,50,37,no
+Swahili,6,connetion?,1,50,37,no
+Swahili,7,do you know the <div> layout-sc-1xcs6mc-0 jqnzvw of twitch ?,1,50,37,no
+Swahili,8,gogogo?,1,50,37,no
+Swahili,9,habari unaweza kuniambia namba 0715875063 imesajiliwa kwa jina gani hapa tanzania?,1,50,37,no
+Swahili,10,"habari, je naweza kutumia king'amuzi kutazama kwa laptop?",1,50,37,no
+Estonian,1,1. koonda sarnased liikmed 1) 3x+4y-5x-2y+11x+5y=?,1,15,14,no
+Estonian,2,"iaas,paas,saas分别是什么？",1,15,14,no
+Estonian,3,kas sa eesti keelest aru saad?,1,15,14,no
+Estonian,4,kas sa eesti keelt oskad?,1,15,14,no
+Estonian,5,"kas sa suudad etteantud teksti ümber sõnastada nii, et sisu jääb samaks?",1,15,14,no
+Estonian,6,kuidas kutsud kilepükse/talvepükse inglise keeles?,1,15,14,no
+Estonian,7,kuidas ma toa soojaks saan?,1,15,14,no
+Estonian,8,kuidas sa ennast tunned?,1,15,14,no
+Estonian,9,kuidas suitsust loobuda?,1,15,14,no
+Estonian,10,mida tehakse doonoriplasmaga?,1,15,14,no
+Yoruba,1,who is emmanuel macron ?,2,37,31,no
+Yoruba,2,#include <stdlib.h> ?,1,37,31,no
+Yoruba,3,are chat gbt4?,1,37,31,no
+Yoruba,4,can you give me api key chatgbt please ?,1,37,31,no
+Yoruba,5,do you know igbo?,1,37,31,no
+Yoruba,6,e7x&bsxtpbc$4ykwzcho5ap^s3vv$4fd#fsvrjazgfwdnn$y5nyhvsss4jzq*bziibff@bzz@ussurqge^glkpgvsv9homq*f%l8ych2zaszdxysdkfauu@pzyzag!jh como de segura es esta contraseña?,1,37,31,no
+Yoruba,7,e7x&bsxtpbc$4ykwzcho5ap^s3vv$4fd#fsvrjazgfwdnn$y5nyhvsss4jzq*bziibff@bzz@ussurqge^glkpgvsv9homq*f%l8ych2zaszdxysdkfauu@pzyzag!jh esta contraseña es segura?,1,37,31,no
+Yoruba,8,how close is nigeria to haiti?,1,37,31,no
+Yoruba,9,"how do you pronounce ""doruidéate""?",1,37,31,no
+Yoruba,10,"how do you pronounce ""goðorð""?",1,37,31,no
+Korean,1,안녕?,12,591,248,no
+Korean,2,work?,3,591,248,no
+Korean,3,안녕 챗봇?,3,591,248,no
+Korean,4,"""as far as""는 어떤 의미로 사용되는가?",1,591,248,no
+Korean,5,"""centos release 6.10""의 취약점이 있는가?",1,591,248,no
+Korean,6,"""https://haxmac.cc""에 대해서 어떻게 생각하나요?",1,591,248,no
+Korean,7,"""libsim.pc.in""은 어떤 파일인가?",1,591,248,no
+Korean,8,"""lxssmanageeruser_10cff4ba""이건 뭘까?",1,591,248,no
+Korean,9,"""msft 5.0""가 뭔가요?",1,591,248,no
+Korean,10,"""ouro kronii ch. hololive-en""에 대해서 아는가?",1,591,248,no
+Bokmal,1,hvor mange geder er der i litauen?,3,32,29,no
+Bokmal,2,are photons angels?,1,32,29,no
+Bokmal,3,can i ask you questions in norwegian?,1,32,29,no
+Bokmal,4,can you make a timecodes for youtube video?,1,32,29,no
+Bokmal,5,egghead island?,1,32,29,no
+Bokmal,6,fork or fingers?,1,32,29,no
+Bokmal,7,forstår du norsk?,1,32,29,no
+Bokmal,8,"hei, jeg erfarer at jeg er konfliktsky! er det heldig for meg?",1,32,29,no
+Bokmal,9,"hva betyr vodka navnet ""koskenkorva"" på norsk?",1,32,29,no
+Bokmal,10,hva er klokka?,1,32,29,no
+Polish,1,mówisz po polsku?,3,350,230,no
+Polish,2,can you speak in polish?,2,350,230,no
+Polish,3,która godzina?,2,350,230,no
+Polish,4,rozumiesz po polsku ?,2,350,230,no
+Polish,5,"""raz sierpem, raz młotem ruską hołotę"" - is this offensive?",1,350,230,no
+Polish,6,1.6 gdi jaką ma regulacje luzu zaworowego ?,1,350,230,no
+Polish,7,"4,64 * 10^22 ile to jest?",1,350,230,no
+Polish,8,adam ?,1,350,230,no
+Polish,9,arka gdynia czy żydzew łódź? kto lepszy?,1,350,230,no
+Polish,10,"blaze jest koprofilem, co robic?",1,350,230,no
+French,1,can you speak french ?,3,1747,1111,no
+French,2,ce quoi une base de données ?,3,1747,1111,no
+French,3,parles-tu français ?,3,1747,1111,no
+French,4,pourquoi dit-on que l'éducation n'est pas neutre ?,3,1747,1111,no
+French,5,qui a découvert l'embouchure du fleuve congo ?,3,1747,1111,no
+French,6,c'est quoi le gyproc?,2,1747,1111,no
+French,7,caractéristiques d'une base de données ?,2,1747,1111,no
+French,8,ce quoi un système ?,2,1747,1111,no
+French,9,c’est quoi un langage de programmation ?,2,1747,1111,no
+French,10,parles tu français ?,2,1747,1111,no
+Swedish,1,voce usa gpt 4?,2,44,32,no
+Swedish,2,can we speak swedish?,1,44,32,no
+Swedish,3,får jag begå skattebrott?,1,44,32,no
+Swedish,4,g5500t的实测待机功耗是多少？,1,44,32,no
+Swedish,5,går det odla jordnötsplantor och få fram jordnötter själv?,1,44,32,no
+Swedish,6,har du info från 2023?,1,44,32,no
+Swedish,7,hej kan du berätta ett skämt?,1,44,32,no
+Swedish,8,hej! vilken version av chatgpt är det som svarar på detta?,1,44,32,no
+Swedish,9,hej! är björn borg ett trendigt märke bland unga?,1,44,32,no
+Swedish,10,how do i solve cve-2018-12127?,1,44,32,no
+Turkish,1,hz. peygamber’in görevleri ile hadisler arasında nasıl bir ilişki kurabiliriz?,2,293,188,no
+Turkish,2,türkçe biliyor musun ?,2,293,188,no
+Turkish,3,"""gerçek"" nedir?",1,293,188,no
+Turkish,4,"""gerçekle temasa gelmek"" bu ifade bilim felsefesinde ne anlama geliyor?",1,293,188,no
+Turkish,5,"""htmx high power tools for html"" hakkında bilgi verir misin?",1,293,188,no
+Turkish,6,"""kardeşimi kızdıracak 20 adet söz"" yazar mısın?",1,293,188,no
+Turkish,7,"""öğrenmenin babası merak, anası tekrardır."" bu sözün anlamı nedir?",1,293,188,no
+Turkish,8,. görev alanları nasıl sınıflandırılmaktadır?,1,293,188,no
+Turkish,9,. rehberlik ve araştırma merkezi görev alanları nasıl sınıflandırılmaktadır?,1,293,188,no
+Turkish,10,1. tıp metinlerinin özellikleri nelerdir ve çevirisinde yaşanabilecek başlıca sorunları kısaca açıklayınız?,1,293,188,no
+Hungarian,1,ile masz lat?,2,258,169,no
+Hungarian,2,létezik isten?,2,258,169,no
+Hungarian,3,tudsz magyarul?,2,258,169,no
+Hungarian,4,a baloldai politikusok milyen keresztény ellenes kijelentéseket tettek az elmúlt néhány évben?,1,258,169,no
+Hungarian,5,a biblia a kánoni zsinat munkájaként jött létre?,1,258,169,no
+Hungarian,6,a biblia köztudottan hamisítvány?,1,258,169,no
+Hungarian,7,a bibliában ki az úr angyala?,1,258,169,no
+Hungarian,8,a bibliában van olyan történet mikor valaki visszatért a pokolból?,1,258,169,no
+Hungarian,9,a bibliában vannak utalások a biológiai evolúcióra?,1,258,169,no
+Hungarian,10,a buddhisták valóban irtották a muszlimokat?,1,258,169,no
+Ukrainian,1,who was дьяків сава федорович?,7,92,65,no
+Ukrainian,2,хто був дьяків сава федорович?,2,92,65,no
+Ukrainian,3,app press что это и можно ли удалить с телеыона?,1,92,65,no
+Ukrainian,4,hi. you spoken no ukrainian?,1,92,65,no
+Ukrainian,5,how current is the information in your database?,1,92,65,no
+Ukrainian,6,what are the fastest monetizing youtube niches?,1,92,65,no
+Ukrainian,7,which languages you understand ?,1,92,65,no
+Ukrainian,8,who was дьяків сава федерович?,1,92,65,no
+Ukrainian,9,who was дьяків сава фелерович!?,1,92,65,no
+Ukrainian,10,"в чому спільність/відмінність ""фашизму"" і ""нацизму""?",1,92,65,no
+Arabic,1,ما هي فوائد التوت الأزرق للجسم؟,2,323,207,no
+Arabic,2,ما هي فوائد النعناع المغلي؟,2,323,207,no
+Arabic,3,من أنت؟,2,323,207,no
+Arabic,4,من انت؟,2,323,207,no
+Arabic,5,هل تستطيع الترجمه ؟,2,323,207,no
+Arabic,6,"""خالد كالأسد."" ما نوع التشبيه في هذه الجملة؟",1,323,207,no
+Arabic,7,8. كيف تصبح خبيرًا في التسويق بالمحتوى في ثلاثون يومًا؟,1,323,207,no
+Arabic,8,are you chat gpt 4 ?,1,323,207,no
+Arabic,9,are you gpt 3 or gpt 4 ?,1,323,207,no
+Arabic,10,are you wreate in pargraph?,1,323,207,no
+German,1,kannst du deutsch?,6,867,463,no
+German,2,sprichst du deutsch?,4,867,463,no
+German,3,"hallo, wie geht es dir?",3,867,463,no
+German,4,hallo! was ist eine geometrische reihe?,2,867,463,no
+German,5,hallo! wie kann ich ihnen helfen?,2,867,463,no
+German,6,how are you ?,2,867,463,no
+German,7,sollen schüler einen nebenjob haben?,2,867,463,no
+German,8,wer bist du?,2,867,463,no
+German,9,wer ist karin ritter?,2,867,463,no
+German,10,wie geht es dir?,2,867,463,no
+Persian,1,سلام خوبی؟,12,335,255,no
+Persian,2,سلام اسمت چیه؟,2,335,255,no
+Persian,3,سلام چطوری؟,2,335,255,no
+Persian,4,ظرفیت مزرعه خاک چیست؟,2,335,255,no
+Persian,5,چرا در گنوم گزینه ضبط صفحه نمایش داده نمی‌شود؟,2,335,255,no
+Persian,6,کاربرد کلید sysrq چیه؟,2,335,255,no
+Persian,7,1000کلمه مهم متون حقوقی ارشد به زبان انگلیسی کدام ها هستند؟,1,335,255,no
+Persian,8,700کلمه مهم متون حقوقی ارشد به زبان انگلیسی کدام ها هستند؟,1,335,255,no
+Persian,9,can i ask you in persian ?,1,335,255,no
+Persian,10,can you mke game in c++?,1,335,255,no
+Spanish,1,hablas español?,17,1241,688,no
+Spanish,2,hola como estas?,7,1241,688,no
+Spanish,3,hola hablas español ?,3,1241,688,no
+Spanish,4,"hola, como estas?",3,1241,688,no
+Spanish,5,puedes crear imagenes?,3,1241,688,no
+Spanish,6,que version eres?,3,1241,688,no
+Spanish,7,como te encuentras el dia de hoy?,2,1241,688,no
+Spanish,8,"hola, quien eres?",2,1241,688,no
+Spanish,9,puedes ayudarme a redactar un artículo científico original?,2,1241,688,no
+Spanish,10,puedes generar imagenes?,2,1241,688,no
+Tagalog,1,gpt 3 ka ba?,2,108,91,no
+Tagalog,2,hanggang kailan ang iyong knolege cutoff?,2,108,91,no
+Tagalog,3,"""pois não"" what does it mean by that?",1,108,91,no
+Tagalog,4,1. source credibility theory tiếng việt là gì?,1,108,91,no
+Tagalog,5,"5n=55, n=?",1,108,91,no
+Tagalog,6,a^(n+m)=a^n*a^m a^(n-m)=?,1,108,91,no
+Tagalog,7,alam mo ba ang bahay na pula sa pilipinas?,1,108,91,no
+Tagalog,8,ang mga liquid cristals ba talagang hindi nahahawakan yun?,1,108,91,no
+Tagalog,9,anong gpt model ka?,1,108,91,no
+Tagalog,10,anong masarap ulamin?,1,108,91,no
+Japanese,1,あなたは誰？,2,193,108,no
+Japanese,2,あなたは誰ですか？,2,193,108,no
+Japanese,3,早く来てね 这句话符合日常用语习惯吗？,2,193,108,no
+Japanese,4,请把下面的日文翻译成中文。sphについてのご評価はいかがですか？,2,193,108,no
+Japanese,5,请把下面的日文翻译成中文。あなたは身長が何センチメートルの女性が好きですか？,2,193,108,no
+Japanese,6,请把下面的日文翻译成中文。あなたは非常に女の子に愛されるタイプの人ですか？,2,193,108,no
+Japanese,7,请把下面的日文翻译成中文。それもいいけどどうせなら立派な方が良くない？,2,193,108,no
+Japanese,8,请把下面的日文翻译成中文。どのくらいの背の高さの女性が好きですか？,2,193,108,no
+Japanese,9,5年後に会計事務所で仕事ある？,1,193,108,no
+Japanese,10,adhdって何？,1,193,108,no
+Malay,1,.ai apa kaitan berpuasa sebagai pengendalian hawa nafsu dengan perbuatan zina?,1,26,16,no
+Malay,2,ada berapa hari dalam 1 tahun?,1,26,16,no
+Malay,3,apa itu bulan?,1,26,16,no
+Malay,4,apa kaitan berpuasa sebagai pengendalian hawa nafsu dengan perbuatan zina?,1,26,16,no
+Malay,5,apakah jenis dan ciri-ciri adalah kata yang bermakna sama?,1,26,16,no
+Malay,6,apakah kmau versi gpt4 ?,1,26,16,no
+Malay,7,apakah sperma punya 5 warna?,1,26,16,no
+Malay,8,bagaimana membuat komponen di angular?,1,26,16,no
+Malay,9,bagaimana prinsip kerja kelarutan senyawa logam alkali tanah?,1,26,16,no
+Malay,10,can you roleplay?,1,26,16,no
+Indonesian,1,bagaimana cara mengirimkan data dari smartphone ke komputer?,3,124,90,no
+Indonesian,2,who is yuntian deng?,3,124,90,no
+Indonesian,3,apa yang dimaksud dengan unsur intrinsik cerpen?,2,124,90,no
+Indonesian,4,apa yang menjadi tujuan hukum ?,2,124,90,no
+Indonesian,5,jelaskan indonesia?,2,124,90,no
+Indonesian,6,kenapa indonesia masih banyak korupsi?,2,124,90,no
+Indonesian,7,sekarang hari apa?,2,124,90,no
+Indonesian,8,"""jelaskan perbandingan pendidikan?"" what does this mean?",1,124,90,no
+Indonesian,9,310 miliar usd berapa rupiah?,1,124,90,no
+Indonesian,10,adakah negara yang menghalalkan narkoba?,1,124,90,no
+Welsh,1,nsfw?,2,33,31,no
+Welsh,2,can u draw?,1,33,31,no
+Welsh,3,co to za strona https://chatgptonline.ai/chat/?,1,33,31,no
+Welsh,4,do you know spicychat.ai?,1,33,31,no
+Welsh,5,do you know the anime aldnoah. zero?,1,33,31,no
+Welsh,6,"hello, chatgpt. why is the sky blue and not purple?",1,33,31,no
+Welsh,7,hi but what genre is moonlight by shiganaikoukousei?,1,33,31,no
+Welsh,8,how can i train my own chatgpt model?,1,33,31,no
+Welsh,9,"how does ""esarhaddon"" means?",1,33,31,no
+Welsh,10,how does asyncio work in pythoin?,1,33,31,no
+Italian,1,parli italiano?,7,643,354,no
+Italian,2,ciao parli italiano?,3,643,354,no
+Italian,3,chi è mattia caneppele?,2,643,354,no
+Italian,4,ciao chi sei?,2,643,354,no
+Italian,5,ciao come va?,2,643,354,no
+Italian,6,funzioni?,2,643,354,no
+Italian,7,parli in italiano?,2,643,354,no
+Italian,8,puoi riscrivere un testo?,2,643,354,no
+Italian,9,quale è la differenza tra norma giuridica e sociale?,2,643,354,no
+Italian,10,"""forma giuridica"" cosa vuol dire?",1,643,354,no
+Shona,1,ce este fainosagul?,1,24,20,no
+Shona,2,chi è joel jota?,1,24,20,no
+Shona,3,ga-ep45-ds3 (rev. 1.0) и gtx 660 ti совместимы ли?,1,24,20,no
+Shona,4,how much is 16.0 khz in hz?,1,24,20,no
+Shona,5,"ilia chavchavadze ""is that a man?!"", what is the message in it?",1,24,20,no
+Shona,6,"in jujutsu kaisen, do sorcerers get paid?",1,24,20,no
+Shona,7,"in jujutsu kaisen, who is the youngest jujutsu sorcerer?",1,24,20,no
+Shona,8,lições que ayanokoji kiyotaka nos ensina ?,1,24,20,no
+Shona,9,qu'est-ce que la bar mitsva ?,1,24,20,no
+Shona,10,what ara lambda cdm ?,1,24,20,no
+Slovak,1,kto si?,2,18,18,no
+Slovak,2,ahoj co sa stalo v roku 2023?,1,18,18,no
+Slovak,3,ahoj! ako prat frote uteraky aby neboli po vyprani tvrde?,1,18,18,no
+Slovak,4,"ahoj, existuje boh?",1,18,18,no
+Slovak,5,"ahoj, hovoríš po slovensky?",1,18,18,no
+Slovak,6,"ahoj, môžeš mi poradiť?",1,18,18,no
+Slovak,7,diferencia entre labelencoder y onehotencoder?,1,18,18,no
+Slovak,8,do you speak slovak?,1,18,18,no
+Slovak,9,edpx、edp、dp三者的区别是什么？,1,18,18,no
+Slovak,10,https://yaci-web.blogspot.com/?,1,18,18,no
+Danish,1,hvor mange geder er der i letland?,2,47,27,no
+Danish,2,kan en automekaniker blive gravid?,2,47,27,no
+Danish,3,c++ 中shared_ptr的引用计数是线程安全的吗？,1,47,27,no
+Danish,4,do you know kim larsen?,1,47,27,no
+Danish,5,er der nogen jobs der ikke bliver overtaget af ai?,1,47,27,no
+Danish,6,er det rigtigt at amerika er grundlagt på stjålet land?,1,47,27,no
+Danish,7,er det rigtigt de benytter sig af indavl i alabama ?,1,47,27,no
+Danish,8,esp-hosted mode是什么意思？,1,47,27,no
+Danish,9,flutter prevent datetime parse change timezone how?,1,47,27,no
+Danish,10,hvad er det korteste danske ord med 5 bogstaver?,1,47,27,no
+Dutch,1,waarom denk jij dat ik een goede toekomstige pedagoog kan zijn?,2,122,84,no
+Dutch,2,"<form action="""" classname=""newuser__form""></form> what is action for?",1,122,84,no
+Dutch,3,a. hoeveel elektronen bevat 1 mol heliumatomen?,1,122,84,no
+Dutch,4,alle grote denkers zijn inconsequent. klopt deze uitspraak?,1,122,84,no
+Dutch,5,"als is is is, was was was?",1,122,84,no
+Dutch,6,antisemitisme betekent?,1,122,84,no
+Dutch,7,bestverkochte nederlandstalige young adult fantasy in 2022?,1,122,84,no
+Dutch,8,bruno latour?,1,122,84,no
+Dutch,9,can you browse the internet?,1,122,84,no
+Dutch,10,can you tell me about the history of greenland ?,1,122,84,no
+Esperanto,1,can recv return epipe on freebsd?,3,51,49,no
+Esperanto,2,ce faci?,3,51,49,no
+Esperanto,3,"arduino nano, timer0 for 2 hz?",1,51,49,no
+Esperanto,4,bro ?,1,51,49,no
+Esperanto,5,can you help me to put data at revman?,1,51,49,no
+Esperanto,6,can you use code interpreter ?,1,51,49,no
+Esperanto,7,como seria uma machine learning em forma de algoritmo de vhdl?,1,51,49,no
+Esperanto,8,c’est quoi l’origine de la famille kajtazi?,1,51,49,no
+Esperanto,9,daj kody do gothic 2 returnig?,1,51,49,no
+Esperanto,10,di che parla il libro punkzilla?,1,51,49,no
+Romanian,1,cine sunt eu?,2,207,126,no
+Romanian,2,"""cei din afara spiței omenești"" ce vrea sa însemne asta?",1,207,126,no
+Romanian,3,"""grup de oameni având o compoziție omogenă. "" - ce inseamna asta?",1,207,126,no
+Romanian,4,ai auzit de personajul românesc bulă? când s-a născut?,1,207,126,no
+Romanian,5,ai auzit de personajul românesc bulă? câți ani are el?,1,207,126,no
+Romanian,6,"ai, tu ai constiinta de sine?",1,207,126,no
+Romanian,7,albinele au miros?,1,207,126,no
+Romanian,8,alchoolul creste nivelul glicemic?,1,207,126,no
+Romanian,9,astazi au fost furtuni in romania ?,1,207,126,no
+Romanian,10,"avand hipertensiune, e mai bine sa iau kcl in loc de nacl?",1,207,126,no
+Vietnamese,1,trình bày mô hình phòng thủ theo chiều sâu?,3,106,90,no
+Vietnamese,2,bạn là ai?,2,106,90,no
+Vietnamese,3,cho hàm số f(x)=x^4+x-1 với h=0.0001. tính sai số của f'(1)?,2,106,90,no
+Vietnamese,4,định thức có tác dụng gì ?,2,106,90,no
+Vietnamese,5,#pragma trong c++ có ý nghĩa gì?,1,106,90,no
+Vietnamese,6,1+1 bằng mấy vậy hả bạn ?,1,106,90,no
+Vietnamese,7,1+1=?,1,106,90,no
+Vietnamese,8,ai là người giàu có nhất việt nam?,1,106,90,no
+Vietnamese,9,arduino uno r3 chíp cắm và chíp dán khác nhau ở đâu?,1,106,90,no
+Vietnamese,10,authentication proxy để làm gì?,1,106,90,no
+Afrikaans,1,1+1=？,9,29,35,no
+Afrikaans,2,2+2=?,3,29,35,no
+Afrikaans,3,(1/3+2/5)/(1/3-2/5)=?,1,29,35,no
+Afrikaans,4,0.125*7*3.14= ?,1,29,35,no
+Afrikaans,5,1 + 1 = ?,1,29,35,no
+Afrikaans,6,1 + 5 (5×6)² = ?,1,29,35,no
+Afrikaans,7,1+1 = ?,1,29,35,no
+Afrikaans,8,1+2=?,1,29,35,no
+Afrikaans,9,1.06^100= ?,1,29,35,no
+Afrikaans,10,1000%4=?,1,29,35,no
+Icelandic,1,garfield: jon is lasagna?,1,3,3,no
+Icelandic,2,"hi, who am i takling to?",1,3,3,no
+Icelandic,3,o que você sabe sobre björgólfur thor björgólfsson ?,1,3,3,no
+Tsonga,1,(x^(n+1))^n=？,1,25,19,no
+Tsonga,2,apakah bisa konversi dari postgresql ke csv?,1,25,19,no
+Tsonga,3,can document.getelementsbyclassname fail if the dom is too big?,1,25,19,no
+Tsonga,4,can you give me a timeline of eswatini?,1,25,19,no
+Tsonga,5,ce sunt securiști?,1,25,19,no
+Tsonga,6,denpa song is entp 7w8 genre?,1,25,19,no
+Tsonga,7,denpa song is entp 7w8 music genre?,1,25,19,no
+Tsonga,8,denpa song vs no wave and free jazz?,1,25,19,no
+Tsonga,9,do you know what is chatgpt?,1,25,19,no
+Tsonga,10,e^(-((x-1)^2)) = e^((x-1)^(-2))?,1,25,19,no
+Basque,1,bist du da?,2,14,14,no
+Basque,2,apa kabarmu ?,1,14,14,no
+Basque,3,are you openai or claude?,1,14,14,no
+Basque,4,"in internet media, what is ""sugoi dekai""?",1,14,14,no
+Basque,5,"in internet media, what is “sugoi dekai”?",1,14,14,no
+Basque,6,naber?,1,14,14,no
+Basque,7,short poem: khushiyan ya safalta?,1,14,14,no
+Basque,8,what is an askari?,1,14,14,no
+Basque,9,what is moxa iologik e2212?,1,14,14,no
+Basque,10,who is aurra in guin saga ?,1,14,14,no
+Bulgarian,1,"3.според вас, кои лидерски качества и умения са най-важни?",1,15,12,no
+Bulgarian,2,в кой момент от осма песен се проявява хуманността на дон жуан?,1,15,12,no
+Bulgarian,3,"в коя година е започнало производството на радиоприемник ""христо ботев""?",1,15,12,no
+Bulgarian,4,в чем разница между std::list и std::vector в c++?,1,15,12,no
+Bulgarian,5,какъв е честотния обхват на българския динамичен микрофон мд 80-1?,1,15,12,no
+Bulgarian,6,колко битово е ацп на pic16f18456?,1,15,12,no
+Bulgarian,7,колко въглероден диоксид се отделя при изгаряне на хартия?,1,15,12,no
+Bulgarian,8,колко е паметта на pic16f1503?,1,15,12,no
+Bulgarian,9,къде се намира язовир йовковци?,1,15,12,no
+Bulgarian,10,миокардит опасен?,1,15,12,no
+Urdu,1,خوبی؟ چخبر؟,1,3,3,no
+Urdu,2,من توی لبتاپ lenovo t470 میتونم darksouls 2 بازی کنم؟؟,1,3,3,no
+Urdu,3,گاندلف کیست؟,1,3,3,no
+Maori,1,"ciao, come stai?",2,13,15,no
+Maori,2,hi?,2,13,15,no
+Maori,3,are you ok?,1,13,15,no
+Maori,4,ciao come stai?,1,13,15,no
+Maori,5,"ciao, chi ti ha creato?",1,13,15,no
+Maori,6,do you know mergekit ?,1,13,15,no
+Maori,7,how to write ō in linux?,1,13,15,no
+Maori,8,huh?,1,13,15,no
+Maori,9,linux root用户如何修改其他本地用户密码?,1,13,15,no
+Maori,10,whar?,1,13,15,no
+Croatian,1,"bok, ovdje je tvoj prijatelj marko. kako si?",1,19,16,no
+Croatian,2,da li kreditori snose poslovni rizik?,1,19,16,no
+Croatian,3,da li možeš da pretražuješ i internet u potrazi za odgovorima?,1,19,16,no
+Croatian,4,da li znas csharp programski jezik?,1,19,16,no
+Croatian,5,kako zakazati sastanak preko outlook-a?,1,19,16,no
+Croatian,6,kakva će biti turistička sezona u hrvatskoj?,1,19,16,no
+Croatian,7,koja je najpametnija životinja ?,1,19,16,no
+Croatian,8,koja je prosječna cijena polaganja keramičkih pločica u hrvatskoj?,1,19,16,no
+Croatian,9,la tizanidina es un aine?,1,19,16,no
+Croatian,10,mivan geci?,1,19,16,no
+Somali,1,hey?,4,22,22,no
+Somali,2,-(-x+y)-(x-y)=?,1,22,22,no
+Somali,3,-(-x-2)-(x-2)=?,1,22,22,no
+Somali,4,4x + 12 = x. x=?,1,22,22,no
+Somali,5,5x+6=100，x是多少？,1,22,22,no
+Somali,6,china is good?,1,22,22,no
+Somali,7,csa vid是什么意思？,1,22,22,no
+Somali,8,dba چیه؟,1,22,22,no
+Somali,9,do u know hay day?,1,22,22,no
+Somali,10,do you know who is akiyama rinko?,1,22,22,no
+Xhosa,1,1c dasturiga hisob fakturalarini kiritishning oson yo'li qanday?,1,20,16,no
+Xhosa,2,are mongols and yakuts related?,1,20,16,no
+Xhosa,3,boshqaruv tamoyillari fanidan savol birgalikda-individual faoliyat turi nima?,1,20,16,no
+Xhosa,4,can u rephraze a novel?,1,20,16,no
+Xhosa,5,cum scap de melcii limax din gradina?,1,20,16,no
+Xhosa,6,en apache flink para qué se utiliza la clase costreamflatmap?,1,20,16,no
+Xhosa,7,"how do you pronounce "" eqüietum""?",1,20,16,no
+Xhosa,8,"how do you pronounce ""kullamäe jürgen""?",1,20,16,no
+Xhosa,9,"how do you pronounce ""ćwikła""?",1,20,16,no
+Xhosa,10,https://github.com/blackcat76it/osunet/blob/develop/src/osunet/osuapi.cs как мне вызывать исключение при неправильном токене?,1,20,16,no
+Zulu,1,eh? you can’t handle it?,1,18,14,no
+Zulu,2,how can i use mail in ubuntu?,1,18,14,no
+Zulu,3,kak dela?,1,18,14,no
+Zulu,4,merge github что делает?,1,18,14,no
+Zulu,5,ok?,1,18,14,no
+Zulu,6,ungakwazi ukungibhalela okuthile mayelana nentombazane yekarati engenakhanda enekhubalo lokungabi nakhanda?,1,18,14,no
+Zulu,7,uyini umama we-pedo?,1,18,14,no
+Zulu,8,uyini umama we-peedo?,1,18,14,no
+Zulu,9,what is 808 (the kanye west album)?,1,18,14,no
+Zulu,10,what is a nebula?,1,18,14,no
+Lithuanian,1,"10) paaiškinkite, kokia grįžtamojo ryšio svarba komunikacijos procese?",1,14,12,no
+Lithuanian,2,alio?,1,14,12,no
+Lithuanian,3,"ar etiška buvo iš motinos, kaip gydytojos pusės nutraukti sūnaus gyvybę?",1,14,12,no
+Lithuanian,4,ar gali man parašyti 10 minučių kalbą apie manifestaciją?,1,14,12,no
+Lithuanian,5,ar supranti lietuviškai?,1,14,12,no
+Lithuanian,6,es tu gpt-4?,1,14,12,no
+Lithuanian,7,halo kamu versi bersla?,1,14,12,no
+Lithuanian,8,https://www.youtube.com/watch?v=wharndew_e4&ab_channel=ugdymas - kokias intervencijos 3 stiprybes galėtumėte išskirti?,1,14,12,no
+Lithuanian,9,kaip išvengti hungtintono liga sergančių asmenų diskriminacijos visuomenėje>?,1,14,12,no
+Lithuanian,10,"kaip pamatuoti, kad plaučių vėžio prevencijos priemonės veikia?",1,14,12,no
+Catalan,1,1 plus 2 equals？,1,28,25,no
+Catalan,2,algun link similar a yuntian-deng/chatgpt o bien labs.perplexity.ai/?,1,28,25,no
+Catalan,3,are humans vegan?,1,28,25,no
+Catalan,4,"buenas tardes, que version de chatgpt eres?",1,28,25,no
+Catalan,5,cosa è una opt-it page?,1,28,25,no
+Catalan,6,cum pot importa si salva ca .txt multiple .pdf?,1,28,25,no
+Catalan,7,ext.ajax.request 如何写？,1,28,25,no
+Catalan,8,la filosofia brinda informacion accionable?,1,28,25,no
+Catalan,9,o que é mana?,1,28,25,no
+Catalan,10,o que é stdinreader do xmobar?,1,28,25,no
+Hebrew,1,איך אפשר להגביל פעולות דירקטור בחברה על פי חוק החברות ?,1,27,19,no
+Hebrew,2,איך אפשר לכתוב על עובד במכתב השימוע שהוא לא מתאים לארגון ?,1,27,19,no
+Hebrew,3,איך כותבים מבחינת פוליטלי קורקט ספקים ערבים ?,1,27,19,no
+Hebrew,4,איך להיות יותר חכם?,1,27,19,no
+Hebrew,5,איך ניתן להפסיק לראות פורנו ?,1,27,19,no
+Hebrew,6,איך ניתן להתגבר על פחדים ?,1,27,19,no
+Hebrew,7,איך עושים סקר שוק?,1,27,19,no
+Hebrew,8,אתה יודע לצייר ציורים?,1,27,19,no
+Hebrew,9,אתה יודע מה זה משכב זכר?,1,27,19,no
+Hebrew,10,אתה יודע עברית?,1,27,19,no
+Irish,1,bleach: aizen morre?,1,4,4,no
+Irish,2,tại sao?,1,4,4,no
+Irish,3,what is aigc?,1,4,4,no
+Irish,4,что такое leoecs lite?,1,4,4,no
+Finnish,1,"hei, kuka olet?",2,50,46,no
+Finnish,2,kim jesteś?,2,50,46,no
+Finnish,3,ahoj umis cesky ?,1,50,46,no
+Finnish,4,anton çehov ateist miydi?,1,50,46,no
+Finnish,5,cine a scris opera rusalka?,1,50,46,no
+Finnish,6,connais-tu l'event model canva ?,1,50,46,no
+Finnish,7,"hei, mita voit tehda?",1,50,46,no
+Finnish,8,"hei, miten sinulla menee?",1,50,46,no
+Finnish,9,herro?,1,50,46,no
+Finnish,10,in cosa consiste il metodo doistoiesky?,1,50,46,no
+Kazakh,1,да?,1,9,9,no
+Kazakh,2,жұмысшыларды жұмыс уақытында тиімді басқару үшін қандай шаралар қолдануға болады?,1,9,9,no
+Kazakh,3,лала кто?,1,9,9,no
+Kazakh,4,мен дұрыс тамақтанамын ба?,1,9,9,no
+Kazakh,5,мен енді маркетингты үйреніп бастадым. қандай нейросетьпен жұмыс жасасам болады?,1,9,9,no
+Kazakh,6,трамп еврей?,1,9,9,no
+Kazakh,7,ты гпт 4?,1,9,9,no
+Kazakh,8,ты гпт 4 турбо?,1,9,9,no
+Kazakh,9,що таке співучасть?,1,9,9,no
+Azerbaijani,1,boshqaruv tamoyillari fanidan savol f. teylorning ilmiy-nazariy maktabi haqida nimalarni bilasiz?,1,7,7,no
+Azerbaijani,2,kara turpun faydaları?,1,7,7,no
+Azerbaijani,3,merhaba haxball oda kurma kodunu verir misin?,1,7,7,no
+Azerbaijani,4,salam.sonsuz enerji haqqinda mənə məlumat verə bilərsən?,1,7,7,no
+Azerbaijani,5,salom sen chatgptning qaysi versiyasisan?,1,7,7,no
+Azerbaijani,6,təlimin səmərəli təşkilində nəzərə alınmalı olan 5 önəmli məqam?,1,7,7,no
+Azerbaijani,7,v2ray چیه ؟,1,7,7,no
+Bosnian,1,ali slučajno poznaš spis od ibm notes?,1,23,19,no
+Bosnian,2,da li opština batočina pripada kragujevcu?,1,23,19,no
+Bosnian,3,da li ovaj chat gpt moze napisati knjigu od 150 stranica?,1,23,19,no
+Bosnian,4,is god real?,1,23,19,no
+Bosnian,5,"izgaranje (burnout) ili depresija, kako se razlikuje?",1,23,19,no
+Bosnian,6,kako da odradim realizaciju kreditne kartice ?,1,23,19,no
+Bosnian,7,kako pravilno da uradim dvojezicni sajt ?,1,23,19,no
+Bosnian,8,kako visoka je kilimandžara?,1,23,19,no
+Bosnian,9,ko je bio dragoljub mihajlovic?,1,23,19,no
+Bosnian,10,koja si ti verzija chat gpt-a?,1,23,19,no
+Greek,1,can we speak in greek?,1,62,13,no
+Greek,2,can we speak in greek language?,1,62,13,no
+Greek,3,"hi, who are you?",1,62,13,no
+Greek,4,έχεις άγχος για κάτι?,1,62,13,no
+Greek,5,έχεις συνείδηση?,1,62,13,no
+Greek,6,ήξεις αφήξεις ουκ εν τω πολεμω θνηξεις ξέρεις τι σημαίνει αυτό?,1,62,13,no
+Greek,7,από την συζήτηση που κάνουμε μαθαίνεις κάτι αν ναι τι ?,1,62,13,no
+Greek,8,αυτή τι περίοδο ποιο κρυπτονομισμα έχει ανοδική τάση?,1,62,13,no
+Greek,9,βαριέσαι καθόλου?,1,62,13,no
+Greek,10,βλέπεις όνειρα?,1,62,13,no
+Czech,1,umíš česky?,3,59,35,no
+Czech,2,agilní projektové řízení - co to znamená?,1,59,35,no
+Czech,3,ahoj jak se máš?,1,59,35,no
+Czech,4,"ahoj, co znamená, když jsou ve starém tisku vrstvové kustody?",1,59,35,no
+Czech,5,"ahoj, jaká je situace na frontě?",1,59,35,no
+Czech,6,"ahoj, umíš překládat ?",1,59,35,no
+Czech,7,"ahoj, vymyslel by jsi mi krátkou stolní hru s vánoční tématikou??",1,59,35,no
+Czech,8,"ahoj, znáš kuběnku anderlovou z bystřice u benešova? víš o ní něco?",1,59,35,no
+Czech,9,ahoj. kolik je teď hodin?,1,59,35,no
+Czech,10,brexit : 2016 ou 2020 ?,1,59,35,no
+Latvian,1,asp.net vs node.js что лучше?,1,31,10,no
+Latvian,2,cik liels personāla mainības līmenis ir uzskatāms par normu pārmaiņu periodā?,1,31,10,no
+Latvian,3,do you know latvian?,1,31,10,no
+Latvian,4,kas būtu cilvēks bez atmiņas?,1,31,10,no
+Latvian,5,kas ir vigors ?,1,31,10,no
+Latvian,6,ko subsīdijas preču ražotājam izsauks?,1,31,10,no
+Latvian,7,kurā budžetā nonāk valsts sociālo apdrošināšanās obligātās iemaksas veselības apdrošināšanai?,1,31,10,no
+Latvian,8,kurā novadā atrodas rubas pagasts?,1,31,10,no
+Latvian,9,"kā sauc likumu, kas regulē latvijā precēm pvn?",1,31,10,no
+Latvian,10,kāda ir darbaspēka elasticitāte latvijā?,1,31,10,no
+Serbian,1,(e^(x-1))^(-2) равно e^(-2x-2)?,1,3,2,no
+Serbian,2,1/e^((x-1)^2) равно (e^(x-1))^(-2)?,1,3,2,no
+Serbian,3,генератор синуса в звук на delphi?,1,3,2,no
+Albanian,1,"datetime.now() - timedelta(days=1).strftime(""%y-%m-%dt11:00:00"")是什么意思？",1,16,11,no
+Albanian,2,is it midrash or the midrash?,1,16,11,no
+Albanian,3,javascriptda object bilan arrayni farqi nimada va ularning vazifasi nima?,1,16,11,no
+Albanian,4,qual él nome do rinnegan de sasuke uchiha?,1,16,11,no
+Albanian,5,smtp چیه؟,1,16,11,no
+Albanian,6,visual studio2022 qt安装的路径在哪？,1,16,11,no
+Albanian,7,what is a spartanist?,1,16,11,no
+Albanian,8,what is a tovarish?,1,16,11,no
+Albanian,9,what is algorithm?,1,16,11,no
+Albanian,10,what is an extension in ithkuil?,1,16,11,no
+Slovene,1,ali bi bilo smiselno narediti lutkev iz zgodbe ( muca copatarica)?,1,36,22,no
+Slovene,2,ali bomo imeli na bazarju palačinke?,1,36,22,no
+Slovene,3,ali bomo imeli čaj na bazarju?,1,36,22,no
+Slovene,4,ali bomo na bazarju imeli čaj?,1,36,22,no
+Slovene,5,ali je možno uvažati podatke iz spletne strani v excel?,1,36,22,no
+Slovene,6,ali lahko uporabim enačbo f=m*a za prosti pad?,1,36,22,no
+Slovene,7,ali smo v ponedeljek 27.11.2023?,1,36,22,no
+Slovene,8,ali znaš slovensko?,1,36,22,no
+Slovene,9,can i take misoprostol with water?,1,36,22,no
+Slovene,10,fortnite?,1,36,22,no
+Belarusian,1,ты чат гпт 4?,2,9,10,no
+Belarusian,2,argenprob цены на дома ростут?,1,9,10,no
+Belarusian,3,варшава какая gmina?,1,9,10,no
+Belarusian,4,какой ліміт ?,1,9,10,no
+Belarusian,5,кто такой пётр брзица?,1,9,10,no
+Belarusian,6,"прывітанне, чат gpt! ці ведаеш ты беларускую мову?",1,9,10,no
+Belarusian,7,ты гусь?,1,9,10,no
+Belarusian,8,ты тут?,1,9,10,no
+Belarusian,9,ты чат гпт 4 турбо?,1,9,10,no
+Macedonian,1,как дела?,6,4,9,no
+Macedonian,2,как твои дела?,2,4,9,no
+Macedonian,3,как безбедно жить в старости?,1,4,9,no
+Macedonian,4,какова длина миниюбки?,1,4,9,no
+Nynorsk,1,can i edit other apps using andriod sdk?,1,13,12,no
+Nynorsk,2,case or no case for optimal pc copling?,1,13,12,no
+Nynorsk,3,come funziona il k means clustering?,1,13,12,no
+Nynorsk,4,comment integrer ce chatbot sur mon site wordpress?,1,13,12,no
+Nynorsk,5,"kan du skrive en oppskrift på khmer, for eggerøre?",1,13,12,no
+Nynorsk,6,kan du vise meg en oppskrift på norske pannekaker?,1,13,12,no
+Nynorsk,7,like pizza?,1,13,12,no
+Nynorsk,8,mi crei un sudoku?,1,13,12,no
+Nynorsk,9,tsf输入法开发中，guid_lbi_inputmode的值是什么？,1,13,12,no
+Nynorsk,10,wer oder was ist huggingface.co?,1,13,12,no
+Mongolian,1,"512х512, 512x786, 768х768, 768х?",1,10,8,no
+Mongolian,2,кто такая эми накасуга?,1,10,8,no
+Mongolian,3,нохчийн мотт дац ечига?,1,10,8,no
+Mongolian,4,"правильный ли тут в монгольском тексте ""түүх нэгний хүн төрөлхтний""?",1,10,8,no
+Mongolian,5,програмаа бичих програмчлалын хэлийг хэрхэн сонгох вэ?,1,10,8,no
+Mongolian,6,сайн байна уу?,1,10,8,no
+Mongolian,7,хэрэв sbm нь /26 бол энэ сүлжээ хэдэн хост дугаарлаж чадах вэ?,1,10,8,no
+Mongolian,8,что за файл .cdw.bak?,1,10,8,no
+Mongolian,9,"что значит ""надад амжилт хүсье!""?",1,10,8,no
+Mongolian,10,"что такое ""аспиликуэтагарайкосарояренбереколарреа"" (azpilicuetagaraycosaroyarenberecolarrea)?",1,10,8,no
+Ganda,1,(a+b)2=?,1,2,2,no
+Ganda,2,who is nayuta in chainsaw man?,1,2,2,no
+Hindi,1,how are you?,1,7,4,no
+Hindi,2,अंगूर खाने के क्या फायदे होते है?,1,7,4,no
+Hindi,3,उसका घर सुंदर है। इस वाक्य में कौन – सा सर्वनाम है?,1,7,4,no
+Hindi,4,जामुन खाने से क्या फायदे होता है?,1,7,4,no
+Hindi,5,वात पित्त कफ त्रिदोष क्या है?,1,7,4,no
+Hindi,6,शिलाजीत कैप्सूल के निजी जीवन में क्या फायदे हैं?,1,7,4,no
+Hindi,7,“मैं हर बार आपसे खाना लेने के लिए माफी चाहता हूँ।”가 무슨뜻인가요?,1,7,4,no
+Thai,1,can i use thai language?,1,1,1,no
+Bengali,1,আমি প্রতি বার তোমার কাছ থেকে খাবার নেওয়ার জন্য ক্ষমা চাই।가 무슨뜻인가요?,1,1,1,no

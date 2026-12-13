@@ -9,12 +9,17 @@ per query; the hypothesis term is the anchor in every query and the others are s
 Usage: python3 scripts/questions_books_search.py"""
 import csv, json
 
-BOOKS = "data/raw/questions/ngram_top10_2026-12-13.json"
-TRENDS = "data/raw/questions/trends_2026-12-13.txt"
-ANCHOR = {"en": "what to eat", "de": "was essen"}
-ORIGIN = {"en": {"why not": "b", "what happened": "b", "do you understand": "b", "who are you": "c", "how are you": "c", "what can you do": "c"},
+BOOKS = "data/raw/questions/ngram_top10_q11_2026-12-13.json"   # Q1.1: seven corpora
+TRENDS = "data/raw/questions/trends_words_2026-12-13.txt"   # Q1.1; the Q1.0 cross-check file stays for the record
+ORIGIN_Q10 = {"en": {"why not": "b", "what happened": "b", "do you understand": "b", "who are you": "c", "how are you": "c", "what can you do": "c"},
           "de": {"warum nicht": "b", "was ist passiert": "b", "was ist das": "b", "kannst du deutsch": "c", "sprichst du deutsch": "c",
                  "hallo wie geht es dir": "c"}}
+
+
+def marker(q):
+    """Q1.1: a single letter or a number before "?" is a page or abbreviation marker, not a question."""
+    core = q.replace("¿", "").replace("?", "").strip()
+    return len(core) <= 1 or core.isdigit()
 
 
 def books():
@@ -22,6 +27,7 @@ def books():
     out = []
     for key, (n, top) in d.items():
         lang, epoch = key[:2], key[2:]
+        top = [(q, v) for q, v in top if not marker(q)]
         for i, (q, v) in enumerate(top, 1):
             out.append({"lang": lang, "epoch": epoch, "rank": i, "question": q.replace(" ?", "?"), "per_million": v, "candidates": n})
     with open("results/questions_books_q1.csv", "w", newline="", encoding="utf-8") as f:
@@ -31,26 +37,19 @@ def books():
     return out
 
 
+AMBIGUOUS = {("es", "qué"), ("es", "cómo"), ("pt", "o que"), ("pt", "como"), ("fr", "qui"), ("de", "was"), ("de", "wie"), ("de", "wo"), ("ar", "من")}
+
+
 def search():
-    q = {}
+    """Q1.1 point web search: question words worldwide, one scale through the anchor "why"."""
+    out = []
     for line in open(TRENDS, encoding="utf-8"):
         if line.startswith("#") or not line.strip():
             continue
-        lang, name, *terms = line.strip().split("|")
-        q.setdefault(lang, []).append({t.split("=")[0]: float(t.split("=")[1]) for t in terms})
-    out = []
-    for lang, queries in q.items():
-        base = queries[0][ANCHOR[lang]]
-        vals = {}
-        for qq in queries:
-            f = base / qq[ANCHOR[lang]]
-            for t, v in qq.items():
-                if t != ANCHOR[lang]:
-                    vals[t] = v * f
-        vals[ANCHOR[lang]] = base
-        for t, v in sorted(vals.items(), key=lambda kv: -kv[1]):
-            out.append({"lang": lang, "term": t, "mean_interest": round(v, 2), "origin": "h" if t == ANCHOR[lang] else ORIGIN[lang][t],
-                        "from": "2004", "to": "2026"})
+        lang, word, mean, yearly = line.rstrip("\n").split("|")
+        out.append({"lang": lang, "term": word, "mean": float(mean), "ambiguous": "yes" if (lang, word) in AMBIGUOUS else "no",
+                    "yearly": json.dumps([float(v) for v in yearly.split(",")] if yearly else []), "from": "2004", "to": "2026"})
+    out.sort(key=lambda r: -r["mean"])
     with open("results/questions_search_q1.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=list(out[0]))
         w.writeheader()
@@ -63,4 +62,4 @@ if __name__ == "__main__":
         if r["rank"] <= 2:
             print(r["lang"], r["epoch"], r["rank"], r["question"], r["per_million"])
     for r in search():
-        print(r["lang"], r["term"], r["mean_interest"], r["origin"])
+        print(r["lang"], r["term"], r["mean"], r["ambiguous"])
