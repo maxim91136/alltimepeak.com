@@ -45,8 +45,8 @@ class Books(unittest.TestCase):
 
     def test_page_names_gap_sources_and_two_lists(self):
         js = rd("site", "books", "b.js")
-        self.assertIn("Die größte Lücke: die Verkaufszahlen", js)
-        self.assertIn("The biggest gap: sales", js)
+        self.assertIn("Verkäufe: nur als Randinfo", js)
+        self.assertIn("Sales: side information only", js)
         for src in ("Wikidata", "CC0", "CC BY-SA", "B1.0"):
             self.assertIn(src, js)
         for k in ("Einzelb", "Reihe", "Bände", "volumes"):

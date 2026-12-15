@@ -30,10 +30,16 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
                     "Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Drei Fenster aus offenen Daten: Bücher seit 1800, KI-Chats, Websuche. Das Gesprochene bleibt eine offene Lücke."),
     "/books/": ("site/books/index.html", "Bücher", "Books",
                 "Welches Buch hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Einzelbücher und Reihen getrennt, in sieben Epochen. Aus offenen Daten."),
+    "/games/": ("site/games/index.html", "Spiele", "Games",
+                "Welches Videospiel hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen. Aus offenen Daten."),
 }
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-15", "spiele",
+     "Neu: Videospiele", "New: Video games",
+     "Sechster Bereich: Welches Videospiel stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen von Pong bis heute (RULES V1.0).",
+     "Sixth area: which video game stood ahead in its time? Measured by Wikipedia language editions, games and series apart, in six epochs from Pong to today (RULES V1.0).", "/games/"),
     ("2026-12-13", "buecher",
      "Neu: Bücher", "New: Books",
      "Fünfter Bereich: Welches Buch stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Einzelbücher und Reihen getrennt, in sieben Epochen von der Antike bis heute (RULES B1.0).",
@@ -83,7 +89,7 @@ NOTE = {
                    "Spotted a mistake? Please report it to <a href=\"mailto:kontakt@alltimepeak.com\">kontakt@alltimepeak.com</a>."),
 }
 
-CSS = ("<style>/*atp:launch*/*{touch-action:manipulation}:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
+CSS = ("<style>/*atp:launch*/*{touch-action:manipulation}@media (max-width:640px){nav.area{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 88%,transparent)}nav.area::-webkit-scrollbar{display:none}nav.area a{flex:none}}:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
        ".atp-note{max-width:760px;margin:56px auto 0;padding:20px 22px;border:1px solid var(--line,#36466f);border-left:4px solid var(--goldf,#f2c46d);"
        "border-radius:14px;background:var(--surf,#1f2a48);color:var(--ink,#f3f5fa);font:15px/1.6 var(--sans,system-ui);text-align:left}"
        ".atp-note b{font:800 20px/1 var(--disp,sans-serif);letter-spacing:.06em;color:var(--goldf,#f2c46d);margin-right:8px;text-transform:uppercase}"
@@ -216,16 +222,17 @@ def sitemap():
 
 LLMS = """# AllTimePeak.com
 
-> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in five areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap) and books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart; sales are a named gap). Public since 11 December 2026; rules and results may still change, every change gets a date and a reason. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in six areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap) books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart; sales are a named gap) and video games (which game is known in the most Wikipedia languages compared with the games of its epoch, games and series apart; sales are a named gap). Public since 11 December 2026; rules and results may still change, every change gets a date and a reason. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
 
 ## Pages
 
-- [Start](https://alltimepeak.com/): the five areas
+- [Start](https://alltimepeak.com/): the six areas
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
 - [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
 - [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales and translations are named gaps
+- [Games](https://alltimepeak.com/games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales are a named gap
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 
