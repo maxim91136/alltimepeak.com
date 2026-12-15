@@ -572,6 +572,7 @@ A result = composite score + range + tier + list of flags and gaps + data versio
 ## Changelog
 
 - v1.80 · 2026-12-12 · The method of sport and historical figures is named Dreier Peak Index (Dreier-Peak-Index); name only, no number changes (Steve).
+- H1.10 · 2026-12-15 · Historical figures: no shared places; on equal rank the person with more Wikipedia language editions comes first (Steve).
 - H1.9 · 2026-12-12 · Historical figures: grouped by the century of the main work (biggest idea), fallback birth + 40 at most death; lists show 10 first, then more and all (Steve).
 - H1.7 · 2026-12-11 · Historical figures: the biggest idea (strongest own idea by sitelinks) as its own list, display only (Steve).
 - H1.8 · 2026-12-12 · Historical figures: breadth and peak, the biggest idea enters the field score at 50 %, never counted twice (Steve).
@@ -839,6 +840,8 @@ Result H1.3: physics 9,429 persons (18 left out), 1,200 ranked; mathematics 13,3
 4. *Century* = the century of that year. Script `scripts/hist_year.py`, run after the scores and before the page.
 5. Rejected: century of birth (puts the work of the young into a century in which they were children: Einstein, 21 in 1900); the middle of life (moves the long-lived later although their work was early). Named limits: a broad concept named after a person carries the date of the concept, not always of the person's own paper; what Wikidata does not date falls back to point 3.
 6. *Checked for wrong attributions* (H1.8 point 7): the first ten of every list shown by default. Lists opened further with "show more" or "show all" are shown as computed and say that ranks below ten are unchecked.
+
+**H1.10 · 2026-12-15, no shared places (Steve: shared ranks "1, 2, 3, 4, 5, 5, 7 …" make no sense, there has to be a difference; written before the lists were re-sorted).** Every place in every list (field, each pillar, the biggest idea) is given exactly once. The level rule of H1.9 still decides who is close; inside a level, and on equal shares, the higher score comes first, then the person with more Wikipedia language editions today (Wikidata sitelinks *wiki of the person, without commons, species, wikidata, meta, sources, simple; read 2026-12-15, file `data/raw/hist/person_wikipedias_2026-12-15.json`, fetched for every tied person within the first 50 places). Where still equal, or deeper in a list, the earlier order stays. Display order only: no score or share changes.
 
 # Questions (/questions/): Q1.0 · approved 2026-12-13 (Steve: go), fixed before computing
 

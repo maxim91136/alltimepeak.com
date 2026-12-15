@@ -107,13 +107,18 @@ class Page(unittest.TestCase):
             R = [r for r in rows(f) if r["rank_in_century"]]
             self.assertEqual(self.H[f]["ranked"], len(R))
             for c, n, _w, ct, _nr, _early, top in self.H[f]["c"]:
-                firsts = sorted(r["id"] for r in R if int(r["century"]) == c and r["rank_in_century"] == "1")
-                self.assertEqual(sorted(p[-1] for p in top if p[7] == 1), firsts[:10], (f, c))
+                firsts = [r["id"] for r in R if int(r["century"]) == c and r["rank_in_century"] == "1"]
+                if not top:
+                    self.assertEqual(firsts, [], (f, c)); continue
+                # H1.10: exactly one first place, taken from the level-first group
+                self.assertEqual([p[-1] for p in top if p[7] == 1][:1], [top[0][-1]], (f, c))
+                self.assertIn(top[0][-1], firsts, (f, c))
+                self.assertEqual([p[7] for p in top], list(range(1, len(top) + 1)), (f, c))
                 self.assertEqual(sum(ct.values()), n)
         self.assertEqual(self.H["breadth"]["n"], len(rows("breadth")))
         # H1.4: the pillar lists use the same shares; Einstein is level first by concepts in his century
         pc = self.H["physics"]["pil"]["1900"][0]   # H1.9: Einstein's main work is of 1916
-        self.assertIn("Q937", [p[-1] for p in pc if p[7] == 1])
+        self.assertEqual([p[-1] for p in pc[:2]], ["Q9021", "Q937"])   # H1.10: strict share order, Planck 100.0 before Einstein 99.99
         for f in ("physics", "mathematics", "painting"):
             for c, (A, B, *I) in self.H[f]["pil"].items():
                 I = I[0] if I else []   # centuries without a ranked idea have no third list
