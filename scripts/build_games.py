@@ -1,7 +1,7 @@
-"""AllTimePeak.com /games/ (rule V1.0 draft, RULES.md section Video games): builds site/games/index.html, g-data.js and g.js
+"""AllTimePeak.com /video-games/ (rule V1.0 draft, RULES.md section Video games): builds site/video-games/index.html, g-data.js and g.js
 from data/raw/games/games_top_<date>.json (Wikidata, retrieved in a browser; the build container cannot reach wikidata.org).
 Two lists per epoch, never mixed: single games and series. Sales: publisher figures as side information only (V4). Same page system as /books/.
-Usage: python3 scripts/build_games.py"""
+Usage: python3 scripts/build_games.py (served at /video-games/ since 2026-12-15; /games/ redirects there, site/_redirects)"""
 import csv, hashlib, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -49,8 +49,8 @@ CSS = bb.CSS.replace("repeat(7,minmax(0,1fr))", "repeat(6,minmax(0,1fr))").repla
 BAND = bb.BAND.replace("/img/books-", "/img/games-")
 NAV = ('<nav class="area" aria-label="Bereiche"><a href="/sport/" id="aSport">Sport</a><a href="/economy/" id="aEco">Wirtschaft</a>'
        '<a href="/history/" id="aHist">Geschichte</a><a href="/questions/" id="aQ">Fragen</a><a href="/books/" id="aBk">Bücher</a>'
-       '<a href="/games/" aria-current="page" id="aGm">Spiele</a></nav>')
-HTML = re.sub(r'<nav class="area".*?</nav>', NAV, bb.HTML, flags=re.S).replace("/books/b-data.js", "/games/g-data.js").replace("/books/b.js", "/games/g.js")
+       '<a href="/video-games/" aria-current="page" id="aGm">Videospiele</a></nav>')
+HTML = re.sub(r'<nav class="area".*?</nav>', NAV, bb.HTML, flags=re.S).replace("/books/b-data.js", "/video-games/g-data.js").replace("/books/b.js", "/video-games/g.js")
 HTML = HTML.replace("<title>AllTimePeak.com – Welches Buch stand vorn? Einzelbücher und Reihen in sieben Epochen</title>",
                     "<title>AllTimePeak.com – Welches Videospiel stand vorn? Spiele und Reihen in sechs Epochen</title>")
 HTML = re.sub(r'<meta name="description" content="[^"]*">', '<meta name="description" content="Welches Videospiel hatte in seiner Zeit den größten Vorsprung vor allen anderen? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, sechs Epochen. Aus offenen Daten.">', HTML)
@@ -65,7 +65,7 @@ try{const q=new URLSearchParams(location.search).get('lang');if(q==='de'||q==='e
 if(lang!=='de'&&lang!=='en')lang='en';
 const T={de:{
  ti:'AllTimePeak.com – Welches Videospiel stand vorn? Spiele und Reihen in sechs Epochen',
- sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',bk:'Bücher',gm:'Spiele',imp:'Impressum',dat:'Datenschutz',
+ sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',bk:'Bücher',gm:'Videospiele',imp:'Impressum',dat:'Datenschutz',
  kick:'VIDEOSPIELE · TOP 10 · SPIEL UND REIHE',h1:'Welches Videospiel stand vorn?',
  sub:'Gemessen an der Zahl der Wikipedia-Sprachen mit einem Artikel über das Spiel. Oben die Top 10 aller Zeiten, darunter jede Epoche.',
  gapB:'Verkäufe: nur als Randinfo',gapP:'Verkaufszahlen melden nur die Hersteller selbst, jeder anders gezählt: ausgelieferte Stück, verkaufte Stück, mit oder ohne Downloads und Bündel. Darum stehen sie nur als Randinfo am Spiel, mit Hersteller und Stand, und ändern keinen Platz. Kostenlose Spiele haben keine Verkäufe. Fehlt eine Zahl, gibt es keine aktuelle Herstellerangabe.',
@@ -86,7 +86,7 @@ const T={de:{
  src:'Daten: Wikidata (CC0), Wikipedia-Sprachversionen, Abruf 15.12.2026. Regel: RULES V1.0. Verkäufe: Herstellerangaben, siehe Quellen.'},
  en:{
  ti:'AllTimePeak.com – Which video game stood ahead? Games and series in six epochs',
- sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',bk:'Books',gm:'Games',imp:'Legal notice',dat:'Privacy',
+ sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',bk:'Books',gm:'Video games',imp:'Legal notice',dat:'Privacy',
  kick:'VIDEO GAMES · TOP 10 · GAME AND SERIES',h1:'Which video game stood ahead?',
  sub:'Measured by the number of Wikipedia languages with an article on the game. At the top the all-time top 10, below each epoch.',
  gapB:'Sales: side information only',gapP:'Sales are reported only by the publishers themselves, each counting differently: units shipped, units sold, with or without downloads and bundles. So they appear only as side information on the game, with publisher and date, and change no place. Free games have no sales. Where a figure is missing, there is no current publisher statement.',
@@ -144,16 +144,16 @@ def main():
     fonts = "".join(dict.fromkeys(re.findall(r"@font-face\{[^}]*\}", open("scripts/build_site.py", encoding="utf-8").read())))
     logo = open("assets/badges/logo.svg", encoding="utf-8").read().strip()
     import build_site as bs
-    os.makedirs("site/games", exist_ok=True)
+    os.makedirs("site/video-games", exist_ok=True)
     dj = "const Q=" + json.dumps(D, ensure_ascii=False, separators=(",", ":")) + ";\n"
-    open("site/games/g-data.js", "w", encoding="utf-8").write(dj)
+    open("site/video-games/g-data.js", "w", encoding="utf-8").write(dj)
     js = "/* global Q -- defined in g-data.js, loaded first */\n" + JS
-    open("site/games/g.js", "w", encoding="utf-8").write(js)
+    open("site/video-games/g.js", "w", encoding="utf-8").write(js)
     h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:10]
     robots = "" if getattr(bs, "LAUNCH", False) else '<meta name="robots" content="noindex, nofollow">\n'
     page = (HTML.replace("__FONTS__", fonts).replace("__CSS__", CSS + BAND).replace("__LOGO__", logo).replace("__ROBOTS__", robots)
             .replace("__VD__", h(dj)).replace("__VJ__", h(js)))
-    open("site/games/index.html", "w", encoding="utf-8").write(page)
+    open("site/video-games/index.html", "w", encoding="utf-8").write(page)
     print("games page:", D["n"])
 
 

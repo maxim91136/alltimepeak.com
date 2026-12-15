@@ -7,7 +7,7 @@ try{const q=new URLSearchParams(location.search).get('lang');if(q==='de'||q==='e
 if(lang!=='de'&&lang!=='en')lang='en';
 const T={de:{
  ti:'AllTimePeak.com – Welches Videospiel stand vorn? Spiele und Reihen in sechs Epochen',
- sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',bk:'Bücher',gm:'Spiele',imp:'Impressum',dat:'Datenschutz',
+ sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',bk:'Bücher',gm:'Videospiele',imp:'Impressum',dat:'Datenschutz',
  kick:'VIDEOSPIELE · TOP 10 · SPIEL UND REIHE',h1:'Welches Videospiel stand vorn?',
  sub:'Gemessen an der Zahl der Wikipedia-Sprachen mit einem Artikel über das Spiel. Oben die Top 10 aller Zeiten, darunter jede Epoche.',
  gapB:'Verkäufe: nur als Randinfo',gapP:'Verkaufszahlen melden nur die Hersteller selbst, jeder anders gezählt: ausgelieferte Stück, verkaufte Stück, mit oder ohne Downloads und Bündel. Darum stehen sie nur als Randinfo am Spiel, mit Hersteller und Stand, und ändern keinen Platz. Kostenlose Spiele haben keine Verkäufe. Fehlt eine Zahl, gibt es keine aktuelle Herstellerangabe.',
@@ -28,7 +28,7 @@ const T={de:{
  src:'Daten: Wikidata (CC0), Wikipedia-Sprachversionen, Abruf 15.12.2026. Regel: RULES V1.0. Verkäufe: Herstellerangaben, siehe Quellen.'},
  en:{
  ti:'AllTimePeak.com – Which video game stood ahead? Games and series in six epochs',
- sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',bk:'Books',gm:'Games',imp:'Legal notice',dat:'Privacy',
+ sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',bk:'Books',gm:'Video games',imp:'Legal notice',dat:'Privacy',
  kick:'VIDEO GAMES · TOP 10 · GAME AND SERIES',h1:'Which video game stood ahead?',
  sub:'Measured by the number of Wikipedia languages with an article on the game. At the top the all-time top 10, below each epoch.',
  gapB:'Sales: side information only',gapP:'Sales are reported only by the publishers themselves, each counting differently: units shipped, units sold, with or without downloads and bundles. So they appear only as side information on the game, with publisher and date, and change no place. Free games have no sales. Where a figure is missing, there is no current publisher statement.',

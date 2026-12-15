@@ -8,7 +8,7 @@ def rd(*p):
     return open(os.path.join(ROOT, *p), encoding="utf-8").read()
 
 
-Q = json.loads(re.match(r"const Q=(.*);\s*$", rd("site", "games", "g-data.js"), re.S).group(1))
+Q = json.loads(re.match(r"const Q=(.*);\s*$", rd("site", "video-games", "g-data.js"), re.S).group(1))
 
 
 class Games(unittest.TestCase):
@@ -49,10 +49,10 @@ class Games(unittest.TestCase):
         # sales never change a place: the lists stay ordered by Wikipedia languages (checked above)
 
     def test_page_texts(self):
-        js = rd("site", "games", "g.js")
-        self.assertNotIn("GOAT", js + rd("site", "games", "index.html"))
-        self.assertNotIn("<script>", rd("site", "games", "index.html"))
-        self.assertIn('href="/games/"', rd("site", "books", "index.html"))
+        js = rd("site", "video-games", "g.js")
+        self.assertNotIn("GOAT", js + rd("site", "video-games", "index.html"))
+        self.assertNotIn("<script>", rd("site", "video-games", "index.html"))
+        self.assertIn('href="/video-games/"', rd("site", "books", "index.html"))
 
 
 if __name__ == "__main__":
