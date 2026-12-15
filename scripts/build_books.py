@@ -81,14 +81,14 @@ const T={de:{
  ti:'AllTimePeak.com – Welches Buch stand vorn? Einzelbücher und Reihen in sieben Epochen',
  sport:'Sport',eco:'Wirtschaft',hist:'Geschichte',qq:'Fragen',bk:'Bücher',imp:'Impressum',dat:'Datenschutz',
  kick:'BÜCHER · TOP 10 · EINZELBUCH UND REIHE',h1:'Welches Buch stand vorn?',
- sub:'Welche Bücher sind am weitesten in die Sprachen der Welt gewandert? Gemessen an der Zahl der Wikipedia-Sprachversionen mit einem Artikel über das Buch. Erst die Top 10 aller Zeiten, darunter jede Epoche für sich.',
+ sub:'Gemessen an der Zahl der Wikipedia-Sprachen mit einem Artikel über das Buch. Oben die Top 10 aller Zeiten, darunter jede Epoche.',
  gapB:'Verkäufe: nur als Randinfo',gapP:'Wie oft ein Buch verkauft oder gelesen wurde, zählt niemand offen. Wo ein Verlag selbst eine weltweite Zahl nennt, steht sie als Randinfo am Buch, mit Verlag und Stand, und ändert keinen Platz. Für alte Werke wie Bibel, Koran oder Don Quijote gibt es keine solche Zahl, viele wurden verschenkt. Angaben wie „fünf Milliarden Bibeln“ sind Schätzungen und stehen hier nicht.',sold:'verkauft',mio:'Mio.',over:'über',per:'laut',asof:'Stand',
- rH:'Nach Epochen',rL:'Wer stand in seiner Zeit vorn? Ältere Bücher hatten mehr Zeit, in neue Sprachen zu wandern. Darum hier jede Epoche für sich, die Top 5. Epoche antippen.',sg:'Einzelbuch',sr:'Reihe',noS:'keine Reihe',
+ rH:'Nach Epochen',rL:'Ältere Bücher hatten mehr Zeit, in neue Sprachen zu wandern. Darum jede Epoche für sich, die Top 5.',sg:'Einzelbuch',sr:'Reihe',noS:'keine Reihe',
  eH:'Rangliste der Epoche',top10:'Platz 1–{n}',lead1:'Vorsprung auf Platz 2',lead0:'Vorsprung',ahead:'Vorsprung auf Platz 2',only:'einziges Werk der Epoche in dieser Liste',
  views:['Einzelne Bücher','Ganze Reihen'],vh:['auch einzelne Bände einer Reihe','mit Zahl der Bände'],short:'Nur {n} {w} aus dieser Zeit haben {m} oder mehr Wikimedia-Seiten, darum weniger als {k}.',tie:'Ebenfalls {v} Sprachen: {s}.',wS:['Bücher','Reihen'],wp:'{n} Sprachen',vol:'{n} Bände',volOf:'Band von „{s}“',
  eN:'Wert: Zahl der Wikipedia-Sprachversionen mit einem Artikel über das Werk, Stand {d}. Jahr der Erstveröffentlichung; eine Reihe zählt ab ihrem ersten Band.',
  eSer:'Die Reihe zählt nur ihren eigenen Artikel, nie die Summe ihrer Bände.',
- tH:'Die Top 10 aller Zeiten',tL:'Alle Bücher nach der Zahl der Wikipedia-Sprachen. Einzelne Bücher und ganze Reihen stehen getrennt, nie gemischt. Ein Band einer Reihe (etwa der erste Harry Potter) steht als Buch links, die ganze Reihe rechts.',aLead:'Vorsprung von Platz 1 auf Platz 2',
+ tH:'Die Top 10 aller Zeiten',tL:'Einzelne Bücher und ganze Reihen getrennt, nie gemischt.',aLead:'Vorsprung von Platz 1 auf Platz 2',
  howH:'So wird gemessen',how:[
  '<b>Wert.</b> Wie viele Wikipedia-Sprachversionen haben einen Artikel über das Buch? Das misst, wie weit ein Buch heute in den Sprachen der Welt bekannt ist, nicht, wie oft es gelesen wurde. Gezählt werden nur Sprachausgaben der Wikipedia, nicht Wikiquote, Wikisource oder Commons.',
  '<b>Rangliste.</b> Oben alle Zeiten zusammen. Ältere Bücher hatten mehr Zeit, in neue Sprachen zu wandern. Darum steht darunter der Vergleich innerhalb jeder Epoche.','<b>Vorsprung.</b> Der Wert von Platz 1 geteilt durch den von Platz 2, in der Gesamtliste und je Epoche.',
@@ -102,14 +102,14 @@ const T={de:{
  ti:'AllTimePeak.com – Which book stood ahead? Single books and series in seven epochs',
  sport:'Sport',eco:'Economy',hist:'History',qq:'Questions',bk:'Books',imp:'Legal notice',dat:'Privacy',
  kick:'BOOKS · SINGLE BOOK AND SERIES · SEVEN EPOCHS',h1:'Which book stood ahead?',
- sub:'Which books have travelled furthest into the languages of the world? Measured by the number of Wikipedia language editions with an article on the book. First the all-time top 10, below each epoch on its own.',
+ sub:'Measured by the number of Wikipedia languages with an article on the book. At the top the all-time top 10, below each epoch.',
  gapB:'Sales: side information only',gapP:'How often a book was sold or read is counted openly by nobody. Where a publisher itself gives a worldwide figure, it appears as side information on the book, with publisher and date, and changes no place. Old works such as the Bible, the Quran or Don Quixote have no such figure; many were given away. Figures such as “five billion Bibles” are estimates and do not appear here.',sold:'sold',mio:'m',over:'over',per:'per',asof:'as of',
- rH:'By epoch',rL:'Who stood ahead in their time? Older books have had more time to travel into new languages. So here each epoch on its own, the top 5. Tap an epoch.',sg:'Single book',sr:'Series',noS:'no series',
+ rH:'By epoch',rL:'Older books have had more time to travel into new languages. So each epoch on its own, the top 5.',sg:'Single book',sr:'Series',noS:'no series',
  eH:'Ranking of the epoch',top10:'places 1–{n}',lead1:'lead over number 2',lead0:'lead',ahead:'lead over number 2',only:'only work of the epoch in this list',
  views:['Single books','Whole series'],vh:['also single volumes of a series','with number of volumes'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Also {v} languages: {s}.',wS:['books','series'],wp:'{n} languages',vol:'{n} volumes',volOf:'volume of “{s}”',
  eN:'Value: number of Wikipedia language editions with an article on the work, as of {d}. Year of first publication; a series counts from its first volume.',
  eSer:'A series counts only its own article, never the sum of its volumes.',
- tH:'The all-time top 10',tL:'All books by number of Wikipedia languages. Single books and whole series stand apart, never mixed. A volume of a series (such as the first Harry Potter) stands as a book on the left, the whole series on the right.',aLead:'lead of number 1 over number 2',
+ tH:'The all-time top 10',tL:'Single books and whole series apart, never mixed.',aLead:'lead of number 1 over number 2',
  howH:'How it is measured',how:[
  '<b>Value.</b> How many Wikipedia language editions have an article on the book? This measures how widely a book is known in the languages of the world today, not how often it was read. Only Wikipedia language editions count, not Wikiquote, Wikisource or Commons.',
  '<b>Ranking.</b> At the top all times together. Older books have had more time to travel into new languages. That is why the comparison within each epoch stands below.','<b>Lead.</b> The value of number 1 divided by that of number 2, in the all-time list and per epoch.',
@@ -133,16 +133,17 @@ function lst(l,i,n,ld){const t=T[lang],c=cut(l,n);return `<div class="list"><p c
 function bars(list){const t=T[lang],mx=list[0][4];return `<ol class="qb rk">${list.map((w,i)=>`<li class="${i?'':'f'}"><span class="r">${list.findIndex(x=>x[4]===w[4])+1}</span><div><div class="t"><span>${esc(tl(w))}${w[7]?`<span class="vb">${fill(t.vol,{n:w[7]})}</span>`:''} <span class="meta">· ${yr(w[3],w[9])}${au(w)?' · '+esc(au(w)):''}${w[8]?' · '+fill(t.volOf,{s:esc(w[8][L()])}):''}</span></span><span>${w[4]}</span></div><div class="st"><i style="width:${Math.max(.5,100*w[4]/mx).toFixed(1)}%"></i></div>${sale(w)}</div></li>`).join('')}</ol>`}
 function epoch(){const t=T[lang],E=Q.ep[ec];
  return `<div class="tabs" role="group">${EP.map(k=>`<button data-ec="${k}" aria-pressed="${ec===k}">${epn(k)}</button>`).join('')}</div>
- <div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=E[k];return lst(l,i,5,l[1]?`${t.lead1}: <b>${xr(l[0][4],l[1][4])}</b>`:t.only)}).join('')}</div>
- <p class="note">${fill(t.eN,{d:lang==='de'?'13.12.2026':'13 Dec 2026'})} ${t.eSer}</p>`}
+ <div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=E[k];return lst(l,i,5,l[1]?`${t.lead1}: <b>${xr(l[0][4],l[1][4])}</b>`:t.only)}).join('')}</div>`}
+const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summary>${h}</summary><div class="in">${x}</div></details>`,OPEN={};
+document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=t.bk;$('aGm').textContent=lang==='de'?'Spiele':'Games';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div></section>
- <section class="wrap" id="heute"><h2>${t.tH}</h2><p class="lead">${t.tL}</p><div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=Q.top[k];return lst(l,i,10,`${t.aLead}: <b>${xr(l[0][4],l[1][4])}</b>`)}).join('')}</div>
- <div class="gap" style="margin-top:34px"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div></section>
+ <section class="wrap" id="heute"><h2>${t.tH}</h2><p class="lead">${t.tL}</p><div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=Q.top[k];return lst(l,i,10,`${t.aLead}: <b>${xr(l[0][4],l[1][4])}</b>`)}).join('')}</div></section>
  <section class="wrap" id="epoche"><h2>${t.rH}</h2><p class="lead">${t.rL}</p>${epoch()}</section>
- <section class="wrap how"><h2>${t.howH}</h2><ul>${t.how.map(x=>`<li>${fill(x,{n:Q.n,f:Q.fold,o:Q.nod})}</li>`).join('')}</ul><h2 style="margin-top:40px">${t.limH}</h2><ul>${t.lim.map(x=>`<li>${x}</li>`).join('')}</ul></section>`}
+ <section class="wrap drs">${dr('d-how',t.howH,ul(t.how.map(x=>fill(x,{n:Q.n,f:Q.fold,o:Q.nod})).concat([fill(t.eN,{d:lang==='de'?'13.12.2026':'13 Dec 2026'})+' '+t.eSer])))}${dr('d-sales',t.gapB,`<p>${t.gapP}</p>`)}${dr('d-lim',t.limH,ul(t.lim))}</section>`}
 document.addEventListener('click',e=>{const c=e.target.closest('[data-ec]');if(c){ec=c.dataset.ec;render();return}
  const l=e.target.closest('[data-l]');if(l){lang=l.dataset.l;try{localStorage.setItem('atp-lang',lang)}catch(x){}const y=scrollY;render();scrollTo(0,y);return}
  if(e.target.closest('#th')){theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
