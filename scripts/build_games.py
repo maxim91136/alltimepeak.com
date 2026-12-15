@@ -20,12 +20,17 @@ def data():
     g = lambda r: [r[0], r[2] or r[1], r[1], r[3], r[4], "", "", 0, 0, 0]
     s = lambda r: [r[0], r[2] or r[1], r[1], r[3], r[4], "", "", r[5], r[6], 0]
     ep = {k: {"single": [g(r) for r in d["g"][k]], "series": [s(r) for r in d["s"][k]]} for k, _, _ in EPOCHS}
+    pv = bb.views()
+    for k in ep:
+        for kind in ep[k]:
+            bb.untie(ep[k][kind], pv, 5)
     allg = sorted((w for k in ep for w in ep[k]["single"]), key=lambda w: -w[4])
     alls = sorted((w for k in ep for w in ep[k]["series"]), key=lambda w: -w[4])
     # V3a: the all-time lists are complete only above the lowest per-epoch cut-off of the stored top 10s
     cut = lambda kind: max(d[kind][k][-1][4] for k in d[kind] if len(d[kind][k]) == 10)
     assert allg[TOP_ALL - 1][4] > cut("g") and alls[TOP_ALL - 1][4] > cut("s"), "all-time top list would be incomplete"
-    return {"e": {k: [a, b] for k, a, b in EPOCHS}, "ep": ep, "all": {"single": [w for w in allg if w[4] >= allg[TOP_ALL - 1][4]], "series": [w for w in alls if w[4] >= alls[TOP_ALL - 1][4]]}, "cnt": d["cnt"], "n": d["n"], "min": MIN_FIELD, "date": d["stand"], "sales": sales()}
+    allg, alls = bb.untie(allg, pv, TOP_ALL), bb.untie(alls, pv, TOP_ALL)
+    return {"e": {k: [a, b] for k, a, b in EPOCHS}, "ep": ep, "all": {"single": allg[:TOP_ALL + 3], "series": alls[:TOP_ALL + 3]}, "cnt": d["cnt"], "n": d["n"], "min": MIN_FIELD, "date": d["stand"], "sales": sales()}
 
 
 def sales():
@@ -68,7 +73,7 @@ const T={de:{
  srcH:'Quellen der Verkaufszahlen',
  aH:'Die Top 10 aller Zeiten',aL:'Einzelne Spiele und ganze Reihen getrennt, nie gemischt. Verkäufe nur, wo der Hersteller sie selbst nennt.',aLead:'Vorsprung von Platz 1 auf Platz 2',rH:'Nach Epochen',rL:'Ältere Spiele hatten mehr Zeit, in neue Sprachen zu wandern. Darum jede Epoche für sich, die Top 5.',sg:'Spiel',sr:'Reihe',noS:'noch keine Reihe',
  eH:'Rangliste der Epoche',top10:'Platz 1–{n}',lead1:'Vorsprung auf Platz 2',lead0:'Vorsprung',few:'zu wenige Reihen für einen Vorsprung',
- views:['Einzelne Spiele','Ganze Reihen'],vh:['auch einzelne Teile einer Reihe','mit Zahl der Spiele'],short:'Nur {n} {w} aus dieser Zeit haben {m} oder mehr Wikimedia-Seiten, darum weniger als {k}.',tie:'Ebenfalls {v} Sprachen: {s}.',wS:['Spiele','Reihen'],wp:'{n} Sprachen',vol:'{n} Spiele',fr:'Franchise',
+ views:['Einzelne Spiele','Ganze Reihen'],vh:['auch einzelne Teile einer Reihe','mit Zahl der Spiele'],short:'Nur {n} {w} aus dieser Zeit haben {m} oder mehr Wikimedia-Seiten, darum weniger als {k}.',tie:'Gleich viele Sprachen: Die Reihenfolge entscheiden die Wikipedia-Aufrufe der letzten 12 Monate (Dez. 2025 bis Nov. 2026, alle Sprachen).',wS:['Spiele','Reihen'],wp:'{n} Sprachen',vol:'{n} Spiele',fr:'Franchise',
  eN:'Wert: Zahl der Wikipedia-Sprachversionen mit einem Artikel über das Spiel, Stand {d}. Jahr der Erstveröffentlichung; eine Reihe zählt ab ihrem ersten Spiel.',
  eSer:'Die Reihe zählt nur ihren eigenen Artikel, nie die Summe ihrer Spiele. „Franchise“: begann als Spiel und lebt heute auch in Filmen, Serien oder Karten weiter.',
  howH:'So wird gemessen',how:[
@@ -89,7 +94,7 @@ const T={de:{
  srcH:'Sources of the sales figures',
  aH:'The all-time top 10',aL:'Single games and whole series apart, never mixed. Sales only where the publisher itself states them.',aLead:'lead of number 1 over number 2',rH:'By epoch',rL:'Older games have had more time to travel into new languages. So each epoch on its own, the top 5.',sg:'Game',sr:'Series',noS:'no series yet',
  eH:'Ranking of the epoch',top10:'places 1–{n}',lead1:'lead over number 2',lead0:'lead',few:'too few series for a lead',
- views:['Single games','Whole series'],vh:['also single parts of a series','with number of games'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Also {v} languages: {s}.',wS:['games','series'],wp:'{n} languages',vol:'{n} games',fr:'Franchise',
+ views:['Single games','Whole series'],vh:['also single parts of a series','with number of games'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Same number of languages: the order is decided by Wikipedia page views of the last 12 months (Dec 2025 to Nov 2026, all languages).',wS:['games','series'],wp:'{n} languages',vol:'{n} games',fr:'Franchise',
  eN:'Value: number of Wikipedia language editions with an article on the game, as of {d}. Year of first release; a series counts from its first game.',
  eSer:'A series counts only its own article, never the sum of its games. “Franchise”: began as a game and today also lives on in films, shows or cards.',
  howH:'How it is measured',how:[
@@ -110,9 +115,9 @@ const units=x=>(x[0]==='>'?T[lang].over+' ':x[0]==='≈'?T[lang].approx+' ':'')+
 function sale(w){const t=T[lang],x=Q.sales[w[0]];if(!x)return '';if(x[4]==='free')return `<p class="sa">${t.free}</p>`;
  return `<p class="sa">${units(x)} ${x[4]==='shipped'?t.shipped:x[4]==='sold-in'?t.soldin:t.sold} · ${t.per} ${esc(x[3])}, ${t.asof} ${ym(x[2])}</p>`}
 function srcs(){const t=T[lang],seen={};return `<p><b>${t.srcH}</b></p><ul>${Object.keys(Q.sales).filter(q=>Q.sales[q][5]&&!seen[Q.sales[q][5]+q]&&(seen[Q.sales[q][5]+q]=1)).map(q=>{const x=Q.sales[q],w=Q.all.single.concat(Q.all.series).find(v=>v[0]===q);return `<li>${esc(w?tl(w):q)}: ${units(x)} · ${esc(x[3])}, ${ym(x[2])} · <a href="${esc(x[5])}" rel="noopener">${esc(x[5].split('/')[2])}</a></li>`}).join('')}</ul>`}
-function bars(list,sx){const t=T[lang],mx=list[0][4];return `<ol class="qb rk">${list.map((w,i)=>`<li class="${i?'':'f'}"><span class="r">${list.findIndex(x=>x[4]===w[4])+1}</span><div><div class="t"><span>${esc(tl(w))}${w[7]?`<span class="vb">${fill(t.vol,{n:w[7]})}</span>`:''}${w[8]?`<span class="fr">${t.fr}</span>`:''} <span class="meta">· ${w[3]}</span></span><span>${w[4]}</span></div><div class="st"><i style="width:${Math.max(.5,100*w[4]/mx).toFixed(1)}%"></i></div>${sx?sale(w):''}</div></li>`).join('')}</ol>`}
+function bars(list,sx){const t=T[lang],mx=list[0][4];return `<ol class="qb rk">${list.map((w,i)=>`<li class="${i?'':'f'}"><span class="r">${i+1}</span><div><div class="t"><span>${esc(tl(w))}${w[7]?`<span class="vb">${fill(t.vol,{n:w[7]})}</span>`:''}${w[8]?`<span class="fr">${t.fr}</span>`:''} <span class="meta">· ${w[3]}</span></span><span>${w[4]}</span></div><div class="st"><i style="width:${Math.max(.5,100*w[4]/mx).toFixed(1)}%"></i></div>${sx?sale(w):''}</div></li>`).join('')}</ol>`}
 const cut=(l,n)=>({l:l.slice(0,n),more:l.length>n?l.slice(n).filter(w=>w[4]===l[n-1][4]):[]});
-const tie=c=>c.more.length?`<p class="short">${fill(T[lang].tie,{v:c.l[c.l.length-1][4],s:c.more.map(w=>esc(tl(w))).join(', ')})}</p>`:'';
+const tie=c=>c.l.some((w,i)=>i&&w[4]===c.l[i-1][4])||c.more.length?`<p class="short">${T[lang].tie}</p>`:'';
 function lst(l,i,n,ld){const t=T[lang],c=cut(l,n);return `<div class="list"><p class="sk">${t.views[i]}</p><p class="vh">${t.vh[i]}</p>${l.length?`<p class="ld">${ld}</p>`+bars(c.l,1)+tie(c):''}${l.length<n?`<p class="short">${l.length?fill(t.short,{n:l.length,w:t.wS[i],m:i?20:30,k:n}):t.noS}</p>`:''}</div>`}
 function epoch(){const t=T[lang],E=Q.ep[ec];
  return `<div class="tabs" role="group">${EP.map(k=>`<button data-ec="${k}" aria-pressed="${ec===k}">${epn(k)}</button>`).join('')}</div>

@@ -11,6 +11,21 @@ EPOCHS = [("0", None, 499), ("500", 500, 1499), ("1500", 1500, 1799), ("1800", 1
 TOP = 10
 
 
+VIEWS = "data/raw/views/views_2025-12_2026-11.csv"   # B5/V5 tie-break: Wikipedia page views, all languages, Dec 2025 to Nov 2026
+
+
+def views():
+    return {r["qid"]: int(r["views"]) for r in csv.DictReader(open(VIEWS, encoding="utf-8"))}
+
+
+def untie(lst, pv, n):
+    """B5/V5: equal Wikipedia languages are ordered by page views of the last 12 months; every place is given once."""
+    lst.sort(key=lambda w: (-w[4], -pv.get(w[0], 0)))
+    for a, b in list(zip(lst, lst[1:]))[:n]:   # only places shown (and the cut after place n) must be decided
+        assert a[4] != b[4] or pv.get(a[0], 0) != pv.get(b[0], 0), ("tie without page views", a[0], b[0])
+    return lst
+
+
 def data():
     rows = list(csv.DictReader(open("results/books_b1.csv", encoding="utf-8")))
     ser = {r["id"]: r for r in rows if r["list"] == "series"}
@@ -24,6 +39,12 @@ def data():
         ep[k] = {kind: [one(r) for r in ranked if r["epoch"] == k and r["list"] == kind and int(r["rank"]) <= TOP]
                  for kind in ("single", "series")}
     top = {kind: [one(r) for r in rows if r["list"] == kind and not r["folded_into"] and r["year"]][:15] for kind in ("single", "series")}
+    pv = views()
+    for k in ep:
+        for kind in ep[k]:
+            untie(ep[k][kind], pv, 5)
+    for kind in top:
+        untie(top[kind], pv, 10)
     folded = sum(1 for r in rows if r["folded_into"])
     return {"e": {k: [a, b] for k, a, b in EPOCHS}, "ep": ep, "top": top, "n": len([r for r in rows if not r["folded_into"]]),
             "fold": folded, "nod": len([r for r in rows if not r["year"] and not r["folded_into"]]), "date": "2026-12-13", "sales": sales()}
@@ -85,7 +106,7 @@ const T={de:{
  gapB:'Verkäufe: nur als Randinfo',gapP:'Wie oft ein Buch verkauft oder gelesen wurde, zählt niemand offen. Wo ein Verlag selbst eine weltweite Zahl nennt, steht sie als Randinfo am Buch, mit Verlag und Stand, und ändert keinen Platz. Für alte Werke wie Bibel, Koran oder Don Quijote gibt es keine solche Zahl, viele wurden verschenkt. Angaben wie „fünf Milliarden Bibeln“ sind Schätzungen und stehen hier nicht.',sold:'verkauft',mio:'Mio.',over:'über',per:'laut',asof:'Stand',
  rH:'Nach Epochen',rL:'Ältere Bücher hatten mehr Zeit, in neue Sprachen zu wandern. Darum jede Epoche für sich, die Top 5.',sg:'Einzelbuch',sr:'Reihe',noS:'keine Reihe',
  eH:'Rangliste der Epoche',top10:'Platz 1–{n}',lead1:'Vorsprung auf Platz 2',lead0:'Vorsprung',ahead:'Vorsprung auf Platz 2',only:'einziges Werk der Epoche in dieser Liste',
- views:['Einzelne Bücher','Ganze Reihen'],vh:['auch einzelne Bände einer Reihe','mit Zahl der Bände'],short:'Nur {n} {w} aus dieser Zeit haben {m} oder mehr Wikimedia-Seiten, darum weniger als {k}.',tie:'Ebenfalls {v} Sprachen: {s}.',wS:['Bücher','Reihen'],wp:'{n} Sprachen',vol:'{n} Bände',volOf:'Band von „{s}“',
+ views:['Einzelne Bücher','Ganze Reihen'],vh:['auch einzelne Bände einer Reihe','mit Zahl der Bände'],short:'Nur {n} {w} aus dieser Zeit haben {m} oder mehr Wikimedia-Seiten, darum weniger als {k}.',tie:'Gleich viele Sprachen: Die Reihenfolge entscheiden die Wikipedia-Aufrufe der letzten 12 Monate (Dez. 2025 bis Nov. 2026, alle Sprachen).',wS:['Bücher','Reihen'],wp:'{n} Sprachen',vol:'{n} Bände',volOf:'Band von „{s}“',
  eN:'Wert: Zahl der Wikipedia-Sprachversionen mit einem Artikel über das Werk, Stand {d}. Jahr der Erstveröffentlichung; eine Reihe zählt ab ihrem ersten Band.',
  eSer:'Die Reihe zählt nur ihren eigenen Artikel, nie die Summe ihrer Bände.',
  tH:'Die Top 10 aller Zeiten',tL:'Einzelne Bücher und ganze Reihen getrennt, nie gemischt.',aLead:'Vorsprung von Platz 1 auf Platz 2',
@@ -106,7 +127,7 @@ const T={de:{
  gapB:'Sales: side information only',gapP:'How often a book was sold or read is counted openly by nobody. Where a publisher itself gives a worldwide figure, it appears as side information on the book, with publisher and date, and changes no place. Old works such as the Bible, the Quran or Don Quixote have no such figure; many were given away. Figures such as “five billion Bibles” are estimates and do not appear here.',sold:'sold',mio:'m',over:'over',per:'per',asof:'as of',
  rH:'By epoch',rL:'Older books have had more time to travel into new languages. So each epoch on its own, the top 5.',sg:'Single book',sr:'Series',noS:'no series',
  eH:'Ranking of the epoch',top10:'places 1–{n}',lead1:'lead over number 2',lead0:'lead',ahead:'lead over number 2',only:'only work of the epoch in this list',
- views:['Single books','Whole series'],vh:['also single volumes of a series','with number of volumes'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Also {v} languages: {s}.',wS:['books','series'],wp:'{n} languages',vol:'{n} volumes',volOf:'volume of “{s}”',
+ views:['Single books','Whole series'],vh:['also single volumes of a series','with number of volumes'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Same number of languages: the order is decided by Wikipedia page views of the last 12 months (Dec 2025 to Nov 2026, all languages).',wS:['books','series'],wp:'{n} languages',vol:'{n} volumes',volOf:'volume of “{s}”',
  eN:'Value: number of Wikipedia language editions with an article on the work, as of {d}. Year of first publication; a series counts from its first volume.',
  eSer:'A series counts only its own article, never the sum of its volumes.',
  tH:'The all-time top 10',tL:'Single books and whole series apart, never mixed.',aLead:'lead of number 1 over number 2',
@@ -128,9 +149,9 @@ const epn=k=>{const [a,b]=Q.e[k];return a==null?(lang==='de'?'bis 499':'to 499')
 function sale(w){const t=T[lang],x=(Q.sales||{})[w[0]];if(!x)return '';const p=x[2].split('-');
  return `<p class="sa">${x[0]==='>'?t.over+' ':''}${x[1]} ${t.mio} ${t.sold} · ${t.per} <a href="${esc(x[5])}" rel="noopener">${esc(x[3])}</a>, ${t.asof} ${lang==='de'?p[1]+'/'+p[0]:p[0]+'-'+p[1]}</p>`}
 const cut=(l,n)=>({l:l.slice(0,n),more:l.length>n?l.slice(n).filter(w=>w[4]===l[n-1][4]):[]});
-const tie=c=>c.more.length?`<p class="short">${fill(T[lang].tie,{v:c.l[c.l.length-1][4],s:c.more.map(w=>esc(tl(w))).join(', ')})}</p>`:'';
+const tie=c=>c.l.some((w,i)=>i&&w[4]===c.l[i-1][4])||c.more.length?`<p class="short">${T[lang].tie}</p>`:'';
 function lst(l,i,n,ld){const t=T[lang],c=cut(l,n);return `<div class="list"><p class="sk">${t.views[i]}</p><p class="vh">${t.vh[i]}</p>${l.length?`<p class="ld">${ld}</p>`+bars(c.l)+tie(c):''}${l.length<n?`<p class="short">${l.length?fill(t.short,{n:l.length,w:t.wS[i],m:40,k:n}):t.noS}</p>`:''}</div>`}
-function bars(list){const t=T[lang],mx=list[0][4];return `<ol class="qb rk">${list.map((w,i)=>`<li class="${i?'':'f'}"><span class="r">${list.findIndex(x=>x[4]===w[4])+1}</span><div><div class="t"><span>${esc(tl(w))}${w[7]?`<span class="vb">${fill(t.vol,{n:w[7]})}</span>`:''} <span class="meta">· ${yr(w[3],w[9])}${au(w)?' · '+esc(au(w)):''}${w[8]?' · '+fill(t.volOf,{s:esc(w[8][L()])}):''}</span></span><span>${w[4]}</span></div><div class="st"><i style="width:${Math.max(.5,100*w[4]/mx).toFixed(1)}%"></i></div>${sale(w)}</div></li>`).join('')}</ol>`}
+function bars(list){const t=T[lang],mx=list[0][4];return `<ol class="qb rk">${list.map((w,i)=>`<li class="${i?'':'f'}"><span class="r">${i+1}</span><div><div class="t"><span>${esc(tl(w))}${w[7]?`<span class="vb">${fill(t.vol,{n:w[7]})}</span>`:''} <span class="meta">· ${yr(w[3],w[9])}${au(w)?' · '+esc(au(w)):''}${w[8]?' · '+fill(t.volOf,{s:esc(w[8][L()])}):''}</span></span><span>${w[4]}</span></div><div class="st"><i style="width:${Math.max(.5,100*w[4]/mx).toFixed(1)}%"></i></div>${sale(w)}</div></li>`).join('')}</ol>`}
 function epoch(){const t=T[lang],E=Q.ep[ec];
  return `<div class="tabs" role="group">${EP.map(k=>`<button data-ec="${k}" aria-pressed="${ec===k}">${epn(k)}</button>`).join('')}</div>
  <div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=E[k];return lst(l,i,5,l[1]?`${t.lead1}: <b>${xr(l[0][4],l[1][4])}</b>`:t.only)}).join('')}</div>`}
