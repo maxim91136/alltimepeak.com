@@ -907,3 +907,34 @@ Which book stood furthest ahead of the other books of its time? Same idea as the
 - Epochs: before 500 (antiquity), 500–1499, 1500–1799, 1800–1899, 1900–1949, 1950–1999, 2000–today.
 - Per epoch and list: ranking by value; **lead = first / second** (shown as "×"). As in the other areas there is no all-time ranking as result; a list of the most widely known books today is shown as context, marked as such.
 - Bias: Wikipedia favours old, religious and Western works and works that are taught in schools; newer works have had less time to be written about. Comparing only within an epoch reduces but does not remove this. Named limit.
+
+## B4. Sales as side information (B1.1, 2026-12-15, Steve: „Die Leute sollen doch nicht dumm sterben“)
+- Where a publisher states a worldwide sales figure itself, it appears as side information on the book or series, with publisher and as-of date and a source link (`data/raw/books/sales.csv`). Never a value, rank or lead: older works and works given away free (Bible, Quran) would be treated unfairly.
+- No publisher figure → nothing shown. As of 2026-12-15 only Harry Potter (series, over 600 million, Scholastic); no publisher gives worldwide figures per volume, none for The Lord of the Rings. Estimates ("five billion Bibles") are never shown.
+
+# Video games (/games/): V1.0 · approved 2026-12-15 (Steve: „Wer ist der King bei Videospielen?“; go with franchises; all-time top 10 first, sales as side information), fixed before computing
+
+Which video games have travelled furthest? Same idea as books (B1.0): how far a game has travelled into the languages of the world today, as the number of Wikipedia language editions with an article on it.
+
+## V1. What can and cannot be measured
+- **Sales** are reported only by the publishers, each in its own unit (units shipped, sold, downloads incl. free-to-play, bundles with consoles). No open, comparable count across all games exists. Wikidata's "units sold" (P2664) was checked on 2026-12-15: 193 games and series, mostly from secondary sites (news, Guinness, fan trackers), mixed units. Never ranked; publisher figures appear only as side information (V4).
+- **Players** (monthly users, peak players): reported by the operators themselves, not comparable. Named gap.
+- **Value:** number of Wikipedia language editions (Wikidata sitelinks `xxwiki`, same exclusions as B1). Retrieved 2026-12-15.
+
+## V2. Which games count
+- **Games:** Wikidata items with instance (P31) video game (Q7889) and at least 30 Wikimedia sitelinks (pre-filter). Pokémon paired editions (Q116774927, e.g. Red and Blue) count as one game. Not games, left out: expansion packs (Q209163), re-releases and compilations, websites and apps (chess sites, language apps), programs (AlphaGo).
+- **Series:** items of class video game series (Q7058673) or video game franchise (Q141546978) with at least 20 sitelinks, plus media franchises (Q196600) whose first work is a video game (fixed table with source: Pokémon, Final Fantasy, Resident Evil, Angry Birds, Animal Crossing, Mega Man, Metal Gear, Devil May Cry, Donkey Kong, Umineko). Franchises that began as film, book, comic or anime (Star Wars, Dragon Ball …) are not game series. A series that is part of another series in the list (P361/P179/P8345: Super Mario, Mario Kart, Mario Party, Donkey Kong → Mario) is folded into it. Each series shows its number of games (games naming it as series P179 or franchise P8345). A series never adds its games' counts.
+- An item that is game and series at once (Tetris) stands in both lists with its one article, marked.
+
+## V3. Time and lead
+- Year = earliest publication date (P577), else inception (P571). Fixed corrections with source in `data/raw/games/years.csv` (Tetris 1984, first release on the Elektronika 60; Pokémon Red and Green 1996 in Japan). A series takes the year of its first game.
+- Epochs: up to 1979, 1980s, 1990s, 2000s, 2010s, 2020 to today. Only released games (release date on or before the data date).
+- **Main result: the all-time top 10**, one list of single games and one of series, never mixed (Steve 2026-12-15: „Die Leute wollen wissen, was die Top 5 sind“). Equal values share a place; ties at place 10 are all shown. Lead = first / second.
+- Below, optional: per epoch and list, ranking by value; **lead = first / second**, shown only when the list of the epoch has at least 5 entries.
+- Bias: Wikipedia favours Western and Japanese games, PC and console over mobile, games with a fan base; Chinese and Korean games are less covered; brand-new games (GTA VI, Nov 2026) have had little time or got articles before release. Named limit.
+
+## V4. Sales as side information (2026-12-15)
+- Only figures the publisher or rights holder states itself (press release, investor relations, statement of the company), with publisher, unit (sold, sold in to retail, shipped) and as-of date; source link on the page. Fixed table `data/raw/games/sales.csv`, only for games and series shown in the lists.
+- Side information under the entry, never a value, rank or lead. No sum, no conversion between units, no estimate from trackers (VGChartz and similar).
+- Free-to-play games are marked "free to play, no sales" (Roblox, Pokémon Go). Games that became free (PUBG) show units sold before the switch.
+- No current publisher figure → nothing shown (named gap, e.g. Tetris, Mario, Zelda).
