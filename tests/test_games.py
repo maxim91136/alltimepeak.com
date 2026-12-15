@@ -23,9 +23,15 @@ class Games(unittest.TestCase):
             l = Q["all"][k]
             self.assertGreaterEqual(len(l), 10)
             self.assertEqual([w[4] for w in l], sorted((w[4] for w in l), reverse=True))
-            self.assertTrue(all(w[4] >= l[9][4] for w in l))
         self.assertTrue(all(w[7] == 0 for w in Q["all"]["single"]))   # single games carry no game count
         self.assertTrue(all(w[7] >= 2 for w in Q["all"]["series"]), "a series has at least two games")
+
+    def test_no_shared_places(self):
+        pv = {r["qid"]: int(r["views"]) for r in csv.DictReader(open(os.path.join(ROOT, "data", "raw", "views", "views_2025-12_2026-11.csv")))}
+        for l, n in [(Q["all"]["single"], 10), (Q["all"]["series"], 10)] + [(l, 5) for e in Q["ep"].values() for l in e.values()]:
+            for a, b in list(zip(l, l[1:]))[:n]:
+                if a[4] == b[4]:
+                    self.assertGreater(pv[a[0]], pv[b[0]], (a[2], b[2]))
 
     def test_epochs_sorted_and_released(self):
         for k, e in Q["ep"].items():
