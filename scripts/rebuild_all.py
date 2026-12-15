@@ -19,7 +19,7 @@ STEPS = [
     "open_runs.py nfl", "open_runs.py olympics", "open_runs.py championships",
     "handball_run.py", "mma_titles.py", "mma_check.py", "titles_more.py", "women_more.py", "honours_run.py", "chess_run.py v1", "chess_run.py v2", "chess_run.py v4", "nba_raptor_run.py", "cricket_era.py", "cricket_run.py", "baseball_run.py", "wrestling_run.py", "judo_run.py", "weightlifting_run.py", "ski_cycling_run.py",
     "boxing_wiki_build.py", "boxing_wiki_elo_run.py",   # RULES v1.80: boxing from Wikipedia only (the open-boxing hybrid is no longer built)
-    "cross_sport_run.py", "cross_sport_run.py --rest", "cross_sport_depth.py", "legends.py", "honours_test.py", "field_measures.py", "dominance_a.py", "breadth_run.py", "breadth_b2.py", "aura_run.py", "legacy_run.py", "cross_sport_pool.py", "field_ranking.py", "dominance_cards.py", "build_site.py", "og_images.py", "economy_peak.py", "build_economy.py", "history_coins.py", "build_hub.py", "legal_pages.py", "launch_extras.py", "plausibility.py",
+    "cross_sport_run.py", "cross_sport_run.py --rest", "cross_sport_depth.py", "legends.py", "honours_test.py", "field_measures.py", "dominance_a.py", "breadth_run.py", "breadth_b2.py", "aura_run.py", "legacy_run.py", "cross_sport_pool.py", "field_ranking.py", "dominance_cards.py", "build_site.py", "og_images.py", "economy_peak.py", "build_economy.py", "history_coins.py", "build_hub.py", "build_play.py", "legal_pages.py", "launch_extras.py", "plausibility.py",
 ]
 
 # Inputs of the dominance list made from raw data outside this repository (earlier sessions): verified, not rebuilt.

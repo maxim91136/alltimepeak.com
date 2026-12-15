@@ -33,10 +33,18 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
                 "Welches Buch hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Einzelbücher und Reihen getrennt, in sieben Epochen. Aus offenen Daten."),
     "/video-games/": ("site/video-games/index.html", "Videospiele", "Video games",
                 "Welches Videospiel hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen. Aus offenen Daten."),
+    "/duel/": ("site/duel/index.html", "Duell", "Duel",
+               "Zwei Sportgrößen aus verschiedenen Sportarten: Wer hat sich weiter vom Rest seiner Disziplin abgesetzt? Zehn Runden, aus offenen Daten."),
+    "/time-travel/": ("site/time-travel/index.html", "Zeitreise", "Time travel",
+                      "Ein Jahr wählen, 1800 bis 2026: Wer lag im Sport, in der Wirtschaft, in Büchern und Videospielen vorn? Aus offenen Daten."),
 }
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-15", "spielen",
+     "Neu: Duell und Zeitreise", "New: Duel and time travel",
+     "Zum Mitspielen: Im Duell tippt man, wer sich weiter vom Rest seiner Disziplin abgesetzt hat. Die Zeitreise zeigt für jedes Jahr von 1800 bis 2026, wer im Sport und in den anderen Bereichen vorn lag.",
+     "To play along: in the duel you guess who pulled further away from the rest of their discipline. Time travel shows for every year from 1800 to 2026 who led in sport and in the other areas.", "/duel/"),
     ("2026-12-15", "navigation",
      "Neue Navigation: drei Gruppen", "New navigation: three groups",
      "Die sechs Bereiche stehen jetzt in drei Gruppen: Menschen (Sport, Geschichte), Kultur (Bücher, Videospiele) und Welt (Wirtschaft, Fragen). Auf dem Handy öffnet ein Knopf alle Bereiche auf einen Blick. „Spiele“ heißt jetzt „Videospiele“.",
@@ -242,6 +250,8 @@ LLMS = """# AllTimePeak.com
 - [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
 - [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales and translations are named gaps
 - [Video games](https://alltimepeak.com/video-games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales are a named gap
+- [Duel](https://alltimepeak.com/duel/): a guessing game of ten rounds; two athletes from different sports, which one has the bigger lead over the rest of their discipline (values of the sport area)
+- [Time travel](https://alltimepeak.com/time-travel/): pick a year from 1800 to 2026; the athletes with the biggest lead active that year, and who led in economy, history, books, video games and questions
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 
