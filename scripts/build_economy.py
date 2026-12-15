@@ -250,6 +250,9 @@ function bookHTML(){idx();const t=T[lang],L=all(),me=(focus||home());
  <ol class="book"><li class="h"><span>${t.cN}</span><span>${t.cC}</span><span class="sk">${t.cS}</span><span class="v pkv">${t.cP}</span><span class="v">${t.cT}</span><span class="v">${t.cSt}</span></li>
  ${L.map((s,i)=>`<li${s.c===me?' class="me"':''}><span class="n">${i+1}</span><span class="c">${icoL(s.c,'ico',28)}${esc(nm(s.c))}</span><span class="sk">${spark(s,220,34)}</span>
  <span class="v g pkv">${s.early&&ECO.f[view][s.c]<=(view==='ppp'?1990:1960)?'≤':''}${win(s.py)}<br>${fmtV(s.pv,s.py)}${s.early&&ECO.f[view][s.c]>(view==='ppp'?1990:1960)?`<br><small>${fill(T[lang].from,{y:ECO.f[view][s.c]})}</small>`:''}</span><span class="v t">${fmtV(s.tv,s.ty)}</span><span class="stw">${num(s.st,0)} %<span class="st"><i style="width:${Math.min(100,s.st).toFixed(1)}%"></i></span></span></li>`).join('')}</ol></div>`}
+const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summary>${h}</summary><div class="in">${x}</div></details>`,OPEN={};
+document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function render(){const t=T[lang];document.documentElement.lang=lang;document.title=t.ti;document.querySelector('meta[name=description]').content=t.ds;document.documentElement.dataset.theme=theme;
  $('th').textContent=theme==='dark'?'☀':'☾';document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=lang==='de'?'Geschichte':'History';$('aQ').textContent=lang==='de'?'Fragen':'Questions';$('aBk').textContent=lang==='de'?'Bücher':'Books';$('aGm').textContent=lang==='de'?'Spiele':'Games';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
@@ -258,7 +261,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.ti
  <section class="wrap" id="land"><h2>${t.fH}</h2><p class="lead">${t.fL}</p>${focusHTML()}${shareBar('c')}</section>
  <section class="wrap"><h2>${t.sH}</h2><p class="lead">${t.sL}</p>${scatterHTML()}</section>
  <section class="wrap" id="book"><h2>${t.bH}</h2><p class="lead">${A===1?t.bL:t.bLi}</p>${bookHTML()}</section>
- <section class="wrap how"><h2>${t.howH}</h2><ul>${t.how.map(x=>`<li>${x}</li>`).join('')}</ul></section>`}
+ <section class="wrap drs">${dr('d-how',t.howH,ul(t.how))}</section>`}
 document.addEventListener('click',e=>{const v=e.target.closest('[data-view]');if(v){view=v.dataset.view;const y=scrollY;render();scrollTo(0,y);hashSet();return}
  const s=e.target.closest('[data-sort]');if(s){sortBy=s.dataset.sort;const y=scrollY;render();scrollTo(0,y);return}
  const l=e.target.closest('[data-l]');if(l){lang=l.dataset.l;try{localStorage.setItem('atp-lang',lang)}catch(x){}render();return}
