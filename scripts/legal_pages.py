@@ -3,7 +3,7 @@ The provider's address is not written into this repository: the legal notice nam
 Impressum of Dreier Labs, where address and contact are kept. Usage: python3 scripts/legal_pages.py"""
 import os
 
-CSS = ("body{margin:0;background:#0b1830;color:#e8edf6;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"
+CSS = ("*{touch-action:manipulation}body{margin:0;background:#0b1830;color:#e8edf6;font:16px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}"
        "main{max-width:680px;margin:0 auto;padding:32px 20px 60px}h1{font-size:30px;margin:0 0 20px}h2{font-size:18px;margin:26px 0 6px}"
        "p,li{color:#c3cde0}a{color:#f2b630}.top{margin-bottom:24px;display:block}")
 

@@ -82,7 +82,7 @@ BETA = {
                    "Spotted a mistake? Please report it to <a href=\"mailto:kontakt@alltimepeak.com\">kontakt@alltimepeak.com</a>."),
 }
 
-CSS = ("<style>/*atp:launch*/:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
+CSS = ("<style>/*atp:launch*/*{touch-action:manipulation}:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
        ".atp-beta{display:inline-flex;align-items:center;font:700 11px/1 var(--sans,system-ui);letter-spacing:.12em;padding:5px 8px;border-radius:999px;"
        "border:1px solid var(--goldf,#f2c46d);color:var(--goldf,#f2c46d);text-decoration:none;white-space:nowrap;margin-left:2px}"
        "header:not(.solid) .atp-beta{color:#fff;border-color:rgba(255,255,255,.7);background:rgba(10,15,30,.35)}"
