@@ -179,9 +179,9 @@ def note():
 def news():
     items = "".join(
         f'<li><time datetime="{d}">{both(date_de(d), date_en(d))}</time><a href="{u}">{both(html.escape(td), html.escape(te))}</a>'
-        f'<p>{both(html.escape(sd), html.escape(se))}</p></li>' for d, _, td, te, sd, se, u in NEWS)
+        f'<p>{both(html.escape(sd), html.escape(se))}</p></li>' for d, _, td, te, sd, se, u in NEWS[:3])   # newest three (Steve 15.12.: page too bloated); all in the feed
     return ('<!--atp:news--><section class="atp-news" id="neu"><h2>' + both("Was ist neu", "What’s new") + f"</h2><ol>{items}</ol>"
-            '<p class="feed">' + both('Als Feed: <a href="/feed.xml">feed.xml</a> (Atom)', 'As a feed: <a href="/feed.xml">feed.xml</a> (Atom)') + "</p></section><!--/atp:news-->")
+            '<p class="feed">' + both('Alle Neuigkeiten im Feed: <a href="/feed.xml">feed.xml</a> (Atom)', 'Everything new in the feed: <a href="/feed.xml">feed.xml</a> (Atom)') + "</p></section><!--/atp:news-->")
 
 
 def page(path, fn, de_title, en_title, desc):
