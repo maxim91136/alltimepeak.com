@@ -912,6 +912,9 @@ Which book stood furthest ahead of the other books of its time? Same idea as the
 - Where a publisher states a worldwide sales figure itself, it appears as side information on the book or series, with publisher and as-of date and a source link (`data/raw/books/sales.csv`). Never a value, rank or lead: older works and works given away free (Bible, Quran) would be treated unfairly.
 - No publisher figure → nothing shown. As of 2026-12-15 only Harry Potter (series, over 600 million, Scholastic); no publisher gives worldwide figures per volume, none for The Lord of the Rings. Estimates ("five billion Bibles") are never shown.
 
+
+## B5. Ties (2026-12-15, Steve: no shared places)
+- Equal number of Wikipedia languages: the Wikipedia page views of the last 12 months decide (December 2025 to November 2026, all language editions with an article on the work, user views, Wikimedia Pageviews API). Every place is given once. Fixed table `data/raw/views/views_2025-12_2026-11.csv`, only for works that tie on a shown place or at the cut.
 # Video games (/games/): V1.0 · approved 2026-12-15 (Steve: „Wer ist der King bei Videospielen?“; go with franchises; all-time top 10 first, sales as side information), fixed before computing
 
 Which video games have travelled furthest? Same idea as books (B1.0): how far a game has travelled into the languages of the world today, as the number of Wikipedia language editions with an article on it.
@@ -938,3 +941,6 @@ Which video games have travelled furthest? Same idea as books (B1.0): how far a 
 - Side information under the entry, never a value, rank or lead. No sum, no conversion between units, no estimate from trackers (VGChartz and similar).
 - Free-to-play games are marked "free to play, no sales" (Roblox, Pokémon Go). Games that became free (PUBG) show units sold before the switch.
 - No current publisher figure → nothing shown (named gap, e.g. Tetris, Mario, Zelda).
+
+## V5. Ties (2026-12-15)
+- Same rule as B5: equal languages → page views of the last 12 months decide; every place is given once (same table).
