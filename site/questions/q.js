@@ -127,18 +127,20 @@ function wv(i){const t=T[lang],r=(k,x,no)=>`<em>${k}</em><strong${no?' class="no
  if(i===0)return r(t.pW,qs(Q.bw[b][LE][0][0]))+r(t.pS,Q.bs[b]?qs(Q.bs[b][LE][0][0]):t.gp,!Q.bs[b]);
  if(i===1)return r(t.pW,w&&w[3]?'„'+esc(cap(w[1]))+'“':t.few,!(w&&w[3]))+r(t.pS,'„'+esc(cap(E))+'“');
  return r(t.pW,esc(ok[0][1]))+r(t.pS,t.gp,1)}
+const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summary>${h}</summary><div class="in">${x}</div></details>`,OPEN={};
+document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
+const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
  if(!bc)bc=Q.b[lang]?lang:'en';if(!cc)cc=Object.keys(Q.c).find(k=>NAME2[k]===lang)||'English';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=lang==='de'?'Bücher':'Books';$('aGm').textContent=lang==='de'?'Videospiele':'Video games';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div>
- <div class="gap"><span class="q">?</span><b>${t.gapB}</b><p>${t.gapP}</p></div>
  <div class="wins">${t.w.map((w,i)=>`<a href="${w[2]}"><span class="n">${i+1}</span><b>${w[0]}</b><span>${w[1]}</span><span class="wv">${wv(i)}</span></a>`).join('')}</div></section>
  <section class="wrap" id="welt"><h2>${t.wH}</h2><p class="lead">${fill(t.wL,{m:Q.cmin})}</p>${world()}</section>
  <section class="wrap" id="buecher"><h2>${t.bH}</h2><p class="lead">${t.bL}</p>${books()}</section>
  <section class="wrap" id="chats"><h2>${t.cH}</h2><p class="lead">${t.cL}</p>${chats()}</section>
  <section class="wrap" id="suche"><h2>${t.sH}</h2><p class="lead">${t.sL}</p>${search()}</section>
- <section class="wrap how"><h2>${t.howH}</h2><ul>${t.how.map(x=>`<li>${x}</li>`).join('')}</ul><h2 style="margin-top:40px">${t.limH}</h2><ul>${t.lim.map(x=>`<li>${x}</li>`).join('')}</ul></section>`}
+ <section class="wrap drs">${dr('d-how',t.howH,ul(t.how))}${dr('d-gap',t.gapB,`<p>${t.gapP}</p>`)}${dr('d-lim',t.limH,ul(t.lim))}</section>`}
 document.addEventListener('click',e=>{const v=e.target.closest('[data-bv]');if(v){bv=v.dataset.bv;const y=scrollY;render();scrollTo(0,y);return}
  const b=e.target.closest('[data-bc]');if(b){bc=b.dataset.bc;const y=scrollY;render();scrollTo(0,y);return}
  const c=e.target.closest('[data-cc]');if(c){cc=c.dataset.cc;const y=scrollY;render();scrollTo(0,y);return}
