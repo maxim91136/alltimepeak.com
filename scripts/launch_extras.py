@@ -12,6 +12,7 @@ Idempotent: earlier output between the atp markers is replaced. Usage: python3 s
 import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import nav as atpnav   # area navigation in three groups (Steve 2026-12-15)
 
 BASE = "https://alltimepeak.com"
 UPDATED = "2026-12-13"
@@ -30,16 +31,20 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
                     "Welche Frage hatte in ihrer Zeit den größten Vorsprung vor allen anderen? Drei Fenster aus offenen Daten: Bücher seit 1800, KI-Chats, Websuche. Das Gesprochene bleibt eine offene Lücke."),
     "/books/": ("site/books/index.html", "Bücher", "Books",
                 "Welches Buch hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Einzelbücher und Reihen getrennt, in sieben Epochen. Aus offenen Daten."),
-    "/games/": ("site/games/index.html", "Spiele", "Games",
+    "/video-games/": ("site/video-games/index.html", "Videospiele", "Video games",
                 "Welches Videospiel hatte in seiner Zeit den größten Vorsprung? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen. Aus offenen Daten."),
 }
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-15", "navigation",
+     "Neue Navigation: drei Gruppen", "New navigation: three groups",
+     "Die sechs Bereiche stehen jetzt in drei Gruppen: Menschen (Sport, Geschichte), Werke (Bücher, Videospiele) und Welt (Wirtschaft, Fragen). Auf dem Handy öffnet ein Knopf alle Bereiche auf einen Blick. „Spiele“ heißt jetzt „Videospiele“.",
+     "The six areas now stand in three groups: People (sport, history), Works (books, video games) and World (economy, questions). On phones one button opens all areas at a glance. “Games” is now “Video games”.", "/"),
     ("2026-12-15", "spiele",
      "Neu: Videospiele", "New: Video games",
      "Sechster Bereich: Welches Videospiel stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen von Pong bis heute (RULES V1.0).",
-     "Sixth area: which video game stood ahead in its time? Measured by Wikipedia language editions, games and series apart, in six epochs from Pong to today (RULES V1.0).", "/games/"),
+     "Sixth area: which video game stood ahead in its time? Measured by Wikipedia language editions, games and series apart, in six epochs from Pong to today (RULES V1.0).", "/video-games/"),
     ("2026-12-13", "buecher",
      "Neu: Bücher", "New: Books",
      "Fünfter Bereich: Welches Buch stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Einzelbücher und Reihen getrennt, in sieben Epochen von der Antike bis heute (RULES B1.0).",
@@ -144,6 +149,7 @@ def date_en(d):
 
 
 def strip(s):
+    s = re.sub(r"<!--atp:nav-->.*?<!--/atp:nav-->", '<nav class="area"></nav>', s, flags=re.S)   # rerun: nav.py writes it anew
     s = re.sub(r"<!--atp:[a-z]+-->.*?<!--/atp:[a-z]+-->", "", s, flags=re.S)
     return s
 
@@ -162,7 +168,7 @@ def head(path, de_title, desc):
     return ("<!--atp:head-->" + f'<script src="/search.js?v={SEARCH_V}" defer></script>' + '<script src="/frisch.js" defer></script><script src="/top.js" defer></script><script src="/dl360.js" data-domain="alltimepeak.com" defer></script><meta name="apple-mobile-web-app-title" content="AllTimePeak">' + '<link rel="icon" href="/icon-192.png" sizes="192x192" type="image/png">' + f'<link rel="canonical" href="{url}"><meta property="og:url" content="{url}"><meta property="og:type" content="website">'
             '<meta property="og:site_name" content="AllTimePeak.com"><meta property="og:locale" content="de_DE"><meta property="og:locale:alternate" content="en_GB">'
             '<link rel="alternate" type="application/atom+xml" title="AllTimePeak.com: Was ist neu" href="/feed.xml">'
-            f'<script type="application/ld+json">{j}</script>' + CSS + "<!--/atp:head-->")
+            f'<script type="application/ld+json">{j}</script>' + CSS + '<script src="/nav.js" defer></script><style>/*atp:nav*/' + atpnav.CSS.replace("\n", "") + "</style><!--/atp:head-->")
 
 
 def note():
@@ -185,6 +191,9 @@ def page(path, fn, de_title, en_title, desc):
         s = s.replace('<meta property="og:image" content="https://alltimepeak.com/og.png">',
                       '<meta property="og:image" content="https://alltimepeak.com/og/history-de.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
     s = s.replace("</head>", head(path, de_title, desc) + "</head>", 1)
+    # area navigation: the builders' flat list becomes three groups (nav.py)
+    s, k = re.subn(r'<nav class="area".*?</nav>', lambda m: atpnav.nav(path), s, count=1, flags=re.S)
+    assert k == 1, fn + ": no area nav"
     # name search: a button before the language switch, shown by search.js (hidden without script)
     lb = '<button class="tb" data-l="de">'
     assert s.count(lb) == 1, fn
@@ -226,13 +235,13 @@ LLMS = """# AllTimePeak.com
 
 ## Pages
 
-- [Start](https://alltimepeak.com/): the six areas
+- [Start](https://alltimepeak.com/): the six areas in three groups: People (sport, history), Works (books, video games), World (economy, questions)
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
 - [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
 - [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales and translations are named gaps
-- [Games](https://alltimepeak.com/games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales are a named gap
+- [Video games](https://alltimepeak.com/video-games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales are a named gap
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
 

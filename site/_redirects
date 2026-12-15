@@ -1,0 +1,4 @@
+# Old address of the video games area (until 2026-12-15): permanent redirect, links and posts keep working
+/games /video-games/ 301
+/games/ /video-games/ 301
+/games/* /video-games/:splat 301

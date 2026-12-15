@@ -8,9 +8,16 @@
   <link rel="alternate" type="text/html" href="https://alltimepeak.com/"/>
   <author><name>Steve Dreier</name></author>
   <entry>
+    <title>Neue Navigation: drei Gruppen</title>
+    <id>tag:alltimepeak.com,2026-12-15:navigation</id>
+    <link rel="alternate" type="text/html" href="https://alltimepeak.com/"/>
+    <updated>2026-12-15T00:00:00Z</updated>
+    <summary>Die sechs Bereiche stehen jetzt in drei Gruppen: Menschen (Sport, Geschichte), Werke (Bücher, Videospiele) und Welt (Wirtschaft, Fragen). Auf dem Handy öffnet ein Knopf alle Bereiche auf einen Blick. „Spiele“ heißt jetzt „Videospiele“.</summary>
+  </entry>
+  <entry>
     <title>Neu: Videospiele</title>
     <id>tag:alltimepeak.com,2026-12-15:spiele</id>
-    <link rel="alternate" type="text/html" href="https://alltimepeak.com/games/"/>
+    <link rel="alternate" type="text/html" href="https://alltimepeak.com/video-games/"/>
     <updated>2026-12-15T00:00:00Z</updated>
     <summary>Sechster Bereich: Welches Videospiel stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen von Pong bis heute (RULES V1.0).</summary>
   </entry>
