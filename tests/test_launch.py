@@ -1,4 +1,4 @@
-"""Public start (Steve 2026-12-11): beta notice, discoverability files, no forbidden words on the public pages."""
+"""Public start (Steve 2026-12-11): notice (no beta since 2026-12-15), discoverability files, no forbidden words on the public pages."""
 import json, os, re, unittest
 import xml.etree.ElementTree as ET
 
@@ -11,12 +11,12 @@ def rd(*p):
 
 
 class Launch(unittest.TestCase):
-    def test_every_area_page_is_public_with_beta_notice(self):
+    def test_every_area_page_is_public_with_notice_and_no_beta(self):
         for p in PAGES:
             s = rd(*p.split("/"))
             self.assertNotIn("noindex", s, p)
-            self.assertIn('class="atp-beta" href="#beta"', s, p)
-            self.assertIn('id="beta"', s, p)
+            self.assertIn('id="hinweis"', s, p)
+            self.assertIsNone(re.search(r"\bbeta\b", s, flags=re.I), p)   # Steve 15.12.: nothing published says beta
             self.assertEqual(s.count("mailto:kontakt@alltimepeak.com"), 2, p)   # one per language
             self.assertIn("Regeln und Ergebnisse können sich noch ändern", s, p)
             self.assertIn("Rules and results may still change", s, p)

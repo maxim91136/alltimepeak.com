@@ -1,6 +1,7 @@
 """AllTimePeak.com public start (Steve 2026-12-11): what every public page of the lab carries, written after all page builds.
 
-- Beta: a BETA tag beside the logo on every area page and a notice above the footer (DE and EN, report errors by mail; no form, no tracking).
+- Notice above the footer of every area page: rules may change, report errors by mail (DE and EN; no form, no tracking).
+  No BETA tag and no beta wording since 2026-12-15 (Steve: nothing that is published says beta).
 - Head: canonical address, og:url/og:type/og:site_name/og:locale, Atom feed link, JSON-LD (inline data block, not a script; publisher is a
   Person like on dreierlabs.com, no Organization, no ™ in structured data).
 - "Was ist neu" / "What's new" on the start page and /feed.xml from one list (NEWS below).
@@ -62,7 +63,7 @@ NEWS = [
      "Neue Ansicht in Physik, Mathematik und Malerei: die bekannteste einzelne Idee oder das bekannteste Werk einer Person, gemessen an den Seiten in Wikipedia und Schwesterprojekten über die Idee selbst. Eine Idee statt vieler; die Gesamtwertung bleibt (RULES H1.7).",
      "New view in physics, mathematics and painting: a person's best-known single idea or work, measured by the pages in Wikipedia and its sister projects about the idea itself. One idea instead of many; the combined score stays (RULES H1.7).", "/history/"),
     ("2026-12-11", "start",
-     "Start als öffentliche Beta", "Public beta",
+     "Öffentlicher Start", "Public launch",
      "AllTimePeak.com ist offen: Sport, Wirtschaft und Geschichte, gemessen aus frei zugänglichen Daten. Regeln können sich noch ändern.",
      "AllTimePeak.com is open: sport, economy and history, measured from open data. Rules may still change.", "/"),
     ("2026-12-11", "bekannt-fuer",
@@ -75,17 +76,14 @@ NEWS = [
      "Sources and licences now sit at the foot of every view of the sport area.", "/sport/"),
 ]
 
-BETA = {
-    "de": ("Beta", "AllTimePeak.com ist neu und noch nicht fertig. Regeln und Ergebnisse können sich noch ändern; jede Änderung bekommt ein Datum und einen Grund. "
+NOTE = {
+    "de": ("Hinweis", "Regeln und Ergebnisse können sich noch ändern; jede Änderung bekommt ein Datum und einen Grund. "
                    "Fehler gesehen? Bitte melden an <a href=\"mailto:kontakt@alltimepeak.com\">kontakt@alltimepeak.com</a>."),
-    "en": ("Beta", "AllTimePeak.com is new and not finished. Rules and results may still change; every change gets a date and a reason. "
+    "en": ("Note", "Rules and results may still change; every change gets a date and a reason. "
                    "Spotted a mistake? Please report it to <a href=\"mailto:kontakt@alltimepeak.com\">kontakt@alltimepeak.com</a>."),
 }
 
 CSS = ("<style>/*atp:launch*/*{touch-action:manipulation}:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
-       ".atp-beta{display:inline-flex;align-items:center;font:700 11px/1 var(--sans,system-ui);letter-spacing:.12em;padding:5px 8px;border-radius:999px;"
-       "border:1px solid var(--goldf,#f2c46d);color:var(--goldf,#f2c46d);text-decoration:none;white-space:nowrap;margin-left:2px}"
-       "header:not(.solid) .atp-beta{color:#fff;border-color:rgba(255,255,255,.7);background:rgba(10,15,30,.35)}"
        ".atp-note{max-width:760px;margin:56px auto 0;padding:20px 22px;border:1px solid var(--line,#36466f);border-left:4px solid var(--goldf,#f2c46d);"
        "border-radius:14px;background:var(--surf,#1f2a48);color:var(--ink,#f3f5fa);font:15px/1.6 var(--sans,system-ui);text-align:left}"
        ".atp-note b{font:800 20px/1 var(--disp,sans-serif);letter-spacing:.06em;color:var(--goldf,#f2c46d);margin-right:8px;text-transform:uppercase}"
@@ -94,7 +92,7 @@ CSS = ("<style>/*atp:launch*/*{touch-action:manipulation}:root[lang=de] [lang=en
        ".atp-news ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}.atp-news li{background:var(--surf,#1f2a48);border:1px solid var(--line,#36466f);border-radius:14px;padding:14px 18px}"
        ".atp-news time{display:block;font:600 12px/1.2 var(--mono,monospace);color:var(--mute,#bcc6da);margin-bottom:4px}"
        ".atp-news a{font-weight:600}.atp-news p{margin:4px 0 0;color:var(--mute,#bcc6da)}.atp-news .feed{text-align:center;margin-top:12px;font-size:14px;color:var(--mute,#bcc6da)}"
-       "@media (max-width:480px){header .wrap{position:relative}/* phone: off the ibex logo (Steve 11.12.), a small quiet tag hanging under the bar on the right */.atp-beta,header:not(.solid) .atp-beta{position:absolute;right:14px;top:calc(100% + 6px);margin:0;font-size:9px;letter-spacing:.14em;padding:3px 7px;background:rgba(10,15,30,.45);color:rgba(255,255,255,.82);border:1px solid rgba(255,255,255,.35)}.atp-scrolled .atp-beta{display:none}.atp-note,.atp-news{margin-top:40px}}"
+       "@media (max-width:480px){header .wrap{position:relative}.atp-note,.atp-news{margin-top:40px}}"
        ".atp-top{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:50;width:44px;height:44px;border-radius:50%;border:1px solid var(--line,rgba(255,255,255,.2));background:var(--surf,#1c2742);color:var(--gold,#f2c46d);font:700 20px/1 var(--sans,system-ui);box-shadow:0 8px 22px rgba(0,0,0,.35);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}.atp-top.on{opacity:1;pointer-events:auto;transform:none}@media (prefers-reduced-motion:reduce){.atp-top{transition:none}}"
        # name search (search_index.py): button in the bar, panel under the bar, marked row at the target
        ".atp-sb{display:inline-flex;align-items:center;gap:6px;cursor:pointer}.atp-sb[hidden]{display:none}.atp-sb svg{display:block;flex:none}"
@@ -162,7 +160,7 @@ def head(path, de_title, desc):
 
 
 def note():
-    return ('<!--atp:note--><aside class="atp-note" id="beta">' + both(f"<b>{BETA['de'][0]}</b>{BETA['de'][1]}", f"<b>{BETA['en'][0]}</b>{BETA['en'][1]}", "p")
+    return ('<!--atp:note--><aside class="atp-note" id="hinweis">' + both(f"<b>{NOTE['de'][0]}</b>{NOTE['de'][1]}", f"<b>{NOTE['en'][0]}</b>{NOTE['en'][1]}", "p")
             + "</aside><!--/atp:note-->")
 
 
@@ -181,11 +179,6 @@ def page(path, fn, de_title, en_title, desc):
         s = s.replace('<meta property="og:image" content="https://alltimepeak.com/og.png">',
                       '<meta property="og:image" content="https://alltimepeak.com/og/history-de.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">')
     s = s.replace("</head>", head(path, de_title, desc) + "</head>", 1)
-    # BETA tag right after the logo link
-    m = re.search(r'<a class="brand"[^>]*>.*?</a>', s, flags=re.S)
-    assert m, fn
-    tag = '<!--atp:tag--><a class="atp-beta" href="#beta" title="Beta" aria-label="Beta">BETA</a><!--/atp:tag-->'
-    s = s[:m.end()] + tag + s[m.end():]
     # name search: a button before the language switch, shown by search.js (hidden without script)
     lb = '<button class="tb" data-l="de">'
     assert s.count(lb) == 1, fn
@@ -223,7 +216,7 @@ def sitemap():
 
 LLMS = """# AllTimePeak.com
 
-> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in five areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap) and books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart; sales are a named gap). Public beta since 11 December 2026: rules and results may still change. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in five areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap) and books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart; sales are a named gap). Public since 11 December 2026; rules and results may still change, every change gets a date and a reason. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
 
 ## Pages
 
