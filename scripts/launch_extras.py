@@ -39,8 +39,8 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 NEWS = [
     ("2026-12-15", "navigation",
      "Neue Navigation: drei Gruppen", "New navigation: three groups",
-     "Die sechs Bereiche stehen jetzt in drei Gruppen: Menschen (Sport, Geschichte), Werke (Bücher, Videospiele) und Welt (Wirtschaft, Fragen). Auf dem Handy öffnet ein Knopf alle Bereiche auf einen Blick. „Spiele“ heißt jetzt „Videospiele“.",
-     "The six areas now stand in three groups: People (sport, history), Works (books, video games) and World (economy, questions). On phones one button opens all areas at a glance. “Games” is now “Video games”.", "/"),
+     "Die sechs Bereiche stehen jetzt in drei Gruppen: Menschen (Sport, Geschichte), Kultur (Bücher, Videospiele) und Welt (Wirtschaft, Fragen). Auf dem Handy öffnet ein Knopf alle Bereiche auf einen Blick. „Spiele“ heißt jetzt „Videospiele“.",
+     "The six areas now stand in three groups: People (sport, history), Culture (books, video games) and World (economy, questions). On phones one button opens all areas at a glance. “Games” is now “Video games”.", "/"),
     ("2026-12-15", "spiele",
      "Neu: Videospiele", "New: Video games",
      "Sechster Bereich: Welches Videospiel stand in seiner Zeit vorn? Gemessen an den Wikipedia-Sprachversionen, Spiele und Reihen getrennt, in sechs Epochen von Pong bis heute (RULES V1.0).",
@@ -235,7 +235,7 @@ LLMS = """# AllTimePeak.com
 
 ## Pages
 
-- [Start](https://alltimepeak.com/): the six areas in three groups: People (sport, history), Works (books, video games), World (economy, questions)
+- [Start](https://alltimepeak.com/): the six areas in three groups: People (sport, history), Culture (books, video games), World (economy, questions)
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)

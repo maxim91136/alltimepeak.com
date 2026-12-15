@@ -16,7 +16,7 @@ def rd(p):
 
 class Nav(unittest.TestCase):
     def test_three_groups_of_two(self):
-        self.assertEqual([(g[0], g[1]) for g in nav.GROUPS], [("Menschen", "People"), ("Werke", "Works"), ("Welt", "World")])
+        self.assertEqual([(g[0], g[1]) for g in nav.GROUPS], [("Menschen", "People"), ("Kultur", "Culture"), ("Welt", "World")])
         self.assertTrue(all(len(g[2]) == 2 for g in nav.GROUPS))
         self.assertEqual(sorted(a[0] for a in nav.AREAS), sorted(u for u in PAGES if u != "/"))
 
