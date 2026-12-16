@@ -21,7 +21,7 @@ def views():
 def untie(lst, pv, n):
     """B5/V5: equal Wikipedia languages are ordered by page views of the last 12 months; every place is given once."""
     lst.sort(key=lambda w: (-w[4], -pv.get(w[0], 0)))
-    for a, b in list(zip(lst, lst[1:]))[:n]:   # only places shown (and the cut after place n) must be decided
+    for a, b in list(zip(lst, lst[1:], strict=False))[:n]:   # only places shown (and the cut after place n) must be decided
         assert a[4] != b[4] or pv.get(a[0], 0) != pv.get(b[0], 0), ("tie without page views", a[0], b[0])
     return lst
 

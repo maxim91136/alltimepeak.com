@@ -54,7 +54,7 @@ def build():
     eco = {}
     for m in ("ppp", "usd"):
         runs = []
-        for j, iso, v in E["l"][m]:
+        for j, iso, _v in E["l"][m]:
             if runs and runs[-1][0] == iso and runs[-1][2] == j - 1:
                 runs[-1][2] = j
             else:
@@ -136,7 +136,7 @@ def main():
         json.dump(P, f, ensure_ascii=False, separators=(",", ":"))
         f.write(";\n")
     import hashlib
-    v = hashlib.sha1((json.dumps(P) + open(os.path.join(SITE, "play.js"), encoding="utf-8").read()).encode()).hexdigest()[:10]
+    v = hashlib.sha1((json.dumps(P) + open(os.path.join(SITE, "play.js"), encoding="utf-8").read()).encode(), usedforsecurity=False).hexdigest()[:10]
     for folder, (kind, title, de, en, desc) in PAGES.items():
         page(folder, kind, title, de, en, desc, v)
     print("play-data.js:", len(P["duel"]), "duel entries,", len(P["time"]), "cards with years")

@@ -9,7 +9,8 @@
     document.body.appendChild(p);   // the bar has a backdrop blur, which would clip a fixed panel inside it
     function label() {
       var de = (document.documentElement.lang || "de").indexOf("de") === 0, open = b.getAttribute("aria-expanded") === "true";
-      b.setAttribute("aria-label", de ? (open ? "Bereiche schließen" : "Bereiche öffnen") : (open ? "Close areas" : "Open areas"));
+      var t = b.querySelector('.atpl[lang="' + (de ? "de" : "en") + '"]'), name = t ? t.textContent.trim() : "";   // the visible words come first in the name (WCAG 2.5.3)
+      b.setAttribute("aria-label", (name ? name + ": " : "") + (de ? (open ? "Bereiche schließen" : "Bereiche öffnen") : (open ? "Close areas" : "Open areas")));
     }
     function set(open) {
       if (open) {
@@ -27,6 +28,17 @@
     window.addEventListener("resize", function () { if (!p.hidden && window.innerWidth >= 1100) set(false); });
     new MutationObserver(label).observe(document.documentElement, { attributes: true, attributeFilter: ["lang"] });
     label();
+    // The theme button shows only a symbol (moon or sun) while its name is "Hell oder dunkel": the symbol is drawn by CSS from data-g instead of being
+    // text, so the name is the only text of the button (WCAG 2.5.3, label in name).
+    var th = document.getElementById("th");
+    if (th) {
+      var wrap = function () {
+        var t = th.firstChild;
+        if (t && t.nodeType === 3 && t.nodeValue.trim()) { th.setAttribute("data-g", t.nodeValue.trim()); th.removeChild(t); }
+      };
+      wrap();
+      new MutationObserver(wrap).observe(th, { childList: true });
+    }
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
 })();
