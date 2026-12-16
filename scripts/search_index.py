@@ -122,7 +122,7 @@ def history(ix):
     for r in rows:   # the page lists each century as stored, the place is the position there
         byc.setdefault(int(r["century"]), []).append(r)
     for c, L in byc.items():
-        for i, r in enumerate(L):
+        for r in L:
             if unnamed(r["name"]):
                 continue
             g = ix.group(FIELDS_H["breadth"][0] + " · " + cen_en(c), FIELDS_H["breadth"][1] + " · " + cen_de(c), f"/history/#f=breadth&c={c}&q=")
@@ -181,7 +181,7 @@ function open(){const t=T[L()];if(!box){box=document.createElement('div');box.cl
  inp.placeholder=t.ph;inp.setAttribute('aria-label',t.lab);const x=box.querySelector('.atp-sx');x.textContent='×';x.setAttribute('aria-label',t.cl);
  box.hidden=false;document.getElementById('atpS').setAttribute('aria-expanded','true');inp.focus();inp.select();draw();load().catch(()=>{})}
 function close(back=true){if(!box||box.hidden)return;box.hidden=true;const b=document.getElementById('atpS');b.setAttribute('aria-expanded','false');if(back)b.focus()}
-function go(h){close(false);const u=new URL(h,location.href);if(u.pathname===location.pathname){if(location.hash===u.hash)dispatchEvent(new HashChangeEvent('hashchange'));else location.hash=u.hash}else location.href=u.href}
+function go(h){close(false);const u=new URL(h,location.href);if(u.pathname===location.pathname){if(location.hash===u.hash)dispatchEvent(new Event('hashchange'));else location.hash=u.hash}else location.href=u.href}
 function label(){const b=document.getElementById('atpS');if(!b)return;const t=T[L()];b.setAttribute('aria-label',t.lab);b.title=t.lab;b.querySelector('span').textContent=t.b}
 function init(){const b=document.getElementById('atpS');if(!b)return;b.hidden=false;label();b.addEventListener('click',()=>box&&!box.hidden?close():open());
  new MutationObserver(()=>{label();if(box&&!box.hidden){open()}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

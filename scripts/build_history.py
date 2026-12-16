@@ -151,7 +151,7 @@ def split(D):
             M[f]["c"][i][6] = row[6][:SHOW]
             pil = D[f]["pil"].get(str(c), [[], []])
             P, ix = [], {}
-            def at(p):
+            def at(p, ix=ix, P=P):
                 if p[-1] not in ix:
                     ix[p[-1]] = len(P)
                     P.append([p[0], 0 if p[1] == p[0] else p[1], p[2], p[3], p[4], p[5], p[-2], p[-1]])
@@ -406,7 +406,7 @@ def main():
     os.makedirs("site/history", exist_ok=True)
     M, X = split(D)
     h = lambda s: hashlib.sha256(s.encode()).hexdigest()[:10]
-    xs = {f: "(window.HX=window.HX||{})." + f + "=" + json.dumps(X[f], ensure_ascii=False, separators=(",", ":")) + ";\n" for f in X}
+    xs = {f: "/* global WORKS */\n(window.HX=window.HX||{})." + f + "=" + json.dumps(X[f], ensure_ascii=False, separators=(",", ":")) + ";\n" for f in X}
     W = works(shown_ids(D))
     main_ids = shown_ids(M)
     for f in X:

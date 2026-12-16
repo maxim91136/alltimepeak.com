@@ -59,7 +59,7 @@ def main():
             mask |= gold_mask(a, b)
         clean = cv2.inpaint(a, mask, 9, cv2.INPAINT_TELEA)
         # the faint page lines of the book survive the gold mask: cover each box with empty sky from beside it, feathered
-        for (x0, y0, x1, y1), (dx, dy) in zip(BOXES[name], SHIFT[name]):
+        for (x0, y0, x1, y1), (dx, dy) in zip(BOXES[name], SHIFT[name], strict=False):
             e = int((y1 - y0) * .12)
             X0, Y0, X1, Y1 = x0 - e, y0 - e, x1 + e, y1 + e
             patch = clean[Y0 + dy:Y1 + dy, X0 + dx:X1 + dx].astype(float)

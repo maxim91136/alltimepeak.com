@@ -71,7 +71,7 @@ def main():
         for r in q(f"SELECT ?p ?w ?sl ?en ?de ?mul WHERE {{ VALUES ?p {{ {vals} }} ?p wdt:P800 ?w. ?w wikibase:sitelinks ?sl. "
                    'OPTIONAL { ?w rdfs:label ?en FILTER(lang(?en)="en") } OPTIONAL { ?w rdfs:label ?de FILTER(lang(?de)="de") } '
                    'OPTIONAL { ?w rdfs:label ?mul FILTER(lang(?mul)="mul") } }'):
-            g = lambda k: r[k]["value"] if k in r else ""
+            g = lambda k, r=r: r[k]["value"] if k in r else ""
             if g("en") or g("de") or g("mul"):
                 works.setdefault(qid(r["p"]), {})[qid(r["w"])] = [qid(r["w"]), g("en"), g("de"), g("mul"), int(g("sl"))]
         print("works", i + 1, len(works), file=sys.stderr)

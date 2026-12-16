@@ -52,7 +52,7 @@ class Results(unittest.TestCase):
 
     def test_century_of_main_work(self):
         # H1.9: century of the main work (biggest idea, earliest recorded year), else birth + 40 at most death
-        dates = json.loads(rd("data", "raw", "hist", "idea_dates.json"))["dates"]
+        json.loads(rd("data", "raw", "hist", "idea_dates.json"))["dates"]
         for f in ("physics", "mathematics", "painting", "breadth"):
             for r in rows(f):
                 b, d, y = int(r["born"]), int(r["died"]), int(r["year"])
@@ -153,7 +153,7 @@ class Page(unittest.TestCase):
         import build_history as bh
         D = bh.data()
         for f in ("physics", "mathematics", "painting"):
-            js = rd("site", "history", f"hist-all-{f}.js").splitlines()[0]
+            js = rd("site", "history", f"hist-all-{f}.js").splitlines()[1]
             self.assertTrue(js.startswith(f"(window.HX=window.HX||{{}}).{f}="))
             X = json.loads(js[js.index("=", 20) + 1:].rstrip().rstrip(";"))
             self.assertEqual(sum(len(x["L"]) for x in X.values()), self.H[f]["ranked"])

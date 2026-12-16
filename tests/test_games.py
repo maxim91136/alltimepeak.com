@@ -29,7 +29,7 @@ class Games(unittest.TestCase):
     def test_no_shared_places(self):
         pv = {r["qid"]: int(r["views"]) for r in csv.DictReader(open(os.path.join(ROOT, "data", "raw", "views", "views_2025-12_2026-11.csv")))}
         for l, n in [(Q["all"]["single"], 10), (Q["all"]["series"], 10)] + [(l, 5) for e in Q["ep"].values() for l in e.values()]:
-            for a, b in list(zip(l, l[1:]))[:n]:
+            for a, b in list(zip(l, l[1:], strict=False))[:n]:
                 if a[4] == b[4]:
                     self.assertGreater(pv[a[0]], pv[b[0]], (a[2], b[2]))
 

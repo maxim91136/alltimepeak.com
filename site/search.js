@@ -37,7 +37,7 @@ function open(){const t=T[L()];if(!box){box=document.createElement('div');box.cl
  inp.placeholder=t.ph;inp.setAttribute('aria-label',t.lab);const x=box.querySelector('.atp-sx');x.textContent='×';x.setAttribute('aria-label',t.cl);
  box.hidden=false;document.getElementById('atpS').setAttribute('aria-expanded','true');inp.focus();inp.select();draw();load().catch(()=>{})}
 function close(back=true){if(!box||box.hidden)return;box.hidden=true;const b=document.getElementById('atpS');b.setAttribute('aria-expanded','false');if(back)b.focus()}
-function go(h){close(false);const u=new URL(h,location.href);if(u.pathname===location.pathname){if(location.hash===u.hash)dispatchEvent(new HashChangeEvent('hashchange'));else location.hash=u.hash}else location.href=u.href}
+function go(h){close(false);const u=new URL(h,location.href);if(u.pathname===location.pathname){if(location.hash===u.hash)dispatchEvent(new Event('hashchange'));else location.hash=u.hash}else location.href=u.href}
 function label(){const b=document.getElementById('atpS');if(!b)return;const t=T[L()];b.setAttribute('aria-label',t.lab);b.title=t.lab;b.querySelector('span').textContent=t.b}
 function init(){const b=document.getElementById('atpS');if(!b)return;b.hidden=false;label();b.addEventListener('click',()=>box&&!box.hidden?close():open());
  new MutationObserver(()=>{label();if(box&&!box.hidden){open()}}).observe(document.documentElement,{attributes:true,attributeFilter:['lang']});

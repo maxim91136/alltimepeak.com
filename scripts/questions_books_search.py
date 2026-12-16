@@ -44,7 +44,7 @@ def sentences():
     d = json.load(open(SENTENCES, encoding="utf-8"))
     out = []
     for lang, v in d.items():
-        for epoch, top in zip(EPOCHS, v["top"]):
+        for epoch, top in zip(EPOCHS, v["top"], strict=False):
             top = [(q, x) for q, x in top if len(q.replace("?", "").split()) == 3 and not any(t.isdigit() or len(t) == 1 and not t.isalpha()
                                                                                               for t in q.replace("?", "").split())]
             for i, (q, x) in enumerate(top, 1):

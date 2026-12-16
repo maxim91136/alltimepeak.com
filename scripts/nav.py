@@ -81,4 +81,5 @@ CSS = """
 @media (max-width:1099px){.atp-nl{display:none}.atp-nb{display:inline-flex}.atp-nav{flex:0 1 auto}}
 @media (max-width:480px){.atp-nav{margin-left:5px}.atp-nb{padding:0 10px;gap:5px;font-size:13.5px}.atp-pg a{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.atp-nb .atp-nc{transition:none}}
+#th::before{content:attr(data-g)}
 """
