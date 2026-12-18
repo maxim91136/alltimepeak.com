@@ -82,4 +82,22 @@ CSS = """
 @media (max-width:480px){.atp-nav{margin-left:5px}.atp-nb{padding:0 10px;gap:5px;font-size:13.5px}.atp-pg a{font-size:15px}}
 @media (prefers-reduced-motion:reduce){.atp-nb .atp-nc{transition:none}}
 #th::before{content:attr(data-g)}
+
+/* Header like the app (Steve 2026-12-18): from 821 px two rows. Row 1: logo left, tools right. Row 2: all eight areas, equal width, centred, the current one in gold.
+   nav.js builds row 2; below 821 px the button and panel above stay. */
+.atp-tabs{display:none}
+@media (min-width:821px){
+.atp-nl,.atp-nb{display:none!important}
+header .wrap{justify-content:space-between}
+header .wrap>.sp,header .wrap>.tb-sp{flex:1}
+.atp-tabs{display:flex;justify-content:center;gap:4px;max-width:1180px;margin:0 auto;padding:0 16px 10px}
+.atp-tabs a{flex:0 1 128px;text-align:center;text-decoration:none;white-space:nowrap;font:600 14px/1 var(--sans,system-ui);padding:9px 6px;border-radius:999px;color:var(--mute,#bcc6da)}
+.atp-tabs a:hover{color:var(--ink,#fff);background:var(--surf2,rgba(255,255,255,.08))}
+.atp-tabs a[aria-current]{color:var(--gold,#f2c46d);background:rgba(242,196,109,.12)}
+header:not(.solid) .atp-tabs a{color:rgba(255,255,255,.86)}
+header:not(.solid) .atp-tabs a[aria-current]{color:var(--gold,#f2c46d)}
+body.atp-kopf-fest #m{padding-top:var(--atp-reihe,0px)}
+body.atp-kopf .atp-sp{top:var(--atp-kopf,58px)!important}
+html{scroll-padding-top:calc(var(--atp-kopf,0px) + 12px)}
+}
 """

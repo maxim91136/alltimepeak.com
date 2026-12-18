@@ -2,7 +2,33 @@
    Closes on Escape, on a tap outside the panel and when an area is chosen. Nothing stored, no tracking. */
 (function () {
   "use strict";
+
+  // Second header row with all eight areas (like the app), from 821 px (CSS decides). Both languages in the markup, the page's lang picks one.
+  var AREAS = [["/sport/", "Sport", "Sport"], ["/history/", "Geschichte", "History"], ["/books/", "Bücher", "Books"], ["/video-games/", "Videospiele", "Video games"],
+    ["/economy/", "Wirtschaft", "Economy"], ["/questions/", "Fragen", "Questions"], ["/duel/", "Duell", "Duel"], ["/time-travel/", "Zeitreise", "Time travel"]];
+  function rows() {
+    var wrap = document.querySelector("header .wrap");
+    if (!wrap || document.querySelector(".atp-tabs")) return;
+    var row = document.createElement("nav"); row.className = "atp-tabs"; row.setAttribute("aria-label", "Bereiche");
+    AREAS.forEach(function (x) {
+      var a = document.createElement("a"); a.href = x[0];
+      [["de", x[1]], ["en", x[2]]].forEach(function (w) { var s = document.createElement("span"); s.className = "atpl"; s.lang = w[0]; s.textContent = w[1]; a.appendChild(s); });
+      if (location.pathname.indexOf(x[0]) === 0) a.setAttribute("aria-current", "page");
+      row.appendChild(a);
+    });
+    var head = wrap.closest("header"); wrap.parentNode.insertBefore(row, wrap.nextSibling);
+    document.body.classList.add("atp-kopf");
+    var measure = function () {
+      document.documentElement.style.setProperty("--atp-reihe", row.offsetHeight + "px");
+      document.documentElement.style.setProperty("--atp-kopf", head.getBoundingClientRect().height + "px");
+      document.body.classList.toggle("atp-kopf-fest", getComputedStyle(head).position === "fixed");
+    };
+    measure();
+    window.addEventListener("resize", measure);
+    window.dispatchEvent(new Event("resize"));
+  }
   function start() {
+    rows();
     var b = document.getElementById("atpNb"), p = document.getElementById("atpNp");
     if (!b || !p) return;
     var w = p.firstElementChild;
