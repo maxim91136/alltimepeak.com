@@ -63,7 +63,7 @@ class SourceList(unittest.TestCase):
         for page in (("site", "index.html"), ("site", "economy", "index.html")):
             self.assertIn("A Dreier Labs™ project", rd(*page), page)
         for page in (("site", "index.html"), ("site", "economy", "index.html")):
-            for link in ("impressum.html", "datenschutz.html"):
+            for link in ("\"/impressum\"", "\"/datenschutz\""):
                 self.assertIn(link, rd(*page), page)
         for link in ("'impressum'", "'datenschutz'", "en/legal", "en/privacy"):   # sport page: footer links are built in app.js
             self.assertIn(link, app, link)

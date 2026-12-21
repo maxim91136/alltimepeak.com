@@ -82,7 +82,7 @@ function timeTravel(t){
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;
  const d=PAGE==='duel';document.title=d?t.dTi:t.tTi;
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
- $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=t.bk;$('aGm').textContent=t.gm;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum.html':'/en/legal.html';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz.html':'/en/privacy.html';$('fSrc').textContent=t.src;
+ $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=t.bk;$('aGm').textContent=t.gm;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum':'/en/legal';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz':'/en/privacy';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap pl-hero"><p class="kick">${d?t.dKick:t.tKick}</p><h1 id="plH">${d?t.dH1:t.tH1(year)}</h1><p class="sub">${d?t.dSub:t.tSub}</p></section>
  <section class="wrap pl" id="plMain">${d?duel(t):timeTravel(t)}</section>
  <section class="wrap pl pl-foot">${d?`<p class="lead">${t.dHow}</p>`:''}<a class="pl-btn" href="${d?'/time-travel/':'/duel/'}">${d?t.otherT:t.other}</a></section>`}
