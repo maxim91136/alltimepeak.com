@@ -20,6 +20,10 @@ HEADERS = """/*
   Strict-Transport-Security: max-age=31536000
   Content-Security-Policy: default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'; object-src 'none'
 
+/.well-known/apple-app-site-association
+  Content-Type: application/json
+  Cache-Control: public, max-age=3600
+
 /.well-known/security.txt
   Content-Type: text/plain; charset=utf-8
 
@@ -35,6 +39,10 @@ HEADERS = """/*
 /sitemap.xml
   Content-Type: application/xml; charset=utf-8
 """
+AASA = json.dumps({"applinks": {"details": [{"appIDs": ["7B2XW298Y6.com.dreierlabs.alltimepeak"], "components": [
+    {"/": "/", "comment": "Home (older shared links: /?lang=..#r=..)"},
+    {"/": "/sport/", "comment": "Shared ranking, sport, card: /sport/?lang=..#r=.., #s=.., #a=.."},
+    {"/": "/economy/", "comment": "Shared economy view: /economy/?lang=..#v=.."}]}]}}, indent=2) + "\n"
 MODEL = ("Model 1.6a, as of 11 Dec 2026.", "Modell 1.6a, Stand 11.12.2026.")
 TIE = 0.10            # RULES v1.79: a lead under 0.10 is level, not an order
 TOPN = 30             # names in each field ranking (10 shown, the rest for cards and duels)
@@ -275,6 +283,8 @@ def main():
     open("site/.well-known/security.txt", "w", encoding="utf-8").write(
         "Contact: mailto:kontakt@dreierlabs.com\nContact: https://dreierlabs.com/impressum.html\nExpires: 2027-12-01T00:00:00.000Z\n"
         "Preferred-Languages: de, en\nCanonical: https://alltimepeak.com/.well-known/security.txt\n")
+    # Universal Links: shared links (/sport/?lang=..#r=.., /economy/..) open the iOS/Mac app when installed. Only these paths, not the whole site.
+    open("site/.well-known/apple-app-site-association", "w", encoding="utf-8").write(AASA)
     open("site/_headers", "w", encoding="utf-8").write(HEADERS)
     print("sports", len(data), "fields with a GOAT", n_ok, "bytes", len(page.encode()))
 

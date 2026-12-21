@@ -1,0 +1,25 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "7B2XW298Y6.com.dreierlabs.alltimepeak"
+        ],
+        "components": [
+          {
+            "/": "/",
+            "comment": "Home (older shared links: /?lang=..#r=..)"
+          },
+          {
+            "/": "/sport/",
+            "comment": "Shared ranking, sport, card: /sport/?lang=..#r=.., #s=.., #a=.."
+          },
+          {
+            "/": "/economy/",
+            "comment": "Shared economy view: /economy/?lang=..#v=.."
+          }
+        ]
+      }
+    ]
+  }
+}
