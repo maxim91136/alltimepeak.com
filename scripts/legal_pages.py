@@ -31,7 +31,7 @@ PAGES = {
         ("Liability for links", "The operators of linked third-party sites are responsible for their content. Links will be removed once any legal violation becomes known."),
     ]),
     "datenschutz.html": ("de", "Datenschutz", "← Zurück zu AllTimePeak.com", "/?lang=de", [
-        ("Verantwortlich", 'Steve Dreier (Dreier Labs). Anschrift und Kontakt stehen im <a href="/impressum.html">Impressum</a>.'),
+        ("Verantwortlich", 'Steve Dreier (Dreier Labs). Anschrift und Kontakt stehen im <a href="/impressum">Impressum</a>.'),
         ("Kurz gesagt", "Diese Seite setzt keine Cookies, hat kein Konto und keine Anmeldung, betreibt kein Tracking und bindet keine Inhalte Dritter ein. "
                         "Schriften und alle Daten kommen vom eigenen Server."),
         ("Hosting und Server-Protokolle", "Die Seite wird über Cloudflare ausgeliefert (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). "
@@ -47,7 +47,7 @@ PAGES = {
                          "sowie das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren."),
     ]),
     "en/privacy.html": ("en", "Privacy", "← Back to AllTimePeak.com", "/?lang=en", [
-        ("Controller", 'Steve Dreier (Dreier Labs). Address and contact are in the <a href="/en/legal.html">legal notice</a>.'),
+        ("Controller", 'Steve Dreier (Dreier Labs). Address and contact are in the <a href="/en/legal">legal notice</a>.'),
         ("In short", "This site sets no cookies, has no account and no sign-in, does no tracking and embeds no third-party content. "
                      "Fonts and all data come from its own server."),
         ("Hosting and server logs", "The site is delivered through Cloudflare (Cloudflare, Inc., 101 Townsend St., San Francisco, CA 94107, USA). "

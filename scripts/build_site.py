@@ -629,7 +629,7 @@ function render(){benchFromURL();document.documentElement.lang=lang;$('aEco').te
  const m=location.hash.match(/^#s=([^&]+)/),cm=decodeURIComponent(location.hash).match(/^#(?:a|d)=([^|]+)/),cn=cm&&CARDS[cm[1]],s=(m&&DATA.find(x=>x.g===decodeURIComponent(m[1])))||(cn&&DATA.find(x=>x.g===cn.s));
  if(cn&&s&&!SEL[s.g])SEL[s.g]=cn.f;
  let sp=s;if(!sp&&/^#r=/.test(location.hash)&&fieldOf(HERO)){sp=sportOf(fieldOf(HERO));SEL[sp.g]=HERO}
- $('m').innerHTML=sp?sportHTML(sp):homeHTML();$('ft').innerHTML=sourcesHTML()+'<p>'+esc(MODEL[L()]+' '+t.model)+` · <a href="/${lang==='de'?'impressum':'en/legal'}.html">${t.imp}</a> · <a href="/${lang==='de'?'datenschutz':'en/privacy'}.html">${t.dsg}</a></p><p><a href="https://dreierlabs.com" rel="noopener">A Dreier Labs™ project</a></p>`;
+ $('m').innerHTML=sp?sportHTML(sp):homeHTML();$('ft').innerHTML=sourcesHTML()+'<p>'+esc(MODEL[L()]+' '+t.model)+` · <a href="/${lang==='de'?'impressum':'en/legal'}">${t.imp}</a> · <a href="/${lang==='de'?'datenschutz':'en/privacy'}">${t.dsg}</a></p><p><a href="https://dreierlabs.com" rel="noopener">A Dreier Labs™ project</a></p>`;
  if(sp)document.querySelectorAll('details.ls').forEach(d=>d.addEventListener('toggle',()=>{const slot=d.querySelector('.tb-slot');if(d.open&&!slot.innerHTML)slot.innerHTML=tableHTML(s.lists[+d.dataset.i])}));
  if(sp)seekRow(sp);
  if(!$('pn').hidden)$('pn').innerHTML=panelHTML();

@@ -14,7 +14,7 @@
 - [Duel](https://alltimepeak.com/duel/): a guessing game of ten rounds; two athletes from different sports, which one has the bigger lead over the rest of their discipline (values of the sport area)
 - [Time travel](https://alltimepeak.com/time-travel/): pick a year from 1800 to 2026; the athletes with the biggest lead active that year, and who led in economy, history, books, video games and questions
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
-- [Legal notice](https://alltimepeak.com/en/legal.html) · [Privacy](https://alltimepeak.com/en/privacy.html)
+- [Legal notice](https://alltimepeak.com/en/legal) · [Privacy](https://alltimepeak.com/en/privacy)
 
 ## Method and licence
 
