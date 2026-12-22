@@ -1,5 +1,5 @@
 """Universal Links: the apple-app-site-association file lists only the shared paths and is served as JSON."""
-import json, os, re, unittest
+import json, os, unittest
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
