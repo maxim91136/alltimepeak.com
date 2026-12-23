@@ -6,7 +6,7 @@ const L=()=>document.documentElement.lang==='en'?'en':'de',esc=s=>String(s).repl
 const MAP={'ß':'ss','æ':'ae','œ':'oe','ø':'o','ł':'l','đ':'d','ð':'d','þ':'th','ı':'i','ŀ':'l'};
 const norm=s=>String(s).toLowerCase().replace(/[ßæœøłđðþıŀ]/g,c=>MAP[c]).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,' ').trim();
 let IX=null,P=null,box,inp,out,sel=-1,res=[];
-function load(){if(P)return P;P=fetch('/search.json?v=b18849c486',{credentials:'omit'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
+function load(){if(P)return P;P=fetch('/search.json?v=52b7cb2153',{credentials:'omit'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(j=>{
  IX=j.e.map(e=>{const a=norm(e[0]),b=e[1]?norm(e[1]):'',t=[...new Set((a+' '+b).split(' ').filter(Boolean))];return {e,a,b,t}});IX.G=j.g}).catch(()=>{P=null;throw 0});return P}
 // edit distance with transpositions, stops early above m; typos allowed: 1 from 4 letters, 2 from 7 (against the whole word, from 5 letters also its start)
 function ed(a,b,m){if(Math.abs(a.length-b.length)>m)return m+1;let p2=null,p=[...Array(b.length+1).keys()];
