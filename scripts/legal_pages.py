@@ -39,7 +39,7 @@ PAGES = {
                                           "Das dient der Auslieferung, der Sicherheit und der Abwehr von Angriffen (Art. 6 Abs. 1 lit. f DSGVO). Cloudflare arbeitet im Auftrag "
                                           "(Art. 28 DSGVO), kann Daten auch in den USA verarbeiten und ist nach dem EU-US Data Privacy Framework zertifiziert. "
                                           "Cloudflare zählt die Aufrufe auf seinen Servern zu zusammengefassten Zahlen; auf der Seite wird dafür kein Skript und kein Cookie gesetzt."),
-        ("Im Browser gespeichert", "Die gewählte Sprache und die Ansicht (hell oder dunkel) liegen im lokalen Speicher deines Browsers, damit sie beim nächsten Besuch erhalten bleiben."
+        ("Im Browser gespeichert", "Die gewählte Sprache und die Ansicht (hell oder dunkel) liegen im lokalen Speicher deines Browsers, damit sie beim nächsten Besuch erhalten bleiben. Beim Duell des Tages liegen dort auch die Nummer des Tages und deine zehn Antworten."
                                    " Das wird nicht übertragen und lässt sich jederzeit über die Browser-Einstellungen löschen."),
         ("Teilen", "Die Teilen-Knöpfe sind einfache Links. Erst wenn du einen anklickst, öffnet sich WhatsApp oder LinkedIn mit dem Text und der Adresse, die du teilen willst; dort gelten deren Datenschutzregeln. Vorher wird von diesen Diensten nichts geladen. „Link kopieren“ legt Text und Adresse nur in deine Zwischenablage."),
         ("Fehler melden per E-Mail", "Die Seite hat kein Formular. Wer einen Fehler per E-Mail an kontakt@alltimepeak.com meldet, schickt Adresse und Inhalt der Nachricht; beides wird nur genutzt, um die Meldung zu prüfen und zu beantworten (Art. 6 Abs. 1 lit. f DSGVO), und gelöscht, wenn es dafür nicht mehr gebraucht wird."),
@@ -55,7 +55,7 @@ PAGES = {
                                     "This serves delivery, security and defence against attacks (Art. 6(1)(f) GDPR). Cloudflare acts as a processor (Art. 28 GDPR), "
                                     "may process data in the USA and is certified under the EU-US Data Privacy Framework. Cloudflare counts requests on its servers "
                                     "as aggregated figures; no script and no cookie is set on the page for this."),
-        ("Stored in your browser", "The chosen language and view (light or dark) are kept in your browser's local storage so they stay for your next visit. "
+        ("Stored in your browser", "The chosen language and view (light or dark) are kept in your browser's local storage so they stay for your next visit. For the duel of the day, the number of the day and your ten answers are kept there too. "
                                    "Nothing of this is transmitted, and you can delete it at any time in your browser settings."),
         ("Sharing", "The share buttons are plain links. Only when you click one does WhatsApp or LinkedIn open with the text and address you want to share; their privacy rules apply there. Nothing is loaded from these services before. \"Copy link\" only puts text and address on your clipboard."),
         ("Reporting errors by email", "The site has no form. Whoever reports an error by email to kontakt@alltimepeak.com sends their address and the message; both are used only to check and answer the report (Art. 6(1)(f) GDPR) and deleted when no longer needed for that."),

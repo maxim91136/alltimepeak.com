@@ -12,6 +12,7 @@ Idempotent: earlier output between the atp markers is replaced. Usage: python3 s
 import html, json, os, re, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import sport_pages
 import nav as atpnav   # area navigation in three groups (Steve 2026-12-15)
 
 BASE = "https://alltimepeak.com"
@@ -41,6 +42,10 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-23", "duell-des-tages",
+     "Neu: Duell des Tages und die Gipfelkette", "New: duel of the day and the mountain range of time",
+     "Jeden Tag zehn neue Duelle, für alle dieselben, mit Ergebnis zum Teilen. Die Zeitreise zeigt jede Sportgröße als Berg in ihrer Zeit. Jede gemessene Sportart hat jetzt eine eigene kurze Seite.",
+     "Ten new duels every day, the same for everyone, with a result to share. Time travel shows every great as a mountain in their time. Every measured sport now has its own short page.", "/duel/"),
     ("2026-12-23", "korrektur",
      "Korrigiert: Fußball und Ski", "Corrected: football and skiing",
      "Drei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United wurden verwechselt), und einige Spieler mit gleichem Nachnamen liefen als einer, etwa Mario und Maxi Gómez. Im Ski alpin zählten Nations-Cup-Rennen mit. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel seit 2009/10, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83, v1.84).",
@@ -240,7 +245,7 @@ def feed():
 
 
 def sitemap():
-    urls = list(PAGES)   # legal pages stay noindex, so they are not listed
+    urls = list(PAGES) + sport_pages.paths()   # legal pages stay noindex, so they are not listed
     x = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     x += "".join(f"  <url><loc>{BASE}{u}</loc><lastmod>{UPDATED}</lastmod></url>\n" for u in urls) + "</urlset>\n"
     open("site/sitemap.xml", "w", encoding="utf-8").write(x)
@@ -254,12 +259,13 @@ LLMS = """# AllTimePeak.com
 
 - [Start](https://alltimepeak.com/): the six areas in three groups: People (sport, history), Culture (books, video games), World (economy, questions)
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
+- One page per measured sport, English at https://alltimepeak.com/en/sport/tennis/ and German at https://alltimepeak.com/sport/tennis/ (same pattern for every sport, all listed in the sitemap)
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
 - [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each century (of the main work) in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
 - [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
 - [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales only as side information where the publisher states them; translations are a named gap
 - [Video games](https://alltimepeak.com/video-games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales only as side information where the publisher states them
-- [Duel](https://alltimepeak.com/duel/): a guessing game of ten rounds; two athletes from different sports, which one has the bigger lead over the rest of their discipline (values of the sport area)
+- [Duel](https://alltimepeak.com/duel/): a guessing game of ten rounds, the same ten for everyone each day; two athletes from different sports, which one has the bigger lead over the rest of their discipline (values of the sport area)
 - [Time travel](https://alltimepeak.com/time-travel/): pick a year from 1800 to 2026; the athletes with the biggest lead active that year, and who led in economy, history, books, video games and questions
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
 - [Legal notice](https://alltimepeak.com/en/legal) · [Privacy](https://alltimepeak.com/en/privacy)
