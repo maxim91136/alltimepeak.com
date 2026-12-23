@@ -46,7 +46,7 @@ const T={de:{ti:'AllTimePeak.com – Wer stand am höchsten? Die Wirtschaft der 
  idx:'Index',
  howH:'How it is measured',how:['<b>Share:</b> a country’s output divided by the world’s. Main measure in purchasing power (from 1990), second view in US dollars (from 1960).','<b>Per person:</b> output per person against the world average. That is GDP per person, not living standard: profit shifting, hours worked, inequality and arms output are in it. Both stand side by side and are not combined with set weights; you can mix them yourself.','<b>Three-year means:</b> each value is the average of three years and is named as a span (peak 1991–93, today 2023–25). The peak is the highest of these. Who was number one is shown for every single year instead: China passed the United States in purchasing power in 2014.','<b>Percent of peak</b> uses the unrounded values; from the rounded figures shown it can come out a point higher or lower.','<b>“≤” (by)</b> means the peak lies at the start of the series and may have been earlier. <b>“data from”</b> means the country’s series starts later; an earlier peak is not observed.','<b>A falling share is not falling wealth.</b> The world grows; whoever grows more slowly than the rest loses share and can still get richer. In dollars a fall can be just the exchange rate: the yen stood at about 94 per dollar in 1995 and above 140 in 2025.','<b>Limits of the data:</b> Germany counts from 1991; before that the World Bank carries back a unified Germany that did not exist. The Soviet Union and the Eastern bloc are missing before 1990, so dollar shares before then are too high (shaded). China means the mainland; Taiwan is in the world total but not listed separately by the World Bank, so it is missing.','<b>Time span:</b> Purchasing-power levels are re-benchmarked every few years, last in 2024. The distance to the peak spans 1962 to 2025 in dollars and 1992 to 2025 in purchasing power. Before 1960 there are only reconstructions; here that stays a gap.'],
  src:'Data: World Bank, World Development Indicators (CC BY 4.0), as of November 2026. Every result is a model, not a proof.',
- imp:'Legal notice',dat:'Privacy',sport:'Sport',eco:'Economy',shV:{ppp:'by purchasing power',usd:'in US dollars'},shR:'Share of the world economy {v}: today {a} leads with {x} %. Highest peak since {s}: {b} with {y} % ({w}).',shC:'{n}: today at {p} % of its own economic peak ({w}). Share of the world economy {v}: {x} % instead of {y} %.',shN:'The race for first place in the world economy {v}: {o}.',shN0:'The race for first place in the world economy {v}: {a} has led since {y}.',rangeA:'The world economy as a mountain range: each country’s share over the years'}};
+ imp:'Legal notice',dat:'Privacy',sport:'Sport',eco:'Economy',shV:{ppp:'by purchasing power',usd:'in US dollars'},shR:'Share of the world economy {v}: today {a} leads with {x}%. Highest peak since {s}: {b} with {y} % ({w}).',shC:'{n}: today at {p}% of its own economic peak ({w}). Share of the world economy {v}: {x}% instead of {y}%.',shN:'The race for first place in the world economy {v}: {o}.',shN0:'The race for first place in the world economy {v}: {a} has led since {y}.',rangeA:'The world economy as a mountain range: each country’s share over the years'}};
 const win=y=>`${y-2}–${String(y).slice(2)}`;
 const num=(x,d=1)=>{const s=x.toFixed(d);return lang==='de'?s.replace('.',','):s},fill=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]),nm=c=>ECO.n[c][lang==='de'?1:0];
 // value under the mix: weight^a * prosperity^(1-a) of the smoothed series (E1.0 point 7); a=1 is the published weight
@@ -58,7 +58,8 @@ function all(){return Object.keys(ECO.s[view]).map(stat).filter(Boolean)}
 let YMAX={};function idx(){YMAX={};if(A===1)return;for(const c of Object.keys(ECO.s[view]))for(const [y,v] of series(c))YMAX[y]=Math.max(YMAX[y]||0,v)}
 const ix=(v,y)=>A===1?v:100*v/YMAX[y];
 const pkLab=s=>{const t=T[lang],late=ECO.f[view][s.c]>(view==='ppp'?1990:1960);return (s.early&&!late?t.early+' ':'')+win(s.py)+(s.early&&late?' · '+fill(t.from,{y:ECO.f[view][s.c]}):'')};
-function fmtV(v,y){return A===1?num(v,1)+' %':num(ix(v,y),0)}
+const pct=()=>lang==='de'?' %':'%';   // German sets a space before the sign, English does not
+function fmtV(v,y){return A===1?num(v,1)+pct():num(ix(v,y),0)}
 const FOCUS=['USA','CHN','JPN','DEU','IND'],cv=c=>`var(--c${c})`;
 function range(){idx();const W=Math.min(1040,innerWidth-24),H=Math.round(Math.max(260,Math.min(420,W*.42))),P=34,B=H-30,list=all();
  const y0=view==='ppp'?1992:1962,y1=2025,mx=Math.max(...list.map(s=>s.pv))*1.12,X=y=>P+(W-2*P)*(y-y0)/(y1-y0),Y=v=>B-(B-30)*v/mx;
@@ -82,9 +83,9 @@ function spark(s,w,h,big){const ys=s.S.map(r=>r[0]),vs=s.S.map(r=>r[1]),y0=view=
 function focusHTML(){idx();const t=T[lang],c=(focus||home()),s=stat(c),P=(ECO.s[view][c]||[]).filter(r=>r[2]!=null),pc=P.length?P[P.length-1][2]:null;
  const opts=Object.keys(ECO.s[view]).sort((a,b)=>nm(a).localeCompare(nm(b),lang)).map(k=>`<option value="${k}"${k===c?' selected':''}>${esc(nm(k))}</option>`).join('');
  return `<div class="focus">${icoL(c,'fico',84)}<select id="fsel" autocomplete="off" aria-label="${esc(t.cC)}">${opts}</select>
- <p class="big">${num(s.st,0)} %<small>${t.ofPeak}</small></p>
+ <p class="big">${num(s.st,0)+pct()}<small>${t.ofPeak}</small></p>
  <div class="facts"><div class="g"><b>${win(s.py)}</b><span>${fill(t.fPeak,{y:''}).trim()} · ${A===1?fill(t.share,{x:num(s.pv)}):'Index '+num(ix(s.pv,s.py),0)}${s.early?' · '+pkLab(s).split(' · ').pop().replace(win(s.py),'').trim()||'':''}</span></div>
- <div class="t"><b>${A===1?num(s.tv)+' %':'Index '+num(ix(s.tv,s.ty),0)}</b><span>${t.fNow} · ${win(s.ty)}</span></div>
+ <div class="t"><b>${A===1?num(s.tv)+pct():'Index '+num(ix(s.tv,s.ty),0)}</b><span>${t.fNow} · ${win(s.ty)}</span></div>
  <div><b>${pc!=null?num(pc,1)+'×':'–'}</b><span>${t.fPc} · ${t.fPcT}</span></div></div>
  <div class="spark">${spark(s,700,120,true)}</div></div>`}
 function stripHTML(){const t=T[lang],L=ECO.l[view],col={USA:'var(--you)',CHN:'var(--gold)',JPN:'var(--mute)'};const seen=[...new Set(L.map(r=>r[1]))];
@@ -110,7 +111,7 @@ function scatterHTML(){const t=T[lang],L=all().filter(s=>s.c in ECO.pop),W=Math.
  const xl=Math.log(Math.max(.2,Math.min(...xs)*.8)),xh=Math.log(Math.max(...xs)*1.25),X=v=>P+(W-P-20)*(Math.log(v)-xl)/(xh-xl),lo=Math.log(Math.min(...ps)*.8),hi=Math.log(Math.max(...ps)*1.25),Yv=v=>B-(B-14)*(Math.log(v)-lo)/(hi-lo);
  let g=`<line class="ax" x1="${P}" x2="${W-20}" y1="${B}" y2="${B}"/><line class="ax" x1="${P}" x2="${P}" y1="14" y2="${B}"/><line class="wl" x1="${P}" x2="${W-20}" y1="${Yv(1)}" y2="${Yv(1)}"/><text class="gt" x="${P+6}" y="${Yv(1)-6}">${t.sW}</text>`;
  for(const v of [0.25,0.5,1,2,4,8].filter(v=>Math.log(v)>lo&&Math.log(v)<hi))g+=`<text class="gt" x="${P-6}" y="${Yv(v)+4}" text-anchor="end">${num(v,v<1?2:0)}×</text>`;
- for(const v of [0.5,1,2,5,10,20,40].filter(v=>Math.log(v)>xl&&Math.log(v)<xh))g+=`<text class="gt" x="${X(v)}" y="${B+16}" text-anchor="middle">${num(v,v<1?1:0)} %</text>`;
+ for(const v of [0.5,1,2,5,10,20,40].filter(v=>Math.log(v)>xl&&Math.log(v)<xh))g+=`<text class="gt" x="${X(v)}" y="${B+16}" text-anchor="middle">${num(v,v<1?1:0)}${pct()}</text>`;
  const used=[],lab=new Set([...L].sort((a,b)=>b.tv-a.tv).slice(0,W<600?6:12).map(s=>s.c));
  for(const s of [...L].sort((a,b)=>ECO.pop[b.c]-ECO.pop[a.c])){const P2=pc[s.c].filter(r=>r[0]>=s.py);if(!P2.length)continue;const pk=pc[s.c].find(r=>r[0]===s.py)||P2[0],now=P2[P2.length-1];
   if(P2.length>1)g+=`<path class="tr" d="${P2.map((r,i)=>(i?'L':'M')+X(r[1]).toFixed(1)+' '+Yv(r[2]).toFixed(1)).join('')}"/>`;
@@ -130,7 +131,7 @@ function bookHTML(){idx();const t=T[lang],L=all(),me=(focus||home());
  <div class="sorts">${sb('today',t.sToday)}${sb('peak',t.sPeak)}${sb('drop',t.sDrop)}</div>
  <ol class="book"><li class="h"><span>${t.cN}</span><span>${t.cC}</span><span class="sk">${t.cS}</span><span class="v pkv">${t.cP}</span><span class="v">${t.cT}</span><span class="v">${t.cSt}</span></li>
  ${L.map((s,i)=>`<li${s.c===me?' class="me"':''}><span class="n">${i+1}</span><span class="c">${icoL(s.c,'ico',28)}${esc(nm(s.c))}</span><span class="sk">${spark(s,220,34)}</span>
- <span class="v g pkv">${s.early&&ECO.f[view][s.c]<=(view==='ppp'?1990:1960)?'≤':''}${win(s.py)}<br>${fmtV(s.pv,s.py)}${s.early&&ECO.f[view][s.c]>(view==='ppp'?1990:1960)?`<br><small>${fill(T[lang].from,{y:ECO.f[view][s.c]})}</small>`:''}</span><span class="v t">${fmtV(s.tv,s.ty)}</span><span class="stw">${num(s.st,0)} %<span class="st"><i style="width:${Math.min(100,s.st).toFixed(1)}%"></i></span></span></li>`).join('')}</ol></div>`}
+ <span class="v g pkv">${s.early&&ECO.f[view][s.c]<=(view==='ppp'?1990:1960)?'≤':''}${win(s.py)}<br>${fmtV(s.pv,s.py)}${s.early&&ECO.f[view][s.c]>(view==='ppp'?1990:1960)?`<br><small>${fill(T[lang].from,{y:ECO.f[view][s.c]})}</small>`:''}</span><span class="v t">${fmtV(s.tv,s.ty)}</span><span class="stw">${num(s.st,0)+pct()}<span class="st"><i style="width:${Math.min(100,s.st).toFixed(1)}%"></i></span></span></li>`).join('')}</ol></div>`}
 const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summary>${h}</summary><div class="in">${x}</div></details>`,OPEN={};
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
 const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
