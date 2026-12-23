@@ -91,14 +91,22 @@ CSS = """<style>/*atp:play*/.pl-hero{padding-top:28px;text-align:center}.pl-hero
 .pl-duel:hover:not(:disabled){border-color:var(--gold);transform:translateY(-2px)}.pl-duel b{font:800 clamp(24px,4.4vw,34px)/1.05 var(--disp)}.pl-duel small{color:var(--mute);font-size:13px;letter-spacing:.04em}
 .pl-duel strong{font:800 34px/1 var(--disp);color:var(--gold);margin-top:8px}.pl-duel.win{border:2px solid var(--gold)}.pl-duel.out{opacity:.55}.pl-duel:disabled{cursor:default}
 .pl-btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;margin:8px auto 0;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:700 16px/1 var(--sans);cursor:pointer;text-decoration:none}
-.pl-btn.on{background:var(--gold);color:#141c33}.pl-foot{text-align:center;padding:26px 0 0}.pl-foot .lead{font-size:14px}.pl-links a{color:inherit}.gold{color:var(--gold)}
+.pl-btn.on{background:var(--goldf);border-color:var(--goldf);color:#141c33}.pl-foot{text-align:center;padding:26px 0 0}.pl-foot .lead{font-size:14px}.pl-links a{color:inherit}.gold{color:var(--gold)}
 .pl-year{text-align:center;margin:4px 0 18px}.pl-year input{width:100%;margin:10px 0 4px;accent-color:var(--gold);height:32px}.pl-scale{display:flex;justify-content:space-between;color:var(--mute);font-size:13px}
 .pl-list{display:grid;gap:8px}.pl-row{display:flex;align-items:center;gap:14px;padding:12px 16px;border-radius:14px;background:var(--surf);border:1px solid var(--line);color:inherit;text-decoration:none}
 .pl-row:hover{border-color:var(--gold)}.pl-nr{font:800 22px/1 var(--disp);color:var(--mute);min-width:22px;text-align:center}.pl-nr.gold{color:var(--gold)}
 .pl-m{flex:1;display:flex;flex-direction:column}.pl-m b{font:800 20px/1.1 var(--disp)}.pl-m small{color:var(--mute);font-size:13px}.pl-row em{font:800 22px/1 var(--disp);color:var(--gold);font-style:normal}
 .pl-h{font:800 26px/1 var(--disp);text-align:center;margin:30px 0 4px}.pl-kv div{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-bottom:1px solid var(--line)}.pl-kv div:last-child{border:0}
 .pl-kv span{color:var(--mute);font-size:14px}.pl-kv b{font:800 19px/1.15 var(--disp);text-align:right}
-@media (max-width:520px){.pl-vs{grid-template-columns:1fr;gap:8px}.pl-vs>span{justify-self:center}.pl-duel{min-height:140px}}</style>"""
+.pl-dots{display:flex;gap:6px;justify-content:center;margin:0 0 16px}.pl-dots i,.pl-res>i{width:18px;height:18px;border-radius:5px;border:1.5px solid var(--line);box-sizing:border-box;flex:none}.pl-dots .now{border-color:var(--gold)}
+.pl-dots .ok,.pl-res>.ok{background:var(--goldf);border-color:var(--goldf)}.pl-dots .no,.pl-res>.no{background:var(--mute);opacity:.45}.pl-say{margin:8px 0 0;color:var(--gold)}.pl-hero{padding-bottom:0}#plMain{padding-top:12px;scroll-margin-top:112px}#plMain .pl-h{margin-bottom:14px}
+.pl-res{display:grid;grid-template-columns:18px 1fr 1fr;gap:28px;align-items:center;padding:10px 16px;border-radius:14px;background:var(--surf);border:1px solid var(--line)}
+.pl-res a{display:flex;justify-content:space-between;align-items:baseline;gap:8px;color:var(--mute);text-decoration:none}.pl-res a b{font:700 17px/1.15 var(--disp)}.pl-res a em{font:700 15px/1 var(--disp);font-style:normal}.pl-res a.w{color:var(--ink)}.pl-res a.w em{color:var(--gold)}
+.pl-range{display:block;width:100%;height:auto;margin:10px 0 0;cursor:pointer;touch-action:pan-y;overflow:visible}.pl-range path{fill:var(--mute);fill-opacity:.05;stroke:var(--mute);stroke-opacity:.28;stroke-width:.8}
+.pl-range #plOn path{fill:var(--goldf);fill-opacity:.2;stroke:var(--goldf);stroke-opacity:.9;stroke-width:1.2}.pl-range #plOn .top{fill-opacity:.75}.pl-range line{stroke:var(--gold);stroke-width:1.5;stroke-dasharray:3 4}
+.pl-range text{font:700 19px var(--disp);fill:var(--gold);paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}.pl-range .ax{font:600 12px var(--sans);fill:var(--mute)}
+.pl-ctl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:8px 0 0}.pl-ctl .pl-btn{margin:0}.pl-ctl label{color:var(--mute);font-size:15px}.pl-year .pl-ctl input{width:96px;height:48px;margin:0 0 0 6px;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:700 17px var(--sans);text-align:center}
+@media (max-width:820px){#plMain{scroll-margin-top:64px}}@media (max-width:520px){.pl-res{padding:10px 12px;gap:10px}.pl-res a{flex-direction:column;gap:2px}.pl-vs{grid-template-columns:1fr;gap:8px}.pl-vs>span{justify-self:center}.pl-duel{min-height:140px}}</style>"""
 
 PAGES = {
     "duel": ("duel", "AllTimePeak.com – Duell: Wer lag weiter vorn?", "Duell", "Duel",

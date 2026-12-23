@@ -9,7 +9,8 @@ Who pulled furthest away from the rest? AllTimePeak.com measures it with open, d
 - **History** (`/history/`): physics, mathematics, painting before 1800 and universal minds: the strongest of each century, measured by the traces in open data and only against their own contemporaries.
 - **Questions** (`/questions/`): which question stood furthest ahead of all others in its window: whole question sentences in books since 1800 (Google Books Ngram), in seven languages, first questions to an AI chatbot in every language (WildChat-1M) and question words in web search worldwide (Google Trends, nine languages). Each window on its own, never added up; spoken questions are a named gap (rules Q1.x).
 - **Books** (`/books/`) and **video games** (`/video-games/`): which work stood ahead in its epoch, by the number of Wikipedia languages with an article on it; single works and series apart (rules B1.x, V1.x).
-- To play with the numbers: **Duel** (`/duel/`) and **Time travel** (`/time-travel/`).
+- To play with the numbers: **Duel of the day** (`/duel/`) and **Time travel** (`/time-travel/`).
+- One short page per measured sport, for example `/en/sport/tennis/` (German `/sport/tennis/`), written by `scripts/sport_pages.py`.
 
 Every number has a source and a date, every rule is written down before anything is computed, and whatever open data cannot measure fairly stays a named gap. Results are models, not proof.
 
@@ -41,6 +42,7 @@ The site is served from this repository: every push to `main` deploys `site/` to
 
 ```
 python3 -m unittest discover -s tests
+node --test "tests/*.test.mjs"
 ```
 
 ## Principles

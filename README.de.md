@@ -9,7 +9,8 @@ Wer hat sich am weitesten vom Rest abgesetzt? AllTimePeak.com misst das mit offe
 - **Geschichte** (`/history/`): Physik, Mathematik, Malerei vor 1800 und Universalgeister: die Stärksten jedes Jahrhunderts, gemessen an den Spuren in offenen Daten und nur gegen die eigenen Zeitgenossen.
 - **Fragen** (`/questions/`): welche Frage in ihrem Fenster am weitesten vorn lag: Bücher seit 1800, KI-Chats, Websuche; jedes Fenster für sich (Regeln Q1.x).
 - **Bücher** (`/books/`) und **Videospiele** (`/video-games/`): welches Werk in seiner Epoche vorn stand, nach der Zahl der Wikipedia-Sprachen mit einem Artikel; Einzelwerke und Reihen getrennt (Regeln B1.x, V1.x).
-- Zum Spielen mit den Zahlen: **Duell** (`/duel/`) und **Zeitreise** (`/time-travel/`).
+- Zum Spielen mit den Zahlen: **Duell des Tages** (`/duel/`) und **Zeitreise** (`/time-travel/`).
+- Je gemessener Sportart eine kurze Seite, zum Beispiel `/sport/tennis/` (englisch `/en/sport/tennis/`), erzeugt von `scripts/sport_pages.py`.
 
 Jede Zahl hat Quelle und Stand, jede Regel steht fest, bevor gerechnet wird, und was offene Daten nicht fair messen können, bleibt eine benannte Lücke. Ergebnisse sind Modelle, keine Beweise.
 
@@ -43,6 +44,7 @@ Die Seite wird aus diesem Repository ausgeliefert: Jeder Push auf `main` bringt 
 
 ```
 python3 -m unittest discover -s tests
+node --test "tests/*.test.mjs"
 ```
 
 ## Grundsätze
