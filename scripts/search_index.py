@@ -60,6 +60,10 @@ def place(x):
     return int(m.group(1)) if m else 0
 
 
+# One person under two names in the lists: the short name is not a second search result.
+SAME = {"Football": {"Ronaldo": "Ronaldo Nazário"}}
+
+
 def sport(ix):
     cards, data = sport_data()
     gd = {x["g"]: x["gd"] for x in data}
@@ -69,6 +73,8 @@ def sport(ix):
         ix.add(name, None, g, int(c["rk"]), name)
     for x in data:
         best = {}
+        x_same = SAME.get(x["g"], {})
+        everyone = {v for l in x["lists"] for r in l["r"] for v in r} if x_same else ()
         for i, l in enumerate(x["lists"]):
             cols = l["c"]
             j = next((k for k, h in enumerate(cols) if h in ("player", "boxer", "driver", "quarterback")), None)
@@ -77,7 +83,7 @@ def sport(ix):
             r0 = cols.index("rank") if "rank" in cols else None
             for r in l["r"]:
                 n = r[j]
-                if not n or n in cards:
+                if not n or n in cards or n in x_same and x_same[n] in everyone:
                     continue
                 p = place(r[r0]) if r0 is not None else 0
                 if n not in best or (p and (not best[n][1] or p < best[n][1])):

@@ -27,7 +27,7 @@ def main():
         else:
             out.add(r["player"])
     keep.sort(key=lambda r: -float(r["score"]))
-    cols = ["rank", "player", "seasons", "seasons_in_window", "seasons_recorded", "share_in_window", "leagues", "goals", "assists", "ballon_dor", "league_titles", "D", "P", "L", "T", "score"]
+    cols = ["rank", "player", "seasons", "seasons_in_window", "seasons_recorded", "share_in_window", "leagues", "goals_np", "assists", "ballon_dor", "league_titles", "D", "P", "L", "T", "score"]
     with open("results/football_full_v1.csv", "w", newline="", encoding="utf-8") as fh:
         w = csv.DictWriter(fh, fieldnames=cols, extrasaction="ignore")
         w.writeheader()

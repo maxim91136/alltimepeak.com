@@ -21,6 +21,28 @@ def key(s):
     return re.sub(r"[^a-z]", "", s)
 
 
+# RULES v1.83: a league title counts only when the player's club IS the champion. The first letters of a name are not enough
+# (Manchester City / United, Espanyol / FC Barcelona, Olympique Lyon / Marseille). One pattern per club that won one of the five leagues.
+CHAMPIONS = [re.compile(x) for x in (
+    "arsenal", "blackburn", "chelsea", "leedsunited", "leicester", "liverpool", "manchestercity", "manchesterunited",
+    "atleticomadrid", r"^(fc)?barcelona$", "lacoruna", "realmadrid", "valencia",
+    "auxerre", "bordeaux", "nantes", "lens$", "lille", "lyon", "marseille", "monaco", "montpellier", "parissaintgermain",
+    "leverkusen", "bayernm", "monchengladbach", "dortmund", "eintrachtfrankfurt|frankfurtersgeintracht", "kaiserslautern", r"^fckoln$", "nurnberg",
+    "hamburg", r"^tsvmunchen", "vfbstuttgart", "wolfsburg", "bremen",
+    r"^inter", r"^(ac)?(milan|mailand)$", "juventus", "lazio", "napoli|neapel", r"^(as)?roma?$", "sampdoria")]
+
+
+def same_club(champion, club):
+    """Is the player's club (as spelled in its source) the champion (as spelled in its source)?"""
+    a, b = key(champion), key(club)
+    if a in ("", "none"):          # a season without a champion (Serie A 2004/05)
+        return False
+    for rx in CHAMPIONS:
+        if rx.search(a):
+            return bool(rx.search(b))
+    raise ValueError(f"champion without a pattern in CHAMPIONS: {champion}")
+
+
 def season_of(date):
     y, mo = int(date[:4]), int(date[5:7])
     return y if mo >= 7 else y - 1
@@ -131,7 +153,7 @@ def main():
         champ[(lg, s)] = c
         if (lg, s) in run3 and run3[(lg, s)][0]:
             n += 1
-            ok += key(run3[(lg, s)][0])[:8] in key(c) or key(c)[:8] in key(run3[(lg, s)][0])
+            ok += same_club(run3[(lg, s)][0], c)
     print("rebuilt champion vs Wikipedia 1995-2023:", ok, "of", n)
     for (lg, s), (c, _) in run3.items():
         if (lg, s) in champ and c:
@@ -151,12 +173,12 @@ def main():
                 alias[k] = c[0]
     print("name links learnt:", len(alias), sorted(alias.items())[:10])
     key2 = lambda n_: alias.get(key(n_), key(n_))
-    # --- seasons: goals file to 2023-24, Wikipedia tables from 2024-25
+    # --- seasons: goals file to 2023-24, Wikipedia tables from 2024-25 and where the goals file has no season
     vals, _team, lg_of = {}, {}, {}
     for (lg, s), d in goals.items():
         vals[(lg, s)] = d
     for (lg, s), (c, rows) in run3.items():
-        if s > LAST_FULL and rows:
+        if (s > LAST_FULL or (lg, s) not in goals) and rows:   # also La Liga 2016-17, which the goals file does not have (v1.84)
             vals[(lg, s)] = {key2(n_): g for n_, _, g in rows}
             champ[(lg, s)] = c
             for n_, cl, _ in rows:
@@ -184,7 +206,7 @@ def main():
         for y in ys:
             lg = lg_of[(p, y)]
             c, ch = club.get((lg, y, p), ""), champ.get((lg, y))
-            if ch and (lg, y) not in NO_CHAMP and (key(ch)[:8] in key(c) or key(c)[:8] in key(ch)):
+            if ch and (lg, y) not in NO_CHAMP and same_club(ch, c):
                 lt += 1
         tit[p] = (b + 0.5 * lt, len(ys))
         extra[p] = {"leagues": ",".join(sorted({lg_of[(p, y)] for y in ys})), "goals": sum(vals[(lg_of[(p, y)], y)].get(p, 0) for y in ys),

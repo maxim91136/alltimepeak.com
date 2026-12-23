@@ -79,26 +79,26 @@ Boxing,10,Ricardo López,lopez ricardo,-0.201235,1,6,yes
 "Wrestling, women",8,Yui Susaki,susaki yui,-0.082007,3,18,yes
 "Wrestling, women",9,Shoko Yoshimura,yoshimura shoko,-0.123031,3,18,yes
 "Wrestling, women",10,Xiue Zhong,zhong xiue,-0.123031,3,18,yes
-"Alpine skiing, men",1,Ingemar Stenmark,stenmark ingemar,2.150524,3,18,
-"Alpine skiing, men",2,Alberto Tomba,tomba alberto,1.011668,3,18,
-"Alpine skiing, men",3,Marcel Hirscher,hirscher marcel,0.98288,3,18,yes
-"Alpine skiing, men",4,Hermann Maier,maier hermann,0.59857,3,18,
-"Alpine skiing, men",5,Marco Odermatt,odermatt marco,0.367041,3,18,
-"Alpine skiing, men",6,Jean-Claude Killy,killy jeanclaude,0.195165,3,18,
-"Alpine skiing, men",7,Marc Girardelli,girardelli marc,0.119281,3,18,yes
-"Alpine skiing, men",8,Benjamin Raich,raich benjamin,-0.121936,3,18,
-"Alpine skiing, men",9,Pirmin Zurbriggen,zurbriggen pirmin,-0.127859,3,18,yes
-"Alpine skiing, men",10,Gustav Thöni,thoni gustav,-0.488729,3,18,
-"Alpine skiing, women",1,Mikaela Shiffrin,shiffrin mikaela,2.313212,3,18,
-"Alpine skiing, women",2,Vreni Schneider,schneider vreni,0.946164,3,18,
-"Alpine skiing, women",3,Lindsey Vonn,vonn lindsey,0.92113,3,18,yes
-"Alpine skiing, women",4,Annemarie Moser-Pröll,moserproll annemarie,0.802425,3,18,
-"Alpine skiing, women",5,Katja Seizinger,seizinger katja,0.301073,3,18,
-"Alpine skiing, women",6,Renate Götschl,gotschl renate,-0.170941,3,18,
-"Alpine skiing, women",7,Hanni Wenzel,wenzel hanni,-0.173112,3,18,yes
-"Alpine skiing, women",8,Lara Gut-Behrami,gutbehrami lara,-0.17611,3,18,yes
-"Alpine skiing, women",9,Anja Pärson,parson anja,-0.284624,3,18,
-"Alpine skiing, women",10,Marlies Schild,schild marlies,-0.442432,3,18,
+"Alpine skiing, men",1,Ingemar Stenmark,stenmark ingemar,2.147666,3,18,
+"Alpine skiing, men",2,Alberto Tomba,tomba alberto,1.00734,3,18,
+"Alpine skiing, men",3,Marcel Hirscher,hirscher marcel,0.989923,3,18,yes
+"Alpine skiing, men",4,Hermann Maier,maier hermann,0.596167,3,18,
+"Alpine skiing, men",5,Marco Odermatt,odermatt marco,0.364656,3,18,
+"Alpine skiing, men",6,Jean-Claude Killy,killy jeanclaude,0.192932,3,18,
+"Alpine skiing, men",7,Marc Girardelli,girardelli marc,0.132139,3,18,yes
+"Alpine skiing, men",8,Benjamin Raich,raich benjamin,-0.124162,3,18,
+"Alpine skiing, men",9,Pirmin Zurbriggen,zurbriggen pirmin,-0.133943,3,18,yes
+"Alpine skiing, men",10,Gustav Thöni,thoni gustav,-0.489043,3,18,
+"Alpine skiing, women",1,Mikaela Shiffrin,shiffrin mikaela,2.327623,3,18,
+"Alpine skiing, women",2,Vreni Schneider,schneider vreni,0.950494,3,18,
+"Alpine skiing, women",3,Lindsey Vonn,vonn lindsey,0.930583,3,18,yes
+"Alpine skiing, women",4,Annemarie Moser-Pröll,moserproll annemarie,0.777092,3,18,
+"Alpine skiing, women",5,Katja Seizinger,seizinger katja,0.29595,3,18,
+"Alpine skiing, women",6,Hanni Wenzel,wenzel hanni,-0.159676,3,18,
+"Alpine skiing, women",7,Lara Gut-Behrami,gutbehrami lara,-0.173702,3,18,yes
+"Alpine skiing, women",8,Renate Götschl,gotschl renate,-0.174606,3,18,yes
+"Alpine skiing, women",9,Anja Pärson,parson anja,-0.288967,3,18,
+"Alpine skiing, women",10,Marlies Schild,schild marlies,-0.446191,3,18,
 "Cross-country skiing, men",1,Johannes Høsflot Klæbo,klbo johannes,3.016446,3,18,
 "Cross-country skiing, men",2,Bjørn Dæhlie,dhlie bjrn,1.958245,3,18,
 "Cross-country skiing, men",3,Gunde Svan,svan gunde,0.601646,3,18,
@@ -159,16 +159,16 @@ Chess,7,Levon Aronian,aronian levon,0.204946,1,6,
 Chess,8,Ding Liren,liren ding,-0.18289,1,6,
 Chess,9,Shakhriyar Mamedyarov,mamedyarov shakhriyar,-0.262271,1,6,yes
 Chess,10,Hikaru Nakamura,nakamura hikaru,-0.341653,1,6,yes
-Football,1,Lionel Messi,messi lionel,2.971271,1,6,
-Football,2,Robert Lewandowski,lewandowski robert,1.980032,1,6,
-Football,3,Cristiano Ronaldo,ronaldo cristiano,1.38844,1,6,
-Football,4,Kylian Mbappé,mbappe kylian,0.950118,1,6,
-Football,5,Luis Suárez,suarez luis,0.606336,1,6,
-Football,6,Harry Kane,kane harry,0.349932,1,6,
-Football,7,Mo Salah,salah mo,0.315554,1,6,yes
-Football,8,Zlatan Ibrahimović,ibrahimovic zlatan,0.127906,1,6,
-Football,9,Édinson Cavani,cavani edinson,-0.125634,1,6,
-Football,10,Sergio Agüero,aguero sergio,-0.414984,1,6,
+Football,1,Lionel Messi,messi lionel,3.007507,1,6,
+Football,2,Robert Lewandowski,lewandowski robert,1.998504,1,6,
+Football,3,Cristiano Ronaldo,ronaldo cristiano,1.304378,1,6,
+Football,4,Kylian Mbappé,mbappe kylian,0.979705,1,6,
+Football,5,Luis Suárez,suarez luis,0.530482,1,6,
+Football,6,Harry Kane,kane harry,0.354151,1,6,
+Football,7,Mo Salah,salah mo,0.321964,1,6,yes
+Football,8,Zlatan Ibrahimović,ibrahimovic zlatan,0.302372,1,6,yes
+Football,9,Édinson Cavani,cavani edinson,-0.207028,1,6,
+Football,10,Karim Benzema,benzema karim,-0.369364,1,6,
 "Judo, men",1,Teddy Riner,riner teddy,3.066922,2,12,
 "Judo, men",2,Tadahiro Nomura,nomura tadahiro,1.137243,2,12,
 "Judo, men",3,Hifumi Abe,abe hifumi,0.689537,2,12,

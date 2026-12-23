@@ -1,71 +1,71 @@
 rank,player,field,X_mean,level_with_above,ahead_of_first,X_pool,rank_middle_setting,rank_best,rank_worst,top3_in,top10_in,scenarios,mean_rank,median_rank,rank_joint,data_basis
-1,Lionel Messi,Football,3.3,,0.0,3.32,1,1,2,18,18,18,1.67,2,7,checked
-2,Bobby Orr,"Ice hockey, defencemen",3.21,yes,0.333,3.26,2,1,3,18,18,18,2.17,3,9,checked
-3,Dominik Hasek,"Ice hockey, goalkeepers",3.21,yes,0.333,3.01,3,1,3,18,18,18,2.17,3,14,checked
+1,Lionel Messi,Football,3.34,,0.0,3.35,1,1,2,18,18,18,1.33,1,7,checked
+2,Bobby Orr,"Ice hockey, defencemen",3.21,,0.167,3.26,2,1,3,18,18,18,2.33,3,9,checked
+3,Dominik Hasek,"Ice hockey, goalkeepers",3.21,yes,0.167,3.01,3,1,3,18,18,18,2.33,3,14,checked
 4,Wayne Gretzky,"Ice hockey, forwards",2.89,,0.0,2.99,4,4,4,0,18,18,4.0,4,15,checked
 5,Michael Jordan,Basketball,2.43,,0.0,2.49,5,5,6,0,18,18,5.11,5,36,checked
-6,LeBron James,Basketball,2.25,,0.0,2.29,8,6,8,0,18,18,7.33,8,46,checked
-7,Robert Lewandowski,Football,2.2,,0.0,2.21,9,7,9,0,18,18,8.0,8,49,checked
+6,LeBron James,Basketball,2.25,,0.0,2.29,8,7,8,0,18,18,7.67,8,46,checked
+7,Robert Lewandowski,Football,2.22,yes,0.0,2.21,9,6,9,0,18,18,7.33,8,49,checked
 8,Michael Schumacher,Formula 1,2.19,yes,0.0,2.43,6,6,9,0,18,18,7.72,9,38,checked
-9,Patrick Roy,"Ice hockey, goalkeepers",2.14,yes,0.0,2.0,10,6,10,0,18,18,8.17,9,71,checked
+9,Patrick Roy,"Ice hockey, goalkeepers",2.14,yes,0.0,2.0,10,7,10,0,18,18,8.5,9,71,checked
 10,Peyton Manning,"American football, quarterbacks",2.05,yes,0.0,2.43,7,5,11,0,9,18,9.17,11,39,checked
 11,Gordie Howe,"Ice hockey, forwards",1.92,yes,0.0,1.95,11,10,11,0,9,18,10.5,11,77,checked
 12,Paul Coffey,"Ice hockey, defencemen",1.64,,0.0,1.6,13,12,13,0,0,18,12.17,12,95,checked
-13,Lewis Hamilton,Formula 1,1.58,,0.0,1.72,12,12,15,0,0,18,13.83,15,87,checked
-14,Magic Johnson,Basketball,1.57,yes,0.0,1.57,15,13,15,0,0,18,13.89,14,97,checked
-15,Cristiano Ronaldo,Football,1.54,,0.0,1.54,16,13,17,0,0,18,15.0,16,99,checked
-16,Juan Fangio,Formula 1,1.47,yes,0.0,1.59,14,14,17,0,0,18,15.56,16,96,checked
+13,Lewis Hamilton,Formula 1,1.58,,0.0,1.72,12,12,15,0,0,18,13.5,14,87,checked
+14,Magic Johnson,Basketball,1.57,yes,0.0,1.57,15,13,15,0,0,18,13.72,14,97,checked
+15,Juan Fangio,Formula 1,1.47,,0.0,1.59,14,14,17,0,0,18,15.56,16,96,checked
+16,Cristiano Ronaldo,Football,1.45,yes,0.0,1.43,17,14,17,0,0,18,15.83,17,108,checked
 17,Larry Bird,Basketball,1.32,,0.0,1.31,19,17,19,0,0,18,18.11,19,115,checked
 18,Max Verstappen,Formula 1,1.3,yes,0.0,1.39,18,18,20,0,0,18,18.33,18,111,checked
 19,Mario Lemieux,"Ice hockey, forwards",1.24,,0.0,1.23,20,18,21,0,0,18,19.56,20,118,checked
-20,Alain Prost,Formula 1,1.08,,0.0,1.12,21,21,23,0,0,18,21.78,22,129,checked
-21,Kylian Mbappé,Football,1.05,yes,0.0,1.05,22,21,24,0,0,18,22.0,22,132,checked
-22,Patrick Mahomes,"American football, quarterbacks",1.01,yes,0.0,0.97,23,20,23,0,0,18,22.28,23,141,checked
-23,Tom Brady,"American football, quarterbacks",0.97,yes,0.0,0.71,28,14,29,0,0,18,24.5,28,179,checked
+20,Kylian Mbappé,Football,1.09,,0.0,1.06,22,21,23,0,0,18,21.72,22,132,checked
+21,Alain Prost,Formula 1,1.08,yes,0.0,1.12,21,21,23,0,0,18,21.78,22,129,checked
+22,Patrick Mahomes,"American football, quarterbacks",1.01,,0.0,0.97,23,20,23,0,0,18,22.44,23,141,checked
+23,Tom Brady,"American football, quarterbacks",0.97,yes,0.0,0.71,28,14,29,0,0,18,24.39,28,179,checked
 24,Red Kelly,"Ice hockey, defencemen",0.83,yes,0.0,0.75,27,24,27,0,0,18,25.33,25,170,checked
 25,Sidney Crosby,"Ice hockey, forwards",0.82,yes,0.0,0.78,25,24,27,0,0,18,25.33,25,166,checked
 26,Doug Harvey,"Ice hockey, defencemen",0.78,,0.0,0.7,29,25,29,0,0,18,26.94,27,180,checked
 27,Ayrton Senna,Formula 1,0.77,yes,0.0,0.77,26,25,32,0,0,18,27.83,28,167,checked
-28,Pierre Pilote,"Ice hockey, defencemen",0.69,,0.0,0.6,32,28,32,0,0,18,30.0,30,193,checked
-29,Steve Young,"American football, quarterbacks",0.69,yes,0.0,1.46,17,15,69,0,0,18,34.78,20,105,checked
-30,Luis Suárez,Football,0.67,yes,0.0,0.66,30,28,33,0,0,18,30.89,31,183,checked
-31,Tim Thomas,"Ice hockey, goalkeepers",0.65,yes,0.0,0.59,33,27,37,0,0,18,31.56,33,194,checked
-32,Drew Brees,"American football, quarterbacks",0.58,,0.0,0.52,34,30,36,0,0,18,33.94,34,199,checked
-33,Stephen Curry,Basketball,0.57,yes,0.0,0.51,35,30,36,0,0,18,33.61,34,201,checked
-34,Kareem Abdul-Jabbar,Basketball,0.57,,0.0,0.51,36,31,37,0,0,18,34.61,35,202,checked
-35,Eddie Shore,"Ice hockey, defencemen",0.54,,0.0,0.44,37,32,38,0,0,18,35.67,37,208,checked
-36,Sebastian Vettel,Formula 1,0.49,,0.0,0.44,38,32,41,0,0,18,37.33,38,209,checked
-37,Phil Esposito,"Ice hockey, forwards",0.44,,0.0,0.36,40,36,41,0,0,18,38.67,39,230,checked
-38,Johnny Unitas,"American football, quarterbacks",0.42,yes,0.0,0.96,24,23,65,0,0,18,37.22,24,142,checked
+28,Pierre Pilote,"Ice hockey, defencemen",0.69,,0.0,0.6,31,28,32,0,0,18,29.83,30,192,checked
+29,Steve Young,"American football, quarterbacks",0.69,yes,0.0,1.46,16,15,69,0,0,18,34.56,20,104,checked
+30,Tim Thomas,"Ice hockey, goalkeepers",0.65,yes,0.0,0.59,32,27,37,0,0,18,31.06,32,193,checked
+31,Luis Suárez,Football,0.59,,0.0,0.56,33,30,35,0,0,18,33.06,33,196,checked
+32,Drew Brees,"American football, quarterbacks",0.58,yes,0.0,0.52,34,30,36,0,0,18,33.61,34,199,checked
+33,Stephen Curry,Basketball,0.57,yes,0.0,0.51,35,29,36,0,0,18,33.28,33,201,checked
+34,Kareem Abdul-Jabbar,Basketball,0.57,,0.0,0.51,36,30,37,0,0,18,34.28,34,202,checked
+35,Eddie Shore,"Ice hockey, defencemen",0.54,,0.0,0.44,37,31,38,0,0,18,35.5,37,209,checked
+36,Sebastian Vettel,Formula 1,0.49,,0.0,0.44,38,32,41,0,0,18,37.33,38,210,checked
+37,Phil Esposito,"Ice hockey, forwards",0.44,,0.0,0.36,39,36,41,0,0,18,38.5,39,229,checked
+38,Johnny Unitas,"American football, quarterbacks",0.42,yes,0.0,0.96,24,24,65,0,0,18,37.33,24,142,checked
 39,Connor McDavid,"Ice hockey, forwards",0.39,yes,0.0,0.32,43,37,44,0,0,18,40.5,40,239,checked
-40,Harry Kane,Football,0.39,yes,0.0,0.37,39,36,43,0,0,18,40.67,42,224,checked
-41,Ed Belfour,"Ice hockey, goalkeepers",0.37,yes,0.0,0.32,42,35,45,0,0,18,40.83,42,238,checked
-42,Jean Beliveau,"Ice hockey, forwards",0.36,yes,0.0,0.28,45,38,46,0,0,18,42.17,42,244,checked
-43,Mo Salah,Football,0.35,yes,0.0,0.34,41,38,46,0,0,18,42.17,43,235,checked
-44,Tuukka Rask,"Ice hockey, goalkeepers",0.34,yes,0.0,0.3,44,36,47,0,0,18,42.5,44,243,checked
-45,Joe Montana,"American football, quarterbacks",0.25,yes,0.0,0.66,31,30,70,0,0,18,43.78,32,184,checked
-46,Nicklas Lidstrom,"Ice hockey, defencemen",0.25,yes,0.0,0.13,48,43,49,0,0,18,46.67,47,285,checked
-47,Denis Potvin,"Ice hockey, defencemen",0.21,,0.0,0.1,51,45,51,0,0,18,48.17,48,301,checked
-48,Carey Price,"Ice hockey, goalkeepers",0.21,yes,0.0,0.17,46,41,57,0,0,18,48.11,48,273,checked
-49,Jackie Stewart,Formula 1,0.19,yes,0.0,0.09,52,41,55,0,0,18,48.33,49,309,checked
-50,Martin Brodeur,"Ice hockey, goalkeepers",0.18,yes,0.0,0.14,47,44,58,0,0,18,50.06,50,278,checked
-51,John Vanbiesbrouck,"Ice hockey, goalkeepers",0.15,,0.0,0.11,50,45,61,0,0,18,52.61,53,297,checked
-52,Zlatan Ibrahimović,Football,0.14,yes,0.0,0.12,49,46,53,0,0,18,50.0,51,293,checked
-53,James Harden,Basketball,0.11,yes,0.0,0.02,53,46,56,0,0,18,51.33,50,315,checked
-54,Raymond Bourque,"Ice hockey, defencemen",0.1,yes,0.0,-0.02,54,47,54,0,0,18,51.83,53,333,checked
+40,Harry Kane,Football,0.39,yes,0.0,0.36,40,37,43,0,0,18,40.5,41,230,checked
+41,Ed Belfour,"Ice hockey, goalkeepers",0.37,yes,0.0,0.32,42,35,46,0,0,18,41.33,42,238,checked
+42,Jean Beliveau,"Ice hockey, forwards",0.36,yes,0.0,0.28,46,38,47,0,0,18,42.83,42,245,checked
+43,Mo Salah,Football,0.36,yes,0.0,0.32,41,38,46,0,0,18,42.17,43,237,checked
+44,Tuukka Rask,"Ice hockey, goalkeepers",0.34,yes,0.0,0.3,45,36,48,0,0,18,43.17,45,244,checked
+45,Zlatan Ibrahimović,Football,0.34,yes,0.0,0.3,44,41,48,0,0,18,43.83,44,242,checked
+46,Joe Montana,"American football, quarterbacks",0.25,yes,0.0,0.66,30,30,70,0,0,18,43.44,31,183,checked
+47,Nicklas Lidstrom,"Ice hockey, defencemen",0.25,yes,0.0,0.13,49,44,50,0,0,18,47.67,48,286,checked
+48,Denis Potvin,"Ice hockey, defencemen",0.21,,0.0,0.1,51,46,51,0,0,18,49.0,49,301,checked
+49,Carey Price,"Ice hockey, goalkeepers",0.21,yes,0.0,0.17,47,41,57,0,0,18,48.61,48,274,checked
+50,Jackie Stewart,Formula 1,0.19,yes,0.0,0.09,52,42,55,0,0,18,48.83,49,309,checked
+51,Martin Brodeur,"Ice hockey, goalkeepers",0.18,yes,0.0,0.14,48,44,58,0,0,18,50.39,50,279,checked
+52,John Vanbiesbrouck,"Ice hockey, goalkeepers",0.15,,0.0,0.11,50,46,61,0,0,18,52.94,53,297,checked
+53,James Harden,Basketball,0.11,yes,0.0,0.02,53,47,56,0,0,18,51.83,51,315,checked
+54,Raymond Bourque,"Ice hockey, defencemen",0.1,yes,0.0,-0.02,54,48,54,0,0,18,52.0,53,333,checked
 55,Maurice Richard,"Ice hockey, forwards",0.04,,0.0,-0.06,57,50,58,0,0,18,55.33,56,349,checked
 56,John Stockton,Basketball,0.03,yes,0.0,-0.06,56,48,61,0,0,18,55.39,56,348,checked
 57,Bobby Hull,"Ice hockey, forwards",0.03,yes,0.0,-0.08,58,51,59,0,0,18,56.44,57,355,checked
-58,Tom Barrasso,"Ice hockey, goalkeepers",-0.0,yes,0.0,-0.03,55,48,66,0,0,18,56.83,57,336,checked
+58,Tom Barrasso,"Ice hockey, goalkeepers",-0.0,yes,0.0,-0.03,55,49,65,0,0,18,56.83,57,336,checked
 59,Jaromir Jagr,"Ice hockey, forwards",-0.03,yes,0.0,-0.14,61,54,62,0,0,18,59.5,61,372,checked
-60,Erik Karlsson,"Ice hockey, defencemen",-0.04,yes,0.0,-0.17,63,56,63,0,0,18,60.0,61,376,checked
-61,Roberto Luongo,"Ice hockey, goalkeepers",-0.06,yes,0.0,-0.08,59,50,68,0,0,18,59.5,59,356,checked
-62,Édinson Cavani,Football,-0.14,yes,0.0,-0.16,62,58,67,0,0,18,62.67,63,375,checked
-63,Otto Graham,"American football, quarterbacks",-0.15,yes,0.0,-0.1,60,49,68,0,0,18,58.33,60,358,checked
-64,Julius Erving,Basketball,-0.19,yes,0.0,-0.3,65,58,66,0,0,18,63.28,65,405,checked
-65,Fran Tarkenton,"American football, quarterbacks",-0.24,yes,0.0,-0.27,64,54,66,0,0,18,61.33,64,403,checked
-66,Roger Staubach,"American football, quarterbacks",-0.28,,0.0,-0.34,66,59,67,0,0,18,63.78,65,413,checked
+60,Erik Karlsson,"Ice hockey, defencemen",-0.04,yes,0.0,-0.17,62,56,62,0,0,18,59.83,61,375,checked
+61,Roberto Luongo,"Ice hockey, goalkeepers",-0.06,yes,0.0,-0.08,59,50,67,0,0,18,59.17,59,356,checked
+62,Otto Graham,"American football, quarterbacks",-0.15,yes,0.0,-0.1,60,50,68,0,0,18,58.67,60,358,checked
+63,Julius Erving,Basketball,-0.19,yes,0.0,-0.3,65,58,66,0,0,18,63.28,65,405,checked
+64,Édinson Cavani,Football,-0.23,yes,0.0,-0.27,64,59,69,0,0,18,64.44,64,403,checked
+65,Fran Tarkenton,"American football, quarterbacks",-0.24,yes,0.0,-0.27,63,54,66,0,0,18,61.0,63,402,checked
+66,Roger Staubach,"American football, quarterbacks",-0.28,,0.0,-0.34,66,59,67,0,0,18,63.67,65,413,checked
 67,Fernando Alonso,Formula 1,-0.3,,0.0,-0.5,69,57,69,0,0,18,65.0,64,430,checked
-68,Tim Duncan,Basketball,-0.31,yes,0.0,-0.42,67,61,69,0,0,18,66.0,67,420,checked
-69,Niki Lauda,Formula 1,-0.37,yes,0.0,-0.58,70,61,70,0,0,18,67.83,70,435,checked
-70,Sergio Agüero,Football,-0.46,yes,0.0,-0.49,68,62,70,0,0,18,67.33,68,429,checked
+68,Tim Duncan,Basketball,-0.31,yes,0.0,-0.42,67,61,69,0,0,18,65.83,67,420,checked
+69,Niki Lauda,Formula 1,-0.37,yes,0.0,-0.58,70,60,70,0,0,18,67.33,70,435,checked
+70,Karim Benzema,Football,-0.41,yes,0.0,-0.45,68,62,70,0,0,18,67.33,68,426,checked

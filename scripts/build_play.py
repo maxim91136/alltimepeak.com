@@ -121,7 +121,8 @@ def page(folder, kind, title, de, en, desc, v):
     s = re.sub(r'<span class="atp-nh">.*?</span></span>', '<span class="atp-nh"><span class="atpl" lang="de">' + de +
                '</span><span class="atpl" lang="en">' + en + "</span></span>", s, count=1)
     s = s.replace("<body>", '<body data-page="' + kind + '">', 1)
-    s = s.replace("</head>", CSS + "</head>", 1)
+    end = "<!--atp:head-->" if "<!--atp:head-->" in s else "</head>"   # same place whether launch_extras.py has run or not
+    s = s.replace(end, CSS + end, 1)
     s = re.sub(r'<script src="/video-games/g-data\.js[^"]*"></script><script src="/video-games/g\.js[^"]*"></script>',
                '<script src="/play-data.js?v=' + v + '"></script><script src="/play.js?v=' + v + '"></script>', s)
     assert "/play.js" in s and "g.js" not in s.split("</footer>")[1]

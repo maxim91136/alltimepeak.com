@@ -1,35 +1,35 @@
 level,player,where,value,measure
-GOAT,Michael Phelps,GOAT of individual sports (mean score 3.08; top 3 of the list in 97.8 % of 6480 runs),3.08,goat_score_mean
-Apex,Michael Phelps,one of the three kings of individual sports (mean score 3.08; top 3 of the list in 97.8 % of 6480 runs),3.08,goat_score_mean
+GOAT,Michael Phelps,GOAT of individual sports (mean score 3.081; top 3 of the list in 97.8 % of 6480 runs),3.081,goat_score_mean
+Apex,Michael Phelps,one of the three kings of individual sports (mean score 3.081; top 3 of the list in 97.8 % of 6480 runs),3.081,goat_score_mean
 Apex,Don Bradman,one of the three kings of individual sports (mean score 2.893; top 3 of the list in 95.9 % of 6480 runs),2.893,goat_score_mean
-Apex,Katie Ledecky,one of the three kings of individual sports (mean score 2.698; top 3 of the list in 42.4 % of 6480 runs),2.698,goat_score_mean
-Alpha,Michael Phelps,top ten of individual sports (mean score 3.08),3.08,goat_score_mean
+Apex,Katie Ledecky,one of the three kings of individual sports (mean score 2.699; top 3 of the list in 42.9 % of 6480 runs),2.699,goat_score_mean
+Alpha,Michael Phelps,top ten of individual sports (mean score 3.081),3.081,goat_score_mean
 Alpha,Don Bradman,top ten of individual sports (mean score 2.893),2.893,goat_score_mean
-Alpha,Katie Ledecky,top ten of individual sports (mean score 2.698),2.698,goat_score_mean
+Alpha,Katie Ledecky,top ten of individual sports (mean score 2.699),2.699,goat_score_mean
 Alpha,Phil Taylor,top ten of individual sports (mean score 2.452),2.452,goat_score_mean
 Alpha,Eddy Merckx,top ten of individual sports (mean score 2.375),2.375,goat_score_mean
 Alpha,Teddy Riner,top ten of individual sports (mean score 2.339),2.339,goat_score_mean
-Alpha,Ma Long,top ten of individual sports (mean score 2.281),2.281,goat_score_mean
-Alpha,Magnus Carlsen,top ten of individual sports (mean score 2.11),2.11,goat_score_mean
+Alpha,Ma Long,top ten of individual sports (mean score 2.282),2.282,goat_score_mean
+Alpha,Magnus Carlsen,top ten of individual sports (mean score 2.111),2.111,goat_score_mean
 Alpha,Marit Bjørgen,top ten of individual sports (mean score 2.082),2.082,goat_score_mean
 Alpha,Jack Nicklaus,top ten of individual sports (mean score 2.0),2.0,goat_score_mean
-GOAT,Lionel Messi,GOAT of team sports (mean score 2.577; top 3 of the list in 97.8 % of 6480 runs),2.577,goat_score_mean
-Apex,Lionel Messi,one of the three kings of team sports (mean score 2.577; top 3 of the list in 97.8 % of 6480 runs),2.577,goat_score_mean
-Apex,Bobby Orr,one of the three kings of team sports (mean score 2.365; top 3 of the list in 97.8 % of 6480 runs),2.365,goat_score_mean
-Apex,Dominik Hasek,one of the three kings of team sports (mean score 2.309; top 3 of the list in 68.6 % of 6480 runs),2.309,goat_score_mean
-Alpha,Lionel Messi,top ten of team sports (mean score 2.577),2.577,goat_score_mean
-Alpha,Bobby Orr,top ten of team sports (mean score 2.365),2.365,goat_score_mean
-Alpha,Dominik Hasek,top ten of team sports (mean score 2.309),2.309,goat_score_mean
-Alpha,Wayne Gretzky,top ten of team sports (mean score 2.124),2.124,goat_score_mean
-Alpha,Michael Jordan,top ten of team sports (mean score 1.755),1.755,goat_score_mean
+GOAT,Lionel Messi,GOAT of team sports (mean score 2.603; top 3 of the list in 97.8 % of 6480 runs),2.603,goat_score_mean
+Apex,Lionel Messi,one of the three kings of team sports (mean score 2.603; top 3 of the list in 97.8 % of 6480 runs),2.603,goat_score_mean
+Apex,Bobby Orr,one of the three kings of team sports (mean score 2.364; top 3 of the list in 97.8 % of 6480 runs),2.364,goat_score_mean
+Apex,Dominik Hasek,one of the three kings of team sports (mean score 2.308; top 3 of the list in 68.6 % of 6480 runs),2.308,goat_score_mean
+Alpha,Lionel Messi,top ten of team sports (mean score 2.603),2.603,goat_score_mean
+Alpha,Bobby Orr,top ten of team sports (mean score 2.364),2.364,goat_score_mean
+Alpha,Dominik Hasek,top ten of team sports (mean score 2.308),2.308,goat_score_mean
+Alpha,Wayne Gretzky,top ten of team sports (mean score 2.123),2.123,goat_score_mean
+Alpha,Michael Jordan,top ten of team sports (mean score 1.754),1.754,goat_score_mean
 Alpha,Michael Schumacher,top ten of team sports (mean score 1.557),1.557,goat_score_mean
 Alpha,LeBron James,top ten of team sports (mean score 1.488),1.488,goat_score_mean
-Alpha,Robert Lewandowski,top ten of team sports (mean score 1.378),1.378,goat_score_mean
-Alpha,Peyton Manning,top ten of team sports (mean score 1.286),1.286,goat_score_mean
-Alpha,Patrick Roy,top ten of team sports (mean score 1.256),1.256,goat_score_mean
+Alpha,Robert Lewandowski,top ten of team sports (mean score 1.386),1.386,goat_score_mean
+Alpha,Peyton Manning,top ten of team sports (mean score 1.285),1.285,goat_score_mean
+Alpha,Patrick Roy,top ten of team sports (mean score 1.255),1.255,goat_score_mean
 Hunter,Ingemar Stenmark,"Alpine skiing, men",2.15,X_mean
 Elite,Alberto Tomba,"Alpine skiing, men",1.01,X_mean
-Hunter,Mikaela Shiffrin,"Alpine skiing, women",2.31,X_mean
+Hunter,Mikaela Shiffrin,"Alpine skiing, women",2.33,X_mean
 Hunter,Peyton Manning,"American football, quarterbacks",2.05,X_mean
 Elite,Patrick Mahomes,"American football, quarterbacks",1.01,X_mean
 Hunter,Usain Bolt,"Athletics, men",2.5,X_mean
@@ -62,9 +62,9 @@ Elite,Bjørn Dæhlie,"Cross-country skiing, men",1.95,X_mean
 Hunter,Marit Bjørgen,"Cross-country skiing, women",3.02,X_mean
 Elite,Therese Johaug,"Cross-country skiing, women",1.61,X_mean
 Hunter,Phil Taylor,"Darts, men",3.64,X_mean
-Hunter,Lionel Messi,Football,3.3,X_mean
-Elite,Robert Lewandowski,Football,2.2,X_mean
-Elite,Cristiano Ronaldo,Football,1.54,X_mean
+Hunter,Lionel Messi,Football,3.34,X_mean
+Elite,Robert Lewandowski,Football,2.22,X_mean
+Elite,Cristiano Ronaldo,Football,1.45,X_mean
 Hunter,Michael Schumacher,Formula 1,2.19,X_mean
 Elite,Lewis Hamilton,Formula 1,1.58,X_mean
 Elite,Juan Fangio,Formula 1,1.47,X_mean

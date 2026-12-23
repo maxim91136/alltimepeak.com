@@ -6,7 +6,7 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 
 ## 1. Michael Phelps – Swimming, men
 - Distance to own field X 4.16 (rank range 1–2 in this list); next in field: Sun Yang (0.83), lead 3.33. Lead over the rest X_rest 7.95.
-- Record: 28 individual golds: 13 Olympic (2004–2016), 15 World Championships; 36 individual medals.
+- Record: 28 individual golds: 13 Olympic (2004–2016), 15 World Championships; 35 individual medals.
 - Not measured: Relays, world records and times are not counted.
 
 ## 2. Don Bradman – Cricket, Test batting
@@ -16,8 +16,8 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 
 ## 3. Katie Ledecky – Swimming, women
 - Distance to own field X 3.81 (rank range 2–6 in this list); next in field: Sarah Sjöström (1.32), lead 2.49. Lead over the rest X_rest 4.94.
-- Record: 24 individual golds: 6 Olympic (to 2020), 18 World Championships; distance freestyle.
-- Not measured: Paris 2024 not yet in the Olympic source; world records not counted.
+- Record: 26 individual golds: 8 Olympic (2012–2024), 18 World Championships; 32 individual medals; distance freestyle.
+- Not measured: Relays, world records and times are not counted.
 
 ## 4. Phil Taylor – Darts, men
 - Distance to own field X 3.64 (rank range 4–10 in this list); next in field: Eric Bristow (0.74), lead 2.9. Lead over the rest X_rest 13.98.
@@ -57,8 +57,8 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 # Team sports
 
 ## 1. Lionel Messi – Football
-- Distance to own field X 3.3 (rank range 1–2 in this list); next in field: Robert Lewandowski (2.2), lead 1.1. Lead over the rest X_rest 3.37.
-- Record: Football on the full data basis (2009-10 to 2024-25, top five leagues, RULES v1.31): 389 league goals and 196 assists in 14 seasons, 8 Ballon d'Or, 9 league titles; first of the football list, ahead of Lewandowski.
+- Distance to own field X 3.34 (rank range 1–2 in this list); next in field: Robert Lewandowski (2.22), lead 1.12. Lead over the rest X_rest 3.45.
+- Record: Football on the full data basis (2009-10 to 2024-25, top five leagues, RULES v1.31): 389 league goals (penalties not included) and 196 assists in 14 seasons, 8 Ballon d'Or, 9 league titles; first of the football list, ahead of Lewandowski.
 - Not measured: His seasons 2004–2009 are not counted (assists not recorded in the open data); national team, Champions League, cups and Inter Miami not counted; efficiency per game a gap (no appearances in the open source).
 
 ## 2. Bobby Orr – Ice hockey, defencemen
@@ -73,22 +73,22 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 
 ## 4. Wayne Gretzky – Ice hockey, forwards
 - Distance to own field X 2.89 (rank range 4–4 in this list); next in field: Gordie Howe (1.92), lead 0.97. Lead over the rest X_rest 3.88.
-- Record: 20 NHL seasons 1979–1998; 9 Hart Trophies, 4 Stanley Cups; best season 1982-83, 2.87 SD above the top ten.
+- Record: 20 NHL seasons 1979–1998; 9 Hart Trophies, 4 Stanley Cups; best season 1982-83, 3.42 SD above the top ten.
 - Not measured: WHA season 1978-79 not in the list; defence and play without the puck not measured.
 
 ## 5. Michael Jordan – Basketball
 - Distance to own field X 2.43 (rank range 5–6 in this list); next in field: LeBron James (2.25), lead 0.18. Lead over the rest X_rest 2.22.
-- Record: NBA 1984–2002: 5 MVP awards, 6 titles, best season 1987; first of the basketball list (season dominance against the league's ten best), ahead of LeBron James.
-- Not measured: Basketball counts NBA seasons only (databaseBasketball.com); FIBA and Olympic play are not in the measure.
+- Record: NBA 1984–2002: 5 MVP awards, 6 titles, best season 1990; first of the basketball list (season dominance against the league's ten best), ahead of LeBron James.
+- Not measured: Basketball counts NBA seasons to 2021/22 only (FiveThirtyEight RAPTOR, where the open data end); FIBA and Olympic play are not in the measure.
 
 ## 6. LeBron James – Basketball
-- Distance to own field X 2.25 (rank range 6–8 in this list); next in field: Michael Jordan (2.43), lead -0.18. Lead over the rest X_rest 1.9.
+- Distance to own field X 2.25 (rank range 7–8 in this list); next in field: Michael Jordan (2.43), lead -0.18. Lead over the rest X_rest 1.9.
 - Record: 
 - Not measured: 
 
 ## 7. Robert Lewandowski – Football
-- Distance to own field X 2.2 (rank range 7–9 in this list); next in field: Lionel Messi (3.3), lead -1.1. Lead over the rest X_rest 1.45.
-- Record: Football run 7: 348 league goals and 72 assists 2010–2025 in Germany and Spain, 13 league titles.
+- Distance to own field X 2.22 (rank range 6–9 in this list); next in field: Lionel Messi (3.34), lead -1.12. Lead over the rest X_rest 1.47.
+- Record: Football on the full data basis (2010-11 to 2024-25, Germany and Spain): 334 league goals (penalties not included) and 72 assists in 15 seasons, 12 league titles; second of the football list behind Messi.
 - Not measured: No Ballon d'Or (none awarded in 2020, his best season); national team and Champions League not counted.
 
 ## 8. Michael Schumacher – Formula 1
@@ -97,7 +97,7 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 - Not measured: The car and the team decide much of a Formula 1 result; their share cannot be separated from the driver's (a named gap, RULES v1.27).
 
 ## 9. Patrick Roy – Ice hockey, goalkeepers
-- Distance to own field X 2.14 (rank range 6–10 in this list); next in field: Dominik Hasek (3.21), lead -1.07. Lead over the rest X_rest 1.77.
+- Distance to own field X 2.14 (rank range 7–10 in this list); next in field: Dominik Hasek (3.21), lead -1.07. Lead over the rest X_rest 1.77.
 - Record: NHL goalkeeper 1985–2002: 18 seasons, 4 Stanley Cups, 3 Vezina Trophies, best season 1988; second of the goalkeepers behind Dominik Hasek.
 - Not measured: Goalkeepers are measured by save percentage and goals against per game against the league, window 1982-83 to 2017-18 (RULES v1.34).
 

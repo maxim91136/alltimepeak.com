@@ -31,7 +31,7 @@ def goal_seasons():
     key2 = lambda n_: alias.get(f5.key(n_), f5.key(n_))
     vals = dict(goals)
     for (lg, s), (c, rows) in run3.items():
-        if s > f5.LAST_FULL and rows:
+        if (s > f5.LAST_FULL or (lg, s) not in goals) and rows:   # also La Liga 2016-17, which the goals file does not have (v1.84)
             vals[(lg, s)] = {key2(n_): g for n_, _, g in rows}
             champ[(lg, s)] = c
             for n_, cl, _ in rows:
@@ -63,6 +63,13 @@ def main():
         top, n = v.most_common(1)[0]
         if n >= 0.75 * sum(v.values()):
             join[k] = top                             # k = (league, run-6 name): the same initial can be two players in two leagues
+    for d in list(g6.values()) + list(a6.values()):    # names run 6 already told apart carry the run-5 key (RULES v1.84)
+        for k in d:
+            if "#" in k:
+                for lg in f5.FILES:
+                    join.pop((lg, k), None)
+                    if k.split("#")[1] in names:
+                        join[(lg, k)] = k.split("#")[1]
     print("run-6 names:", len({k for d in list(g6.values()) + list(a6.values()) for k in d}), "joined to run 5:", len(join),
           "ambiguous (two run-5 players):", sum(1 for v in votes.values() if len(v) > 1))
     spelled = {}
@@ -130,7 +137,7 @@ def main():
         for y in ys:
             lg = lg1[(p, y)]
             c, ch = club.get((lg, y, p), ""), champ.get((lg, y))
-            if ch and (lg, y) not in f5.NO_CHAMP and c and (f5.key(ch)[:6] in f5.key(c) or f5.key(c)[:6] in f5.key(ch)):
+            if ch and (lg, y) not in f5.NO_CHAMP and c and f5.same_club(ch, c):
                 lt += 1
         tit[p] = (b + 0.5 * lt, len(ys))
         extra[p] = {"leagues": ",".join(sorted({lg1[(p, y)] for y in ys})),

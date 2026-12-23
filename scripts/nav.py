@@ -28,6 +28,7 @@ GROUPS = [
     ]),
 ]
 AREAS = [a for _, _, g in GROUPS for a in g]
+PLAY = [("/duel/", "", "Duell", "Duel"), ("/time-travel/", "", "Zeitreise", "Time travel")]   # not in the bar below 821 px, but named on the button
 
 CHEV = '<svg class="atp-nc" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="m2.5 4.5 3.5 3.5 3.5-3.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>'
 
@@ -42,7 +43,7 @@ def nav(current):
     inline = "".join(
         '<span class="atp-ng">' + "".join(f'<a href="{u}"{cur(u)}><span id="{i}">{de}</span></a>' for u, i, de, en, *_ in g) + "</span>"
         for gde, gen, g in GROUPS)
-    here = next(((de, en) for u, i, de, en, *_ in AREAS if u == current), ("Bereiche", "Areas"))
+    here = next(((de, en) for u, i, de, en, *_ in AREAS + PLAY if u == current), ("Bereiche", "Areas"))
     panel = "".join(
         f'<div class="atp-pg"><p>{both(gde, gen)}</p>'
         + "".join(f'<a href="{u}"{cur(u)}>{both(de, en)}</a>' for u, i, de, en, *_ in g)
@@ -87,15 +88,15 @@ CSS = """
    nav.js builds row 2; below 821 px the button and panel above stay. */
 .atp-tabs{display:none}
 @media (min-width:821px){
-.atp-nl,.atp-nb{display:none!important}
+.atp-nav{display:none!important}
 header .wrap{justify-content:space-between}
 header .wrap>.sp,header .wrap>.tb-sp{flex:1}
 .atp-tabs{display:flex;justify-content:center;gap:4px;max-width:1180px;margin:0 auto;padding:0 16px 10px}
 .atp-tabs a{flex:0 1 128px;text-align:center;text-decoration:none;white-space:nowrap;font:600 14px/1 var(--sans,system-ui);padding:9px 6px;border-radius:999px;color:var(--mute,#bcc6da)}
 .atp-tabs a:hover{color:var(--ink,#fff);background:var(--surf2,rgba(255,255,255,.08))}
 .atp-tabs a[aria-current]{color:var(--gold,#f2c46d);background:rgba(242,196,109,.12)}
-header:not(.solid) .atp-tabs a{color:rgba(255,255,255,.86)}
-header:not(.solid) .atp-tabs a[aria-current]{color:var(--gold,#f2c46d)}
+header:has(.atp-pic):not(.solid) .atp-tabs a{color:rgba(255,255,255,.86)}
+header:has(.atp-pic):not(.solid) .atp-tabs a[aria-current]{color:var(--gold,#f2c46d)}
 body.atp-kopf-fest #m{padding-top:var(--atp-reihe,0px)}
 body.atp-kopf .atp-sp{top:var(--atp-kopf,58px)!important}
 html{scroll-padding-top:calc(var(--atp-kopf,0px) + 12px)}

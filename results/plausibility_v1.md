@@ -101,10 +101,10 @@ None.
 | Table tennis, women | 0.94 | 0.83 | mostly ties |
 | Biathlon, women | 0.95 | 0.04 |  |
 | Golf, women | 0.95 | 0.65 | mostly ties |
+| Football | 0.96 | 0.04 |  |
 | Judo, women | 0.96 | 0.7 | mostly ties |
 | MMA, women | 0.96 | 0.39 |  |
 | Baseball, batters | 0.98 | 0.09 |  |
-| Football | 0.98 | 0.0 |  |
 | Sumo | 1.0 | 0.3 |  |
 | Gymnastics, men | 1.0 | 0.65 | mostly ties |
 | Athletics, men | 1.01 | 0.61 | mostly ties |
@@ -112,7 +112,7 @@ None.
 | Ice hockey, women | 1.06 | 0.74 | mostly ties |
 | Squash, men | 1.06 | 0.61 | mostly ties |
 | Alpine skiing, men | 1.07 | 0.04 |  |
-| Alpine skiing, women | 1.07 | 0.0 |  |
+| Alpine skiing, women | 1.07 | 0.04 |  |
 | Biathlon, men | 1.08 | 0.0 |  |
 | Golf, men | 1.08 | 0.61 | mostly ties |
 | Cross-country skiing, women | 1.13 | 0.0 |  |

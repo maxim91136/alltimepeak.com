@@ -39,7 +39,7 @@ class CheckValues(unittest.TestCase):
         self.assertEqual(row("alpine_men_v1", "Ingemar Stenmark")["wins"], "86")
         self.assertEqual(row("alpine_women_v1", "Mikaela Shiffrin")["wins"], "110")
         self.assertEqual(row("cycling_road_v1", "Eddy Merckx")["big_wins"], "33")
-        self.assertEqual(row("alpine_women_adj_v1", "Mikaela Shiffrin")["adj_wins"], "91.8")   # model 1.1: races read race by race (scripts/fetch/wc_races.py)
+        self.assertEqual(row("alpine_women_adj_v1", "Mikaela Shiffrin")["adj_wins"], "92.3")   # model 1.1: races read race by race (scripts/fetch/wc_races.py); 91.8 until v1.83 (Nations Cup counted as a race)
         self.assertEqual(row("biathlon_women_adj_v1", "Magdalena Forsberg")["rank"], "1")
         self.assertEqual(row("cross_sport_pool_individual_v1", "Don Bradman")["rank"], "2")  # model 1.2a: cricket counted by its World Cup cycle (99), like football
         self.assertEqual(row("cross_sport_pool_individual_v1", "Michael Phelps")["rank"], "1")

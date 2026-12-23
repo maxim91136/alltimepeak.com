@@ -1,217 +1,217 @@
 rank,player,country,seasons,wins,adj_wins,D,L
-1,Mikaela Shiffrin,United States,2012–13–2025–26,110,91.8,3.186,11
-2,Annemarie Moser-Pröll,Austria,1969–70–1979–80,64,88.9,3.111,8
-3,Lindsey Vonn,United States,2004–05–2025–26,84,75.6,3.031,9
-4,Vreni Schneider,Switzerland,1984–85–1994–95,56,58.6,2.322,8
+1,Mikaela Shiffrin,United States,2012–13–2025–26,110,92.3,3.186,11
+2,Annemarie Moser-Pröll,Austria,1969–70–1979–80,62,87.0,3.111,8
+3,Lindsey Vonn,United States,2004–05–2025–26,84,76.0,3.031,9
+4,Vreni Schneider,Switzerland,1984–85–1994–95,55,58.9,2.331,7
 5,Renate Götschl,Austria,1992–93–2006–07,46,43.5,1.814,7
-6,Lara Gut-Behrami,Switzerland,2008–09–2024–25,48,41.3,1.976,5
-7,Anja Pärson,Sweden,1998–99–2010–11,42,40.2,2.008,5
-8,Hanni Wenzel,Liechtenstein,1973–74–1983–84,33,39.4,1.525,4
+6,Lara Gut-Behrami,Switzerland,2008–09–2024–25,48,41.7,1.976,5
+7,Hanni Wenzel,Liechtenstein,1973–74–1983–84,33,40.5,1.572,4
+8,Anja Pärson,Sweden,1998–99–2010–11,42,40.2,2.008,5
 9,Katja Seizinger,Germany,1991–92–1997–98,36,36.4,2.265,5
-10,Marlies Schild,Austria,2003–04–2013–14,37,35.1,1.554,4
+10,Marlies Schild,Austria,2003–04–2013–14,37,35.2,1.554,4
 11,Federica Brignone,Italy,2015–16–2024–25,37,31.9,1.621,4
-12,Erika Hess,Switzerland,1980–81–1986–87,31,30.5,1.784,3
-13,Lise-Marie Morerod,Switzerland,1974–75–1977–78,24,30.2,,3
+12,Erika Hess,Switzerland,1980–81–1986–87,31,31.4,1.81,3
+13,Lise-Marie Morerod,Switzerland,1974–75–1977–78,24,31.2,,3
 14,Janica Kostelić,Croatia,1998–99–2005–06,30,28.5,1.398,3
-15,Michela Figini,Switzerland,1983–84–1989–90,26,27.2,1.534,3
-16,Petra Vlhová,Slovakia,2015–16–2023–24,31,26.9,1.468,3
-17,Marie-Theres Nadig,Switzerland,1974–75–1980–81,24,26.7,1.17,2
-18,Maria Höfl-Riesch,Germany,2003–04–2013–14,27,25.8,0.969,2
-19,Sofia Goggia,Italy,2016–17–2025–26,29,25.4,0.982,2
-20,Pernilla Wiberg,Sweden,1990–91–1999–00,25,25.3,1.14,2
-21,Maria Walliser,Switzerland,1982–83–1989–90,25,25.1,1.304,2
-22,Tina Maze,Slovenia,2002–03–2014–15,26,24.6,0.892,1
-23,Nancy Greene,Canada,1966–67–1967–68,14,23.6,,2
-24,Carole Merle,France,1987–88–1992–93,22,23.5,1.33,3
+15,Michela Figini,Switzerland,1983–84–1989–90,26,28.0,1.611,3
+16,Marie-Theres Nadig,Switzerland,1974–75–1980–81,24,27.4,1.187,2
+17,Petra Vlhová,Slovakia,2015–16–2023–24,31,26.9,1.468,3
+18,Maria Höfl-Riesch,Germany,2003–04–2013–14,27,25.9,0.969,2
+19,Maria Walliser,Switzerland,1982–83–1989–90,25,25.8,1.367,2
+20,Pernilla Wiberg,Sweden,1990–91–1999–00,25,25.4,1.151,2
+21,Sofia Goggia,Italy,2016–17–2025–26,29,25.4,0.982,2
+22,Tina Maze,Slovenia,2002–03–2014–15,26,24.8,0.892,1
+23,Carole Merle,France,1987–88–1992–93,22,23.8,1.349,3
+24,Nancy Greene,Canada,1966–67–1967–68,14,23.6,,2
 25,Michaela Dorfmeister,Austria,1995–96–2005–06,25,23.5,1.34,3
-26,Tamara McKinney,United States,1980–81–1986–87,20,20.2,1.25,2
-27,Anita Wachter,Austria,1987–88–1999–00,20,19.8,0.616,1
-28,Hilde Gerg,Germany,1993–94–2004–05,20,19.5,0.613,1
-29,Perrine Pelen,France,1976–77–1984–85,15,17.5,0.511,0
-30,Petra Kronberger,Austria,1989–90–1991–92,16,17.0,,2
+26,Hilde Gerg,Germany,1993–94–2004–05,20,19.5,0.613,1
+27,Anita Wachter,Austria,1987–88–1999–00,19,18.8,0.616,1
+28,Tamara McKinney,United States,1980–81–1986–87,18,18.7,1.084,2
+29,Perrine Pelen,France,1976–77–1984–85,15,18.1,0.533,0
+30,Petra Kronberger,Austria,1989–90–1991–92,16,17.3,,2
 31,Deborah Compagnoni,Italy,1991–92–1997–98,16,16.2,0.459,1
 32,Viktoria Rebensburg,Germany,2010–11–2019–20,19,16.1,0.483,1
 33,Francoise Macchi,France,1968–69–1971–72,10,14.6,,1
 34,Tessa Worley,France,2008–09–2021–22,16,14.6,0.149,0
-35,Rosi Mittermaier,West Germany,1968–69–1975–76,10,14.3,0.343,1
-36,Sonja Nef,Switzerland,1995–96–2002–03,15,14.2,0.43,1
-37,Isolde Kostner,Italy,1993–94–2003–04,15,14.1,0.257,1
-38,Michele Jacot,France,1968–69–1970–71,10,14.1,,2
-39,Monika Kaserer,Austria,1972–73–1976–77,10,14.1,0.36,0
+35,Rosi Mittermaier,West Germany,1968–69–1975–76,10,14.5,0.35,1
+36,Monika Kaserer,Austria,1972–73–1976–77,10,14.3,0.361,0
+37,Sonja Nef,Switzerland,1995–96–2002–03,15,14.2,0.43,1
+38,Isolde Kostner,Italy,1993–94–2003–04,15,14.1,0.257,1
+39,Michele Jacot,France,1968–69–1970–71,10,14.1,,2
 40,Martina Ertl,Germany,1993–94–2003–04,14,13.8,0.466,2
-41,Alexandra Meissnitzer,Austria,1995–96–2005–06,14,13.1,0.411,1
-42,Isabelle Mir,France,1966–67–1970–71,9,13.1,0.286,0
-43,Anna Veith,Austria,2011–12–2017–18,15,12.9,0.6,2
+41,Anna Veith,Austria,2011–12–2017–18,15,13.4,0.6,2
+42,Alexandra Meissnitzer,Austria,1995–96–2005–06,14,13.1,0.411,1
+43,Isabelle Mir,France,1966–67–1970–71,9,13.1,0.286,0
 44,Marielle Goitschel,France,1966–67–1967–68,7,12.1,,1
-45,Christa Zechmeister,West Germany,1973–74–1976–77,7,11.4,,1
-46,Irene Epple,West Germany,1979–80–1983–84,11,11.2,0.337,1
-47,Nicole Hosp,Austria,2002–03–2014–15,12,11.2,0.154,0
-48,Gertrude Gabl,Austria,1967–68–1968–69,7,10.9,,1
-49,Tanja Poutiainen,Finland,2003–04–2010–11,11,10.9,0.145,1
-50,Britt Lafforgue,France,1969–70–1971–72,7,10.4,,1
-51,Bernadette Zurbriggen,Switzerland,1972–73–1976–77,8,10.0,,1
-52,Brigitte Totschnig,Austria,1975–76–1976–77,8,9.6,,1
-53,Ilka Štuhec,Slovenia,2016–17–2022–23,11,9.5,,1
-54,Ingrid Lafforgue,France,1968–69–1969–70,7,9.3,,1
-55,Picabo Street,United States,1994–95–1995–96,9,9.1,,1
+45,Irene Epple,West Germany,1979–80–1983–84,11,11.6,0.371,1
+46,Nicole Hosp,Austria,2002–03–2014–15,12,11.3,0.154,0
+47,Gertrude Gabl,Austria,1967–68–1968–69,7,10.9,,1
+48,Tanja Poutiainen,Finland,2003–04–2010–11,11,10.9,0.145,1
+49,Britt Lafforgue,France,1969–70–1971–72,7,10.4,,1
+50,Christa Zechmeister,West Germany,1973–74–1975–76,6,10.3,,1
+51,Brigitte Totschnig,Austria,1975–76–1976–77,8,9.9,,1
+52,Ilka Štuhec,Slovenia,2016–17–2022–23,11,9.5,,1
+53,Ingrid Lafforgue,France,1968–69–1969–70,7,9.3,,1
+54,Picabo Street,United States,1994–95–1995–96,9,9.1,,1
+55,Bernadette Zurbriggen,Switzerland,1972–73–1976–77,7,8.9,,0
 56,Kathrin Zettel,Austria,2006–07–2012–13,9,8.8,,1
-57,Chantal Bournissen,Switzerland,1987–88–1992–93,8,8.7,0.067,0
-58,Cornelia Hütter,Austria,2015–16–2025–26,10,8.5,-0.07,0
-59,Christa Kinshofer,West Germany,1978–79–1987–88,7,8.4,,1
-60,Doris de Agostini,Switzerland,1975–76–1982–83,8,8.4,,0
-61,Cindy Nelson,United States,1973–74–1982–83,6,8.0,-0.131,0
-62,Brigitte Oertli,Switzerland,1986–87–1988–89,7,7.7,,1
+57,Doris de Agostini,Switzerland,1975–76–1982–83,8,8.7,,0
+58,Christa Kinshofer,West Germany,1978–79–1987–88,7,8.5,,1
+59,Cornelia Hütter,Austria,2015–16–2025–26,10,8.5,-0.07,0
+60,Cindy Nelson,United States,1973–74–1982–83,6,8.1,-0.113,0
+61,Chantal Bournissen,Switzerland,1987–88–1992–93,7,7.8,,0
+62,Roswitha Steiner,Austria,1982–83–1987–88,8,7.8,,1
 63,Carole Montillet,France,2000–01–2003–04,8,7.7,,0
 64,Karen Putzer,Italy,1999–00–2006–07,8,7.7,,1
 65,Kiki Cutter,United States,1967–68–1969–70,5,7.7,,1
 66,Wiltrud Drexel,Austria,1968–69–1974–75,5,7.6,,0
-67,Roswitha Steiner,Austria,1982–83–1987–88,8,7.5,,1
-68,Régine Cavagnoud,France,1998–99–2000–01,8,7.2,,0
-69,Tina Weirather,Liechtenstein,2012–13–2017–18,9,7.2,-0.032,0
-70,Danièle Debernard,France,1971–72–1975–76,5,7.0,,0
-71,Mateja Svet,Socialist Federal Republic of Yugoslavia,1985–86–1989–90,7,7.0,,1
-72,Sara Hector,Sweden,2014–15–2025–26,8,7.0,-0.105,0
-73,Marina Kiehl,West Germany,1983–84–1986–87,7,6.7,,0
+67,Mateja Svet,Socialist Federal Republic of Yugoslavia,1985–86–1989–90,7,7.3,,1
+68,Tina Weirather,Liechtenstein,2012–13–2017–18,9,7.3,-0.032,0
+69,Régine Cavagnoud,France,1998–99–2000–01,8,7.2,,0
+70,Danièle Debernard,France,1971–72–1975–76,5,7.1,,0
+71,Sara Hector,Sweden,2014–15–2025–26,8,7.1,-0.105,0
+72,Brigitte Oertli,Switzerland,1986–87–1988–89,6,7.0,,1
+73,Marina Kiehl,West Germany,1983–84–1986–87,7,6.8,,0
 74,Marta Bassino,Italy,2019–20–2023–24,7,6.7,,1
-75,Julia Mancuso,United States,2006–07–2011–12,7,6.6,,0
-76,Sabine Ginther,Austria,1990–91–1991–92,6,6.6,,1
-77,Alice Robinson,New Zealand,2019–20–2025–26,7,6.4,,0
-78,Elisabeth Görgl,Austria,2007–08–2014–15,7,6.3,-0.071,0
+75,Sabine Ginther,Austria,1990–91–1991–92,6,6.7,,1
+76,Julia Mancuso,United States,2006–07–2011–12,7,6.6,,0
+77,Elisabeth Görgl,Austria,2007–08–2014–15,7,6.5,-0.071,0
+78,Alice Robinson,New Zealand,2019–20–2025–26,7,6.4,,0
 79,Florence Steurer,France,1967–68–1971–72,4,6.1,,0
-80,Maria Epple,West Germany,1980–81–1984–85,6,6.1,,1
-81,Laurie Graham,Canada,1982–83–1986–87,6,5.8,-0.354,0
-82,Denise Karbon,Italy,2003–04–2007–08,6,5.7,,1
-83,María José Rienda Contreras,Spain,2004–05–2005–06,6,5.7,,0
-84,Kristina Koznick,United States,1997–98–2002–03,6,5.5,-0.431,0
-85,Patricia Emonet,France,1972–73–1972–73,4,5.5,,1
+80,Laurie Graham,Canada,1982–83–1986–87,6,5.9,-0.32,0
+81,Denise Karbon,Italy,2003–04–2007–08,6,5.7,,1
+82,María José Rienda Contreras,Spain,2004–05–2005–06,6,5.7,,0
+83,Kristina Koznick,United States,1997–98–2002–03,6,5.5,-0.431,0
+84,Patricia Emonet,France,1972–73–1972–73,4,5.5,,1
+85,Sigrid Wolf,Austria,1986–87–1989–90,5,5.5,,0
 86,Corinne Suter,Switzerland,2019–20–2025–26,6,5.4,-0.322,0
-87,Sigrid Wolf,Austria,1986–87–1989–90,5,5.3,,0
-88,Špela Pretnar,Slovenia,1994–95–1999–00,6,5.2,,1
-89,Christin Cooper,United States,1981–82–1983–84,5,5.1,,0
-90,Ulrike Maier,Austria,1992–93–1993–94,5,5.0,,0
-91,Gerry Sorensen,Canada,1980–81–1983–84,5,4.9,,0
+87,Christin Cooper,United States,1981–82–1983–84,5,5.3,,0
+88,Maria Epple,West Germany,1980–81–1984–85,5,5.2,,0
+89,Špela Pretnar,Slovenia,1994–95–1999–00,6,5.2,,1
+90,Gerry Sorensen,Canada,1980–81–1983–84,5,5.1,,0
+91,Ulrike Maier,Austria,1992–93–1993–94,5,5.0,,0
 92,Urška Hrovat,Slovenia,1993–94–1998–99,5,4.9,-0.403,0
 93,Bernadette Rauter,Austria,1968–69–1969–70,3,4.6,,0
 94,Corinne Rey-Bellet,Switzerland,1998–99–2001–02,5,4.6,,0
 95,Emma Aicher,Germany,2024–25–2025–26,5,4.5,,0
 96,Olga Pall,Austria,1967–68–1968–69,3,4.5,,0
-97,Blanca Fernández Ochoa,Spain,1984–85–1991–92,4,4.3,,0
-98,Claudia Giordani,Italy,1973–74–1979–80,3,4.3,,0
-99,Fernande Bochatay,Switzerland,1967–68–1967–68,3,4.3,,0
-100,Julia Scheib,Austria,2025–26–2025–26,5,4.3,,1
-101,Maria Rosa Quario,Italy,1978–79–1983–84,4,4.3,,0
-102,Judy Nagel,United States,1968–69–1969–70,3,4.2,,0
-103,Katharina Gutensohn,West Germany,1989–90–1990–91,4,4.2,,0
-104,Marilyn Cochran,United States,1970–71–1972–73,3,4.2,,0
-105,Barbara Ann Cochran,United States,1969–70–1970–71,3,4.1,,0
-106,Betsy Clifford,Canada,1969–70–1970–71,3,4.1,,0
-107,Claudia Riegler,New Zealand,1995–96–1996–97,4,4.1,,0
-108,Elisabeth Kirchler,Austria,1980–81–1984–85,4,4.1,,0
-109,Fabienne Serrat,France,1973–74–1980–81,3,4.1,,0
-110,Veronika Velez-Zuzulová,Slovakia,2012–13–2016–17,5,4.1,,0
-111,Corinne Schmidhauser,Switzerland,1985–86–1986–87,4,4.0,,0
+97,Blanca Fernández Ochoa,Spain,1984–85–1991–92,4,4.4,,0
+98,Maria Rosa Quario,Italy,1978–79–1983–84,4,4.4,,0
+99,Claudia Giordani,Italy,1973–74–1979–80,3,4.3,,0
+100,Fernande Bochatay,Switzerland,1967–68–1967–68,3,4.3,,0
+101,Julia Scheib,Austria,2025–26–2025–26,5,4.3,,1
+102,Katharina Gutensohn,West Germany,1989–90–1990–91,4,4.3,,0
+103,Elisabeth Kirchler,Austria,1980–81–1984–85,4,4.2,,0
+104,Fabienne Serrat,France,1973–74–1980–81,3,4.2,,0
+105,Judy Nagel,United States,1968–69–1969–70,3,4.2,,0
+106,Marilyn Cochran,United States,1970–71–1972–73,3,4.2,,0
+107,Barbara Ann Cochran,United States,1969–70–1970–71,3,4.1,,0
+108,Betsy Clifford,Canada,1969–70–1970–71,3,4.1,,0
+109,Claudia Riegler,New Zealand,1995–96–1996–97,4,4.1,,0
+110,Corinne Schmidhauser,Switzerland,1985–86–1986–87,4,4.1,,0
+111,Veronika Velez-Zuzulová,Slovakia,2012–13–2016–17,5,4.1,,0
 112,Sandrine Aubert,France,2008–09–2009–10,4,4.0,,0
 113,Ylva Nowén,Sweden,1997–98–1997–98,4,4.0,,0
 114,Annie Famose,France,1966–67–1966–67,2,3.9,,0
-115,Fabienne Suter,Switzerland,2007–08–2011–12,4,3.7,,0
-116,Nadia Styger,Switzerland,2003–04–2007–08,4,3.7,,0
-117,Regina Sackl,Austria,1976–77–1978–79,3,3.7,,0
-118,Wendy Holdener,Switzerland,2015–16–2022–23,5,3.7,,0
-119,Camille Rast,Switzerland,2024–25–2025–26,4,3.6,,0
-120,Ester Ledecká,Czech Republic,2019–20–2023–24,4,3.6,,0
-121,Katrin Gutensohn,Austria,1984–85–1985–86,4,3.6,,0
-122,Traudl Hächer,West Germany,1984–85–1985–86,4,3.6,,0
+115,Regina Sackl,Austria,1976–77–1978–79,3,3.8,,0
+116,Fabienne Suter,Switzerland,2007–08–2011–12,4,3.7,,0
+117,Katrin Gutensohn,Austria,1984–85–1985–86,4,3.7,,0
+118,Nadia Styger,Switzerland,2003–04–2007–08,4,3.7,,0
+119,Traudl Hächer,West Germany,1984–85–1985–86,4,3.7,,0
+120,Wendy Holdener,Switzerland,2015–16–2022–23,5,3.7,,0
+121,Camille Rast,Switzerland,2024–25–2025–26,4,3.6,,0
+122,Ester Ledecká,Czech Republic,2019–20–2023–24,4,3.6,,0
 123,Elena Curtoni,Italy,2019–20–2025–26,4,3.5,,0
-124,Ragnhild Mowinckel,Norway,2017–18–2023–24,4,3.3,,0
-125,Frida Hansdotter,Sweden,2013–14–2016–17,4,3.2,,0
-126,Julie Parisien,United States,1990–91–1992–93,3,3.2,,0
+124,Frida Hansdotter,Sweden,2013–14–2016–17,4,3.3,,0
+125,Julie Parisien,United States,1990–91–1992–93,3,3.3,,0
+126,Ragnhild Mowinckel,Norway,2017–18–2023–24,4,3.3,,0
 127,Nicole Schmidhofer,Austria,2018–19–2019–20,4,3.2,,0
 128,heavy snowfall,,2018–19–2019–20,4,3.2,,0
 129,Anja Haas,Austria,1990–91–1993–94,3,3.1,,0
 130,Heidi Zeller-Bähler,Switzerland,1994–95–1994–95,3,3.1,,0
-131,Sabina Panzanini,Italy,1994–95–1996–97,3,3.1,,0
-132,Varvara Zelenskaya,Russia,1996–97–1996–97,3,3.1,,0
-133,Brigitte Örtli,Switzerland,1984–85–1989–90,3,3.0,,0
-134,Dominique Gisin,Switzerland,2008–09–2009–10,3,3.0,,0
-135,Heidi Zurbriggen,Switzerland,1995–96–1996–97,3,3.0,,0
-136,Hilary Lindh,United States,1993–94–1994–95,3,3.0,,0
-137,Holly Flanders,United States,1981–82–1983–84,3,3.0,,0
-138,Andrine Flemmen,Norway,1998–99–2002–03,3,2.9,,0
-139,Anni Kronbichler,Austria,1982–83–1985–86,3,2.9,,0
-140,Katharina Liensberger,Austria,2020–21–2021–22,3,2.9,,0
-141,Laure Pequegnot,France,2001–02–2001–02,3,2.9,,0
-142,Michaela Gerg,West Germany,1985–86–1989–90,3,2.9,,0
-143,Olga Charvátová,Czechoslovakia,1982–83–1985–86,3,2.9,,0
+131,Holly Flanders,United States,1981–82–1983–84,3,3.1,,0
+132,Sabina Panzanini,Italy,1994–95–1996–97,3,3.1,,0
+133,Varvara Zelenskaya,Russia,1996–97–1996–97,3,3.1,,0
+134,Anni Kronbichler,Austria,1982–83–1985–86,3,3.0,,0
+135,Brigitte Örtli,Switzerland,1984–85–1989–90,3,3.0,,0
+136,Dominique Gisin,Switzerland,2008–09–2009–10,3,3.0,,0
+137,Heidi Zurbriggen,Switzerland,1995–96–1996–97,3,3.0,,0
+138,Hilary Lindh,United States,1993–94–1994–95,3,3.0,,0
+139,Michaela Gerg,West Germany,1985–86–1989–90,3,3.0,,0
+140,Andrine Flemmen,Norway,1998–99–2002–03,3,2.9,,0
+141,Katharina Liensberger,Austria,2020–21–2021–22,3,2.9,,0
+142,Laure Pequegnot,France,2001–02–2001–02,3,2.9,,0
+143,Maria Pietilä Holmner,Sweden,2010–11–2014–15,3,2.9,,0
 144,Andrea Fischbacher,Austria,2007–08–2013–14,3,2.8,,0
 145,Brigitte Obermoser,Austria,1999–00–2002–03,3,2.8,,0
-146,Maria Pietilä Holmner,Sweden,2010–11–2014–15,3,2.8,,0
+146,Evi Mittermaier,West Germany,1975–76–1977–78,2,2.8,,0
 147,Zrinka Ljutić,Croatia,2024–25–2024–25,3,2.8,,0
-148,Evi Mittermaier,West Germany,1975–76–1977–78,2,2.7,,0
-149,Michaela Kirchgasser,Austria,2006–07–2011–12,3,2.7,,0
-150,Laura Pirovano,Italy,2025–26–2025–26,3,2.6,,0
-151,Valérie Grenier,Canada,2022–23–2025–26,3,2.5,,0
-152,Stephanie Venier,Austria,2018–19–2023–24,3,2.4,,0
-153,Christina Meier,West Germany,1987–88–1987–88,2,2.2,,0
-154,Anne Flore Rey,France,1982–83–1982–83,2,2.1,,0
-155,Beatrice Gafner,Switzerland,1986–87–1987–88,2,2.1,,0
-156,Catherine Quittet,France,1986–87–1987–88,2,2.1,,0
-157,Daniela Zini,Italy,1979–80–1983–84,2,2.1,,0
-158,Eva-Maria Brem,Austria,2014–15–2015–16,3,2.1,,0
-159,Kathrin Hölzl,Germany,2009–10–2009–10,2,2.1,,0
-160,Sylvia Eder,Austria,1981–82–1994–95,2,2.1,,0
-161,Ursula Konzett,Liechtenstein,1981–82–1981–82,2,2.1,,0
-162,Zoë Haas,Switzerland,1984–85–1987–88,2,2.1,,0
-163,Christelle Guignard,France,1984–85–1984–85,2,2.0,,0
-164,Kate Pace,Canada,1992–93–1993–94,2,2.0,,0
-165,Šárka Záhrobská,Czech Republic,2008–09–2009–10,2,2.0,,0
-166,Burgl Färbinger,West Germany,1966–67–1966–67,1,1.9,,0
-167,Christine Béranger,France,1966–67–1966–67,1,1.9,,0
-168,Elfi Eder,Austria,1995–96–1995–96,2,1.9,,0
-169,Erika Schinegger,Austria,1966–67–1966–67,1,1.9,,0
-170,Giustina Demetz,Italy,1966–67–1966–67,1,1.9,,0
-171,Karin Roten,Switzerland,1995–96–1998–99,2,1.9,,0
-172,Kathy Kreiner,Canada,1973–74–1973–74,1,1.9,,0
-173,Petra Haltmayr,Germany,2000–01–2001–02,2,1.9,,0
-174,Elena Fanchini,Italy,2005–06–2014–15,2,1.8,,0
-175,Jessica Lindell-Vikarby,Sweden,2008–09–2013–14,2,1.8,,0
-176,Lena Dürr,Germany,2012–13–2022–23,2,1.8,,0
-177,lack of snow and bad weather forecast,,2019–20–2019–20,2,1.8,,0
-178,warm weather forecast; rescheduled in Kranjska Gora on 15–16 February,,2019–20–2019–20,2,1.8,,0
-179,257,,2022–23–2023–24,2,1.7,,0
-180,2nd place,,2013–14–2014–15,2,1.7,,0
-181,3rd place,,2013–14–2014–15,2,1.7,,0
-182,Andreja Slokar,Slovenia,2021–22–2021–22,2,1.7,,0
-183,Anna Swenn-Larsson,Sweden,2022–23–2023–24,2,1.7,,0
-184,Did not finish,,2013–14–2014–15,2,1.7,,0
-185,Did not start,,2013–14–2014–15,2,1.7,,0
-186,Disqualified,,2013–14–2014–15,2,1.7,,0
-187,Nina Ortlieb,Austria,2019–20–2022–23,2,1.7,,0
-188,Non-points finish,,2013–14–2014–15,2,1.7,,0
-189,Points finish,,2013–14–2014–15,2,1.7,,0
-190,Sabine Egger,Austria,1998–99–1999–00,2,1.7,,0
-191,Trine Bakke,Norway,1998–99–1999–00,2,1.7,,0
-192,Jacqueline Rouvier,France,1971–72–1971–72,1,1.6,,0
-193,Jasmine Flury,Switzerland,2017–18–2023–24,2,1.6,,0
-194,Nadia Fanchini,Italy,2008–09–2015–16,2,1.6,,0
-195,Marie-Michèle Gagnon,Canada,2013–14–2015–16,2,1.5,,0
-196,Ramona Siebenhofer,Austria,2018–19–2018–19,2,1.5,,0
-197,Mirjam Puchner,Austria,2015–16–2018–19,2,1.4,,0
-198,Pamela Behr,West Germany,1972–73–1972–73,1,1.4,,0
-199,Abbi Fisher,United States,1978–79–1978–79,1,1.3,,0
-200,Annerösli Zryd,Switzerland,1969–70–1969–70,1,1.3,,0
-201,Lea Solkner,Austria,1978–79–1978–79,1,1.3,,0
-202,Annelise Coberger,New Zealand,1991–92–1991–92,1,1.1,,0
+148,Michaela Kirchgasser,Austria,2006–07–2011–12,3,2.7,,0
+149,Laura Pirovano,Italy,2025–26–2025–26,3,2.6,,0
+150,Valérie Grenier,Canada,2022–23–2025–26,3,2.5,,0
+151,Stephanie Venier,Austria,2018–19–2023–24,3,2.4,,0
+152,Beatrice Gafner,Switzerland,1986–87–1987–88,2,2.2,,0
+153,Catherine Quittet,France,1986–87–1987–88,2,2.2,,0
+154,Eva-Maria Brem,Austria,2014–15–2015–16,3,2.2,,0
+155,Zoë Haas,Switzerland,1984–85–1987–88,2,2.2,,0
+156,Daniela Zini,Italy,1979–80–1983–84,2,2.1,,0
+157,Kathrin Hölzl,Germany,2009–10–2009–10,2,2.1,,0
+158,Sylvia Eder,Austria,1981–82–1994–95,2,2.1,,0
+159,Ursula Konzett,Liechtenstein,1981–82–1981–82,2,2.1,,0
+160,Christelle Guignard,France,1984–85–1984–85,2,2.0,,0
+161,Kate Pace,Canada,1992–93–1993–94,2,2.0,,0
+162,Olga Charvátová,Czechoslovakia,1982–83–1985–86,2,2.0,,0
+163,Šárka Záhrobská,Czech Republic,2008–09–2009–10,2,2.0,,0
+164,Burgl Färbinger,West Germany,1966–67–1966–67,1,1.9,,0
+165,Christine Béranger,France,1966–67–1966–67,1,1.9,,0
+166,Elfi Eder,Austria,1995–96–1995–96,2,1.9,,0
+167,Erika Schinegger,Austria,1966–67–1966–67,1,1.9,,0
+168,Giustina Demetz,Italy,1966–67–1966–67,1,1.9,,0
+169,Jessica Lindell-Vikarby,Sweden,2008–09–2013–14,2,1.9,,0
+170,Karin Roten,Switzerland,1995–96–1998–99,2,1.9,,0
+171,Kathy Kreiner,Canada,1973–74–1973–74,1,1.9,,0
+172,Petra Haltmayr,Germany,2000–01–2001–02,2,1.9,,0
+173,Did not finish,,2013–14–2014–15,2,1.8,,0
+174,Did not start,,2013–14–2014–15,2,1.8,,0
+175,Disqualified,,2013–14–2014–15,2,1.8,,0
+176,Elena Fanchini,Italy,2005–06–2014–15,2,1.8,,0
+177,Lena Dürr,Germany,2012–13–2022–23,2,1.8,,0
+178,Non-points finish,,2013–14–2014–15,2,1.8,,0
+179,Points finish,,2013–14–2014–15,2,1.8,,0
+180,lack of snow and bad weather forecast,,2019–20–2019–20,2,1.8,,0
+181,warm weather forecast; rescheduled in Kranjska Gora on 15–16 February,,2019–20–2019–20,2,1.8,,0
+182,257,,2022–23–2023–24,2,1.7,,0
+183,Andreja Slokar,Slovenia,2021–22–2021–22,2,1.7,,0
+184,Anna Swenn-Larsson,Sweden,2022–23–2023–24,2,1.7,,0
+185,Nina Ortlieb,Austria,2019–20–2022–23,2,1.7,,0
+186,Sabine Egger,Austria,1998–99–1999–00,2,1.7,,0
+187,Trine Bakke,Norway,1998–99–1999–00,2,1.7,,0
+188,Jacqueline Rouvier,France,1971–72–1971–72,1,1.6,,0
+189,Jasmine Flury,Switzerland,2017–18–2023–24,2,1.6,,0
+190,Nadia Fanchini,Italy,2008–09–2015–16,2,1.6,,0
+191,Marie-Michèle Gagnon,Canada,2013–14–2015–16,2,1.5,,0
+192,Ramona Siebenhofer,Austria,2018–19–2018–19,2,1.5,,0
+193,Mirjam Puchner,Austria,2015–16–2018–19,2,1.4,,0
+194,Pamela Behr,West Germany,1972–73–1972–73,1,1.4,,0
+195,Abbi Fisher,United States,1978–79–1978–79,1,1.3,,0
+196,Annerösli Zryd,Switzerland,1969–70–1969–70,1,1.3,,0
+197,Lea Solkner,Austria,1978–79–1978–79,1,1.3,,0
+198,Christina Meier,West Germany,1987–88–1987–88,1,1.2,,0
+199,Ida Ladstätter,Austria,1987–88–1987–88,1,1.2,,0
+200,Anne Flore Rey,France,1982–83–1982–83,1,1.1,,0
+201,Annelise Coberger,New Zealand,1991–92–1991–92,1,1.1,,0
+202,Camilla Nilsson,Sweden,1986–87–1986–87,1,1.1,,0
 203,Caroline Attia,France,1982–83–1982–83,1,1.1,,0
-204,Ida Ladstätter,Austria,1987–88–1987–88,1,1.1,,0
-205,Ingrid Stöckl,Austria,1990–91–1990–91,1,1.1,,0
+204,Ingrid Stöckl,Austria,1990–91–1990–91,1,1.1,,0
+205,Marie-Cécile Gros-Gaudenier,France,1981–82–1981–82,1,1.1,,0
 206,Merete Fjeldavlie,Norway,1991–92–1991–92,1,1.1,,0
 207,Monika Maierhofer,Austria,1991–92–1991–92,1,1.1,,0
 208,Nataša Bokal,Socialist Federal Republic of Yugoslavia,1990–91–1990–91,1,1.1,,0
-209,251,,2020–21–2020–21,1,1.0,,0
-210,Alenka Dovžan,Slovenia,1993–94–1993–94,1,1.0,,0
-211,Bibiana Perez,Italy,1992–93–1992–93,1,1.0,,0
-212,Birgit Heeb,Liechtenstein,2002–03–2002–03,1,1.0,,0
-213,Camilla Nilsson,Sweden,1986–87–1986–87,1,1.0,,0
+209,Élisabeth Chaud,France,1981–82–1981–82,1,1.1,,0
+210,251,,2020–21–2020–21,1,1.0,,0
+211,Alenka Dovžan,Slovenia,1993–94–1993–94,1,1.0,,0
+212,Bibiana Perez,Italy,1992–93–1992–93,1,1.0,,0
+213,Birgit Heeb,Liechtenstein,2002–03–2002–03,1,1.0,,0
 214,Christina Meier-Höck,Germany,1992–93–1992–93,1,1.0,,0
 215,Claudia Strobl,Austria,1989–90–1989–90,1,1.0,,0
 216,Cornelia Pröll,Austria,1980–81–1980–81,1,1.0,,0
@@ -231,82 +231,80 @@ rank,player,country,seasons,wins,adj_wins,D,L
 230,Lara Magoni,Italy,1996–97–1996–97,1,1.0,,0
 231,Leila Piccard,France,1997–98–1997–98,1,1.0,,0
 232,Lilian Kummer,Switzerland,2001–02–2001–02,1,1.0,,0
-233,Marie-Cécile Gros-Gaudenier,France,1981–82–1981–82,1,1.0,,0
-234,Marlies Oester,Switzerland,2001–02–2001–02,1,1.0,,0
-235,Michaela Gerg-Leitner,Germany,1994–95–1994–95,1,1.0,,0
-236,Michelle Gisin,Switzerland,2020–21–2020–21,1,1.0,,0
-237,Miriam Vogt,Germany,1992–93–1992–93,1,1.0,,0
-238,Mélanie Suchet,France,1997–98–1997–98,1,1.0,,0
-239,Nathalie Bouvier,France,1989–90–1989–90,1,1.0,,0
-240,Paoletta Magoni,Italy,1984–85–1984–85,1,1.0,,0
-241,Patricia Chauvet,France,1992–93–1992–93,1,1.0,,0
-242,Regina Häusl,Germany,1992–93–1992–93,1,1.0,,0
-243,Regine Mösenlechner,West Germany,1989–90–1989–90,1,1.0,,0
-244,Sarah Schleper,United States,2004–05–2004–05,1,1.0,,0
-245,Stina Hofgård Nilsen,Norway,2001–02–2001–02,1,1.0,,0
-246,Svetlana Gladysheva,Russia,1996–97–1996–97,1,1.0,,0
-247,Sylviane Berthod,Switzerland,2001–02–2001–02,1,1.0,,0
-248,Veronika Šarec,Socialist Federal Republic of Yugoslavia,1989–90–1989–90,1,1.0,,0
-249,Warwara Zelenskaja,Russia,1995–96–1995–96,1,1.0,,0
-250,Zali Steggall,Australia,1997–98–1997–98,1,1.0,,0
-251,Élisabeth Chaud,France,1981–82–1981–82,1,1.0,,0
-252,249,,2019–20–2019–20,1,0.9,,0
-253,254,,2021–22–2021–22,1,0.9,,0
-254,262,,2024–25–2024–25,1,0.9,,0
-255,266,,2025–26–2025–26,1,0.9,,0
-256,Alice McKennis,United States,2012–13–2012–13,1,0.9,,0
-257,Britt Janyk,Canada,2007–08–2007–08,1,0.9,,0
-258,Carolina Ruiz Castillo,Spain,2012–13–2012–13,1,0.9,,0
-259,Chiara Costazza,Italy,2007–08–2007–08,1,0.9,,0
-260,Christiane Mitterwallner,Austria,1998–99–1998–99,1,0.9,,0
-261,Christine Scheyer,Austria,2016–17–2016–17,1,0.9,,0
-262,Clara Direz,France,2019–20–2019–20,1,0.9,,0
-263,Daniela Merighetti,Italy,2011–12–2011–12,1,0.9,,0
-264,Emily Brydon,Canada,2007–08–2007–08,1,0.9,,0
-265,Erin Mielzynski,Canada,2011–12–2011–12,1,0.9,,0
-266,Geneviève Simard,Canada,2003–04–2003–04,1,0.9,,0
-267,Katharina Truppe,Austria,2024–25–2024–25,1,0.9,,0
-268,Lauren Macuga,United States,2024–25–2024–25,1,0.9,,0
-269,Liisa Savijarvi,Canada,1985–86–1985–86,1,0.9,,0
-270,Malorie Blanc,Switzerland,2025–26–2025–26,1,0.9,,0
-271,Maria Holaus,Austria,2007–08–2007–08,1,0.9,,0
-272,Martina Schild,Switzerland,2007–08–2007–08,1,0.9,,0
-273,Michaela Marzola,Italy,1985–86–1985–86,1,0.9,,0
-274,Monika Hess,Switzerland,1985–86–1985–86,1,0.9,,0
-275,Nicol Delago,Italy,2025–26–2025–26,1,0.9,,0
-276,Pam Fletcher,United States,1985–86–1985–86,1,0.9,,0
-277,Priska Nufer,Switzerland,2021–22–2021–22,1,0.9,,0
-278,Romane Miradoli,France,2021–22–2021–22,1,0.9,,0
-279,Therese Borssén,Sweden,2006–07–2006–07,1,0.9,,0
-280,heavy snowfall; rescheduled in Val d'Isère on 22 December,,2019–20–2019–20,1,0.9,,0
-281,Anna Ottosson,Sweden,1999–00–1999–00,1,0.8,,0
-282,Christel Pascal,France,1999–00–1999–00,1,0.8,,0
-283,Corinne Imlig,Switzerland,1999–00–1999–00,1,0.8,,0
-284,Kajsa Vickhoff Lie,Norway,2022–23–2022–23,1,0.8,,0
-285,Marianne Kaufmann-Abderhalden,Switzerland,2013–14–2013–14,1,0.8,,0
-286,Mojca Suhadolc,Slovenia,1999–00–1999–00,1,0.8,,0
-287,Mélanie Turgeon,Canada,1999–00–1999–00,1,0.8,,0
-288,Nina Haver-Løseth,Norway,2017–18–2017–18,1,0.8,,0
-289,heavy fog; replaced with Super-G in St. Moritz on 10 December 2017,,2017–18–2017–18,1,0.8,,0
-290,heavy snowfall with over three metres of snow,,2018–19–2018–19,1,0.8,,0
-291,heavy snowfall with over three metres of snow; rescheduled in Cortina d'Ampezzo on 18 January,,2018–19–2018–19,1,0.8,,0
-292,poor visibility; finally replaced in Lenzerheide on 26 January 2018,,2017–18–2017–18,1,0.8,,0
-293,poor visibility; replaced in Val d'Isère on 16 December 2017,,2017–18–2017–18,1,0.8,,0
-294,strong wind,,2017–18–2017–18,1,0.8,,0
-295,warm temperatures and lack of snow; replaced in Kranjska Gora on 6 January 2018,,2017–18–2017–18,1,0.8,,0
-296,warm temperatures and lack of snow; replaced in Kranjska Gora on 7 January 2018,,2017–18–2017–18,1,0.8,,0
-297,warm weather and lack of snow,,2018–19–2018–19,1,0.8,,0
-298,warm weather and lack of snow; rescheduled in Val Gardena on 18 December,,2018–19–2018–19,1,0.8,,0
-299,warm weather and lack of snow; rescheduled in Val Gardena on 19 December,,2018–19–2018–19,1,0.8,,0
-300,Nina Løseth,Norway,2015–16–2015–16,1,0.6,,0
-301,excessive high winds and delayed; replaced in Jasná on 7 March 2016,,2015–16–2015–16,1,0.6,,0
-302,excessive snow forced delay in previous days event,,2015–16–2015–16,1,0.6,,0
-303,excessive snow: replaced in La Thuile on 19 February 2016,,2015–16–2015–16,1,0.6,,0
-304,lack of snow; replaced in Aspen on 28 November 2015,,2015–16–2015–16,1,0.6,,0
-305,pre-season organizational issues; replaced in Stockholm on 23 February 2016,,2015–16–2015–16,1,0.6,,0
-306,warm temperatures and lack of snow; replaced in Flachau on 15 January 2016,,2015–16–2015–16,1,0.6,,0
-307,warm temperatures and lack of snow; replaced in Flachau on 17 January 2016,,2015–16–2015–16,1,0.6,,0
-308,warm temperatures and lack of snow; replaced in Santa Caterina on 5 January 2016,,2015–16–2015–16,1,0.6,,0
-309,warm temperatures and lack of snow; replaced in Zauchensee on 10 January 2016,,2015–16–2015–16,1,0.6,,0
-310,warm temperatures and lack of snow; replaced in Zauchensee on 9 January 2016,,2015–16–2015–16,1,0.6,,0
-311,warm temperatures and poor track conditions; replaced in Crans-Montana in 15 February 2016,,2015–16–2015–16,1,0.6,,0
+233,Marlies Oester,Switzerland,2001–02–2001–02,1,1.0,,0
+234,Michaela Gerg-Leitner,Germany,1994–95–1994–95,1,1.0,,0
+235,Michelle Gisin,Switzerland,2020–21–2020–21,1,1.0,,0
+236,Miriam Vogt,Germany,1992–93–1992–93,1,1.0,,0
+237,Mélanie Suchet,France,1997–98–1997–98,1,1.0,,0
+238,Nathalie Bouvier,France,1989–90–1989–90,1,1.0,,0
+239,Paoletta Magoni,Italy,1984–85–1984–85,1,1.0,,0
+240,Patricia Chauvet,France,1992–93–1992–93,1,1.0,,0
+241,Regina Häusl,Germany,1992–93–1992–93,1,1.0,,0
+242,Regine Mösenlechner,West Germany,1989–90–1989–90,1,1.0,,0
+243,Sarah Schleper,United States,2004–05–2004–05,1,1.0,,0
+244,Stina Hofgård Nilsen,Norway,2001–02–2001–02,1,1.0,,0
+245,Svetlana Gladysheva,Russia,1996–97–1996–97,1,1.0,,0
+246,Sylviane Berthod,Switzerland,2001–02–2001–02,1,1.0,,0
+247,Veronika Šarec,Socialist Federal Republic of Yugoslavia,1989–90–1989–90,1,1.0,,0
+248,Warwara Zelenskaja,Russia,1995–96–1995–96,1,1.0,,0
+249,Zali Steggall,Australia,1997–98–1997–98,1,1.0,,0
+250,249,,2019–20–2019–20,1,0.9,,0
+251,254,,2021–22–2021–22,1,0.9,,0
+252,262,,2024–25–2024–25,1,0.9,,0
+253,266,,2025–26–2025–26,1,0.9,,0
+254,Alice McKennis,United States,2012–13–2012–13,1,0.9,,0
+255,Britt Janyk,Canada,2007–08–2007–08,1,0.9,,0
+256,Carolina Ruiz Castillo,Spain,2012–13–2012–13,1,0.9,,0
+257,Chiara Costazza,Italy,2007–08–2007–08,1,0.9,,0
+258,Christiane Mitterwallner,Austria,1998–99–1998–99,1,0.9,,0
+259,Christine Scheyer,Austria,2016–17–2016–17,1,0.9,,0
+260,Clara Direz,France,2019–20–2019–20,1,0.9,,0
+261,Daniela Merighetti,Italy,2011–12–2011–12,1,0.9,,0
+262,Emily Brydon,Canada,2007–08–2007–08,1,0.9,,0
+263,Erin Mielzynski,Canada,2011–12–2011–12,1,0.9,,0
+264,Geneviève Simard,Canada,2003–04–2003–04,1,0.9,,0
+265,Katharina Truppe,Austria,2024–25–2024–25,1,0.9,,0
+266,Lauren Macuga,United States,2024–25–2024–25,1,0.9,,0
+267,Liisa Savijarvi,Canada,1985–86–1985–86,1,0.9,,0
+268,Malorie Blanc,Switzerland,2025–26–2025–26,1,0.9,,0
+269,Maria Holaus,Austria,2007–08–2007–08,1,0.9,,0
+270,Marianne Kaufmann-Abderhalden,Switzerland,2013–14–2013–14,1,0.9,,0
+271,Martina Schild,Switzerland,2007–08–2007–08,1,0.9,,0
+272,Michaela Marzola,Italy,1985–86–1985–86,1,0.9,,0
+273,Monika Hess,Switzerland,1985–86–1985–86,1,0.9,,0
+274,Nicol Delago,Italy,2025–26–2025–26,1,0.9,,0
+275,Pam Fletcher,United States,1985–86–1985–86,1,0.9,,0
+276,Priska Nufer,Switzerland,2021–22–2021–22,1,0.9,,0
+277,Romane Miradoli,France,2021–22–2021–22,1,0.9,,0
+278,Therese Borssén,Sweden,2006–07–2006–07,1,0.9,,0
+279,heavy snowfall; rescheduled in Val d'Isère on 22 December,,2019–20–2019–20,1,0.9,,0
+280,Anna Ottosson,Sweden,1999–00–1999–00,1,0.8,,0
+281,Christel Pascal,France,1999–00–1999–00,1,0.8,,0
+282,Corinne Imlig,Switzerland,1999–00–1999–00,1,0.8,,0
+283,Kajsa Vickhoff Lie,Norway,2022–23–2022–23,1,0.8,,0
+284,Mojca Suhadolc,Slovenia,1999–00–1999–00,1,0.8,,0
+285,Mélanie Turgeon,Canada,1999–00–1999–00,1,0.8,,0
+286,Nina Haver-Løseth,Norway,2017–18–2017–18,1,0.8,,0
+287,heavy fog; replaced with Super-G in St. Moritz on 10 December 2017,,2017–18–2017–18,1,0.8,,0
+288,heavy snowfall with over three metres of snow,,2018–19–2018–19,1,0.8,,0
+289,heavy snowfall with over three metres of snow; rescheduled in Cortina d'Ampezzo on 18 January,,2018–19–2018–19,1,0.8,,0
+290,poor visibility; finally replaced in Lenzerheide on 26 January 2018,,2017–18–2017–18,1,0.8,,0
+291,poor visibility; replaced in Val d'Isère on 16 December 2017,,2017–18–2017–18,1,0.8,,0
+292,strong wind,,2017–18–2017–18,1,0.8,,0
+293,warm temperatures and lack of snow; replaced in Kranjska Gora on 6 January 2018,,2017–18–2017–18,1,0.8,,0
+294,warm temperatures and lack of snow; replaced in Kranjska Gora on 7 January 2018,,2017–18–2017–18,1,0.8,,0
+295,warm weather and lack of snow,,2018–19–2018–19,1,0.8,,0
+296,warm weather and lack of snow; rescheduled in Val Gardena on 18 December,,2018–19–2018–19,1,0.8,,0
+297,warm weather and lack of snow; rescheduled in Val Gardena on 19 December,,2018–19–2018–19,1,0.8,,0
+298,Nina Løseth,Norway,2015–16–2015–16,1,0.6,,0
+299,excessive high winds and delayed; replaced in Jasná on 7 March 2016,,2015–16–2015–16,1,0.6,,0
+300,excessive snow forced delay in previous days event,,2015–16–2015–16,1,0.6,,0
+301,excessive snow: replaced in La Thuile on 19 February 2016,,2015–16–2015–16,1,0.6,,0
+302,lack of snow; replaced in Aspen on 28 November 2015,,2015–16–2015–16,1,0.6,,0
+303,pre-season organizational issues; replaced in Stockholm on 23 February 2016,,2015–16–2015–16,1,0.6,,0
+304,warm temperatures and lack of snow; replaced in Flachau on 15 January 2016,,2015–16–2015–16,1,0.6,,0
+305,warm temperatures and lack of snow; replaced in Flachau on 17 January 2016,,2015–16–2015–16,1,0.6,,0
+306,warm temperatures and lack of snow; replaced in Santa Caterina on 5 January 2016,,2015–16–2015–16,1,0.6,,0
+307,warm temperatures and lack of snow; replaced in Zauchensee on 10 January 2016,,2015–16–2015–16,1,0.6,,0
+308,warm temperatures and lack of snow; replaced in Zauchensee on 9 January 2016,,2015–16–2015–16,1,0.6,,0
+309,warm temperatures and poor track conditions; replaced in Crans-Montana in 15 February 2016,,2015–16–2015–16,1,0.6,,0
