@@ -105,7 +105,7 @@ CSS = """<style>/*atp:play*/.pl-hero{padding-top:28px;text-align:center}.pl-hero
 .pl-range{display:block;width:calc(100% - 16px);height:auto;margin:10px auto 0;cursor:pointer;touch-action:pan-y;overflow:visible}.pl-range path{fill:var(--mute);fill-opacity:.05;stroke:var(--mute);stroke-opacity:.28;stroke-width:.8}
 .pl-range #plOn path{fill:var(--goldf);fill-opacity:.2;stroke:var(--goldf);stroke-opacity:.9;stroke-width:1.2}.pl-range #plOn .top{fill-opacity:.75}.pl-range line{stroke:var(--gold);stroke-width:1.5;stroke-dasharray:3 4}
 .pl-range text{font:700 19px var(--disp);fill:var(--gold);paint-order:stroke;stroke:var(--bg);stroke-width:5px;stroke-linejoin:round}.pl-range .ax{font:600 12px var(--sans);fill:var(--mute)}
-.pl-ctl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:8px 0 0}.pl-ctl .pl-btn{margin:0}.pl-ctl label{color:var(--mute);font-size:15px}.pl-year .pl-ctl input{width:96px;height:48px;margin:0 0 0 6px;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:700 17px var(--sans);text-align:center}
+.pl-ctl{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center;margin:8px 0 0}.pl-ctl .pl-btn{margin:0;padding:0 20px}.pl-ctl label{color:var(--mute);font-size:15px}.pl-year .pl-ctl input{width:96px;height:48px;margin:0 0 0 6px;border-radius:999px;border:1px solid var(--line);background:var(--surf);color:var(--ink);font:700 17px var(--sans);text-align:center}
 @media (max-width:820px){#plMain{scroll-margin-top:64px}}@media (max-width:520px){.pl-res{padding:10px 12px;gap:10px}.pl-res a{flex-direction:column;gap:2px}.pl-vs{grid-template-columns:1fr;gap:8px}.pl-vs>span{justify-self:center}.pl-duel{min-height:140px}}</style>"""
 
 PAGES = {
