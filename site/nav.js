@@ -13,7 +13,7 @@
     AREAS.forEach(function (x) {
       var a = document.createElement("a"); a.href = x[0];
       [["de", x[1]], ["en", x[2]]].forEach(function (w) { var s = document.createElement("span"); s.className = "atpl"; s.lang = w[0]; s.textContent = w[1]; a.appendChild(s); });
-      if (location.pathname.indexOf(x[0]) === 0) a.setAttribute("aria-current", "page");
+      if (location.pathname.replace(/^\/en(?=\/)/, "").indexOf(x[0]) === 0) a.setAttribute("aria-current", "page");
       row.appendChild(a);
     });
     var head = wrap.closest("header"); wrap.parentNode.insertBefore(row, wrap.nextSibling);

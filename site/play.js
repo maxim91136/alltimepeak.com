@@ -16,11 +16,11 @@ const T={de:{
  gap:d=>'Abstand: '+d+' Punkte Vorsprung.',next:'Nächstes Duell',end:'Auswertung',again:'Freies Spiel',daily:'Duell des Tages',share:'Ergebnis teilen',copied:'Kopiert.',tomorrow:'Alle bekommen heute dieselben zehn Duelle, von klar bis hauchdünn. Morgen gibt es neue.',
  shT:(n,r)=>'AllTimePeak Duell Nr. '+n+': '+r+'/'+N,list:'Deine zehn Duelle',
  judge:[[9,'Weltklasse.'],[7,'Stark.'],[5,'Solide.'],[0,'Da geht noch was.']],
- dHow:'Vorsprung = Abstand zum Rest der Disziplin, wie im Bereich Sport. Im Topf: die ersten drei jeder Disziplin mit Vorsprung.',
+ dHow:'Vorsprung = Abstand zum Rest der Disziplin, wie im Bereich Sport. Im Topf: die ersten drei jeder Disziplin mit Vorsprung. Über Sportarten hinweg ist das ein Spiel, kein Urteil.',
  card:'Karte ansehen',
  tTi:'AllTimePeak.com – Zeitreise: Wer stand ganz oben?',tKick:'ZEITREISE · 1800 BIS 2026',tH1:y=>'Wer stand '+y+' ganz oben?',
  tSub:'Jahr wählen: die Sportlerinnen und Sportler mit dem größten Vorsprung, die in diesem Jahr aktiv waren, und wer sonst vorn lag.',
- year:'Jahr',play:'Abspielen',stop:'Anhalten',born:'Dein Jahr',tShare:'Jahr teilen',copied:'Kopiert.',tShT:(y,n)=>n?y+' stand '+n+' ganz oben. Und in deinem Jahr?':'Wer stand '+y+' ganz oben?',range:'Jeder Berg steht für die aktive Zeit einer Sportgröße. Je höher, desto größer der Vorsprung in der eigenen Disziplin. Tippe auf ein Jahr.',
+ year:'Jahr',play:'Abspielen',stop:'Anhalten',born:'Dein Jahr',tShare:'Jahr teilen',copied:'Kopiert.',tShT:(y,n)=>n?y+' stand '+n+' ganz oben. Und in deinem Jahr?':'Wer stand '+y+' ganz oben?',range:'Jeder Berg steht für die aktive Zeit einer Sportgröße. Je höher, desto größer der Vorsprung in der eigenen Disziplin. Über Sportarten hinweg ist das ein Bild, kein Urteil. Tippe auf ein Jahr.',
  none:'Kein Sport-Gipfel mit Jahresangabe in diesem Jahr.',also:'Außerdem in dieser Zeit',
  xEco:m=>'Wirtschaft: vorn ('+(m==='ppp'?'Kaufkraft':'Dollar')+')',xHist:'Geschichte',xBk:'Bücher: Einzelbuch der Epoche',xGm:'Videospiele: Spiel der Epoche',xQ:'Fragen: häufigstes Fragewort in Büchern',
  fn:{physics:'Physik',mathematics:'Mathematik',painting:'Malerei',breadth:'Universalgeister'},
@@ -35,11 +35,11 @@ const T={de:{
  gap:d=>'Gap: '+d+' points of lead.',next:'Next duel',end:'Result',again:'Free play',daily:'Duel of the day',share:'Share result',copied:'Copied.',tomorrow:'Everyone gets the same ten duels today, from clear to razor-thin. New ones tomorrow.',
  shT:(n,r)=>'AllTimePeak duel no. '+n+': '+r+'/'+N,list:'Your ten duels',
  judge:[[9,'World class.'],[7,'Strong.'],[5,'Solid.'],[0,'Room to grow.']],
- dHow:'Lead = distance to the rest of the discipline, as in the sport section. In the pot: the first three of every discipline with a lead.',
+ dHow:'Lead = distance to the rest of the discipline, as in the sport section. In the draw: the first three of every discipline with a lead. Across sports this is a game, not a verdict.',
  card:'View card',
  tTi:'AllTimePeak.com – Time travel: who was on top?',tKick:'TIME TRAVEL · 1800 TO 2026',tH1:y=>'Who was on top in '+y+'?',
  tSub:'Pick a year: the athletes with the biggest lead who were active that year, and who else was ahead.',
- year:'Year',play:'Play',stop:'Stop',born:'Your year',tShare:'Share this year',copied:'Copied.',tShT:(y,n)=>n?'In '+y+', '+n+' was on top. And in your year?':'Who was on top in '+y+'?',range:'Every mountain is the active time of one great. The higher it is, the bigger the lead in their own discipline. Tap a year.',
+ year:'Year',play:'Play',stop:'Stop',born:'Your year',tShare:'Share this year',copied:'Copied.',tShT:(y,n)=>n?'In '+y+', '+n+' was on top. And in your year?':'Who was on top in '+y+'?',range:'Every mountain is the active time of one great. The higher it is, the bigger the lead in their own discipline. Across sports this is a picture, not a verdict. Tap a year.',
  none:'No sport peak with years in this year.',also:'Also at that time',
  xEco:m=>'Economy: in the lead ('+(m==='ppp'?'purchasing power':'dollars')+')',xHist:'History',xBk:'Books: single book of the era',xGm:'Video games: game of the era',xQ:'Questions: most frequent question word in books',
  fn:{physics:'Physics',mathematics:'Mathematics',painting:'Painting',breadth:'Universal minds'},
@@ -129,7 +129,7 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.do
 document.addEventListener('click',e=>{
  const p=e.target.closest('[data-pick]');if(p&&game&&game.ans==null){game.ans=+p.dataset.pick;game.p.push(game.ans);keep();$('plMain').innerHTML=duel(T[lang]);return}
  const act=e.target.closest('[data-act]');if(act){const k=act.dataset.act;if(k==='share')return shareDuel();if(k==='year')return send(T[lang].tShT(year,(active(year)[0]||[])[0]),'https://alltimepeak.com/time-travel/#'+year);if(k==='play')return film(!timer);
-  if(k==='next'){game.i++;game.ans=null;$('plMain').innerHTML=duel(T[lang])}else{newGame(k==='daily');render()}$('plMain').scrollIntoView({block:'nearest'});return}
+  if(k==='next'){game.i++;game.ans=null;$('plMain').innerHTML=duel(T[lang])}else{newGame(k==='daily');render()}const m=$('plMain');m.scrollIntoView({block:m.offsetHeight>document.documentElement.clientHeight-90?'start':'nearest'});return}
  const hill=e.target.closest('.pl-range');if(hill){const b=hill.getBoundingClientRect();film(false);go(Math.min(MAX,Math.max(MIN,Math.floor(MIN+(e.clientX-b.left)/b.width*(MAX-MIN)))));return}
  const l=e.target.closest('[data-l]');if(l){film(false);lang=l.dataset.l;try{localStorage.setItem('atp-lang',lang)}catch(x){}const y=scrollY;render();scrollTo(0,y);return}
  if(e.target.closest('#th')){film(false);theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});

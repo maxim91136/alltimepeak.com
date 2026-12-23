@@ -51,7 +51,7 @@ const T={de:{
  gapB:'The biggest gap: the spoken word',gapP:'Most questions are asked at the table, at work, at home, and are stored nowhere. Whether “What’s for dinner?” leads there, nobody can measure. So it does not appear here as a result.',
  w:[['Books','7 languages · 1800 to 2019','#buecher'],['AI chats','68 languages · 2023 to 2024','#chats'],['Web search','9 languages · 2004 to today','#suche']],
  pW:'Question word',pS:'Question sentence',gp:'Gap',
- wH:'World overview',wL:'Per language: question word and question sentence in books (2000 to 2019), the first question sentence to the AI (from {m} users) and the strongest unambiguous question word in search (words with a second meaning, such as German „was“ or Portuguese „como“, left out).',wB:'Books · word',wBs:'Books · sentence',wC:'AI chat · sentence',wS:'Search · word',none:'–',few:'too few data',
+ wH:'World overview',wL:'Per language: question word and question sentence in books (2000 to 2019), the first question sentence to the AI (from {m} users) and the strongest unambiguous question word in search (words with a second meaning, such as German “was” or Portuguese “como”, left out).',wB:'Books · word',wBs:'Books · sentence',wC:'AI chat · sentence',wS:'Search · word',none:'–',few:'too few data',
  sumB:'“Why?” leads in {k} of {n} languages, 2000 to 2019.',
  bH:'Books',bL:'Question words and whole question sentences, per epoch. Books are mostly novels: this is dialogue written by authors, not speech from the street.',
  lead:'Ahead {a} to {b}',ahead:'lead over number 2',vs:'<b>{x}</b> ahead of {q}',bV:['Word','Sentence','All questions'],
@@ -84,11 +84,12 @@ const BL=Object.keys(Q.b),EP=Object.keys(Q.e),LE=EP[EP.length-1];
 const isWhy=q=>/^(Why|Warum|Pourquoi|¿Por qué|Perché|Почему|למה|מדוע)\?$/.test(q);
 function bars(list,f,cls,dim){const mx=list[0][1];return `<ol class="qb ${cls||''}">${list.map((r,i)=>`<li class="${i?'':'f'}${dim&&dim(r)?' am':''}">${cls==='rk'?`<span class="r">${i+1}</span>`:''}<div><div class="t"><span>${f(r)}</span><span>${r.v}</span></div><div class="st"><i style="width:${Math.max(.5,100*r[1]/mx).toFixed(1)}%"></i></div></div></li>`).join('')}</ol>`}
 const card=(k,big,p,gp)=>`<div class="lc${gp?' gp':''}"><p class="k">${k}</p><p class="big">${big}</p><p>${p}</p></div>`;
-const vs=(a,b)=>fill(T[lang].vs,{x:xr(a[1],b[1]),q:'„'+qs(b[0])+'“'});
+const quo=s=>lang==='de'?'„'+s+'“':'“'+s+'”';
+const vs=(a,b)=>fill(T[lang].vs,{x:xr(a[1],b[1]),q:quo(qs(b[0]))});
 const cw=c=>Q.cw.find(x=>x[0]===c);
 const chips=(k,list,cur,lab)=>`<div class="chips" role="group">${list.map(c=>`<button data-${k}="${c}" aria-pressed="${cur===c}">${lab(c)}</button>`).join('')}</div>`;
 function world(){const t=T[lang],S=Q.s.t,codes=['en','zh','es','pt','fr','de','ru','ar','hi','id','ja','it','iw'];
- const chat=c=>{const n=Object.keys(Q.c).find(k=>NAME2[k]===c);if(n)return `„${esc(cap(Q.c[n].top[0][0]))}“`;const b=Q.cb.find(x=>NAME2[x[0]]===c);return b?`<span class="mu">${t.few} (${b[1]})</span>`:t.none};
+ const chat=c=>{const n=Object.keys(Q.c).find(k=>NAME2[k]===c);if(n)return quo(esc(cap(Q.c[n].top[0][0])));const b=Q.cb.find(x=>NAME2[x[0]]===c);return b?`<span class="mu">${t.few} (${b[1]})</span>`:t.none};
  const srch=c=>{const l=S.filter(x=>x[0]===c&&!x[3]);return l.length?esc(l[0][1]):t.none};
  return `<div class="world"><div class="wr h"><span></span><span>${t.wB}</span><span>${t.wBs}</span><span>${t.wC}</span><span>${t.wS}</span></div>${codes.map(c=>`<div class="wr"><span class="ln">${ln(c)}</span><span class="wb" data-k="${t.wB}">${Q.bw[c]?`<b class="${isWhy(Q.bw[c][LE][0][0])?'g':''}">${qs(Q.bw[c][LE][0][0])}</b>`:t.none}</span><span data-k="${t.wBs}">${Q.bs[c]?`<b>${qs(Q.bs[c][LE][0][0])}</b>`:Q.b[c]?`<span class="mu">${t.gp}</span>`:t.none}</span><span data-k="${t.wC}">${chat(c)}</span><span data-k="${t.wS}">${srch(c)}</span></div>`).join('')}</div>
  <p class="note">${fill(t.sumB,{k:BL.filter(c=>isWhy(Q.bw[c][LE][0][0])).length,n:BL.length})}</p>`}
@@ -102,8 +103,8 @@ function books(){const t=T[lang],W=Q.bw[bc],S=Q.bs[bc],top=W[LE][0][0],st=EP.fil
  <div class="views" role="group">${t.bV.map((x,i)=>`<button data-bv="${'wsa'[i]}" aria-pressed="${v==='wsa'[i]}"${i===1&&!S?' disabled':''}>${x}</button>`).join('')}</div>
  <div class="eps">${eps}</div><p class="note">${t.bN}${v==='s'?t.bNs:''}${bc==='en'&&v==='a'?t.bNen:''}${bc==='es'&&v==='a'?t.bNes:''}</p>`}
 function chats(){const t=T[lang],K=Object.keys(Q.c),C=Q.c[cc],l=C.top,w=cw(cc),k=' · '+lnName(cc).toUpperCase();
- return chips('cc',K,cc,lnName)+`<div class="pair">${w&&w[3]?card(t.pW.toUpperCase()+k,'„'+esc(cap(w[1]))+'“',fill(t.users,{n:int(w[2])})):card(t.pW.toUpperCase()+k,cap(t.few),w?fill(t.cwFew,{m:Q.cmin,q:esc(cap(w[1])),n:w[2]}):t.cwNo,1)}
- ${card(t.pS.toUpperCase()+k,'„'+esc(cap(l[0][0]))+'“',fill(t.users,{n:int(l[0][1])})+' · '+fill(t.vs,{x:xr(l[0][1],l[1][1]),q:'„'+esc(cap(l[1][0]))+'“'}))}</div>
+ return chips('cc',K,cc,lnName)+`<div class="pair">${w&&w[3]?card(t.pW.toUpperCase()+k,quo(esc(cap(w[1]))),fill(t.users,{n:int(w[2])})):card(t.pW.toUpperCase()+k,cap(t.few),w?fill(t.cwFew,{m:Q.cmin,q:esc(cap(w[1])),n:w[2]}):t.cwNo,1)}
+ ${card(t.pS.toUpperCase()+k,quo(esc(cap(l[0][0]))),fill(t.users,{n:int(l[0][1])})+' · '+fill(t.vs,{x:xr(l[0][1],l[1][1]),q:quo(esc(cap(l[1][0])))}))}</div>
  <div class="list">${bars(l.map(r=>Object.assign([r[0],r[1]],{v:int(r[1])})),r=>esc(cap(r[0])),'rk')}</div>
  <p class="note">${fill(t.cTot,{q:int(C.q),u:int(C.u)})}</p>
  <div class="few"><p>${fill(t.cMin,{m:Q.cmin})}</p><p class="fl">${Q.cb.filter(x=>x[1]>=3).map(x=>`<span>${esc(lnName(x[0]))} <i>${x[1]}</i></span>`).join('')}</p></div>`}
@@ -118,14 +119,14 @@ function chart(){const t=T[lang],S=Q.s.t,Y=Q.s.y,top=S.slice(0,5),mx=Math.max(..
 function search(){const t=T[lang],S=Q.s.t,mx=S[0][2],ok=S.filter(x=>!x[3]),L=ok[0],sec=ok[1];
  const per=[...new Set(S.map(x=>x[0]))].map(c=>S.find(x=>x[0]===c&&!x[3])||S.find(x=>x[0]===c)).sort((a,b)=>b[2]-a[2]);
  const v=x=>{const p=100*x[2]/mx;return p<1?'<1':num(p,0)};
- return `<div class="pair">${card(t.pW.toUpperCase()+' · 2004–'+Q.s.to,esc(L[1]),ln(L[0])+' · '+fill(t.vs,{x:xr(L[2],sec[2]),q:'„'+esc(sec[1])+'“'}))}${card(t.pS.toUpperCase(),t.gp,t.sGap,1)}</div>
+ return `<div class="pair">${card(t.pW.toUpperCase()+' · 2004–'+Q.s.to,esc(L[1]),ln(L[0])+' · '+fill(t.vs,{x:xr(L[2],sec[2]),q:quo(esc(sec[1]))}))}${card(t.pS.toUpperCase(),t.gp,t.sGap,1)}</div>
  <h3 class="h3">${t.sTH}</h3><p class="lead">${t.sTL}</p>${chart()}
  <div class="two"><div class="list"><p class="sk">TOP 15 · 54</p>${bars(S.slice(0,15).map(x=>Object.assign([x[1],x[2]],{v:v(x),a:x[3],l:x[0]})),r=>esc(r[0])+` <small>· ${ln(r.l)}${r.a?' · '+t.sAmb:''}</small>`,'rk',r=>r.a)}</div>
  <div class="list"><p class="sk">${t.sLH}</p>${bars(per.map(x=>Object.assign([x[1],x[2]],{v:v(x),a:x[3],l:x[0]})),r=>`${ln(r.l)}: <b>${esc(r[0])}</b>`,'',r=>r.a)}</div></div>
  <p class="note">${t.sAmbT} ${fill(t.sN,{to:Q.s.to})}</p>`}
 function wv(i){const t=T[lang],r=(k,x,no)=>`<em>${k}</em><strong${no?' class="no"':''}>${x}</strong>`,b=Q.b[lang]?lang:'en',ok=Q.s.t.filter(x=>!x[3]),E=Q.c.English.top[0][0],w=cw('English');
  if(i===0)return r(t.pW,qs(Q.bw[b][LE][0][0]))+r(t.pS,Q.bs[b]?qs(Q.bs[b][LE][0][0]):t.gp,!Q.bs[b]);
- if(i===1)return r(t.pW,w&&w[3]?'„'+esc(cap(w[1]))+'“':t.few,!(w&&w[3]))+r(t.pS,'„'+esc(cap(E))+'“');
+ if(i===1)return r(t.pW,w&&w[3]?quo(esc(cap(w[1]))):t.few,!(w&&w[3]))+r(t.pS,quo(esc(cap(E))));
  return r(t.pW,esc(ok[0][1]))+r(t.pS,t.gp,1)}
 const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summary>${h}</summary><div class="in">${x}</div></details>`,OPEN={};
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);

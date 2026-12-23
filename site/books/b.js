@@ -37,7 +37,7 @@ const T={de:{
  views:['Single books','Whole series'],vh:['also single volumes of a series','with number of volumes'],short:'Only {n} {w} from this time have {m} or more Wikimedia pages, so fewer than {k}.',tie:'Same number of languages: the order is decided by Wikipedia page views of the last 12 months (Dec 2025 to Nov 2026, all languages).',wS:['books','series'],wp:'{n} languages',vol:'{n} volumes',volOf:'volume of “{s}”',
  eN:'Value: number of Wikipedia language editions with an article on the work, as of {d}. Year of first publication; a series counts from its first volume.',
  eSer:'A series counts only its own article, never the sum of its volumes.',
- tH:'The all-time top 10',tL:'Single books and whole series apart, never mixed.',aLead:'lead of number 1 over number 2',
+ tH:'The all-time top 10',tL:'Single books and whole series apart, never mixed.',aLead:'Lead of number 1 over number 2',
  howH:'How it is measured',how:[
  '<b>Value.</b> How many Wikipedia language editions have an article on the book? This measures how widely a book is known in the languages of the world today, not how often it was read. Only Wikipedia language editions count, not Wikiquote, Wikisource or Commons.',
  '<b>Ranking.</b> At the top all times together. Older books have had more time to travel into new languages. That is why the comparison within each epoch stands below.','<b>Lead.</b> The value of number 1 divided by that of number 2, in the all-time list and per epoch.',
