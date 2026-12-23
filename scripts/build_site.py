@@ -323,7 +323,7 @@ a{color:inherit}button,select,input{font:inherit;color:inherit}button{cursor:poi
 .wrap{max-width:1100px;margin:0 auto;padding:0 18px}
 /* header */
 header{position:fixed;top:0;left:0;right:0;z-index:20;background:linear-gradient(rgba(10,15,30,.75),rgba(10,15,30,0));transition:background .2s}
-header.solid{background:var(--hdr);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+header.solid{background:var(--hdr);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:8px;height:56px}
 .brand{display:flex;align-items:center;gap:8px;text-decoration:none;font:800 21px/1 var(--disp);white-space:nowrap;color:#fff}
 nav.area{display:flex;gap:4px;margin-left:12px;margin-right:auto}nav.area a{text-decoration:none;font:600 14px/1 var(--sans);padding:8px 12px;border-radius:999px;color:rgba(255,255,255,.8)}nav.area a[aria-current]{background:rgba(255,255,255,.16);color:#fff}header.solid nav.area a{color:var(--mute)}header.solid nav.area a[aria-current]{background:var(--surf2);color:var(--ink)}
@@ -441,7 +441,7 @@ th{position:sticky;top:0;background:var(--surf2);font-weight:600}td.num{text-ali
 .pf b{display:block;font:700 18px/1.05 var(--disp)}.pf span{font-size:12.5px;color:var(--mute)}.pf.off{border-style:dashed}
 .pclose{float:right}.panel .tb,.ov .tb{border-color:var(--line);background:var(--surf);color:var(--ink)}
 /* card */
-.ov{position:fixed;inset:0;background:rgba(10,15,30,.6);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;padding:5vh 12px;z-index:30;overflow:auto}
+.ov{position:fixed;inset:0;background:rgba(10,15,30,.6);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;padding:5vh 12px;z-index:30;overflow:auto}
 .card{background:var(--surf);border:1px solid var(--line);border-radius:22px;max-width:640px;width:100%;padding:22px 22px 18px;position:relative;box-shadow:var(--shadow)}
 .card h2{font:800 clamp(34px,9vw,44px)/1 var(--disp);margin:0 0 6px;padding-right:92px;color:var(--gold)}.card .sub{font-size:13.5px;color:var(--mute);margin:0 0 12px}
 .card .x{position:absolute;top:14px;right:14px}

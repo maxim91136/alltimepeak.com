@@ -55,7 +55,7 @@ def field(d, f, lang):
         return f'<section class="sp-f"><h2>{e(name)}</h2><p class="sp-n"><b>{t["gap"]}.</b> {e((f.get("why") or ["", ""])[i])}</p></section>'
     top = [(n, x) for n, x, *_ in f["top"] if x > 0]
     rows = "".join(
-        f'<li><a class="pl-row" style="--w:{100 * x / top[0][1]:.1f}%" href="/sport/#a={build_url(n)}"><span class="pl-nr{" gold" if k == 0 else ""}">{k + 1}</span>'
+        f'<li><a class="pl-row" style="--w:{100 * x / top[0][1]:.1f}%" href="/sport/{"?lang=en" if lang == "en" else ""}#a={build_url(n)}"><span class="pl-nr{" gold" if k == 0 else ""}">{k + 1}</span>'
         f'<span class="pl-m"><b>{e(n)}</b></span><em>{f"{x:.2f}".replace(".", t["dec"])}</em></a></li>' for k, (n, x) in enumerate(top))
     tie = t["tie"].format(n=", ".join(e(n) for n, _ in top[:1 + f["tn"]])) if f.get("tie") else ""
     return f'<section class="sp-f"><h2>{e(name)}</h2><ol class="sp-l">{rows}</ol>{"<p class=sp-n>" + tie + "</p>" if tie else ""}</section>'
