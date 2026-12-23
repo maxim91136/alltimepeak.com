@@ -15,7 +15,7 @@ Boxing,1148,0.98,"English Wikipedia, CC BY-SA 4.0 (fight records, Elo of world c
 "Biathlon, women",146,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Road cycling, men",43,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 Chess,33,0.818,"FIDE January ratings via Wikidata, CC0, from 2001 (model 1.4c)",yes,yes,yes,yes,yes,yes,
-Football,233,0.9,"schochastics/football-data, ODC-BY 1.0",yes,yes,yes,yes,yes,yes,
+Football,237,0.94,"schochastics/football-data, ODC-BY 1.0",yes,yes,yes,yes,yes,yes,
 Handball,35,0.914,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
 "Football, women",15,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
 "Field hockey, men",18,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group

@@ -13,7 +13,7 @@ GENERAL = {
     "peak_elo": ("höchste Elo", "Peak Elo"), "tests": ("Tests", "Tests"), "runs": ("Runs", "Runs"), "average": ("Durchschnitt", "Average"),
     "average_era": ("Schnitt gegen Zeitgenossen", "Average vs. contemporaries"), "grand_tours": ("Grand Tours", "Grand Tours"),
     "monuments": ("Monumente", "Monuments"), "world_championships": ("WM-Titel", "World titles"), "ballon_dor": ("Ballon d'Or", "Ballon d'Or"),
-    "league_titles": ("Meistertitel", "League titles"), "goals": ("Tore", "Goals"), "assists": ("Vorlagen", "Assists"),
+    "league_titles": ("Meistertitel", "League titles"), "goals": ("Tore", "Goals"), "league_titles_from_2009": ("Meistertitel ab 2009/10", "League titles from 2009–10"), "goals_np": ("Ligatore ohne Elfmeter", "League goals without penalties"), "assists": ("Vorlagen", "Assists"),
     "titles": ("Titel", "Titles"), "slams": ("Grand Slams", "Grand Slams"), "hart": ("Hart Trophy", "Hart Trophy"),
     "norris": ("Norris Trophy", "Norris Trophy"), "vezina": ("Vezina Trophy", "Vezina Trophy"), "stanley_cups": ("Stanley Cups", "Stanley Cups"),
     "olympic": ("Olympiasiege", "Olympic titles"), "world": ("WM-Titel", "World titles"),
@@ -45,4 +45,15 @@ SPORT = {
     "Squash": {"w": ("WM-Titel", "World titles"), "b": ("British-Open-Siege", "British Open wins")},
     "Sumo": {"y": ("Turniersiege (Yūshō)", "Tournament wins (yūshō)")},
     "Table tennis": {"w": ("WM-Titel im Einzel", "World singles titles"), "o": ("Olympiasiege im Einzel", "Olympic singles titles")},
+}
+# What a card counts and what it leaves out, in one plain sentence per field: a reader who knows the career must see at once why a number is lower.
+NOTES = {
+    "Football": ("Gezählt werden die Ligen von England, Spanien, Italien, Deutschland und Frankreich ab 2009/10, denn erst ab da nennen die freien Daten auch Vorlagen. "
+                 "Nicht dabei: frühere Titel und Auszeichnungen, andere Ligen, Pokale, Champions League, Elfmeter.",
+                 "Counted are the leagues of England, Spain, Italy, Germany and France from 2009–10, when the open data start to name assists. "
+                 "Not included: earlier titles and awards, other leagues, cups, the Champions League, penalties."),
+    "Basketball": ("Gezählt werden NBA-Saisons von 1976/77 bis 2021/22, so weit reichen die freien Daten. Frühere Auszeichnungen sind nicht dabei.",
+                   "Counted are NBA seasons from 1976–77 to 2021–22, as far as the open data reach. Earlier awards are not included."),
+    "Tennis, men": ("Gezählt wird ab 1968, dem Beginn der Profi-Ära. Frühere Grand-Slam-Titel sind nicht dabei.", "Counted from 1968, the start of the Open Era. Earlier Grand Slam titles are not included."),
+    "Tennis, women": ("Gezählt wird ab 1968, dem Beginn der Profi-Ära. Frühere Grand-Slam-Titel sind nicht dabei.", "Counted from 1968, the start of the Open Era. Earlier Grand Slam titles are not included."),
 }

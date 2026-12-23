@@ -22,7 +22,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 21,2,Aleksandr Karelin,"Wrestling, men",3.53,0.33,6.21,9,170,6
 22,1,Saori Yoshida,"Wrestling, women",3.49,1.75,11.55,4,66,6
 23,2,Magdalena Forsberg,"Biathlon, women",3.46,3.2,3.88,22,532,4
-24,2,Lionel Messi,Football,3.45,3.45,3.97,20,24,6
+24,2,Lionel Messi,Football,3.45,3.45,3.96,20,24,6
 25,2,A'ja Wilson,"Basketball, women",3.45,3.45,3.49,23,32,6
 26,2,Babe Ruth,"Baseball, batters",3.22,3.1,3.74,24,28,6
 27,2,Peyton Manning,"American football, quarterbacks",3.22,2.12,3.22,25,64,6
@@ -64,7 +64,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 63,4,LeBron James,Basketball,1.9,1.9,2.42,59,66,6
 64,4,Carl Lewis,"Athletics, men",1.89,1.66,2.62,57,69,6
 65,4,Roger Federer,"Tennis, men",1.88,1.88,2.09,60,88,6
-66,2,Pedro Martinez,"Baseball, pitchers",1.84,-0.04,3.16,33,225,6
+66,2,Pedro Martinez,"Baseball, pitchers",1.84,-0.04,3.16,33,224,6
 67,2,Bjørn Dæhlie,"Cross-country skiing, men",1.8,0.42,3.37,34,155,6
 68,4,Yelena Välbe,"Cross-country skiing, women",1.77,0.02,2.61,61,541,4
 69,4,Patrick Roy,"Ice hockey, goalkeepers",1.77,1.77,2.61,57,69,6
@@ -86,8 +86,8 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 85,5,Valentina Shevchenko,"MMA, women",1.51,1.51,2.22,72,85,6
 86,2,Martin Fourcade,"Biathlon, men",1.51,1.51,3.23,40,86,6
 87,5,Demi Vollering,"Road cycling, women",1.49,1.49,2.24,70,87,6
-88,5,Demetrious Johnson,"MMA, men",1.46,1.46,2.1,81,88,6
-89,5,Robert Lewandowski,Football,1.44,1.44,2.17,74,89,6
+88,5,Robert Lewandowski,Football,1.47,1.47,2.19,74,88,6
+89,5,Demetrious Johnson,"MMA, men",1.46,1.46,2.1,81,89,6
 90,5,Noora Räty,"Ice hockey, women",1.39,1.39,2.13,79,90,6
 91,5,Annika Sörenstam,"Golf, women",1.37,1.37,2.05,85,91,6
 92,5,Sarah Sjöström,"Swimming, women",1.36,-0.86,2.15,78,442,6
@@ -106,7 +106,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 105,5,Lewis Hamilton,Formula 1,1.12,1.12,1.66,96,112,6
 106,5,Paul Coffey,"Ice hockey, defencemen",1.09,1.09,1.75,95,106,6
 107,5,Taihō Kōki,Sumo,1.07,1.07,1.79,93,107,6
-108,2,Mijaín López,"Wrestling, men",1.07,-0.65,6.35,7,522,5
+108,2,Mijaín López,"Wrestling, men",1.07,-0.65,6.35,7,523,5
 109,5,Aleksandr Medved,"Wrestling, men",1.07,0.33,1.72,107,171,6
 110,5,Anna van der Breggen,"Road cycling, women",1.05,1.05,1.77,94,110,6
 111,5,Lisa Leslie,"Basketball, women",1.03,1.03,1.68,98,111,6
@@ -134,10 +134,10 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 133,5,Steven Da Costa,"Karate, men",0.75,0.75,1.44,116,133,6
 134,5,Max Verstappen,Formula 1,0.74,0.74,1.38,121,134,6
 135,5,Aitana Bonmatí,"Football, women",0.69,0.69,1.01,125,170,6
-136,5,Larry Bird,Basketball,0.66,0.66,1.33,123,136,6
+136,5,Larry Bird,Basketball,0.66,0.66,1.33,124,136,6
 137,5,Margaret Court,"Tennis, women",0.65,0.65,1.3,127,138,6
 138,5,Garry Kasparov,Chess,0.65,0.65,1.35,122,138,6
-139,5,Cristiano Ronaldo,Football,0.63,0.63,1.32,126,139,6
+139,5,Cristiano Ronaldo,Football,0.63,0.63,1.33,123,139,6
 140,5,Beauden Barrett,"Rugby union, men",0.62,0.62,1.11,130,160,6
 141,5,Pieter-Steph du Toit,"Rugby union, men",0.62,0.62,1.11,131,161,6
 142,5,Angela Ruggiero,"Ice hockey, women",0.62,0.62,1.32,127,142,6
@@ -172,22 +172,22 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 171,5,Asashoryu Akinori,Sumo,0.34,0.34,1.03,153,171,6
 172,5,Alberto Tomba,"Alpine skiing, men",0.34,0.08,1.32,122,188,6
 173,5,Michael Johnson,"Athletics, men",0.32,0.32,0.97,166,514,4
-174,5,Buvaisar Saitiev,"Wrestling, men",0.32,0.32,1.03,159,524,4
+174,5,Buvaisar Saitiev,"Wrestling, men",0.32,0.32,1.03,159,525,4
 175,5,Fausto Coppi,"Road cycling, men",0.32,-0.05,0.94,167,218,6
 176,5,Vreni Schneider,"Alpine skiing, women",0.29,0.06,1.17,136,197,6
 177,5,Lotte Kopecky,"Road cycling, women",0.29,0.29,0.95,160,179,6
 178,5,Marianne Vos,"Road cycling, women",0.29,0.29,0.95,161,180,6
-179,5,Kylian Mbappé,Football,0.27,0.27,0.96,163,179,6
-180,5,Betsy Rawls,"Golf, women",0.27,0.27,0.97,161,180,6
+179,5,Kylian Mbappé,Football,0.28,0.28,0.97,161,179,6
+180,5,Betsy Rawls,"Golf, women",0.27,0.27,0.97,162,180,6
 181,5,Bente Skari,"Cross-country skiing, women",0.27,-0.09,0.89,181,540,4
 182,5,Eric Bristow,"Darts, men",0.26,0.26,0.74,165,211,6
 183,5,Kitanoumi Toshimitsu,Sumo,0.25,0.25,0.93,166,184,6
-184,5,Anderson Silva,"MMA, men",0.24,0.24,0.97,162,184,6
+184,5,Anderson Silva,"MMA, men",0.24,0.24,0.97,163,184,6
 185,5,Barry Bonds,"Baseball, batters",0.23,0.23,0.99,165,185,6
 186,5,Lisa Ashton,"Darts, women",0.22,0.22,0.22,169,316,6
 187,5,Ronda Rousey,"MMA, women",0.21,0.21,0.9,169,187,6
 188,5,Hermann Maier,"Alpine skiing, men",0.2,-0.9,1.05,150,451,6
-189,5,Bjorn Borg,"Tennis, men",0.18,0.18,0.97,163,189,6
+189,5,Bjorn Borg,"Tennis, men",0.18,0.18,0.97,164,189,6
 190,2,Věra Čáslavská,"Gymnastics, women",0.18,0.18,3.52,30,210,6
 191,5,Caeleb Dressel,"Swimming, men",0.18,-0.32,0.78,181,436,5
 192,5,Veselin Topalov,Chess,0.17,0.17,0.87,173,192,6
@@ -231,7 +231,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 230,5,Jovana Preković,"Karate, women",0.0,0.0,0.67,202,230,6
 231,5,Mie Nakayama,"Karate, women",0.0,0.0,0.67,203,231,6
 232,5,Sandra Sánchez,"Karate, women",0.0,0.0,0.67,204,232,6
-233,5,Gro Hammerseng-Edin,"Handball, women",0.0,0.0,0.56,211,242,6
+233,5,Gro Hammerseng-Edin,"Handball, women",0.0,0.0,0.56,211,241,6
 234,5,Raymond van Barneveld,"Darts, men",-0.01,-0.01,0.4,212,267,6
 235,5,Ryan Lochte,"Swimming, men",-0.02,-0.02,0.56,226,515,4
 236,5,Ivan Lendl,"Tennis, men",-0.02,-0.02,0.83,185,236,6
@@ -245,22 +245,22 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 244,5,Dmitry Bilozerchev,"Gymnastics, men",-0.08,-0.08,0.61,224,539,4
 245,5,Tiril Eckhoff,"Biathlon, women",-0.08,-0.08,0.85,182,537,4
 246,5,Drew Brees,"American football, quarterbacks",-0.09,-0.09,0.78,190,246,6
-247,5,Marc Girardelli,"Alpine skiing, men",-0.09,-0.19,0.53,224,524,4
-248,5,Luis Suárez,Football,-0.1,-0.1,0.58,216,248,6
-249,6,Herbert Sutcliffe,"Cricket, Test batting",-0.11,-0.3,0.36,249,489,4
-250,5,Kenenisa Bekele,"Athletics, men",-0.12,-0.76,0.51,233,511,5
-251,2,Ray Ewry,"Athletics, men",-0.12,-0.12,3.6,28,251,6
-252,5,Bibiano Fernandes,"MMA, men",-0.14,-0.14,0.62,209,252,6
-253,5,Alfredo Binda,"Road cycling, men",-0.16,-1.25,0.42,241,512,6
-254,5,Anastasia Dobromyslova,"Darts, women",-0.16,-0.16,-0.16,227,440,6
-255,5,Beau Greaves,"Darts, women",-0.16,-0.16,-0.16,228,441,6
-256,5,Stephen Curry,Basketball,-0.16,-0.16,0.58,217,256,6
-257,5,Kareem Abdul-Jabbar,Basketball,-0.17,-0.17,0.58,218,257,6
-258,5,Raphaël Poirée,"Biathlon, men",-0.18,-0.18,0.6,197,527,4
-259,5,Eddie Shore,"Ice hockey, defencemen",-0.2,-0.2,0.55,220,259,6
+247,5,Marc Girardelli,"Alpine skiing, men",-0.09,-0.19,0.53,223,524,4
+248,6,Herbert Sutcliffe,"Cricket, Test batting",-0.11,-0.3,0.36,248,489,4
+249,5,Kenenisa Bekele,"Athletics, men",-0.12,-0.76,0.51,232,511,5
+250,2,Ray Ewry,"Athletics, men",-0.12,-0.12,3.6,28,250,6
+251,5,Bibiano Fernandes,"MMA, men",-0.14,-0.14,0.62,209,251,6
+252,5,Alfredo Binda,"Road cycling, men",-0.16,-1.25,0.42,240,512,6
+253,5,Anastasia Dobromyslova,"Darts, women",-0.16,-0.16,-0.16,226,440,6
+254,5,Beau Greaves,"Darts, women",-0.16,-0.16,-0.16,227,441,6
+255,5,Stephen Curry,Basketball,-0.16,-0.16,0.58,216,255,6
+256,5,Kareem Abdul-Jabbar,Basketball,-0.17,-0.17,0.58,217,256,6
+257,5,Raphaël Poirée,"Biathlon, men",-0.18,-0.18,0.6,197,527,4
+258,5,Luis Suárez,Football,-0.18,-0.18,0.5,225,258,6
+259,5,Eddie Shore,"Ice hockey, defencemen",-0.2,-0.2,0.55,219,259,6
 260,5,Justine Henin,"Tennis, women",-0.21,-0.21,0.61,214,260,6
 261,6,Aaron Peirsol,"Swimming, men",-0.21,-0.56,0.35,250,433,6
-262,5,Léon Marchand,"Swimming, men",-0.21,-0.21,0.35,234,301,6
+262,5,Léon Marchand,"Swimming, men",-0.21,-0.21,0.35,233,301,6
 263,5,Tom Watson,"Golf, men",-0.22,-0.22,0.39,239,274,6
 264,5,David Palmer,"Squash, men",-0.23,-0.23,0.41,240,265,6
 265,5,Nick Matthew,"Squash, men",-0.23,-0.23,0.41,241,266,6
@@ -275,8 +275,8 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 274,6,Nora Mørk,"Handball, women",-0.24,-0.24,0.29,249,288,6
 275,6,Clyde Walcott,"Cricket, Test batting",-0.25,-0.44,0.2,275,491,4
 276,5,Jack Hobbs,"Cricket, Test batting",-0.26,-0.45,0.46,211,359,6
-277,5,Naoya Inoue,Boxing,-0.27,-0.27,0.54,223,277,6
-278,6,Ed Belfour,"Ice hockey, goalkeepers",-0.27,-0.27,0.28,253,290,6
+277,5,Naoya Inoue,Boxing,-0.27,-0.27,0.54,222,277,6
+278,6,Ed Belfour,"Ice hockey, goalkeepers",-0.27,-0.27,0.28,253,291,6
 279,6,John Lowe,"Darts, men",-0.28,-0.28,0.07,255,366,6
 280,6,Michael van Gerwen,"Darts, men",-0.28,-0.28,0.07,256,367,6
 281,5,Sebastian Vettel,Formula 1,-0.29,-0.29,0.62,208,281,6
@@ -284,7 +284,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 283,6,Joanna Jędrzejczyk,"MMA, women",-0.29,-0.29,0.41,245,283,6
 284,6,Xiong Jing Nan,"MMA, women",-0.29,-0.29,0.41,246,284,6
 285,6,Zhang Weili,"MMA, women",-0.29,-0.29,0.41,247,285,6
-286,5,Rogers Hornsby,"Baseball, batters",-0.29,-0.29,0.5,235,286,6
+286,5,Rogers Hornsby,"Baseball, batters",-0.29,-0.29,0.5,234,286,6
 287,6,Tuukka Rask,"Ice hockey, goalkeepers",-0.29,-0.29,0.25,262,306,6
 288,6,George Headley,"Cricket, Test batting",-0.3,-0.5,0.14,288,493,4
 289,5,José Aldo,"MMA, men",-0.3,-0.3,0.47,238,289,6
@@ -301,19 +301,19 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 300,6,Mia Hamm,"Football, women",-0.36,-0.36,-0.04,273,407,6
 301,6,Homare Sawa,"Football, women",-0.36,-0.36,-0.04,274,408,6
 302,6,Megan Rapinoe,"Football, women",-0.36,-0.36,-0.04,275,409,6
-303,6,Sven Fischer,"Biathlon, men",-0.38,-0.94,0.23,268,471,6
-304,6,Harry Kane,Football,-0.38,-0.38,0.31,261,304,6
-305,6,Sergei Beloglazov,"Wrestling, men",-0.38,-0.65,0.4,268,523,3
-306,6,Valentin Yordanov,"Wrestling, men",-0.38,-0.65,0.4,269,521,3
-307,6,Arsen Fadzaev,"Wrestling, men",-0.38,-0.38,0.4,270,519,2
-308,6,Abdulrashid Sadulaev,"Wrestling, men",-0.38,-0.38,0.4,271,525,2
+303,6,Harry Kane,Football,-0.37,-0.37,0.32,261,303,6
+304,6,Sven Fischer,"Biathlon, men",-0.38,-0.94,0.23,268,472,6
+305,6,Sergei Beloglazov,"Wrestling, men",-0.38,-0.65,0.4,268,524,3
+306,6,Valentin Yordanov,"Wrestling, men",-0.38,-0.65,0.4,269,522,3
+307,6,Arsen Fadzaev,"Wrestling, men",-0.38,-0.38,0.4,270,520,2
+308,6,Abdulrashid Sadulaev,"Wrestling, men",-0.38,-0.38,0.4,271,526,2
 309,6,Connor McDavid,"Ice hockey, forwards",-0.4,-0.4,0.43,243,309,6
-310,6,Mo Salah,Football,-0.41,-0.41,0.28,266,310,6
+310,6,Mo Salah,Football,-0.4,-0.4,0.29,265,310,6
 311,5,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",-0.41,-0.41,0.76,171,538,4
 312,5,Mordecai Brown,"Baseball, pitchers",-0.42,-0.81,1.05,158,440,6
 313,6,Elisa Longo Borghini,"Road cycling, women",-0.42,-0.42,0.21,280,320,6
 314,6,Fabiana Luperini,"Road cycling, women",-0.42,-0.42,0.21,281,321,6
-315,6,Zlatan Ibrahimović,Football,-0.43,-0.43,0.26,274,315,6
+315,6,Zlatan Ibrahimović,Football,-0.42,-0.42,0.27,267,315,6
 316,5,Inge de Bruijn,"Swimming, women",-0.43,-0.43,0.49,221,363,6
 317,6,Sheryl Swoopes,"Basketball, women",-0.43,-0.43,0.37,255,317,6
 318,6,Jean Beliveau,"Ice hockey, forwards",-0.44,-0.44,0.39,252,318,6
@@ -321,9 +321,9 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 320,6,Kye Sun-hui,"Judo, women",-0.45,-1.0,0.27,277,491,6
 321,6,Noriko Anno,"Judo, women",-0.45,-0.45,0.27,278,497,4
 322,5,Tora Berger,"Biathlon, women",-0.45,-0.67,0.7,196,534,5
-323,5,Garfield Sobers,"Cricket, Test batting",-0.46,-0.46,0.24,240,425,5
+323,5,Garfield Sobers,"Cricket, Test batting",-0.46,-0.46,0.24,239,425,5
 324,6,Martin Brodeur,"Ice hockey, goalkeepers",-0.46,-0.46,0.07,289,365,6
-325,5,Emil Hegle Svendsen,"Biathlon, men",-0.46,-0.46,0.37,231,340,6
+325,5,Emil Hegle Svendsen,"Biathlon, men",-0.46,-0.46,0.37,230,340,6
 326,6,Iga Swiatek,"Tennis, women",-0.47,-0.47,0.4,251,326,6
 327,6,Yayoi Urano,"Wrestling, women",-0.48,-0.48,0.03,270,444,4
 328,7,Christine Nordhagen,"Wrestling, women",-0.48,-0.48,-0.03,328,451,3
@@ -338,12 +338,12 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 337,6,Eduarda Amorim,"Handball, women",-0.49,-0.49,0.03,297,379,6
 338,6,Nadine Krause,"Handball, women",-0.49,-0.49,0.03,298,380,6
 339,6,Stine Oftedal Dahmke,"Handball, women",-0.49,-0.49,0.03,299,381,6
-340,5,Kaisa Mäkäräinen,"Biathlon, women",-0.5,-0.5,0.55,222,533,4
+340,5,Kaisa Mäkäräinen,"Biathlon, women",-0.5,-0.5,0.55,221,533,4
 341,5,Petter Northug,"Cross-country skiing, men",-0.5,-0.5,0.62,184,536,4
 342,7,John Vanbiesbrouck,"Ice hockey, goalkeepers",-0.5,-0.5,0.03,310,378,6
 343,7,Arnold Palmer,"Golf, men",-0.5,-0.5,0.11,311,351,6
 344,7,Sam Snead,"Golf, men",-0.5,-0.5,0.11,312,352,6
-345,6,Dan Brouthers,"Baseball, batters",-0.51,-0.51,0.31,269,345,6
+345,6,Dan Brouthers,"Baseball, batters",-0.51,-0.51,0.31,270,345,6
 346,6,Alexei Nemov,"Gymnastics, men",-0.51,-1.26,0.19,301,518,6
 347,6,Marian Drăgulescu,"Gymnastics, men",-0.51,-0.51,0.19,302,538,4
 348,6,Levon Aronian,Chess,-0.52,-0.52,0.21,289,348,6
@@ -366,18 +366,18 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 365,7,Robert Korzeniowski,"Athletics, men",-0.57,-0.57,0.06,336,410,5
 366,6,Denis Potvin,"Ice hockey, defencemen",-0.57,-0.57,0.23,283,366,6
 367,6,Lara Gut-Behrami,"Alpine skiing, women",-0.58,-0.58,0.33,251,544,4
-368,7,Larisa Lazutina,"Cross-country skiing, women",-0.6,-0.6,-0.05,368,459,4
+368,7,Larisa Lazutina,"Cross-country skiing, women",-0.6,-0.6,-0.05,368,460,4
 369,7,Grant Hackett,"Swimming, men",-0.6,-0.6,-0.06,336,517,4
-370,5,Alexander Popov,"Swimming, men",-0.6,-0.6,0.16,233,415,6
+370,5,Alexander Popov,"Swimming, men",-0.6,-0.6,0.16,232,415,6
 371,7,Ian Thorpe,"Swimming, men",-0.6,-0.6,-0.06,338,435,5
 372,6,Len Hutton,"Cricket, Test batting",-0.62,-0.62,0.07,276,469,5
-373,6,Douglas Brose,"Karate, men",-0.62,-0.62,0.27,267,373,6
-374,6,José Manuel Egea,"Karate, men",-0.62,-0.62,0.27,268,374,6
-375,6,Luca Valdesi,"Karate, men",-0.62,-0.62,0.27,269,375,6
-376,6,Luigi Busà,"Karate, men",-0.62,-0.62,0.27,270,376,6
-377,6,Michaël Milon,"Karate, men",-0.62,-0.62,0.27,271,377,6
-378,6,Tsuguo Sakamoto,"Karate, men",-0.62,-0.62,0.27,272,378,6
-379,6,Wayne Otto,"Karate, men",-0.62,-0.62,0.27,273,379,6
+373,6,Douglas Brose,"Karate, men",-0.62,-0.62,0.27,268,373,6
+374,6,José Manuel Egea,"Karate, men",-0.62,-0.62,0.27,269,374,6
+375,6,Luca Valdesi,"Karate, men",-0.62,-0.62,0.27,270,375,6
+376,6,Luigi Busà,"Karate, men",-0.62,-0.62,0.27,271,376,6
+377,6,Michaël Milon,"Karate, men",-0.62,-0.62,0.27,272,377,6
+378,6,Tsuguo Sakamoto,"Karate, men",-0.62,-0.62,0.27,273,378,6
+379,6,Wayne Otto,"Karate, men",-0.62,-0.62,0.27,274,379,6
 380,2,Tadahiro Nomura,"Judo, men",-0.62,-0.62,3.0,30,486,6
 381,5,Lukáš Krpálek,"Judo, men",-0.62,-0.62,0.47,234,487,6
 382,5,Wim Ruska,"Judo, men",-0.62,-0.62,0.47,235,488,6
@@ -398,7 +398,7 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 397,6,Ty Cobb,"Baseball, batters",-0.66,-0.66,0.19,303,397,6
 398,6,Mickey Mantle,"Baseball, batters",-0.66,-0.66,0.19,304,398,6
 399,7,Anja Pärson,"Alpine skiing, women",-0.66,-0.66,0.04,327,542,4
-400,5,Lefty Grove,"Baseball, pitchers",-0.66,-0.66,0.85,186,457,5
+400,5,Lefty Grove,"Baseball, pitchers",-0.66,-0.66,0.85,186,458,5
 401,7,Tom Barrasso,"Ice hockey, goalkeepers",-0.66,-0.66,-0.13,368,434,6
 402,6,Jackie Stewart,Formula 1,-0.67,-0.67,0.35,258,402,6
 403,6,Candace Parker,"Basketball, women",-0.68,-0.68,0.17,298,403,6
@@ -474,14 +474,14 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 473,8,Jim Gottfridsson,Handball,-0.86,-0.86,-0.33,439,499,6
 474,5,Katja Seizinger,"Alpine skiing, women",-0.86,-0.86,1.17,138,474,6
 475,7,Bernard Hopkins,Boxing,-0.86,-0.86,0.09,319,475,6
-476,7,Benjamin Raich,"Alpine skiing, men",-0.87,-0.9,0.06,347,479,6
+476,7,Benjamin Raich,"Alpine skiing, men",-0.87,-0.9,0.06,347,480,6
 477,7,Erik Karlsson,"Ice hockey, defencemen",-0.88,-0.88,-0.03,355,477,6
 478,8,Chen Yanqing,"Weightlifting, women",-0.9,-0.9,-0.18,402,478,6
 479,8,Li Wenwen,"Weightlifting, women",-0.9,-0.9,-0.18,403,479,6
 480,8,Chen Xiaomin,"Weightlifting, women",-0.9,-0.9,-0.18,404,480,6
 481,8,Jiang Huihua,"Weightlifting, women",-0.9,-0.9,-0.18,405,481,6
 482,8,Li Hongling,"Weightlifting, women",-0.9,-0.9,-0.18,406,482,6
-483,6,Otto Graham,"American football, quarterbacks",-0.9,-0.9,0.31,270,531,4
+483,6,Otto Graham,"American football, quarterbacks",-0.9,-0.9,0.31,271,531,4
 484,5,Dario Cologna,"Cross-country skiing, men",-0.92,-0.92,1.17,141,508,6
 485,8,Manuela Di Centa,"Cross-country skiing, women",-0.92,-0.92,-0.22,382,506,5
 486,7,Jaromir Jagr,"Ice hockey, forwards",-0.92,-0.92,0.01,348,486,6
@@ -500,8 +500,8 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 499,5,Viktor Chukarin,"Gymnastics, men",-0.96,-0.96,1.34,128,499,6
 500,9,Deta Hedman,"Darts, women",-0.97,-0.97,-0.97,470,546,6
 501,9,Francis Hoenselaar,"Darts, women",-0.97,-0.97,-0.97,471,547,6
-502,8,Édinson Cavani,Football,-0.99,-0.99,-0.25,422,502,6
-503,8,Rose Namajunas,"MMA, women",-0.99,-0.99,-0.23,416,503,6
+502,8,Rose Namajunas,"MMA, women",-0.99,-0.99,-0.23,416,502,6
+503,8,Édinson Cavani,Football,-0.99,-0.99,-0.25,421,503,6
 504,7,Pernell Whitaker,Boxing,-1.0,-1.0,-0.01,350,504,6
 505,8,Sandy Koufax,"Baseball, pitchers",-1.01,-1.01,0.0,387,520,3
 506,9,Arpad Šterbik,Handball,-1.02,-1.02,-0.48,463,526,6
@@ -525,16 +525,16 @@ rank,tier,player,field,X,X_low,X_high,rank_best,rank_worst,scenarios
 524,8,Hikaru Nakamura,Chess,-1.15,-1.15,-0.32,438,524,6
 525,6,Fran Tarkenton,"American football, quarterbacks",-1.15,-1.15,0.18,305,529,4
 526,8,Laura Massaro,"Squash, women",-1.15,-1.15,-0.31,432,526,6
-527,9,Kitanofuji Katsuaki,Sumo,-1.18,-1.18,-0.42,456,527,6
+527,9,Kitanofuji Katsuaki,Sumo,-1.18,-1.18,-0.42,457,527,6
 528,8,Tim Duncan,Basketball,-1.18,-1.18,-0.25,420,528,6
-529,9,Edita Pučinskaitė,"Road cycling, women",-1.2,-1.2,-0.52,472,533,6
-530,9,Judith Arndt,"Road cycling, women",-1.2,-1.2,-0.52,473,534,6
-531,8,Liv Grete Skjelbreid,"Biathlon, women",-1.22,-1.22,-0.18,407,538,4
-532,6,Roger Clemens,"Baseball, pitchers",-1.23,-1.23,0.45,243,532,5
-533,9,Karim Benzema,Football,-1.24,-1.24,-0.46,462,533,6
-534,9,Allyson Felix,"Athletics, women",-1.25,-1.25,-0.42,468,534,4
-535,9,Vivian Cheruiyot,"Athletics, women",-1.25,-1.25,-0.42,469,535,4
-536,9,Liu Hong,"Athletics, women",-1.25,-1.25,-0.42,470,536,4
+529,9,Karim Benzema,Football,-1.19,-1.19,-0.41,456,529,6
+530,9,Edita Pučinskaitė,"Road cycling, women",-1.2,-1.2,-0.52,472,533,6
+531,9,Judith Arndt,"Road cycling, women",-1.2,-1.2,-0.52,473,534,6
+532,8,Liv Grete Skjelbreid,"Biathlon, women",-1.22,-1.22,-0.18,407,538,4
+533,6,Roger Clemens,"Baseball, pitchers",-1.23,-1.23,0.45,243,533,5
+534,9,Allyson Felix,"Athletics, women",-1.25,-1.25,-0.42,469,534,4
+535,9,Vivian Cheruiyot,"Athletics, women",-1.25,-1.25,-0.42,470,535,4
+536,9,Liu Hong,"Athletics, women",-1.25,-1.25,-0.42,471,536,4
 537,9,Sanna Grønlid,"Biathlon, women",-1.25,-1.25,-0.43,500,547,2
 538,7,Roger Staubach,"American football, quarterbacks",-1.26,-1.26,0.13,320,538,4
 539,8,Venus Williams,"Tennis, women",-1.32,-1.32,-0.18,408,539,6

@@ -5,7 +5,7 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 4,Katie Ledecky,"Swimming, women",3.47,1.219,1.108,1.095,1.1,8.52,True,2,6,14,checked
 5,Teddy Riner,"Judo, men",3.43,0.979,1.024,1.0,0.957,4.5,False,3,51,4,checked
 6,Eddy Merckx,"Road cycling, men",3.36,1.053,1.041,0.98,1.012,5.74,True,6,23,10,checked
-7,Lionel Messi,Football,3.34,1.256,1.11,1.101,1.132,9.86,True,6,11,23,checked
+7,Lionel Messi,Football,3.35,1.26,1.11,1.101,1.136,10.04,True,6,11,23,checked
 8,Ingemar Stenmark,"Alpine skiing, men",3.28,1.075,0.999,1.0,1.076,7.63,False,7,382,7,checked
 9,Bobby Orr,"Ice hockey, defencemen",3.26,0.645,0.969,1.0,0.665,1.28,True,7,15,9,checked
 10,Magnus Carlsen,Chess,3.24,1.413,1.105,0.997,1.279,20.0,True,8,16,28,checked
@@ -32,7 +32,7 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 31,Mikaela Shiffrin,"Alpine skiing, women",2.55,1.061,0.999,1.0,1.062,7.16,False,11,121,44,checked
 32,Johannes Høsflot Klæbo,"Cross-country skiing, men",2.52,1.035,0.998,1.0,1.037,6.42,False,4,34,43,checked
 33,Hakuhō Shō,Sumo,2.52,0.626,0.887,1.0,0.706,1.53,False,23,34,29,checked
-34,Magdalena Forsberg,"Biathlon, women",2.51,0.933,0.845,1.0,1.103,8.65,False,23,415,22,checked
+34,Magdalena Forsberg,"Biathlon, women",2.51,0.933,0.845,1.0,1.103,8.65,False,23,416,22,checked
 35,Babe Ruth,"Baseball, batters",2.49,0.549,0.878,1.0,0.625,1.07,False,24,35,27,checked
 36,Michael Jordan,Basketball,2.49,0.664,1.007,1.0,0.66,1.25,False,32,39,53,checked
 37,Jahangir Khan,"Squash, men",2.44,0.96,0.878,1.0,1.093,8.26,False,25,37,31,checked
@@ -44,13 +44,13 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 43,Deng Wei,"Weightlifting, women",2.34,0.895,1.016,1.0,0.881,3.24,False,32,43,54,checked
 44,Kuo Hsing-chun,"Weightlifting, women",2.34,0.895,1.016,1.0,0.881,3.24,False,33,44,55,checked
 45,Annemarie Moser-Pröll,"Alpine skiing, women",2.3,1.061,0.999,1.0,1.062,7.16,False,40,440,61,checked
-46,LeBron James,Basketball,2.29,0.664,1.007,1.0,0.66,1.25,False,39,47,64,checked
+46,LeBron James,Basketball,2.29,0.664,1.007,1.0,0.66,1.25,False,40,47,64,checked
 47,Kaori Icho,"Wrestling, women",2.28,0.865,1.001,1.0,0.864,3.02,False,7,129,56,checked
 48,Clayton Kershaw,"Baseball, pitchers",2.25,0.55,0.878,1.0,0.627,1.08,False,48,412,48,checked
-49,Faith Kipyegon,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,40,285,79,checked
-50,Shelly-Ann Fraser-Pryce,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,41,436,80,checked
-51,Tirunesh Dibaba,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,42,286,81,checked
-52,Robert Lewandowski,Football,2.18,1.256,1.11,1.101,1.132,9.86,True,40,52,89,checked
+49,Robert Lewandowski,Football,2.21,1.26,1.11,1.101,1.136,10.04,True,39,51,89,checked
+50,Faith Kipyegon,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,41,285,79,checked
+51,Shelly-Ann Fraser-Pryce,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,42,436,80,checked
+52,Tirunesh Dibaba,"Athletics, women",2.2,1.414,1.106,1.0,1.279,20.0,False,43,286,81,checked
 53,Atsuko Wakai,"Karate, women",2.17,1.158,1.015,1.0,1.141,10.3,False,47,61,73,checked
 54,Guusje van Mourik,"Karate, women",2.17,1.158,1.015,1.0,1.141,10.3,False,48,62,74,checked
 55,Yuki Mimura,"Karate, women",2.17,1.158,1.015,1.0,1.141,10.3,False,49,63,75,checked
@@ -67,9 +67,9 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 66,Valentina Shevchenko,"MMA, women",2.06,0.921,0.991,1.0,0.929,3.99,False,58,72,85,checked
 67,Canelo Álvarez,Boxing,2.06,0.972,0.988,1.0,0.984,5.08,False,59,71,78,checked
 68,Demi Vollering,"Road cycling, women",2.04,1.186,1.041,0.98,1.14,10.26,True,51,68,87,checked
-69,Pedro Martinez,"Baseball, pitchers",2.03,0.55,0.878,1.0,0.627,1.08,False,38,213,66,checked
+69,Pedro Martinez,"Baseball, pitchers",2.03,0.55,0.878,1.0,0.627,1.08,False,38,214,66,checked
 70,Jansher Khan,"Squash, men",2.03,0.96,0.878,1.0,1.093,8.26,False,51,70,58,checked
-71,Patrick Roy,"Ice hockey, goalkeepers",2.0,0.846,0.969,1.0,0.873,3.14,True,40,71,70,checked
+71,Patrick Roy,"Ice hockey, goalkeepers",2.0,0.846,0.969,1.0,0.873,3.14,True,41,71,70,checked
 72,Tong Wen,"Judo, women",1.99,1.09,1.024,1.0,1.064,7.25,False,57,412,82,checked
 73,Johannes Thingnes Bø,"Biathlon, men",1.96,0.893,0.845,1.0,1.056,6.97,False,59,141,60,checked
 74,Ding Ning,"Table tennis, women",1.96,0.767,1.058,1.0,0.725,1.66,False,66,76,99,checked
@@ -83,9 +83,9 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 82,Floyd Mayweather Jr.,Boxing,1.84,0.972,0.988,1.0,0.984,5.08,False,75,87,95,checked
 83,Annika Sörenstam,"Golf, women",1.78,0.788,0.983,1.0,0.802,2.31,False,67,83,91,checked
 84,Lindsey Vonn,"Alpine skiing, women",1.77,1.061,0.999,1.0,1.062,7.16,False,50,439,97,checked
-85,Gunde Svan,"Cross-country skiing, men",1.73,1.035,0.998,1.0,1.037,6.42,False,77,379,98,checked
+85,Gunde Svan,"Cross-country skiing, men",1.73,1.035,0.998,1.0,1.037,6.42,False,77,380,98,checked
 86,Viswanathan Anand,Chess,1.72,1.413,1.105,0.997,1.279,20.0,True,78,88,122,checked
-87,Lewis Hamilton,Formula 1,1.72,1.086,0.938,1.0,1.157,11.11,False,79,100,105,checked
+87,Lewis Hamilton,Formula 1,1.72,1.086,0.938,1.0,1.157,11.11,False,79,101,105,checked
 88,Martin Fourcade,"Biathlon, men",1.69,0.893,0.845,1.0,1.056,6.97,False,40,90,86,checked
 89,Mijaín López,"Wrestling, men",1.68,0.928,1.001,1.0,0.927,3.96,False,6,428,108,checked
 90,Aleksandr Medved,"Wrestling, men",1.68,0.928,1.001,1.0,0.927,3.96,False,89,149,109,checked
@@ -97,17 +97,17 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 96,Juan Fangio,Formula 1,1.59,1.086,0.938,1.0,1.157,11.11,False,86,109,117,checked
 97,Magic Johnson,Basketball,1.57,0.664,1.007,1.0,0.66,1.25,False,85,99,119,checked
 98,Therese Johaug,"Cross-country skiing, women",1.55,1.029,0.998,1.0,1.031,6.25,False,35,143,113,checked
-99,Uschi Disl,"Biathlon, women",1.54,0.933,0.845,1.0,1.103,8.65,False,93,414,94,checked
+99,Uschi Disl,"Biathlon, women",1.54,0.933,0.845,1.0,1.103,8.65,False,93,415,94,checked
 100,Tadej Pogačar,"Road cycling, men",1.51,1.053,1.041,0.98,1.012,5.74,True,78,305,114,checked
 101,Steven Da Costa,"Karate, men",1.51,1.118,1.015,1.0,1.102,8.59,False,89,111,130,checked
 102,Mo Farah,"Athletics, men",1.49,1.226,1.106,1.0,1.108,8.86,False,82,350,129,checked
 103,Walter Johnson,"Baseball, pitchers",1.49,0.55,0.878,1.0,0.627,1.08,False,69,247,112,checked
 104,Steve Young,"American football, quarterbacks",1.46,0.488,0.801,1.0,0.61,1.0,False,89,432,104,checked
 105,Rafael Nadal,"Tennis, men",1.46,1.18,1.081,1.0,1.091,8.19,False,92,127,157,checked
-106,Garry Kasparov,Chess,1.45,1.413,1.105,0.997,1.279,20.0,True,90,109,142,checked
+106,Garry Kasparov,Chess,1.45,1.413,1.105,0.997,1.279,20.0,True,91,109,142,checked
 107,Taihō Kōki,Sumo,1.44,0.626,0.887,1.0,0.706,1.53,False,88,107,107,checked
-108,Margaret Court,"Tennis, women",1.42,1.233,1.081,1.0,1.14,10.27,False,90,114,141,checked
-109,Cristiano Ronaldo,Football,1.41,1.256,1.11,1.101,1.132,9.86,True,89,109,143,checked
+108,Cristiano Ronaldo,Football,1.43,1.26,1.11,1.101,1.136,10.04,True,88,109,143,checked
+109,Margaret Court,"Tennis, women",1.42,1.233,1.081,1.0,1.14,10.27,False,90,114,141,checked
 110,Julio César Chávez,Boxing,1.39,0.972,0.988,1.0,0.984,5.08,False,97,112,133,checked
 111,Max Verstappen,Formula 1,1.39,1.086,0.938,1.0,1.157,11.11,False,98,118,134,checked
 112,Clarisse Agbegnenou,"Judo, women",1.39,1.09,1.024,1.0,1.064,7.25,False,90,408,125,checked
@@ -123,14 +123,14 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 122,Zhang Jike,"Table tennis, men",1.21,0.991,1.058,1.0,0.936,4.12,False,109,132,169,checked
 123,Zhuang Zedong,"Table tennis, men",1.21,0.991,1.058,1.0,0.936,4.12,False,110,133,170,checked
 124,Geoff Hunt,"Squash, men",1.2,0.96,0.878,1.0,1.093,8.26,False,103,124,128,checked
-125,Sun Yang,"Swimming, men",1.18,1.195,1.108,1.095,1.078,7.7,True,96,366,146,checked
+125,Sun Yang,"Swimming, men",1.18,1.195,1.108,1.095,1.078,7.7,True,96,367,146,checked
 126,Vladimir Smirnov,"Cross-country skiing, men",1.14,1.035,0.998,1.0,1.037,6.42,False,122,425,153,checked
 127,Michelle Martin,"Squash, women",1.14,0.867,0.878,1.0,0.987,5.14,False,113,138,148,checked
 128,Hoyt Wilhelm,"Baseball, pitchers",1.14,0.55,0.878,1.0,0.627,1.08,False,128,414,149,checked
 129,Alain Prost,Formula 1,1.12,1.086,0.938,1.0,1.157,11.11,False,114,137,161,checked
-130,Bjorn Borg,"Tennis, men",1.12,1.18,1.081,1.0,1.091,8.19,False,110,165,199,checked
+130,Bjorn Borg,"Tennis, men",1.12,1.18,1.081,1.0,1.091,8.19,False,111,165,199,checked
 131,Marcel Hirscher,"Alpine skiing, men",1.08,1.075,0.999,1.0,1.076,7.63,False,67,380,147,checked
-132,Kylian Mbappé,Football,1.05,1.256,1.11,1.101,1.132,9.86,True,111,140,183,checked
+132,Kylian Mbappé,Football,1.06,1.26,1.11,1.101,1.136,10.04,True,110,138,183,checked
 133,Jang Mi-ran,"Weightlifting, women",1.04,0.895,1.016,1.0,0.881,3.24,False,107,133,154,checked
 134,Wang Mingjuan,"Weightlifting, women",1.04,0.895,1.016,1.0,0.881,3.24,False,108,134,155,checked
 135,Tatiana Kashirina,"Weightlifting, women",1.04,0.895,1.016,1.0,0.881,3.24,False,109,135,156,checked
@@ -142,7 +142,7 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 141,Patrick Mahomes,"American football, quarterbacks",0.97,0.488,0.801,1.0,0.61,1.0,False,105,158,158,checked
 142,Johnny Unitas,"American football, quarterbacks",0.96,0.488,0.801,1.0,0.61,1.0,False,133,433,159,checked
 143,Hifumi Abe,"Judo, men",0.96,0.979,1.024,1.0,0.957,4.5,False,111,276,152,checked
-144,Vreni Schneider,"Alpine skiing, women",0.95,1.061,0.999,1.0,1.062,7.16,False,108,166,179,checked
+144,Vreni Schneider,"Alpine skiing, women",0.95,1.061,0.999,1.0,1.062,7.16,False,108,165,179,checked
 145,Veselin Topalov,Chess,0.94,1.413,1.105,0.997,1.279,20.0,True,125,155,196,checked
 146,Hitomi Obara,"Wrestling, women",0.94,0.865,1.001,1.0,0.864,3.02,False,135,375,162,checked
 147,Fabiano Caruana,Chess,0.93,1.413,1.105,0.997,1.279,20.0,True,126,158,198,checked
@@ -159,10 +159,10 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 158,John Davis,"Weightlifting, men",0.86,0.979,1.016,1.0,0.963,4.63,False,135,170,209,checked
 159,Tommy Kono,"Weightlifting, men",0.86,0.979,1.016,1.0,0.963,4.63,False,136,171,210,checked
 160,Vasily Alekseyev,"Weightlifting, men",0.86,0.979,1.016,1.0,0.963,4.63,False,137,172,211,checked
-161,Magdalena Neuner,"Biathlon, women",0.83,0.933,0.845,1.0,1.103,8.65,False,96,182,172,checked
+161,Magdalena Neuner,"Biathlon, women",0.83,0.933,0.845,1.0,1.103,8.65,False,96,181,172,checked
 162,Juan Carlos Gómez,Boxing,0.81,0.972,0.988,1.0,0.984,5.08,False,139,179,202,checked
 163,Ingrid Berghmans,"Judo, women",0.78,1.09,1.024,1.0,1.064,7.25,False,153,410,193,checked
-164,Caeleb Dressel,"Swimming, men",0.78,1.195,1.108,1.095,1.078,7.7,True,140,368,189,checked
+164,Caeleb Dressel,"Swimming, men",0.78,1.195,1.108,1.095,1.078,7.7,True,140,369,189,checked
 165,Kitanoumi Toshimitsu,Sumo,0.78,0.626,0.887,1.0,0.706,1.53,False,137,174,184,checked
 166,Sidney Crosby,"Ice hockey, forwards",0.78,0.653,0.969,1.0,0.674,1.33,True,142,174,200,checked
 167,Ayrton Senna,Formula 1,0.77,1.086,0.938,1.0,1.157,11.11,False,145,187,227,checked
@@ -172,11 +172,11 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 171,Barry Bonds,"Baseball, batters",0.74,0.549,0.878,1.0,0.625,1.07,False,139,174,185,checked
 172,Bernard Hinault,"Road cycling, men",0.74,1.053,1.041,0.98,1.012,5.74,True,40,172,191,checked
 173,Hermann Maier,"Alpine skiing, men",0.74,1.075,0.999,1.0,1.076,7.63,False,120,379,187,checked
-174,Elisa Au,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,150,195,235,checked
-175,Irina Zaretska,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,151,196,236,checked
-176,Jovana Preković,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,152,197,237,checked
-177,Mie Nakayama,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,153,198,238,checked
-178,Sandra Sánchez,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,154,199,239,checked
+174,Elisa Au,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,150,194,235,checked
+175,Irina Zaretska,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,151,195,236,checked
+176,Jovana Preković,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,152,196,237,checked
+177,Mie Nakayama,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,153,197,238,checked
+178,Sandra Sánchez,"Karate, women",0.72,1.158,1.015,1.0,1.141,10.3,False,154,198,239,checked
 179,Tom Brady,"American football, quarterbacks",0.71,0.488,0.801,1.0,0.61,1.0,False,87,182,203,checked
 180,Doug Harvey,"Ice hockey, defencemen",0.7,0.645,0.969,1.0,0.665,1.28,True,147,180,215,checked
 181,Ed Walsh,"Baseball, pitchers",0.68,0.55,0.878,1.0,0.627,1.08,False,107,340,226,checked
@@ -184,25 +184,25 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 183,Joe Montana,"American football, quarterbacks",0.66,0.488,0.801,1.0,0.61,1.0,False,171,434,220,checked
 184,Sarah Fitz-Gerald,"Squash, women",0.66,0.867,0.878,1.0,0.987,5.14,False,160,202,231,checked
 185,Marco Odermatt,"Alpine skiing, men",0.65,1.075,0.999,1.0,1.076,7.63,False,121,423,204,checked
-186,Luis Suárez,Football,0.64,1.256,1.11,1.101,1.132,9.86,True,160,194,252,checked
-187,Ben Hogan,"Golf, men",0.63,0.77,0.983,1.0,0.784,2.14,False,153,190,212,checked
-188,Gary Player,"Golf, men",0.63,0.77,0.983,1.0,0.784,2.14,False,154,191,213,checked
-189,Eric Bristow,"Darts, men",0.62,0.846,0.935,1.0,0.905,3.59,False,127,204,177,checked
-190,Takanohana Koji,Sumo,0.61,0.626,0.887,1.0,0.706,1.53,False,160,200,223,checked
-191,Bibiano Fernandes,"MMA, men",0.61,0.847,0.991,1.0,0.855,2.9,False,166,207,265,checked
-192,David Douillet,"Judo, men",0.6,0.979,1.024,1.0,0.957,4.5,False,150,273,192,checked
-193,Pierre Pilote,"Ice hockey, defencemen",0.6,0.645,0.969,1.0,0.665,1.28,True,156,193,240,checked
-194,Tim Thomas,"Ice hockey, goalkeepers",0.59,0.846,0.969,1.0,0.873,3.14,True,156,203,224,checked
-195,Ryan Lochte,"Swimming, men",0.58,1.195,1.108,1.095,1.078,7.7,True,167,422,228,checked
-196,Jimmy Connors,"Tennis, men",0.57,1.18,1.081,1.0,1.091,8.19,False,156,258,312,checked
-197,Kenenisa Bekele,"Athletics, men",0.56,1.226,1.106,1.0,1.108,8.86,False,176,419,250,checked
-198,Ray Ewry,"Athletics, men",0.56,1.226,1.106,1.0,1.108,8.86,False,13,206,251,checked
-199,Drew Brees,"American football, quarterbacks",0.52,0.488,0.801,1.0,0.61,1.0,False,170,203,253,checked
-200,Lou Gehrig,"Baseball, batters",0.52,0.549,0.878,1.0,0.625,1.07,False,171,207,234,checked
-201,Stephen Curry,Basketball,0.51,0.664,1.007,1.0,0.66,1.25,False,169,223,261,checked
-202,Kareem Abdul-Jabbar,Basketball,0.51,0.664,1.007,1.0,0.66,1.25,False,170,224,267,checked
+186,Ben Hogan,"Golf, men",0.63,0.77,0.983,1.0,0.784,2.14,False,153,189,212,checked
+187,Gary Player,"Golf, men",0.63,0.77,0.983,1.0,0.784,2.14,False,154,190,213,checked
+188,Eric Bristow,"Darts, men",0.62,0.846,0.935,1.0,0.905,3.59,False,127,204,177,checked
+189,Takanohana Koji,Sumo,0.61,0.626,0.887,1.0,0.706,1.53,False,160,200,223,checked
+190,Bibiano Fernandes,"MMA, men",0.61,0.847,0.991,1.0,0.855,2.9,False,165,206,264,checked
+191,David Douillet,"Judo, men",0.6,0.979,1.024,1.0,0.957,4.5,False,150,273,192,checked
+192,Pierre Pilote,"Ice hockey, defencemen",0.6,0.645,0.969,1.0,0.665,1.28,True,156,192,240,checked
+193,Tim Thomas,"Ice hockey, goalkeepers",0.59,0.846,0.969,1.0,0.873,3.14,True,156,203,224,checked
+194,Ryan Lochte,"Swimming, men",0.58,1.195,1.108,1.095,1.078,7.7,True,167,422,228,checked
+195,Jimmy Connors,"Tennis, men",0.57,1.18,1.081,1.0,1.091,8.19,False,156,258,312,checked
+196,Luis Suárez,Football,0.56,1.26,1.11,1.101,1.136,10.04,True,170,213,268,checked
+197,Kenenisa Bekele,"Athletics, men",0.56,1.226,1.106,1.0,1.108,8.86,False,175,419,250,checked
+198,Ray Ewry,"Athletics, men",0.56,1.226,1.106,1.0,1.108,8.86,False,13,205,251,checked
+199,Drew Brees,"American football, quarterbacks",0.52,0.488,0.801,1.0,0.61,1.0,False,170,203,252,checked
+200,Lou Gehrig,"Baseball, batters",0.52,0.549,0.878,1.0,0.625,1.07,False,170,207,234,checked
+201,Stephen Curry,Basketball,0.51,0.664,1.007,1.0,0.66,1.25,False,168,223,260,checked
+202,Kareem Abdul-Jabbar,Basketball,0.51,0.664,1.007,1.0,0.66,1.25,False,169,224,266,checked
 203,Justine Henin,"Tennis, women",0.51,1.233,1.081,1.0,1.14,10.27,False,155,233,281,checked
-204,Tiril Eckhoff,"Biathlon, women",0.48,0.933,0.845,1.0,1.103,8.65,False,154,420,249,checked
+204,Tiril Eckhoff,"Biathlon, women",0.48,0.933,0.845,1.0,1.103,8.65,False,154,421,249,checked
 205,Marc Girardelli,"Alpine skiing, men",0.46,1.075,0.999,1.0,1.076,7.63,False,185,422,247,checked
 206,José Aldo,"MMA, men",0.45,0.847,0.991,1.0,0.855,2.9,False,184,234,300,checked
 207,Patrício Pitbull,"MMA, men",0.45,0.847,0.991,1.0,0.855,2.9,False,185,235,301,checked
@@ -212,39 +212,39 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 211,Joanna Jędrzejczyk,"MMA, women",0.44,0.921,0.991,1.0,0.929,3.99,False,189,237,288,checked
 212,Xiong Jing Nan,"MMA, women",0.44,0.921,0.991,1.0,0.929,3.99,False,190,238,289,checked
 213,Zhang Weili,"MMA, women",0.44,0.921,0.991,1.0,0.929,3.99,False,191,239,290,checked
-214,Raphaël Poirée,"Biathlon, men",0.44,0.893,0.845,1.0,1.056,6.97,False,167,416,255,checked
-215,Alfredo Binda,"Road cycling, men",0.43,1.053,1.041,0.98,1.012,5.74,True,189,424,254,checked
+214,Raphaël Poirée,"Biathlon, men",0.44,0.893,0.845,1.0,1.056,6.97,False,167,416,254,checked
+215,Alfredo Binda,"Road cycling, men",0.43,1.053,1.041,0.98,1.012,5.74,True,188,425,253,checked
 216,Naoya Inoue,Boxing,0.43,0.972,0.988,1.0,0.984,5.08,False,174,240,286,checked
-217,Inbee Park,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,187,217,262,checked
-218,Juli Inkster,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,188,218,263,checked
-219,Karrie Webb,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,189,219,264,checked
+217,Inbee Park,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,187,217,261,checked
+218,Juli Inkster,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,188,218,262,checked
+219,Karrie Webb,"Golf, women",0.41,0.788,0.983,1.0,0.802,2.31,False,189,219,263,checked
 220,Raymond van Barneveld,"Darts, men",0.39,0.846,0.935,1.0,0.905,3.59,False,157,244,222,checked
-221,Aaron Peirsol,"Swimming, men",0.38,1.195,1.108,1.095,1.078,7.7,True,191,365,256,checked
-222,Léon Marchand,"Swimming, men",0.38,1.195,1.108,1.095,1.078,7.7,True,174,258,257,checked
-223,Tom Watson,"Golf, men",0.38,0.77,0.983,1.0,0.784,2.14,False,186,233,266,checked
+221,Aaron Peirsol,"Swimming, men",0.38,1.195,1.108,1.095,1.078,7.7,True,190,366,255,checked
+222,Léon Marchand,"Swimming, men",0.38,1.195,1.108,1.095,1.078,7.7,True,174,258,256,checked
+223,Tom Watson,"Golf, men",0.38,0.77,0.983,1.0,0.784,2.14,False,186,234,265,checked
 224,David Palmer,"Squash, men",0.37,0.96,0.878,1.0,1.093,8.26,False,192,240,274,checked
 225,Nick Matthew,"Squash, men",0.37,0.96,0.878,1.0,1.093,8.26,False,193,241,275,checked
 226,Kaylee McKeown,"Swimming, women",0.37,1.219,1.108,1.095,1.1,8.52,True,163,237,269,checked
 227,Valerie Adams,"Athletics, women",0.37,1.414,1.106,1.0,1.279,20.0,False,200,435,292,checked
 228,Gail Devers,"Athletics, women",0.37,1.414,1.106,1.0,1.279,20.0,False,201,440,293,checked
 229,Phil Esposito,"Ice hockey, forwards",0.36,0.653,0.969,1.0,0.674,1.33,True,192,236,291,checked
-230,Harry Kane,Football,0.34,1.256,1.11,1.101,1.132,9.86,True,205,252,310,checked
+230,Harry Kane,Football,0.36,1.26,1.11,1.101,1.136,10.04,True,204,252,309,checked
 231,Sergei Beloglazov,"Wrestling, men",0.34,0.928,1.001,1.0,0.927,3.96,False,217,429,304,checked
 232,Valentin Yordanov,"Wrestling, men",0.34,0.928,1.001,1.0,0.927,3.96,False,218,427,305,checked
 233,Arsen Fadzaev,"Wrestling, men",0.34,0.928,1.001,1.0,0.927,3.96,False,219,425,306,checked
 234,Abdulrashid Sadulaev,"Wrestling, men",0.34,0.928,1.001,1.0,0.927,3.96,False,220,431,307,checked
 235,Herbert Sutcliffe,"Cricket, Test batting",0.33,1.057,1.031,1.0,1.025,6.08,False,188,386,246,checked
-236,Stefania Belmondo,"Cross-country skiing, women",0.33,1.029,0.998,1.0,1.031,6.25,False,235,363,287,checked
-237,Ed Belfour,"Ice hockey, goalkeepers",0.32,0.846,0.969,1.0,0.873,3.14,True,191,252,279,checked
-238,Connor McDavid,"Ice hockey, forwards",0.32,0.653,0.969,1.0,0.674,1.33,True,197,245,303,checked
-239,Mo Salah,Football,0.31,1.256,1.11,1.101,1.132,9.86,True,208,260,323,checked
+236,Stefania Belmondo,"Cross-country skiing, women",0.33,1.029,0.998,1.0,1.031,6.25,False,236,363,287,checked
+237,Mo Salah,Football,0.32,1.26,1.11,1.101,1.136,10.04,True,206,259,318,checked
+238,Ed Belfour,"Ice hockey, goalkeepers",0.32,0.846,0.969,1.0,0.873,3.14,True,191,252,279,checked
+239,Connor McDavid,"Ice hockey, forwards",0.32,0.653,0.969,1.0,0.674,1.33,True,197,245,303,checked
 240,Frank Ullrich,"Biathlon, men",0.31,0.893,0.845,1.0,1.056,6.97,False,240,420,294,checked
 241,Rogers Hornsby,"Baseball, batters",0.3,0.549,0.878,1.0,0.625,1.07,False,197,243,285,checked
-242,Mordecai Brown,"Baseball, pitchers",0.3,0.55,0.878,1.0,0.627,1.08,False,141,363,327,checked
-243,Tuukka Rask,"Ice hockey, goalkeepers",0.3,0.846,0.969,1.0,0.873,3.14,True,198,258,284,checked
-244,Zlatan Ibrahimović,Football,0.29,1.256,1.11,1.101,1.132,9.86,True,211,268,330,checked
-245,Jean Beliveau,"Ice hockey, forwards",0.28,0.653,0.969,1.0,0.674,1.33,True,207,256,315,checked
-246,Sven Fischer,"Biathlon, men",0.28,0.893,0.845,1.0,1.056,6.97,False,217,378,302,checked
+242,Zlatan Ibrahimović,Football,0.3,1.26,1.11,1.101,1.136,10.04,True,210,267,330,checked
+243,Mordecai Brown,"Baseball, pitchers",0.3,0.55,0.878,1.0,0.627,1.08,False,141,363,327,checked
+244,Tuukka Rask,"Ice hockey, goalkeepers",0.3,0.846,0.969,1.0,0.873,3.14,True,198,258,284,checked
+245,Jean Beliveau,"Ice hockey, forwards",0.28,0.653,0.969,1.0,0.674,1.33,True,208,256,315,checked
+246,Sven Fischer,"Biathlon, men",0.28,0.893,0.845,1.0,1.056,6.97,False,217,379,302,checked
 247,Douglas Brose,"Karate, men",0.25,1.118,1.015,1.0,1.102,8.59,False,219,314,361,checked
 248,José Manuel Egea,"Karate, men",0.25,1.118,1.015,1.0,1.102,8.59,False,220,315,362,checked
 249,Luca Valdesi,"Karate, men",0.25,1.118,1.015,1.0,1.102,8.59,False,221,316,363,checked
@@ -254,21 +254,21 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 253,Wayne Otto,"Karate, men",0.25,1.118,1.015,1.0,1.102,8.59,False,225,320,367,checked
 254,Elisa Longo Borghini,"Road cycling, women",0.25,1.186,1.041,0.98,1.14,10.26,True,226,272,324,checked
 255,Fabiana Luperini,"Road cycling, women",0.25,1.186,1.041,0.98,1.14,10.26,True,227,273,325,checked
-256,Shohei Ono,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,196,277,258,checked
-257,Naohisa Takato,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,198,432,259,checked
-258,Yasuhiro Yamashita,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,199,433,260,checked
-259,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",0.24,1.029,0.998,1.0,1.031,6.25,False,136,431,309,checked
+256,Shohei Ono,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,196,277,257,checked
+257,Naohisa Takato,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,197,432,258,checked
+258,Yasuhiro Yamashita,"Judo, men",0.25,0.979,1.024,1.0,0.957,4.5,False,198,433,259,checked
+259,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",0.24,1.029,0.998,1.0,1.031,6.25,False,136,431,310,checked
 260,Iga Swiatek,"Tennis, women",0.22,1.233,1.081,1.0,1.14,10.27,False,185,307,358,checked
-261,Renate Götschl,"Alpine skiing, women",0.21,1.061,0.999,1.0,1.062,7.16,False,215,438,350,checked
+261,Renate Götschl,"Alpine skiing, women",0.21,1.061,0.999,1.0,1.062,7.16,False,216,438,350,checked
 262,Emil Hegle Svendsen,"Biathlon, men",0.21,0.893,0.845,1.0,1.056,6.97,False,194,309,335,checked
-263,Clyde Walcott,"Cricket, Test batting",0.2,1.057,1.031,1.0,1.025,6.08,False,209,388,268,checked
+263,Clyde Walcott,"Cricket, Test batting",0.2,1.057,1.031,1.0,1.025,6.08,False,208,388,267,checked
 264,Jack Hobbs,"Cricket, Test batting",0.2,1.057,1.031,1.0,1.025,6.08,False,162,305,270,checked
 265,Levon Aronian,Chess,0.19,1.413,1.105,0.997,1.279,20.0,True,231,301,382,checked
 266,Kye Sun-hui,"Judo, women",0.18,1.09,1.024,1.0,1.064,7.25,False,232,407,331,checked
 267,Noriko Anno,"Judo, women",0.18,1.09,1.024,1.0,1.064,7.25,False,233,411,332,checked
 268,Petter Northug,"Cross-country skiing, men",0.18,1.035,0.998,1.0,1.037,6.42,False,142,429,348,checked
 269,Inge de Bruijn,"Swimming, women",0.17,1.219,1.108,1.095,1.1,8.52,True,161,292,308,checked
-270,Tora Berger,"Biathlon, women",0.17,0.933,0.845,1.0,1.103,8.65,False,174,417,347,checked
+270,Tora Berger,"Biathlon, women",0.17,0.933,0.845,1.0,1.103,8.65,False,174,418,347,checked
 271,Rachael Grinham,"Squash, women",0.17,0.867,0.878,1.0,0.987,5.14,False,234,299,384,checked
 272,Vicki Cardwell,"Squash, women",0.17,0.867,0.878,1.0,0.987,5.14,False,235,300,385,checked
 273,Ken Barrington,"Cricket, Test batting",0.17,1.057,1.031,1.0,1.025,6.08,False,165,315,278,checked
@@ -278,12 +278,12 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 277,Michael van Gerwen,"Darts, men",0.16,0.846,0.935,1.0,0.905,3.59,False,194,335,272,checked
 278,George Headley,"Cricket, Test batting",0.15,1.057,1.031,1.0,1.025,6.08,False,222,390,280,checked
 279,Martin Brodeur,"Ice hockey, goalkeepers",0.14,0.846,0.969,1.0,0.873,3.14,True,227,314,329,checked
-280,Kaisa Mäkäräinen,"Biathlon, women",0.14,0.933,0.845,1.0,1.103,8.65,False,199,416,356,checked
-281,Yayoi Urano,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,207,369,318,checked
-282,Christine Nordhagen,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,261,374,319,checked
-283,Adeline Gray,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,262,409,320,checked
-284,Risako Kawai,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,113,339,321,checked
-285,Yui Susaki,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,263,410,322,checked
+280,Kaisa Mäkäräinen,"Biathlon, women",0.14,0.933,0.845,1.0,1.103,8.65,False,199,417,356,checked
+281,Yayoi Urano,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,207,370,319,checked
+282,Christine Nordhagen,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,261,374,320,checked
+283,Adeline Gray,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,262,409,321,checked
+284,Risako Kawai,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,113,339,322,checked
+285,Yui Susaki,"Wrestling, women",0.13,0.865,1.001,1.0,0.864,3.02,False,263,410,323,checked
 286,Nicklas Lidstrom,"Ice hockey, defencemen",0.13,0.645,0.969,1.0,0.665,1.28,True,230,289,373,checked
 287,Torgny Mogren,"Cross-country skiing, men",0.13,1.035,0.998,1.0,1.037,6.42,False,287,428,357,checked
 288,Dan Brouthers,"Baseball, batters",0.13,0.549,0.878,1.0,0.625,1.07,False,229,288,353,checked
@@ -293,11 +293,11 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 292,Lara Gut-Behrami,"Alpine skiing, women",0.13,1.061,0.999,1.0,1.062,7.16,False,190,437,378,checked
 293,Alexander Volkanovski,"MMA, men",0.12,0.847,0.991,1.0,0.855,2.9,False,242,324,419,checked
 294,Matt Hughes,"MMA, men",0.12,0.847,0.991,1.0,0.855,2.9,False,243,325,420,checked
-295,Gino Bartali,"Road cycling, men",0.12,1.053,1.041,0.98,1.012,5.74,True,242,425,326,checked
+295,Gino Bartali,"Road cycling, men",0.12,1.053,1.041,0.98,1.012,5.74,True,242,426,326,checked
 296,Shoeless Joe Jackson,"Baseball, batters",0.12,0.549,0.878,1.0,0.625,1.07,False,238,411,355,checked
 297,John Vanbiesbrouck,"Ice hockey, goalkeepers",0.11,0.846,0.969,1.0,0.873,3.14,True,237,327,349,checked
 298,John McEnroe,"Tennis, men",0.11,1.18,1.081,1.0,1.091,8.19,False,203,382,475,checked
-299,Lefty Grove,"Baseball, pitchers",0.1,0.55,0.878,1.0,0.627,1.08,False,164,377,402,checked
+299,Lefty Grove,"Baseball, pitchers",0.1,0.55,0.878,1.0,0.627,1.08,False,164,378,402,checked
 300,John Part,"Darts, men",0.1,0.846,0.935,1.0,0.905,3.59,False,217,355,283,checked
 301,Denis Potvin,"Ice hockey, defencemen",0.1,0.645,0.969,1.0,0.665,1.28,True,235,301,383,checked
 302,Cao Yanhua,"Table tennis, women",0.09,0.767,1.058,1.0,0.725,1.66,False,258,341,437,checked
@@ -330,7 +330,7 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 329,Yana Klochkova,"Swimming, women",-0.02,1.219,1.108,1.095,1.1,8.52,True,162,359,380,checked
 330,Grant Hackett,"Swimming, men",-0.02,1.195,1.108,1.095,1.078,7.7,True,265,424,374,checked
 331,Alexander Popov,"Swimming, men",-0.02,1.195,1.108,1.095,1.078,7.7,True,173,346,375,checked
-332,Ian Thorpe,"Swimming, men",-0.02,1.195,1.108,1.095,1.078,7.7,True,263,367,376,checked
+332,Ian Thorpe,"Swimming, men",-0.02,1.195,1.108,1.095,1.078,7.7,True,263,368,376,checked
 333,Raymond Bourque,"Ice hockey, defencemen",-0.02,0.645,0.969,1.0,0.665,1.28,True,252,333,430,checked
 334,Costante Girardengo,"Road cycling, men",-0.03,1.053,1.041,0.98,1.012,5.74,True,279,429,386,checked
 335,Roger De Vlaeminck,"Road cycling, men",-0.03,1.053,1.041,0.98,1.012,5.74,True,280,430,387,checked
@@ -348,7 +348,7 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 347,Wajima Hiroshi,Sumo,-0.05,0.626,0.887,1.0,0.706,1.53,False,303,352,447,checked
 348,John Stockton,Basketball,-0.06,0.664,1.007,1.0,0.66,1.25,False,248,373,455,checked
 349,Maurice Richard,"Ice hockey, forwards",-0.06,0.653,0.969,1.0,0.674,1.33,True,259,363,462,checked
-350,Martin Johnsrud Sundby,"Cross-country skiing, men",-0.07,1.035,0.998,1.0,1.037,6.42,False,188,426,446,checked
+350,Martin Johnsrud Sundby,"Cross-country skiing, men",-0.07,1.035,0.998,1.0,1.037,6.42,False,187,426,446,checked
 351,Heather McKay,"Squash, women",-0.07,0.867,0.878,1.0,0.987,5.14,False,307,374,487,checked
 352,Nouran Gohar,"Squash, women",-0.07,0.867,0.878,1.0,0.987,5.14,False,308,375,488,checked
 353,Adrian Lewis,"Darts, men",-0.08,0.846,0.935,1.0,0.905,3.59,False,243,415,345,checked
@@ -376,23 +376,23 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 375,Erik Karlsson,"Ice hockey, defencemen",-0.17,0.645,0.969,1.0,0.665,1.28,True,293,375,484,checked
 376,Sandy Koufax,"Baseball, pitchers",-0.17,0.55,0.878,1.0,0.627,1.08,False,307,413,510,checked
 377,Roy Jones Jr.,Boxing,-0.18,0.972,0.988,1.0,0.984,5.08,False,273,399,499,checked
-378,Felice Gimondi,"Road cycling, men",-0.19,1.053,1.041,0.98,1.012,5.74,True,330,426,451,checked
+378,Felice Gimondi,"Road cycling, men",-0.19,1.053,1.041,0.98,1.012,5.74,True,330,427,451,checked
 379,Sean Kelly,"Road cycling, men",-0.19,1.053,1.041,0.98,1.012,5.74,True,331,428,452,checked
 380,Marlies Schild,"Alpine skiing, women",-0.19,1.061,0.999,1.0,1.062,7.16,False,329,436,490,checked
 381,Dario Cologna,"Cross-country skiing, men",-0.19,1.035,0.998,1.0,1.037,6.42,False,109,425,480,checked
-382,Thomas Alsgaard,"Cross-country skiing, men",-0.2,1.035,0.998,1.0,1.037,6.42,False,196,427,485,checked
+382,Thomas Alsgaard,"Cross-country skiing, men",-0.2,1.035,0.998,1.0,1.037,6.42,False,196,428,485,checked
 383,Jean-Claude Killy,"Alpine skiing, men",-0.21,1.075,0.999,1.0,1.076,7.63,False,98,424,460,checked
 384,Manuela Di Centa,"Cross-country skiing, women",-0.21,1.029,0.998,1.0,1.031,6.25,False,296,420,482,checked
-385,Rose Namajunas,"MMA, women",-0.21,0.921,0.991,1.0,0.929,3.99,False,341,401,511,checked
+385,Rose Namajunas,"MMA, women",-0.21,0.921,0.991,1.0,0.929,3.99,False,342,401,511,checked
 386,Kornelia Ender,"Swimming, women",-0.21,1.219,1.108,1.095,1.1,8.52,True,339,418,453,checked
 387,Krisztina Egerszegi,"Swimming, women",-0.21,1.219,1.108,1.095,1.1,8.52,True,89,419,454,checked
 388,Musashimaru Koyo,Sumo,-0.22,0.626,0.887,1.0,0.706,1.53,False,340,394,498,checked
 389,Adam Peaty,"Swimming, men",-0.22,1.195,1.108,1.095,1.078,7.7,True,264,423,449,checked
 390,Jessie Diggins,"Cross-country skiing, women",-0.23,1.029,0.998,1.0,1.031,6.25,False,239,432,489,checked
-391,Rod Laver,"Tennis, men",-0.23,1.18,1.081,1.0,1.091,8.19,False,239,430,530,checked
+391,Rod Laver,"Tennis, men",-0.23,1.18,1.081,1.0,1.091,8.19,False,239,431,531,checked
 392,Pernell Whitaker,Boxing,-0.24,0.972,0.988,1.0,0.984,5.08,False,288,404,508,checked
 393,Marja-Liisa Kirvesniemi,"Cross-country skiing, women",-0.24,1.029,0.998,1.0,1.031,6.25,False,297,430,491,checked
-394,Vladimir Drachev,"Biathlon, men",-0.24,0.893,0.845,1.0,1.056,6.97,False,347,432,512,checked
+394,Vladimir Drachev,"Biathlon, men",-0.24,0.893,0.845,1.0,1.056,6.97,False,347,433,512,checked
 395,Benjamin Raich,"Alpine skiing, men",-0.25,1.075,0.999,1.0,1.076,7.63,False,295,395,467,checked
 396,Chen Yanqing,"Weightlifting, women",-0.26,0.895,1.016,1.0,0.881,3.24,False,321,396,468,checked
 397,Li Wenwen,"Weightlifting, women",-0.26,0.895,1.016,1.0,0.881,3.24,False,322,397,469,checked
@@ -400,15 +400,15 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 399,Jiang Huihua,"Weightlifting, women",-0.26,0.895,1.016,1.0,0.881,3.24,False,324,399,471,checked
 400,Li Hongling,"Weightlifting, women",-0.26,0.895,1.016,1.0,0.881,3.24,False,325,400,472,checked
 401,Ding Liren,Chess,-0.26,1.413,1.105,0.997,1.279,20.0,True,328,406,509,checked
-402,Fran Tarkenton,"American football, quarterbacks",-0.27,0.488,0.801,1.0,0.61,1.0,False,270,431,527,checked
-403,Édinson Cavani,Football,-0.28,1.256,1.11,1.101,1.132,9.86,True,342,407,504,checked
+402,Fran Tarkenton,"American football, quarterbacks",-0.27,0.488,0.801,1.0,0.61,1.0,False,270,431,528,checked
+403,Édinson Cavani,Football,-0.27,1.26,1.11,1.101,1.136,10.04,True,341,408,504,checked
 404,Ilima-Lei Macfarlane,"MMA, women",-0.29,0.921,0.991,1.0,0.929,3.99,False,348,413,521,checked
 405,Julius Erving,Basketball,-0.3,0.664,1.007,1.0,0.66,1.25,False,306,409,514,checked
 406,Akebono Tarō,Sumo,-0.3,0.626,0.887,1.0,0.706,1.53,False,357,417,513,checked
 407,Gustav Thöni,"Alpine skiing, men",-0.3,1.075,0.999,1.0,1.076,7.63,False,361,423,486,checked
-408,Laura Massaro,"Squash, women",-0.32,0.867,0.878,1.0,0.987,5.14,False,353,417,528,checked
+408,Laura Massaro,"Squash, women",-0.32,0.867,0.878,1.0,0.987,5.14,False,353,417,529,checked
 409,Ricardo López,Boxing,-0.33,0.972,0.988,1.0,0.984,5.08,False,300,421,522,checked
-410,Roger Clemens,"Baseball, pitchers",-0.33,0.55,0.878,1.0,0.627,1.08,False,219,415,532,checked
+410,Roger Clemens,"Baseball, pitchers",-0.33,0.55,0.878,1.0,0.627,1.08,False,220,415,533,checked
 411,Valery Rezantsev,"Wrestling, men",-0.34,0.928,1.001,1.0,0.927,3.96,False,126,422,519,checked
 412,Hamid Sourian,"Wrestling, men",-0.34,0.928,1.001,1.0,0.927,3.96,False,367,426,520,checked
 413,Roger Staubach,"American football, quarterbacks",-0.34,0.488,0.801,1.0,0.61,1.0,False,288,429,538,checked
@@ -416,23 +416,23 @@ rank,player,field,X_pool,weight,w_size,w_heads,w_breadth,breadth,size_known,rank
 415,Ezekiel Kemboi,"Athletics, men",-0.37,1.226,1.106,1.0,1.108,8.86,False,299,429,505,checked
 416,Hicham El Guerrouj,"Athletics, men",-0.37,1.226,1.106,1.0,1.108,8.86,False,303,430,506,checked
 417,Paavo Nurmi,"Athletics, men",-0.37,1.226,1.106,1.0,1.108,8.86,False,85,431,507,checked
-418,Kitanofuji Katsuaki,Sumo,-0.38,0.626,0.887,1.0,0.706,1.53,False,373,433,523,checked
-419,Liv Grete Skjelbreid,"Biathlon, women",-0.4,0.933,0.845,1.0,1.103,8.65,False,332,428,531,checked
+418,Kitanofuji Katsuaki,Sumo,-0.38,0.626,0.887,1.0,0.706,1.53,False,373,434,523,checked
+419,Liv Grete Skjelbreid,"Biathlon, women",-0.4,0.933,0.845,1.0,1.103,8.65,False,332,429,532,checked
 420,Tim Duncan,Basketball,-0.42,0.664,1.007,1.0,0.66,1.25,False,339,424,526,checked
 421,Masae Ueno,"Judo, women",-0.42,1.09,1.024,1.0,1.064,7.25,False,73,421,515,checked
 422,Driulis González,"Judo, women",-0.42,1.09,1.024,1.0,1.064,7.25,False,360,422,516,checked
 423,Lucie Décosse,"Judo, women",-0.42,1.09,1.024,1.0,1.064,7.25,False,361,423,517,checked
-424,Sanna Grønlid,"Biathlon, women",-0.43,0.933,0.845,1.0,1.103,8.65,False,388,434,537,checked
-425,Hikaru Nakamura,Chess,-0.44,1.413,1.105,0.997,1.279,20.0,True,354,427,529,checked
-426,Edita Pučinskaitė,"Road cycling, women",-0.47,1.186,1.041,0.98,1.14,10.26,True,383,436,524,checked
-427,Judith Arndt,"Road cycling, women",-0.47,1.186,1.041,0.98,1.14,10.26,True,384,437,525,checked
-428,Boris Becker,"Tennis, men",-0.47,1.18,1.081,1.0,1.091,8.19,False,281,437,543,checked
-429,Fernando Alonso,Formula 1,-0.5,1.086,0.938,1.0,1.157,11.11,False,304,432,542,checked
-430,Karim Benzema,Football,-0.51,1.256,1.11,1.101,1.132,9.86,True,378,435,536,checked
+424,Sanna Grønlid,"Biathlon, women",-0.43,0.933,0.845,1.0,1.103,8.65,False,388,435,537,checked
+425,Hikaru Nakamura,Chess,-0.44,1.413,1.105,0.997,1.279,20.0,True,354,428,530,checked
+426,Karim Benzema,Football,-0.45,1.26,1.11,1.101,1.136,10.04,True,362,432,527,checked
+427,Edita Pučinskaitė,"Road cycling, women",-0.47,1.186,1.041,0.98,1.14,10.26,True,383,436,524,checked
+428,Judith Arndt,"Road cycling, women",-0.47,1.186,1.041,0.98,1.14,10.26,True,384,437,525,checked
+429,Boris Becker,"Tennis, men",-0.47,1.18,1.081,1.0,1.091,8.19,False,281,437,543,checked
+430,Fernando Alonso,Formula 1,-0.5,1.086,0.938,1.0,1.157,11.11,False,304,432,542,checked
 431,Israel Adesanya,"MMA, men",-0.53,0.847,0.991,1.0,0.855,2.9,False,361,433,541,checked
-432,Allyson Felix,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,214,439,533,checked
-433,Vivian Cheruiyot,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,212,437,534,checked
-434,Liu Hong,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,213,438,535,checked
+432,Allyson Felix,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,214,439,534,checked
+433,Vivian Cheruiyot,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,212,437,535,checked
+434,Liu Hong,"Athletics, women",-0.55,1.414,1.106,1.0,1.279,20.0,False,213,438,536,checked
 435,Niki Lauda,Formula 1,-0.58,1.086,0.938,1.0,1.157,11.11,False,326,435,544,checked
 436,Venus Williams,"Tennis, women",-0.6,1.233,1.081,1.0,1.14,10.27,False,317,436,539,checked
 437,Maria Sharapova,"Tennis, women",-0.61,1.233,1.081,1.0,1.14,10.27,False,327,437,540,checked

@@ -57,8 +57,8 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 # Team sports
 
 ## 1. Lionel Messi – Football
-- Distance to own field X 3.33 (rank range 1–2 in this list); next in field: Robert Lewandowski (2.19), lead 1.14. Lead over the rest X_rest 3.45.
-- Record: Football on the full data basis (2009-10 to 2024-25, top five leagues, RULES v1.31): 389 league goals and 196 assists in 14 seasons, 8 Ballon d'Or, 9 league titles; first of the football list, ahead of Lewandowski.
+- Distance to own field X 3.34 (rank range 1–2 in this list); next in field: Robert Lewandowski (2.22), lead 1.12. Lead over the rest X_rest 3.45.
+- Record: Football on the full data basis (2009-10 to 2024-25, top five leagues, RULES v1.31): 389 league goals (penalties not included) and 196 assists in 14 seasons, 8 Ballon d'Or, 9 league titles; first of the football list, ahead of Lewandowski.
 - Not measured: His seasons 2004–2009 are not counted (assists not recorded in the open data); national team, Champions League, cups and Inter Miami not counted; efficiency per game a gap (no appearances in the open source).
 
 ## 2. Bobby Orr – Ice hockey, defencemen
@@ -82,13 +82,13 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 - Not measured: Basketball counts NBA seasons to 2021/22 only (FiveThirtyEight RAPTOR, where the open data end); FIBA and Olympic play are not in the measure.
 
 ## 6. LeBron James – Basketball
-- Distance to own field X 2.25 (rank range 6–8 in this list); next in field: Michael Jordan (2.43), lead -0.18. Lead over the rest X_rest 1.9.
+- Distance to own field X 2.25 (rank range 7–8 in this list); next in field: Michael Jordan (2.43), lead -0.18. Lead over the rest X_rest 1.9.
 - Record: 
 - Not measured: 
 
 ## 7. Robert Lewandowski – Football
-- Distance to own field X 2.19 (rank range 7–9 in this list); next in field: Lionel Messi (3.33), lead -1.14. Lead over the rest X_rest 1.44.
-- Record: Football on the full data basis (2010-11 to 2024-25, Germany and Spain): 334 league goals and 72 assists in 15 seasons, 12 league titles; second of the football list behind Messi.
+- Distance to own field X 2.22 (rank range 6–9 in this list); next in field: Lionel Messi (3.34), lead -1.12. Lead over the rest X_rest 1.47.
+- Record: Football on the full data basis (2010-11 to 2024-25, Germany and Spain): 334 league goals (penalties not included) and 72 assists in 15 seasons, 12 league titles; second of the football list behind Messi.
 - Not measured: No Ballon d'Or (none awarded in 2020, his best season); national team and Champions League not counted.
 
 ## 8. Michael Schumacher – Formula 1
@@ -97,7 +97,7 @@ Two lists, never compared with each other (RULES v1.28): individual sports and t
 - Not measured: The car and the team decide much of a Formula 1 result; their share cannot be separated from the driver's (a named gap, RULES v1.27).
 
 ## 9. Patrick Roy – Ice hockey, goalkeepers
-- Distance to own field X 2.14 (rank range 6–10 in this list); next in field: Dominik Hasek (3.21), lead -1.07. Lead over the rest X_rest 1.77.
+- Distance to own field X 2.14 (rank range 7–10 in this list); next in field: Dominik Hasek (3.21), lead -1.07. Lead over the rest X_rest 1.77.
 - Record: NHL goalkeeper 1985–2002: 18 seasons, 4 Stanley Cups, 3 Vezina Trophies, best season 1988; second of the goalkeepers behind Dominik Hasek.
 - Not measured: Goalkeepers are measured by save percentage and goals against per game against the league, window 1982-83 to 2017-18 (RULES v1.34).
 
