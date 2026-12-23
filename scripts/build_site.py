@@ -443,7 +443,7 @@ th{position:sticky;top:0;background:var(--surf2);font-weight:600}td.num{text-ali
 /* card */
 .ov{position:fixed;inset:0;background:rgba(10,15,30,.6);backdrop-filter:blur(3px);display:flex;align-items:flex-start;justify-content:center;padding:5vh 12px;z-index:30;overflow:auto}
 .card{background:var(--surf);border:1px solid var(--line);border-radius:22px;max-width:640px;width:100%;padding:22px 22px 18px;position:relative;box-shadow:var(--shadow)}
-.card h2{font:800 44px/.95 var(--disp);margin:0 0 4px;color:var(--gold)}.card .sub{font-size:13.5px;color:var(--mute);margin:0 0 12px}
+.card h2{font:800 clamp(34px,9vw,44px)/1 var(--disp);margin:0 0 6px;padding-right:92px;color:var(--gold)}.card .sub{font-size:13.5px;color:var(--mute);margin:0 0 12px}
 .card .x{position:absolute;top:14px;right:14px}
 .kv{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:8px;margin:0 0 12px}
 .kv div{background:var(--surf2);border-radius:12px;padding:10px}.kv b{display:block;font:800 26px/1.05 var(--disp)}.kv span{font-size:12px;color:var(--mute)}

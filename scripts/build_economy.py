@@ -88,7 +88,7 @@ h2{font:800 clamp(30px,4.6vw,46px)/1 var(--disp);margin:0 0 8px;text-align:cente
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 6px}
 .facts div{background:var(--surf2);border-radius:14px;padding:12px 8px}.facts b{display:block;font:800 28px/1 var(--disp)}.facts span{font-size:13px;color:var(--mute)}
 .facts .g b{color:var(--gold)}.facts .t b{color:var(--you)}
-.spark{width:100%;height:120px;margin-top:10px}.spark svg{display:block;width:100%;height:100%}#book{padding-top:clamp(44px,6vw,64px)}
+.spark{width:100%;height:120px;margin-top:10px}.spark svg{overflow:visible;display:block;width:100%;height:100%}#book{padding-top:clamp(44px,6vw,64px)}
 .chart{width:100%;display:block;overflow:visible}.chart .ax{stroke:var(--line)}.chart .yr{fill:var(--mute);font:600 12px var(--mono)}
 .chart .ln{fill:none;stroke:var(--mute);stroke-width:1.6;opacity:.55}.chart .ln.c{stroke:var(--goldf);stroke-width:2.8;opacity:1}.chart .ln.u{stroke:var(--youf);stroke-width:2.8;opacity:1}
 .chart .nm{font:700 15px var(--disp);fill:var(--mute)}.chart .nm.c{fill:var(--goldf)}.chart .nm.u{fill:var(--youf)}.chart .x{fill:var(--bg);stroke:var(--goldf);stroke-width:2.5}
@@ -113,7 +113,7 @@ ol.book .stw{display:grid;gap:3px;font:600 13px var(--mono);text-align:right}
 ol.book li.me{background:color-mix(in srgb,var(--you) 10%,transparent);border-radius:10px}
 .how{max-width:760px;margin:0 auto}.how li{margin:0 0 10px}.src{font-size:14px;color:var(--mute)}
 footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}footer a{margin:0 8px}
-@media (max-width:480px){header .wrap{gap:6px;padding:0 10px}nav.area{margin-left:2px;gap:0}nav.area a{padding:7px 6px!important;font-size:12.5px!important}.tb{padding:7px 8px;font-size:12px}.brand svg{width:26px}}
+@media (max-width:480px){.hero .sub,.note{padding:0 12px}header .wrap{gap:6px;padding:0 10px}nav.area{margin-left:2px;gap:0}nav.area a{padding:7px 6px!important;font-size:12.5px!important}.tb{padding:7px 8px;font-size:12px}.brand svg{width:26px}}
 @media (max-width:640px){nav.area a{padding:7px 9px;font-size:13px}.brand span{display:none}.facts{grid-template-columns:1fr}
  .con{padding:18px 12px}ol.book li{grid-template-columns:1.5em minmax(0,1fr) 4.2em 4.2em;gap:8px}ol.book .ico{width:22px;height:22px}ol.book li.h,ol.book li.h .v{letter-spacing:0;font:600 11.5px var(--sans)}ol.book li.h{gap:6px}ol.book .sk,ol.book .pkv{display:none}ol.book li.h .sk,ol.book li.h .pkv{display:none}}
 @media (prefers-reduced-motion:no-preference){.range .rg{transition:opacity .3s}}
