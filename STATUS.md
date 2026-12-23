@@ -37,7 +37,7 @@ Old sport links on `/` (`#r=`, `#s=`, `#a=`, `#d=`) are sent on to `/sport/`.
 | Road cycling, men | Eddy Merckx | 3.06 | 2 |
 | Road cycling, women | Annemiek van Vleuten | 2.68 | 1 |
 | Darts, men | Phil Taylor | 3.89 | 1 |
-| Football | Lionel Messi | 3.00 | 1 |
+| Football | Lionel Messi | 3.01 | 1 |
 | Formula 1 | Michael Schumacher | 2.33 | 1 |
 | Golf, men | Jack Nicklaus | 3.10 | 1 |
 | Golf, women | Mickey Wright | 3.25 | 1 |

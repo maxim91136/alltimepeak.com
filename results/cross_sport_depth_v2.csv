@@ -20,9 +20,9 @@ rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,ra
 19,4,Pedro Martinez,"Baseball, pitchers",1.45,1.0,123000000,205000000,12,68,66
 20,5,Novak Djokovic,"Tennis, men",1.43,1.015,287000000,369000000,18,26,68
 21,6,Serena Williams,"Tennis, women",1.39,1.015,287000000,369000000,19,22,71
-22,5,Patrick Roy,"Ice hockey, goalkeepers",1.37,0.987,41000000,123000000,15,22,70
+22,5,Patrick Roy,"Ice hockey, goalkeepers",1.37,0.987,41000000,123000000,15,23,70
 23,6,Canelo Álvarez,Boxing,1.27,1.0,123000000,205000000,21,25,78
-24,5,Robert Lewandowski,Football,1.22,1.037,779000000,861000000,17,24,89
+24,5,Robert Lewandowski,Football,1.24,1.037,779000000,861000000,16,24,89
 25,6,Sarah Sjöström,"Swimming, women",1.14,1.034,697000000,779000000,20,145,93
 26,7,Steffi Graf,"Tennis, women",1.13,1.015,287000000,369000000,23,27,92
 27,6,Noora Räty,"Ice hockey, women",1.11,0.987,41000000,123000000,22,27,90
@@ -40,15 +40,15 @@ rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,ra
 39,9,Julio César Chávez,Boxing,0.6,1.0,123000000,205000000,35,40,133
 40,9,Aitana Bonmatí,"Football, women",0.57,1.037,779000000,861000000,37,49,135
 41,9,Larry Bird,Basketball,0.52,1.02,369000000,451000000,35,41,136
-42,9,Margaret Court,"Tennis, women",0.5,1.015,287000000,369000000,39,43,141
-43,9,Cristiano Ronaldo,Football,0.5,1.037,779000000,861000000,34,43,143
+42,9,Cristiano Ronaldo,Football,0.51,1.037,779000000,861000000,34,42,143
+43,9,Margaret Court,"Tennis, women",0.5,1.015,287000000,369000000,39,43,141
 44,10,Angela Ruggiero,"Ice hockey, women",0.49,0.987,41000000,123000000,41,46,139
 45,10,Sun Yang,"Swimming, men",0.47,1.034,697000000,779000000,43,141,146
 46,10,Hoyt Wilhelm,"Baseball, pitchers",0.44,1.0,123000000,205000000,44,168,149
 47,10,Rafael Nadal,"Tennis, men",0.34,1.015,287000000,369000000,41,47,157
 48,9,Patrick Mahomes,"American football, quarterbacks",0.33,1.0,123000000,205000000,32,48,158
 49,11,Johnny Unitas,"American football, quarterbacks",0.33,1.0,123000000,205000000,47,169,159
-50,10,Kylian Mbappé,Football,0.16,1.037,779000000,861000000,44,51,183
+50,10,Kylian Mbappé,Football,0.17,1.037,779000000,861000000,44,51,183
 51,10,Barry Bonds,"Baseball, batters",0.12,1.0,123000000,205000000,45,53,185
 52,11,Caeleb Dressel,"Swimming, men",0.09,1.034,697000000,779000000,52,143,189
 53,11,Katinka Hosszú,"Swimming, women",0.05,1.034,697000000,779000000,53,148,194
@@ -67,52 +67,52 @@ rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,ra
 66,11,Xan de Waard,"Field hockey, women",-0.05,0.987,41000000,123000000,57,99,219
 67,11,Joe Montana,"American football, quarterbacks",-0.05,1.0,123000000,205000000,54,170,220
 68,12,Everton Weekes,"Cricket, Test batting",-0.06,1.009,205000000,287000000,68,161,221
-69,11,Tim Thomas,"Ice hockey, goalkeepers",-0.06,0.987,41000000,123000000,58,74,224
+69,11,Tim Thomas,"Ice hockey, goalkeepers",-0.06,0.987,41000000,123000000,58,73,224
 70,9,Ed Walsh,"Baseball, pitchers",-0.08,1.0,123000000,205000000,36,126,226
-71,12,Ryan Lochte,"Swimming, men",-0.09,1.034,697000000,779000000,69,161,228
+71,12,Ryan Lochte,"Swimming, men",-0.09,1.034,697000000,779000000,68,161,228
 72,11,Caroline Harvey,"Ice hockey, women",-0.12,0.987,41000000,123000000,57,74,232
 73,11,Hilary Knight,"Ice hockey, women",-0.12,0.987,41000000,123000000,58,75,233
 74,11,Lou Gehrig,"Baseball, batters",-0.14,1.0,123000000,205000000,53,74,234
 75,11,Pierre Pilote,"Ice hockey, defencemen",-0.14,0.987,41000000,123000000,52,76,240
 76,12,Herbert Sutcliffe,"Cricket, Test batting",-0.17,1.009,205000000,287000000,76,160,246
 77,11,Ivan Lendl,"Tennis, men",-0.18,1.015,287000000,369000000,48,77,248
-78,11,Luis Suárez,Football,-0.22,1.037,779000000,861000000,54,80,252
-79,11,Drew Brees,"American football, quarterbacks",-0.22,1.0,123000000,205000000,51,80,253
-80,12,Aaron Peirsol,"Swimming, men",-0.28,1.034,697000000,779000000,80,140,256
-81,12,Léon Marchand,"Swimming, men",-0.28,1.034,697000000,779000000,71,90,257
-82,11,Stephen Curry,Basketball,-0.28,1.02,369000000,451000000,58,83,261
-83,12,Kareem Abdul-Jabbar,Basketball,-0.29,1.02,369000000,451000000,59,85,267
-84,12,Clyde Walcott,"Cricket, Test batting",-0.3,1.009,205000000,287000000,83,159,268
-85,12,Eddie Shore,"Ice hockey, defencemen",-0.3,0.987,41000000,123000000,63,85,273
-86,12,Jack Hobbs,"Cricket, Test batting",-0.3,1.009,205000000,287000000,62,111,270
+78,11,Drew Brees,"American football, quarterbacks",-0.22,1.0,123000000,205000000,51,79,252
+79,12,Aaron Peirsol,"Swimming, men",-0.28,1.034,697000000,779000000,79,140,255
+80,12,Léon Marchand,"Swimming, men",-0.28,1.034,697000000,779000000,71,90,256
+81,11,Stephen Curry,Basketball,-0.28,1.02,369000000,451000000,57,82,260
+82,11,Kareem Abdul-Jabbar,Basketball,-0.29,1.02,369000000,451000000,58,84,266
+83,12,Clyde Walcott,"Cricket, Test batting",-0.3,1.009,205000000,287000000,83,159,267
+84,12,Eddie Shore,"Ice hockey, defencemen",-0.3,0.987,41000000,123000000,62,84,273
+85,12,Jack Hobbs,"Cricket, Test batting",-0.3,1.009,205000000,287000000,62,111,270
+86,12,Luis Suárez,Football,-0.31,1.037,779000000,861000000,62,87,268
 87,12,Kaylee McKeown,"Swimming, women",-0.31,1.034,697000000,779000000,66,90,269
 88,12,Ken Barrington,"Cricket, Test batting",-0.33,1.009,205000000,287000000,70,120,278
-89,12,Ed Belfour,"Ice hockey, goalkeepers",-0.34,0.987,41000000,123000000,76,94,279
+89,12,Ed Belfour,"Ice hockey, goalkeepers",-0.34,0.987,41000000,123000000,75,94,279
 90,13,George Headley,"Cricket, Test batting",-0.35,1.009,205000000,287000000,90,162,280
-91,11,Justine Henin,"Tennis, women",-0.35,1.015,287000000,369000000,56,92,281
+91,11,Justine Henin,"Tennis, women",-0.35,1.015,287000000,369000000,55,92,281
 92,12,Tuukka Rask,"Ice hockey, goalkeepers",-0.36,0.987,41000000,123000000,79,100,284
 93,13,Graeme Pollock,"Cricket, Test batting",-0.37,1.009,205000000,287000000,93,163,282
 94,12,Rogers Hornsby,"Baseball, batters",-0.38,1.0,123000000,205000000,73,94,285
-95,12,Naoya Inoue,Boxing,-0.38,1.0,123000000,205000000,63,95,286
+95,12,Naoya Inoue,Boxing,-0.38,1.0,123000000,205000000,62,95,286
 96,12,Alexia Putellas,"Football, women",-0.45,1.037,779000000,861000000,83,125,295
 97,12,Mia Hamm,"Football, women",-0.45,1.037,779000000,861000000,84,126,296
-98,12,Homare Sawa,"Football, women",-0.45,1.037,779000000,861000000,85,127,297
+98,13,Homare Sawa,"Football, women",-0.45,1.037,779000000,861000000,85,127,297
 99,13,Megan Rapinoe,"Football, women",-0.45,1.037,779000000,861000000,86,128,298
 100,12,Inge de Bruijn,"Swimming, women",-0.49,1.034,697000000,779000000,64,117,308
 101,12,Garfield Sobers,"Cricket, Test batting",-0.49,1.009,205000000,287000000,78,132,311
-102,12,Carey Price,"Ice hockey, goalkeepers",-0.49,0.987,41000000,123000000,84,114,317
-103,11,Jimmy Connors,"Tennis, men",-0.49,1.015,287000000,369000000,53,103,312
-104,12,Harry Kane,Football,-0.5,1.037,779000000,861000000,75,112,310
+102,12,Harry Kane,Football,-0.49,1.037,779000000,861000000,75,111,309
+103,12,Carey Price,"Ice hockey, goalkeepers",-0.49,0.987,41000000,123000000,84,114,317
+104,11,Jimmy Connors,"Tennis, men",-0.49,1.015,287000000,369000000,53,104,312
 105,13,Martin Brodeur,"Ice hockey, goalkeepers",-0.52,0.987,41000000,123000000,91,118,329
 106,11,Mordecai Brown,"Baseball, pitchers",-0.52,1.0,123000000,205000000,49,138,327
-107,12,Mo Salah,Football,-0.53,1.037,779000000,861000000,77,113,323
+107,12,Mo Salah,Football,-0.53,1.037,779000000,861000000,77,113,318
 108,13,Cecilia Rognoni,"Field hockey, women",-0.54,0.987,41000000,123000000,94,158,337
 109,13,Delfina Merino,"Field hockey, women",-0.54,0.987,41000000,123000000,95,159,338
 110,13,Ellen Hoog,"Field hockey, women",-0.54,0.987,41000000,123000000,96,160,339
 111,13,Felice Albers,"Field hockey, women",-0.54,0.987,41000000,123000000,97,161,340
 112,13,Gurjit Kaur,"Field hockey, women",-0.54,0.987,41000000,123000000,98,162,341
 113,12,Zlatan Ibrahimović,Football,-0.55,1.037,779000000,861000000,78,116,330
-114,13,John Vanbiesbrouck,"Ice hockey, goalkeepers",-0.55,0.987,41000000,123000000,103,123,349
+114,13,John Vanbiesbrouck,"Ice hockey, goalkeepers",-0.55,0.987,41000000,123000000,104,123,349
 115,13,Dan Brouthers,"Baseball, batters",-0.58,1.0,123000000,205000000,88,115,353
 116,13,Shoeless Joe Jackson,"Baseball, batters",-0.59,1.0,123000000,205000000,91,166,355
 117,12,Iga Swiatek,"Tennis, women",-0.62,1.015,287000000,369000000,72,121,358
@@ -122,29 +122,29 @@ rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,ra
 121,12,Alexander Popov,"Swimming, men",-0.65,1.034,697000000,779000000,70,140,375
 122,13,Ian Thorpe,"Swimming, men",-0.65,1.034,697000000,779000000,111,142,376
 123,13,Denis Potvin,"Ice hockey, defencemen",-0.65,0.987,41000000,123000000,87,124,383
-124,14,Federica Pellegrini,"Swimming, women",-0.67,1.034,697000000,779000000,124,170,379
+124,13,Federica Pellegrini,"Swimming, women",-0.67,1.034,697000000,779000000,124,170,379
 125,12,Yana Klochkova,"Swimming, women",-0.67,1.034,697000000,779000000,65,146,380
-126,14,Tom Barrasso,"Ice hockey, goalkeepers",-0.7,0.987,41000000,123000000,120,146,394
+126,13,Tom Barrasso,"Ice hockey, goalkeepers",-0.7,0.987,41000000,123000000,120,146,394
 127,13,Ty Cobb,"Baseball, batters",-0.71,1.0,123000000,205000000,102,132,395
 128,13,Mickey Mantle,"Baseball, batters",-0.71,1.0,123000000,205000000,103,133,396
 129,13,Aerin Frankel,"Ice hockey, women",-0.74,0.987,41000000,123000000,115,134,412
 130,13,Hayley Wickenheiser,"Ice hockey, women",-0.74,0.987,41000000,123000000,116,135,413
 131,13,Jayna Hefford,"Ice hockey, women",-0.74,0.987,41000000,123000000,117,136,414
 132,13,Kim St-Pierre,"Ice hockey, women",-0.74,0.987,41000000,123000000,118,137,415
-133,14,Marie-Philip Poulin,"Ice hockey, women",-0.74,0.987,41000000,123000000,119,138,416
+133,13,Marie-Philip Poulin,"Ice hockey, women",-0.74,0.987,41000000,123000000,119,138,416
 134,11,Lefty Grove,"Baseball, pitchers",-0.75,1.0,123000000,205000000,55,148,402
-135,14,Roberto Luongo,"Ice hockey, goalkeepers",-0.75,0.987,41000000,123000000,127,149,417
+135,13,Roberto Luongo,"Ice hockey, goalkeepers",-0.75,0.987,41000000,123000000,127,149,417
 136,13,Raymond Bourque,"Ice hockey, defencemen",-0.78,0.987,41000000,123000000,97,136,430
 137,13,James Harden,Basketball,-0.78,1.02,369000000,451000000,93,143,418
-138,14,Florian Kunz,"Field hockey, men",-0.78,0.987,41000000,123000000,130,163,432
-139,14,Hardik Singh,"Field hockey, men",-0.78,0.987,41000000,123000000,131,164,433
-140,14,Jay Stacy,"Field hockey, men",-0.78,0.987,41000000,123000000,132,165,434
-141,14,John-John Dohmen,"Field hockey, men",-0.78,0.987,41000000,123000000,133,166,435
-142,14,Manpreet Singh,"Field hockey, men",-0.78,0.987,41000000,123000000,134,167,436
+138,14,Florian Kunz,"Field hockey, men",-0.78,0.987,41000000,123000000,130,164,432
+139,14,Hardik Singh,"Field hockey, men",-0.78,0.987,41000000,123000000,131,165,433
+140,14,Jay Stacy,"Field hockey, men",-0.78,0.987,41000000,123000000,132,166,434
+141,14,John-John Dohmen,"Field hockey, men",-0.78,0.987,41000000,123000000,133,167,435
+142,14,Manpreet Singh,"Field hockey, men",-0.78,0.987,41000000,123000000,134,168,436
 143,13,Rich Gossage,"Baseball, pitchers",-0.79,1.0,123000000,205000000,101,169,431
 144,13,Adam Peaty,"Swimming, men",-0.84,1.034,697000000,779000000,112,162,449
 145,13,Jimmie Foxx,"Baseball, batters",-0.85,1.0,123000000,205000000,116,145,461
-146,15,Kornelia Ender,"Swimming, women",-0.85,1.034,697000000,779000000,141,161,453
+146,14,Kornelia Ender,"Swimming, women",-0.85,1.034,697000000,779000000,141,161,453
 147,9,Krisztina Egerszegi,"Swimming, women",-0.85,1.034,697000000,779000000,33,162,454
 148,13,John Stockton,Basketball,-0.86,1.02,369000000,451000000,101,148,455
 149,12,John McEnroe,"Tennis, men",-0.92,1.015,287000000,369000000,74,151,475
@@ -152,19 +152,19 @@ rank,tier,player,field,X_depth,weight,pool_low,pool_high,rank_best,rank_worst,ra
 151,13,Bernard Hopkins,Boxing,-0.93,1.0,123000000,205000000,100,151,483
 152,13,Monica Seles,"Tennis, women",-0.98,1.015,287000000,369000000,95,154,494
 153,13,Roy Jones Jr.,Boxing,-0.99,1.0,123000000,205000000,105,153,499
-154,13,Otto Graham,"American football, quarterbacks",-1.0,1.0,123000000,205000000,90,167,500
+154,13,Otto Graham,"American football, quarterbacks",-1.0,1.0,123000000,205000000,91,167,500
 155,13,Pernell Whitaker,Boxing,-1.05,1.0,123000000,205000000,113,155,508
 156,14,Sandy Koufax,"Baseball, pitchers",-1.05,1.0,123000000,205000000,129,170,510
-157,15,Abby Wambach,"Football, women",-1.06,1.037,779000000,861000000,154,169,502
-158,15,Lieke Martens,"Football, women",-1.06,1.037,779000000,861000000,155,170,503
-159,14,Édinson Cavani,Football,-1.08,1.037,779000000,861000000,132,160,504
-160,14,Julius Erving,Basketball,-1.11,1.02,369000000,451000000,127,162,514
-161,14,Ricardo López,Boxing,-1.15,1.0,123000000,205000000,123,162,522
-162,13,Fran Tarkenton,"American football, quarterbacks",-1.21,1.0,123000000,205000000,105,167,527
+157,14,Abby Wambach,"Football, women",-1.06,1.037,779000000,861000000,154,169,502
+158,14,Lieke Martens,"Football, women",-1.06,1.037,779000000,861000000,155,170,503
+159,14,Édinson Cavani,Football,-1.08,1.037,779000000,861000000,131,161,504
+160,13,Julius Erving,Basketball,-1.11,1.02,369000000,451000000,127,162,514
+161,13,Ricardo López,Boxing,-1.15,1.0,123000000,205000000,123,162,522
+162,13,Fran Tarkenton,"American football, quarterbacks",-1.21,1.0,123000000,205000000,105,167,528
 163,14,Tim Duncan,Basketball,-1.23,1.02,369000000,451000000,133,164,526
-164,12,Roger Clemens,"Baseball, pitchers",-1.24,1.0,123000000,205000000,82,164,532
-165,13,Rod Laver,"Tennis, men",-1.24,1.015,287000000,369000000,94,165,530
-166,15,Karim Benzema,Football,-1.3,1.037,779000000,861000000,156,168,536
+164,12,Roger Clemens,"Baseball, pitchers",-1.24,1.0,123000000,205000000,82,164,533
+165,13,Rod Laver,"Tennis, men",-1.24,1.015,287000000,369000000,94,165,531
+166,14,Karim Benzema,Football,-1.25,1.037,779000000,861000000,150,168,527
 167,13,Roger Staubach,"American football, quarterbacks",-1.3,1.0,123000000,205000000,111,167,538
 168,14,Venus Williams,"Tennis, women",-1.39,1.015,287000000,369000000,129,168,539
 169,14,Maria Sharapova,"Tennis, women",-1.4,1.015,287000000,369000000,130,169,540

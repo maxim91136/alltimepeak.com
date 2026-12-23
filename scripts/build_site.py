@@ -256,7 +256,7 @@ def main():
     page = (TEMPLATE.replace("__FONTS__", "".join(fonts)).replace("__CARDS__", show_names(json.dumps(C, ensure_ascii=False)).replace("</", "<\\/")).replace("__LOGO__", logo)
             .replace("__DATA__", show_names(json.dumps(data, ensure_ascii=False)).replace("</", "<\\/"))
             .replace("__COLS_DE__", json.dumps(old.COLS_DE, ensure_ascii=False))
-            .replace("__FELD__", json.dumps(field_labels.GENERAL, ensure_ascii=False)).replace("__FELD_SPORT__", json.dumps(field_labels.SPORT, ensure_ascii=False))
+            .replace("__FELD__", json.dumps(field_labels.GENERAL, ensure_ascii=False)).replace("__FELD_SPORT__", json.dumps(field_labels.SPORT, ensure_ascii=False)).replace("__FELD_NOTE__", json.dumps(field_labels.NOTES, ensure_ascii=False))
             .replace("__MODEL__", json.dumps(MODEL, ensure_ascii=False)).replace("__NOK__", str(n_ok)).replace("__NSP__", str(n_sp)))
     os.makedirs("site", exist_ok=True)
     # CSP script-src 'self' (lab rule): no inline script; data and code as own files, versioned by content
@@ -616,7 +616,7 @@ function sportHTML(s){const t=T[lang],cur=s.fields.find(e=>e.f===SEL[s.g])||s.fi
 function panelHTML(){const t=T[lang];return `<div class="wrap"><button class="tb pclose" data-pclose="1">${t.card.close}</button><h2>${fill(t.allF,{n:FIELDS().length})}</h2><div class="pgrid">${FIELDS().map(([x,e])=>`<button class="pf${e.st==='ok'?'':' off'}" data-go="${esc(x.g)}" data-gf="${esc(e.f)}"><b>${esc(flab(x,e))}</b><span>${e.st==='ok'?esc(e.top[0][0]):t.gap}</span></button>`).join('')}</div></div>`}
 // ---------- cards and duels (same field only)
 function varX(e,p){return (e.v||[]).map(V=>{const a=[];for(const n of [10,20])for(const c of [2,3,4]){const o=fx(V.d,n,c);if(p in o)a.push(o[p])}return a.length?a.reduce((x,y)=>x+y,0)/a.length:null})}
-const ATP_FELD=__FELD__,ATP_FELD_SPORT=__FELD_SPORT__;
+const ATP_FELD=__FELD__,ATP_FELD_SPORT=__FELD_SPORT__,ATP_NOTE=__FELD_NOTE__;
 // name of a data column; the sport goes first, because short keys mean different things (b: BDO in darts, British Open in squash)
 function atpFeld(k,s,de){const own=(ATP_FELD_SPORT[s]||{})[k],f=own||(k.length<2&&!/[A-Z]/.test(k)?null:ATP_FELD[k]);
  if(own)return own[de?0:1];if(de)return COLS_DE[k]||(f&&f[0])||k;if(f)return f[1];
@@ -628,7 +628,7 @@ function cardHTML(p,q){const C=CARDS[p],t=T[lang],ct=t.card,e=fieldOf(C.f),de=L(
   duel=`<div class="duel">${row('',p,q,false)}${row(ct.lead,C.x,D.x,true)}${row(ct.rank,String(C.rk),String(D.rk),false)}${e.v.map((V,i)=>row(V.t[L()],xa[i],xb[i],true)).join('')}${row(ct.years,C.yr||'–',D.yr||'–',false)}</div>`}
  return `<div class="card" role="dialog" aria-modal="true" aria-label="${esc(p)}"><button class="tb x" data-close="1">${ct.close}</button>
  <h2>${esc(p)}</h2><p class="sub">${esc(de?DATA.find(x=>x.g===C.s).gd:C.s)} · ${esc(C.fl[de]||(de?'Gesamt':'Overall'))}${C.yr?' · '+esc(C.yr):''}</p>
- <div class="kv"><div><b>${C.rk}</b><span>${ct.rank}</span></div><div><b>${num(C.x.toFixed(2))}</b><span>${ct.lead} (${ct.inf})</span></div>${fa}</div>${C.ns&&fa?`<p class="rv">${fill(ct.ns,{n:C.ns})}</p>`:''}
+ <div class="kv"><div><b>${C.rk}</b><span>${ct.rank}</span></div><div><b>${num(C.x.toFixed(2))}</b><span>${ct.lead} (${ct.inf})</span></div>${fa}</div>${C.ns&&fa?`<p class="rv">${ATP_NOTE[C.f]?C.ns+(de?' gewertete Saisons. ':' rated seasons. ')+esc(ATP_NOTE[C.f][de?0:1]):fill(ct.ns,{n:C.ns})}</p>`:''}
  ${C.r[de]?`<h4>${ct.rec}</h4><p>${esc(C.r[de])}</p>`:''}${C.m[de]?`<h4>${ct.nm}</h4><p>${esc(C.m[de])}</p>`:''}${C.rv&&C.rv.length?`<p class="rv">${ct.rv} ${C.rv.join(', ')}</p>`:''}
  ${C.ls.length?`<h4>${ct.lists}</h4><ul>${C.ls.map(([tt,r])=>`<li>${esc(tt[de])}: ${lang==='de'?'Platz':'place'} ${esc(r)}</li>`).join('')}</ul>`:''}
  <h4>${ct.duel}</h4><p><select id="dsel" data-p="${esc(p)}"><option value="">${ct.pick}</option>${opts}</select></p>${duel}</div>`}

@@ -8,11 +8,11 @@
   <link rel="alternate" type="text/html" href="https://alltimepeak.com/"/>
   <author><name>Steve Dreier</name></author>
   <entry>
-    <title>Korrigiert: Meistertitel und Skisiege</title>
+    <title>Korrigiert: Fußball und Ski</title>
     <id>tag:alltimepeak.com,2026-12-23:korrektur</id>
     <link rel="alternate" type="text/html" href="https://alltimepeak.com/sport/"/>
     <updated>2026-12-23T00:00:00Z</updated>
-    <summary>Zwei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United etwa wurden verwechselt), im Ski alpin auch die Nations-Cup-Rennen. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel im Zeitraum, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83).</summary>
+    <summary>Drei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United wurden verwechselt), und einige Spieler mit gleichem Nachnamen liefen als einer, etwa Mario und Maxi Gómez. Im Ski alpin zählten Nations-Cup-Rennen mit. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel seit 2009/10, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83, v1.84).</summary>
   </entry>
   <entry>
     <title>Neu: die App</title>

@@ -42,9 +42,9 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
     ("2026-12-23", "korrektur",
-     "Korrigiert: Meistertitel und Skisiege", "Corrected: league titles and ski wins",
-     "Zwei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United etwa wurden verwechselt), im Ski alpin auch die Nations-Cup-Rennen. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel im Zeitraum, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83).",
-     "Two counting errors are fixed. In football, titles of the wrong club were counted (Manchester City and United were mixed up, for example), in alpine skiing the Nations Cup races as well. Examples: Cristiano Ronaldo 4 instead of 6 league titles in the period, Ingemar Stenmark 86 instead of 89 wins. No first place changes (RULES v1.83).", "/sport/"),
+     "Korrigiert: Fußball und Ski", "Corrected: football and skiing",
+     "Drei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United wurden verwechselt), und einige Spieler mit gleichem Nachnamen liefen als einer, etwa Mario und Maxi Gómez. Im Ski alpin zählten Nations-Cup-Rennen mit. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel seit 2009/10, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83, v1.84).",
+     "Three counting errors are fixed. In football, titles of the wrong club were counted (Manchester City and United were mixed up), and some players with the same surname ran as one, Mario and Maxi Gómez for example. In alpine skiing the Nations Cup races were counted as well. Examples: Cristiano Ronaldo 4 instead of 6 league titles since 2009–10, Ingemar Stenmark 86 instead of 89 wins. No first place changes (RULES v1.83, v1.84).", "/sport/"),
     ("2026-12-19", "app",
      "Neu: die App", "New: the app",
      "AllTimePeak gibt es jetzt für iPhone, iPad und Mac: alle Bereiche offline, dazu Duell und Zeitreise. Kostenlos, ohne Konto und ohne Tracking.",

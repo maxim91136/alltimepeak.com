@@ -173,12 +173,12 @@ def main():
                 alias[k] = c[0]
     print("name links learnt:", len(alias), sorted(alias.items())[:10])
     key2 = lambda n_: alias.get(key(n_), key(n_))
-    # --- seasons: goals file to 2023-24, Wikipedia tables from 2024-25
+    # --- seasons: goals file to 2023-24, Wikipedia tables from 2024-25 and where the goals file has no season
     vals, _team, lg_of = {}, {}, {}
     for (lg, s), d in goals.items():
         vals[(lg, s)] = d
     for (lg, s), (c, rows) in run3.items():
-        if s > LAST_FULL and rows:
+        if (s > LAST_FULL or (lg, s) not in goals) and rows:   # also La Liga 2016-17, which the goals file does not have (v1.84)
             vals[(lg, s)] = {key2(n_): g for n_, _, g in rows}
             champ[(lg, s)] = c
             for n_, cl, _ in rows:
