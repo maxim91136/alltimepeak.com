@@ -130,7 +130,7 @@ def main():
         for y in ys:
             lg = lg1[(p, y)]
             c, ch = club.get((lg, y, p), ""), champ.get((lg, y))
-            if ch and (lg, y) not in f5.NO_CHAMP and c and (f5.key(ch)[:6] in f5.key(c) or f5.key(c)[:6] in f5.key(ch)):
+            if ch and (lg, y) not in f5.NO_CHAMP and c and f5.same_club(ch, c):
                 lt += 1
         tit[p] = (b + 0.5 * lt, len(ys))
         extra[p] = {"leagues": ",".join(sorted({lg1[(p, y)] for y in ys})),

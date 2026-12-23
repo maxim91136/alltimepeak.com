@@ -26,8 +26,14 @@ def untie(lst, pv, n):
     return lst
 
 
+# Wikidata labels that read like a catalogue entry, shown the way readers know the work (display only)
+NAMES = {"Die Chroniken von Narnia-Heptalogie": "Die Chroniken von Narnia", "Pokémon-Franchise": "Pokémon", "Mario-Franchise": "Mario"}
+
+
 def data():
     rows = list(csv.DictReader(open("results/books_b1.csv", encoding="utf-8")))
+    for r in rows:
+        r["title_de"] = NAMES.get(r["title_de"], r["title_de"])
     ser = {r["id"]: r for r in rows if r["list"] == "series"}
     one = lambda r: [r["id"], r["title_de"], r["title_en"], int(r["year"]) if r["year"] else None, int(r["wikipedias"]),
                      r["author_de"], r["author_en"], int(r["volumes"]) if r["volumes"] else 0,
@@ -159,7 +165,7 @@ const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summar
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
 const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
- document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☀':'☾';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=t.bk;$('aGm').textContent=lang==='de'?'Videospiele':'Video games';$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum':'/en/legal';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz':'/en/privacy';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div></section>
  <section class="wrap" id="heute"><h2>${t.tH}</h2><p class="lead">${t.tL}</p><div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=Q.top[k];return lst(l,i,10,`${t.aLead}: <b>${xr(l[0][4],l[1][4])}</b>`)}).join('')}</div></section>

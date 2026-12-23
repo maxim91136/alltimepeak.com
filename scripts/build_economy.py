@@ -88,7 +88,7 @@ h2{font:800 clamp(30px,4.6vw,46px)/1 var(--disp);margin:0 0 8px;text-align:cente
 .facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:22px 0 6px}
 .facts div{background:var(--surf2);border-radius:14px;padding:12px 8px}.facts b{display:block;font:800 28px/1 var(--disp)}.facts span{font-size:13px;color:var(--mute)}
 .facts .g b{color:var(--gold)}.facts .t b{color:var(--you)}
-.spark{width:100%;height:120px;margin-top:10px}
+.spark{width:100%;height:120px;margin-top:10px}.spark svg{display:block;width:100%;height:100%}#book{padding-top:clamp(44px,6vw,64px)}
 .chart{width:100%;display:block;overflow:visible}.chart .ax{stroke:var(--line)}.chart .yr{fill:var(--mute);font:600 12px var(--mono)}
 .chart .ln{fill:none;stroke:var(--mute);stroke-width:1.6;opacity:.55}.chart .ln.c{stroke:var(--goldf);stroke-width:2.8;opacity:1}.chart .ln.u{stroke:var(--youf);stroke-width:2.8;opacity:1}
 .chart .nm{font:700 15px var(--disp);fill:var(--mute)}.chart .nm.c{fill:var(--goldf)}.chart .nm.u{fill:var(--youf)}.chart .x{fill:var(--bg);stroke:var(--goldf);stroke-width:2.5}
@@ -102,7 +102,7 @@ h2{font:800 clamp(30px,4.6vw,46px)/1 var(--disp);margin:0 0 8px;text-align:cente
 .ctl{display:grid;gap:8px;margin:0 0 16px}.ctl label{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;font-weight:600}
 .ctl input{width:100%;accent-color:var(--you)}.ctl output{font-family:var(--mono);min-width:7.5em;text-align:right}
 .ctl p{margin:0;color:var(--mute);font-size:14px}
-.sorts{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:4px 0 14px}.sorts button{border:1px solid var(--line);background:var(--surf2);border-radius:999px;padding:7px 12px;font:600 13px var(--sans)}.sorts button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.ctl output{font-family:var(--sans);font-weight:600;color:var(--ink);text-align:left}.sorts{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin:4px 0 14px}.sorts button{border:1px solid var(--line);background:var(--surf2);border-radius:999px;padding:7px 12px;font:600 13px var(--sans)}.sorts button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
 ol.book{list-style:none;margin:0;padding:0}
 ol.book li{display:grid;grid-template-columns:2em minmax(0,1.3fr) minmax(0,1.6fr) 5.4em 5.4em 5.6em;gap:10px;align-items:center;padding:9px 4px;border-top:1px solid var(--line)}
 ol.book li.h{white-space:nowrap;border-top:0;font:600 12px var(--sans);color:var(--mute);letter-spacing:.04em}
@@ -115,7 +115,7 @@ ol.book li.me{background:color-mix(in srgb,var(--you) 10%,transparent);border-ra
 footer{padding:40px 0 60px;color:var(--mute);font-size:14px;text-align:center}footer a{margin:0 8px}
 @media (max-width:480px){header .wrap{gap:6px;padding:0 10px}nav.area{margin-left:2px;gap:0}nav.area a{padding:7px 6px!important;font-size:12.5px!important}.tb{padding:7px 8px;font-size:12px}.brand svg{width:26px}}
 @media (max-width:640px){nav.area a{padding:7px 9px;font-size:13px}.brand span{display:none}.facts{grid-template-columns:1fr}
- ol.book li{grid-template-columns:1.6em minmax(0,1fr) 4.6em 4.8em}ol.book .sk,ol.book .pkv{display:none}ol.book li.h .sk,ol.book li.h .pkv{display:none}}
+ .con{padding:18px 12px}ol.book li{grid-template-columns:1.5em minmax(0,1fr) 4.2em 4.2em;gap:8px}ol.book .ico{width:22px;height:22px}ol.book li.h,ol.book li.h .v{letter-spacing:0;font:600 11.5px var(--sans)}ol.book li.h{gap:6px}ol.book .sk,ol.book .pkv{display:none}ol.book li.h .sk,ol.book li.h .pkv{display:none}}
 @media (prefers-reduced-motion:no-preference){.range .rg{transition:opacity .3s}}
 """
 
@@ -196,8 +196,9 @@ function range(){idx();const W=Math.min(1040,innerWidth-24),H=Math.round(Math.ma
  return `<svg class="range" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T[lang].rangeA)}">${g}</svg>`}
 function spark(s,w,h,big){const ys=s.S.map(r=>r[0]),vs=s.S.map(r=>r[1]),y0=view==='ppp'?1992:1962,mx=Math.max(...vs)*1.08,X=y=>3+(w-6)*(y-y0)/(2025-y0),Y=v=>h-3-(h-8)*v/mx;
  let d='';s.S.forEach(([y,v],i)=>{d+=(i?'L':'M')+X(y).toFixed(1)+' '+Y(v).toFixed(1)});
+ const dot=(x,y,c)=>`<path d="M${x} ${y}h0" stroke="var(--${c}f)" stroke-width="${big?11:7}" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;   // stays round when the picture is stretched
  const area=d+`L${X(ys[ys.length-1]).toFixed(1)} ${h}L${X(ys[0]).toFixed(1)} ${h}Z`;
- return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${area}" fill="var(--ridge)" opacity=".7"/><path d="${d}" fill="none" stroke="var(--mute)" stroke-width="${big?2:1.4}" vector-effect="non-scaling-stroke"/><circle cx="${X(s.py)}" cy="${Y(s.pv)}" r="${big?6:3.5}" fill="var(--goldf)"/><circle cx="${X(s.ty)}" cy="${Y(s.tv)}" r="${big?6:3.5}" fill="var(--youf)"/></svg>`}
+ return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${area}" fill="var(--ridge)" opacity=".7"/><path d="${d}" fill="none" stroke="var(--mute)" stroke-width="${big?2:1.4}" vector-effect="non-scaling-stroke"/>${dot(X(s.py),Y(s.pv),'gold')}${dot(X(s.ty),Y(s.tv),'you')}</svg>`}
 function focusHTML(){idx();const t=T[lang],c=(focus||home()),s=stat(c),P=(ECO.s[view][c]||[]).filter(r=>r[2]!=null),pc=P.length?P[P.length-1][2]:null;
  const opts=Object.keys(ECO.s[view]).sort((a,b)=>nm(a).localeCompare(nm(b),lang)).map(k=>`<option value="${k}"${k===c?' selected':''}>${esc(nm(k))}</option>`).join('');
  return `<div class="focus">${icoL(c,'fico',84)}<select id="fsel" autocomplete="off" aria-label="${esc(t.cC)}">${opts}</select>
@@ -234,7 +235,7 @@ function scatterHTML(){const t=T[lang],L=all().filter(s=>s.c in ECO.pop),W=Math.
  for(const s of [...L].sort((a,b)=>ECO.pop[b.c]-ECO.pop[a.c])){const P2=pc[s.c].filter(r=>r[0]>=s.py);if(!P2.length)continue;const pk=pc[s.c].find(r=>r[0]===s.py)||P2[0],now=P2[P2.length-1];
   if(P2.length>1)g+=`<path class="tr" d="${P2.map((r,i)=>(i?'L':'M')+X(r[1]).toFixed(1)+' '+Yv(r[2]).toFixed(1)).join('')}"/>`;
   const rr=Math.max(4,Math.sqrt(ECO.pop[s.c])*(W<600?.55:.8));g+=`<circle class="bp" cx="${X(pk[1])}" cy="${Yv(pk[2])}" r="3.5"/><circle class="bb" cx="${X(now[1])}" cy="${Yv(now[2])}" r="${rr.toFixed(1)}"><title>${esc(nm(s.c))}</title></circle>`;
-  if(lab.has(s.c)){const lx=X(now[1])+rr+4,ly=Yv(now[2])+4,w=nm(s.c).length*7;if(!used.some(u=>lx<u[0]+u[2]&&u[0]<lx+w&&Math.abs(u[1]-ly)<14)){used.push([lx,ly,w]);g+=`<text class="bl" x="${lx}" y="${ly}">${esc(nm(s.c))}</text>`}}}
+  if(lab.has(s.c)){const w=nm(s.c).length*7,right=X(now[1])+rr+4,lx=right+w>W-2?X(now[1])-rr-4-w:right,ly=Yv(now[2])+4;if(!used.some(u=>lx<u[0]+u[2]&&u[0]<lx+w&&Math.abs(u[1]-ly)<14)){used.push([lx,ly,w]);g+=`<text class="bl" x="${lx}" y="${ly}">${esc(nm(s.c))}</text>`}}}
  g+=`<text class="gt" x="${W-20}" y="${H-2}" text-anchor="end">${t.sX} →</text><text class="gt" x="${P+6}" y="22">↑ ${t.sY}</text>`;
  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.sH)}">${g}</svg>`}
 // gold landscape coin per country (Gemini, 10.12.2026), assets/country-icons -> site/img/land

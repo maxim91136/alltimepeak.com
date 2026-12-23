@@ -7,15 +7,15 @@ Boxing,1148,0.98,"English Wikipedia, CC BY-SA 4.0 (fight records, Elo of world c
 "Baseball, pitchers",761,1.0,"Baseball Databank, CC BY-SA 3.0",yes,yes,yes,yes,yes,yes,
 "Wrestling, men",39,0.949,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Wrestling, women",25,0.92,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
-"Alpine skiing, men",350,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
-"Alpine skiing, women",311,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Alpine skiing, men",347,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
+"Alpine skiing, women",309,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Cross-country skiing, men",175,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Cross-country skiing, women",126,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Biathlon, men",160,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Biathlon, women",146,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 "Road cycling, men",43,1.0,"English Wikipedia, CC BY-SA 4.0",yes,yes,yes,yes,yes,yes,
 Chess,33,0.818,"FIDE January ratings via Wikidata, CC0, from 2001 (model 1.4c)",yes,yes,yes,yes,yes,yes,
-Football,233,0.92,"schochastics/football-data, ODC-BY 1.0",yes,yes,yes,yes,yes,yes,
+Football,233,0.9,"schochastics/football-data, ODC-BY 1.0",yes,yes,yes,yes,yes,yes,
 Handball,35,0.914,"English Wikipedia, CC BY-SA 4.0",no,yes,yes,yes,yes,no,K1_results_not_votes
 "Football, women",15,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group
 "Field hockey, men",18,1.0,"English Wikipedia, CC BY-SA 4.0",no,no,yes,yes,yes,no,K1_results_not_votes; K2_full_reference_group

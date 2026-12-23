@@ -112,7 +112,7 @@ None.
 | Ice hockey, women | 1.06 | 0.74 | mostly ties |
 | Squash, men | 1.06 | 0.61 | mostly ties |
 | Alpine skiing, men | 1.07 | 0.04 |  |
-| Alpine skiing, women | 1.07 | 0.0 |  |
+| Alpine skiing, women | 1.07 | 0.04 |  |
 | Biathlon, men | 1.08 | 0.0 |  |
 | Golf, men | 1.08 | 0.61 | mostly ties |
 | Cross-country skiing, women | 1.13 | 0.0 |  |

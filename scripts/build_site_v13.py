@@ -110,11 +110,11 @@ LISTS = [  # (group, title, file, note)
     ("American football", "NFL quarterbacks 1950–2022", "nfl_qb_v3.csv", "FiveThirtyEight/nfelo quarterback VALUE per game. METRICS v2.33."),
     ("American football", "NFL quarterbacks 1999–2024 (EPA)", "nfl_qb_v2.csv", "METRICS v2.24."),
     ("Formula 1", "Drivers 1950–2026", "f1_v1_3.csv", "The car decides much of the result; flagged limit. Numbers checked against F1DB (v2.35)."),
-    ("Athletics", "Olympics and World Championships, individual golds", "championship_athletics_v1.csv", "Olympics 1896–2020, World Championships 1976–2025; relays not counted. METRICS v2.39."),
-    ("Athletics", "Olympic record, individual events 1896–2020", "olympic_athletics_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
-    ("Swimming", "Olympics and World Championships, individual golds", "championship_swimming_v1.csv", "Olympics 1896–2020, World Championships 1973–2025; relays not counted. METRICS v2.39."),
-    ("Swimming", "Olympic record, individual events 1896–2020", "olympic_swimming_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
-    ("Gymnastics", "Olympic record, individual events 1896–2020", "olympic_gymnastics_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
+    ("Athletics", "Olympics and World Championships, individual golds", "championship_athletics_v1.csv", "Olympics 1896–2024, World Championships 1976–2025; relays not counted. METRICS v2.39."),
+    ("Athletics", "Olympic record, individual events 1896–2024", "olympic_athletics_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
+    ("Swimming", "Olympics and World Championships, individual golds", "championship_swimming_v1.csv", "Olympics 1896–2024, World Championships 1973–2025; relays not counted. METRICS v2.39."),
+    ("Swimming", "Olympic record, individual events 1896–2024", "olympic_swimming_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
+    ("Gymnastics", "Olympic record, individual events 1896–2024", "olympic_gymnastics_v1.csv", "Individual medals, ordered like a medal table (golds first). A record list, no model ranges. METRICS v2.37."),
     ("Archive: joint lists", "Joint list (individual and team): weighted by pool, run 9", "cross_sport_pool_v1.csv", "Archive. Unfair comparison: individual sports are favoured, because their numbers belong to one person and there are more individual fields (22 against 8). RULES v1.28. X · size weight · breadth weight (RULES v1.22). Narrow fields (NFL, baseball, basketball, NHL) lose most. Main list since 2026-12-05 (Steve, RULES v1.23); the unweighted list follows."),
     ("Archive: joint lists", "Most dominant on record (run 7)", "cross_sport_v2.csv", "Who was furthest ahead of his own field, not who was the greatest. Only what was recorded is measured, from about 1896 on, with thin fields at the start; whoever dominated before or outside these records is missing, and so are sports not yet in All-Time Peak (cricket, baseball). Athletics and swimming with World Championship titles. X = distance to the ten best of the own field, in their spread; range over list variants and field sizes. RULES v1.8, METRICS v2.39."),
     ("Archive: joint lists", "List A in progress: level and length", "cross_sport_A_v1.csv", "Every field by level and length alike (RULES v1.20). In progress: 13 of 23 fields; athletics, swimming, gymnastics, wrestling, handball and cricket are not in yet, so Bradman, Phelps and Karelin are missing here."),
@@ -180,8 +180,8 @@ LIST_DE = {
     "not_measured_v1.csv": ("Was die Liste nicht misst", "Dominanz, die die Liste noch nicht fair messen kann: neben ihr gezeigt, nie in ihr, mit Quellen und Grund. RULES v1.18."),
     "cross_sport_rest_v1.csv": ("Vorsprung auf den Rest", "X_rest = Abstand zu den zehn besten anderen, in deren Streuung; ohne Deckel (X in der Hauptliste kann bei zehn im Feld nicht über 3,0 steigen). Neben der Liste gezeigt, nicht statt ihrer. RULES v1.15."),
     "cross_sport_v2.csv": ("Die Dominantesten in den Aufzeichnungen (Lauf 7)", "Wer am weitesten vor dem eigenen Feld lag, nicht wer der Größte war. Gemessen wird nur, was aufgezeichnet ist, ab etwa 1896, mit dünnen Feldern am Anfang; wer davor oder außerhalb dieser Aufzeichnungen dominiert hat, fehlt, ebenso Sportarten, die noch nicht in All-Time Peak sind (Cricket, Baseball). Fußball: bestes Maß je Saison (RULES v1.12). Leichtathletik und Schwimmen mit WM-Titeln. X = Abstand zu den zehn Besten des eigenen Feldes, in deren Streuung; Spanne über Listenvarianten und Feldgrößen. RULES v1.8, METRICS v2.39."),
-    "championship_athletics_v1.csv": ("Olympia und Weltmeisterschaften, Einzeltitel", "Olympia 1896–2020, WM 1976–2025; ohne Staffeln. METRICS v2.39."),
-    "championship_swimming_v1.csv": ("Olympia und Weltmeisterschaften, Einzeltitel", "Olympia 1896–2020, WM 1973–2025; ohne Staffeln. METRICS v2.39."),
+    "championship_athletics_v1.csv": ("Olympia und Weltmeisterschaften, Einzeltitel", "Olympia 1896–2024, WM 1976–2025; ohne Staffeln. METRICS v2.39."),
+    "championship_swimming_v1.csv": ("Olympia und Weltmeisterschaften, Einzeltitel", "Olympia 1896–2024, WM 1973–2025; ohne Staffeln. METRICS v2.39."),
     "ladder_v1.csv": ("Die Leiter: GOAT, Apex, Alpha, Hunter, Elite", "Eine Leiter (RULES v1.64): GOAT = Erster im DL-Peak-Index; Apex = seine drei Könige; Alpha = Top 10 im DL-Peak-Index; Hunter = Erster jeder Sportart; Elite = Plätze 1–3 jeder Sportart (nach Dominanz). Bis zu zwei Abzeichen: über alle Sportarten und in der eigenen Sportart (v1.64a)."),
     "legends_v1.csv": ("Legenden ohne faire Messung", "Nicht gerangt, sortiert nach Sportart und Name: ihre Karrieren liegen außerhalb der vollen Datenbasis ihres Felds (Fußball vor 2009/10, Basketball vor 1973/74, Torhüter vor 1982/83, Handball vor 2004, Frauenfußball vor 2001, Fraueneishockey vor 1999). Was die frei zugänglichen Daten belegen, und getrennt davon, was behauptet wird. Kein Was-wäre-wenn (RULES v1.31)."),
     "king_D_v1.csv": ("Die beiden Listenersten (nicht verglichen)", "Der Erste jeder Liste mit seinem Vorsprung darin; nicht gegeneinander gerangt (RULES v1.29)."),
@@ -242,9 +242,9 @@ LIST_DE = {
     "football_v6.csv": ("Tore und Vorlagen, Top-5-Ligen 2009–2025", "Jedes Ligator und jede Vorlage; 0,62 · Tore + 0,38 · Vorlagen je Ligasaison; S = Ligastärke. METRICS v2.40."),
     "football_creators_v1.csv": ("Vorbereiter: Vorlagen, Top-5-Ligen 2009–2025", "Wer Mitspieler einsetzt: Ligavorlagen gegen die zehn Besten jeder Ligasaison. METRICS v2.40."),
     "football_v5.csv": ("Jedes Ligator mit Ligastärke, 1963–2026", "Bundesliga ab 1963/64, andere Top-5-Ligen ab 1990/91; S aus Vereins-Elo über Ergebnisse bis 2025. METRICS v2.32. Eigene Liste, nicht Teil des Fußballfelds (gemischte Datenbasis, RULES v1.31)."),
-    "olympic_athletics_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2020", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
-    "olympic_swimming_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2020", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
-    "olympic_gymnastics_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2020", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
+    "olympic_athletics_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2024", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
+    "olympic_swimming_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2024", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
+    "olympic_gymnastics_v1.csv": ("Olympia-Bilanz, Einzelwettbewerbe 1896–2024", "Einzelmedaillen, geordnet wie ein Medaillenspiegel (zuerst Gold). Bilanz, keine Modell-Spannen. METRICS v2.37."),
     "nfl_qb_v2.csv": ("NFL-Quarterbacks 1999–2024 (EPA)", "METRICS v2.24."),
     "f1_v1_3.csv": ("Fahrer 1950–2026", "Das Auto entscheidet einen großen Teil des Ergebnisses; markierte Grenze. Zahlen gegen F1DB geprüft (v2.35)."),
 }
@@ -308,7 +308,8 @@ def athletes():
                 bx = next((q for q in rd("boxing_wiki_elo_main.csv") if q.get("boxer") == n), {})
                 yr = yr or bx.get("seasons", "")
                 facts = [x for x in (["title_bouts", f'{bx["title_bouts_won"]}/{bx["title_bouts"]}' if bx.get("title_bouts") else None], ["classes", str(len(bx["classes"].split(";"))) if bx.get("classes") else None]) if x[1]]
-            a.update({"fr": r.get("rank", ""), "yr": yr, "fa": facts})
+            n_s = r.get("seasons_in_window") or r.get("eligible_seasons") or r.get("listed_seasons") or ""   # honours count only in these seasons
+            a.update({"fr": r.get("rank", ""), "yr": yr, "fa": facts, "ns": int(n_s) if n_s else 0})
     # place in the field = order of the dominance lists inside the field, the same order Hunter and Elite come from (v1.64a)
     for f in ("cross_sport_pool_individual_v1.csv", "cross_sport_pool_team_v1.csv"):
         cnt = {}

@@ -80,7 +80,7 @@ def run(g, a, team, wg, wa, out, names, ls, champ, bdo):
         for y in ys:
             lg = lg_of[(p, y)]
             c, ch = team.get((lg, y, p), ""), champ.get((lg, y))
-            if ch and (lg, y) not in f5.NO_CHAMP and (f5.key(ch)[:6] in f5.key(c) or f5.key(c)[:6] in f5.key(ch)):
+            if ch and (lg, y) not in f5.NO_CHAMP and f5.same_club(ch, c):
                 lt += 1
         tit[p] = (b + 0.5 * lt, len(ys))
         extra[p] = {"leagues": ",".join(sorted({lg_of[(p, y)] for y in ys})),

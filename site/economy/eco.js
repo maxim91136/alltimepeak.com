@@ -76,8 +76,9 @@ function range(){idx();const W=Math.min(1040,innerWidth-24),H=Math.round(Math.ma
  return `<svg class="range" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(T[lang].rangeA)}">${g}</svg>`}
 function spark(s,w,h,big){const ys=s.S.map(r=>r[0]),vs=s.S.map(r=>r[1]),y0=view==='ppp'?1992:1962,mx=Math.max(...vs)*1.08,X=y=>3+(w-6)*(y-y0)/(2025-y0),Y=v=>h-3-(h-8)*v/mx;
  let d='';s.S.forEach(([y,v],i)=>{d+=(i?'L':'M')+X(y).toFixed(1)+' '+Y(v).toFixed(1)});
+ const dot=(x,y,c)=>`<path d="M${x} ${y}h0" stroke="var(--${c}f)" stroke-width="${big?11:7}" stroke-linecap="round" vector-effect="non-scaling-stroke"/>`;   // stays round when the picture is stretched
  const area=d+`L${X(ys[ys.length-1]).toFixed(1)} ${h}L${X(ys[0]).toFixed(1)} ${h}Z`;
- return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${area}" fill="var(--ridge)" opacity=".7"/><path d="${d}" fill="none" stroke="var(--mute)" stroke-width="${big?2:1.4}" vector-effect="non-scaling-stroke"/><circle cx="${X(s.py)}" cy="${Y(s.pv)}" r="${big?6:3.5}" fill="var(--goldf)"/><circle cx="${X(s.ty)}" cy="${Y(s.tv)}" r="${big?6:3.5}" fill="var(--youf)"/></svg>`}
+ return `<svg viewBox="0 0 ${w} ${h}" preserveAspectRatio="none" aria-hidden="true"><path d="${area}" fill="var(--ridge)" opacity=".7"/><path d="${d}" fill="none" stroke="var(--mute)" stroke-width="${big?2:1.4}" vector-effect="non-scaling-stroke"/>${dot(X(s.py),Y(s.pv),'gold')}${dot(X(s.ty),Y(s.tv),'you')}</svg>`}
 function focusHTML(){idx();const t=T[lang],c=(focus||home()),s=stat(c),P=(ECO.s[view][c]||[]).filter(r=>r[2]!=null),pc=P.length?P[P.length-1][2]:null;
  const opts=Object.keys(ECO.s[view]).sort((a,b)=>nm(a).localeCompare(nm(b),lang)).map(k=>`<option value="${k}"${k===c?' selected':''}>${esc(nm(k))}</option>`).join('');
  return `<div class="focus">${icoL(c,'fico',84)}<select id="fsel" autocomplete="off" aria-label="${esc(t.cC)}">${opts}</select>
@@ -114,7 +115,7 @@ function scatterHTML(){const t=T[lang],L=all().filter(s=>s.c in ECO.pop),W=Math.
  for(const s of [...L].sort((a,b)=>ECO.pop[b.c]-ECO.pop[a.c])){const P2=pc[s.c].filter(r=>r[0]>=s.py);if(!P2.length)continue;const pk=pc[s.c].find(r=>r[0]===s.py)||P2[0],now=P2[P2.length-1];
   if(P2.length>1)g+=`<path class="tr" d="${P2.map((r,i)=>(i?'L':'M')+X(r[1]).toFixed(1)+' '+Yv(r[2]).toFixed(1)).join('')}"/>`;
   const rr=Math.max(4,Math.sqrt(ECO.pop[s.c])*(W<600?.55:.8));g+=`<circle class="bp" cx="${X(pk[1])}" cy="${Yv(pk[2])}" r="3.5"/><circle class="bb" cx="${X(now[1])}" cy="${Yv(now[2])}" r="${rr.toFixed(1)}"><title>${esc(nm(s.c))}</title></circle>`;
-  if(lab.has(s.c)){const lx=X(now[1])+rr+4,ly=Yv(now[2])+4,w=nm(s.c).length*7;if(!used.some(u=>lx<u[0]+u[2]&&u[0]<lx+w&&Math.abs(u[1]-ly)<14)){used.push([lx,ly,w]);g+=`<text class="bl" x="${lx}" y="${ly}">${esc(nm(s.c))}</text>`}}}
+  if(lab.has(s.c)){const w=nm(s.c).length*7,right=X(now[1])+rr+4,lx=right+w>W-2?X(now[1])-rr-4-w:right,ly=Yv(now[2])+4;if(!used.some(u=>lx<u[0]+u[2]&&u[0]<lx+w&&Math.abs(u[1]-ly)<14)){used.push([lx,ly,w]);g+=`<text class="bl" x="${lx}" y="${ly}">${esc(nm(s.c))}</text>`}}}
  g+=`<text class="gt" x="${W-20}" y="${H-2}" text-anchor="end">${t.sX} →</text><text class="gt" x="${P+6}" y="22">↑ ${t.sY}</text>`;
  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.sH)}">${g}</svg>`}
 // gold landscape coin per country (Gemini, 10.12.2026), assets/country-icons -> site/img/land

@@ -2,7 +2,7 @@
 
 Per person and pillar: the share of contemporaries (same field, born within 50 years before or after) the person
 leaves behind, in percent; ties count half. Field score = 50 % breadth (mean of the two pillars, without the peak) + 50 % peak (biggest idea, H1.8). Windows under 30 persons:
-unranked. No all-time order: the result is the strongest of each birth century.
+unranked. No all-time order: the result is the strongest of each century (of the main work, H1.9).
 Output: results/hist_<field>_v1.csv (draft, not on the page).
 Usage: python3 scripts/hist_score.py [field ...]
 """

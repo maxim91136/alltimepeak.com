@@ -90,6 +90,12 @@ def winners_of(w):
     return [(p.strip(), "") for p in re.split(r"\s{2,}| / |\s&\s", w) if p.strip()]
 
 
+def counts_as_race(r):
+    """RULES v1.83: the season pages also list the Nations Cup finals (team events, not official World Cup wins) and the
+    colour legend of the medal table; neither is a World Cup race."""
+    return not r[5].startswith(("Nations Cup", "Gold / 1st place", "Silver / 2nd place", "Bronze / 3rd place"))
+
+
 def adjusted_all(ski, nordic):
     careers = {}
     for r in ski:
@@ -98,6 +104,7 @@ def adjusted_all(ski, nordic):
         sp, g = r[0].split("-")
         careers[(sp, g, nkey(r[1]))] = (r[1], r[2])
     rows = [l.rstrip("\n").split("\t") for l in open(RACES, encoding="utf-8") if not l.startswith("#")]
+    rows = [r for r in rows if counts_as_race(r)]
     for (sp, g), fn in ADJ_OUT.items():
         rr = [r for r in rows if r[0] == sp and r[1] == g]
         races, wins = {}, {}

@@ -3,10 +3,24 @@
   <title>AllTimePeak.com: Was ist neu</title>
   <subtitle>Änderungen an alltimepeak.com, ein Satz je Eintrag.</subtitle>
   <id>tag:alltimepeak.com,2026:neu</id>
-  <updated>2026-12-15T00:00:00Z</updated>
+  <updated>2026-12-23T00:00:00Z</updated>
   <link rel="self" type="application/atom+xml" href="https://alltimepeak.com/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://alltimepeak.com/"/>
   <author><name>Steve Dreier</name></author>
+  <entry>
+    <title>Korrigiert: Meistertitel und Skisiege</title>
+    <id>tag:alltimepeak.com,2026-12-23:korrektur</id>
+    <link rel="alternate" type="text/html" href="https://alltimepeak.com/sport/"/>
+    <updated>2026-12-23T00:00:00Z</updated>
+    <summary>Zwei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United etwa wurden verwechselt), im Ski alpin auch die Nations-Cup-Rennen. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel im Zeitraum, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83).</summary>
+  </entry>
+  <entry>
+    <title>Neu: die App</title>
+    <id>tag:alltimepeak.com,2026-12-19:app</id>
+    <link rel="alternate" type="text/html" href="https://alltimepeak.com/"/>
+    <updated>2026-12-19T00:00:00Z</updated>
+    <summary>AllTimePeak gibt es jetzt für iPhone, iPad und Mac: alle Bereiche offline, dazu Duell und Zeitreise. Kostenlos, ohne Konto und ohne Tracking.</summary>
+  </entry>
   <entry>
     <title>Neu: Duell und Zeitreise</title>
     <id>tag:alltimepeak.com,2026-12-15:spielen</id>

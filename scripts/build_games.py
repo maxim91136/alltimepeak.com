@@ -18,7 +18,7 @@ def data():
     d = json.load(open(RAW, encoding="utf-8"))
     # w = [id, title_de, title_en, year, wikipedias, -, -, games_in_series, franchise_flag, 0]
     g = lambda r: [r[0], r[2] or r[1], r[1], r[3], r[4], "", "", 0, 0, 0]
-    s = lambda r: [r[0], r[2] or r[1], r[1], r[3], r[4], "", "", r[5], r[6], 0]
+    s = lambda r: [r[0], bb.NAMES.get(r[2], r[2]) or r[1], r[1], r[3], r[4], "", "", r[5], r[6], 0]
     ep = {k: {"single": [g(r) for r in d["g"][k]], "series": [s(r) for r in d["s"][k]]} for k, _, _ in EPOCHS}
     pv = bb.views()
     for k in ep:
@@ -126,7 +126,7 @@ const dr=(id,h,x)=>`<details class="dr" id="${id}"${OPEN[id]?' open':''}><summar
 document.addEventListener('toggle',e=>{const d=e.target;if(d.classList&&d.classList.contains('dr'))OPEN[d.id]=d.open},true);
 const ul=a=>`<ul>${a.map(x=>`<li>${x}</li>`).join('')}</ul>`;
 function render(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dataset.theme=theme;document.title=t.ti;
- document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☾':'☀';
+ document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));$('th').textContent=theme==='dark'?'☀':'☾';
  $('aSport').textContent=t.sport;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=t.qq;$('aBk').textContent=t.bk;$('aGm').textContent=t.gm;$('fImp').textContent=t.imp;$('fImp').href=lang==='de'?'/impressum':'/en/legal';$('fDat').textContent=t.dat;$('fDat').href=lang==='de'?'/datenschutz':'/en/privacy';$('fSrc').textContent=t.src;
  $('m').innerHTML=`<section class="hero wrap"><div class="pic"><p class="kick">${t.kick}</p><h1>${t.h1}</h1><p class="sub">${t.sub}</p><div class="scene"></div></div></section>
  <section class="wrap" id="alle"><h2>${t.aH}</h2><p class="lead">${t.aL}</p><div class="two eq">${[['single',0],['series',1]].map(([k,i])=>{const l=Q.all[k];return lst(l,i,10,`${t.aLead}: <b>${xr(l[0][4],l[1][4])}</b>`)}).join('')}</div></section>

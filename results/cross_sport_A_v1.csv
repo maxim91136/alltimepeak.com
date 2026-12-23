@@ -1,19 +1,19 @@
 rank,player,field,X_A,X_level,X_length,level,length,rank_best,rank_worst
 1,Dominik Hasek,"Ice hockey, goalkeepers",2.21,2.27,2.16,3.18,9,1,161
 2,Paul Coffey,"Ice hockey, defencemen",1.96,1.48,2.44,3.36,14,2,172
-3,Michael Schumacher,Formula 1,1.93,1.77,2.09,2.67,11,1,121
-4,Ingemar Stenmark,"Alpine skiing, men",1.93,1.45,2.4,3.218,10,2,131
+3,Michael Schumacher,Formula 1,1.93,1.77,2.09,2.67,11,1,120
+4,Ingemar Stenmark,"Alpine skiing, men",1.92,1.44,2.4,3.208,10,2,130
 5,Magnus Carlsen,Chess,1.88,1.72,2.03,3.33,15,1,50
 6,Ole Einar Bjørndalen,"Biathlon, men",1.85,1.36,2.34,3.194,13,2,44
-7,LeBron James,Basketball,1.84,1.89,1.79,3.19,13,3,151
+7,LeBron James,Basketball,1.84,1.89,1.79,3.19,13,3,150
 8,Marit Bjørgen,"Cross-country skiing, women",1.81,1.45,2.17,3.135,11,6,46
-9,Mikaela Shiffrin,"Alpine skiing, women",1.76,1.56,1.96,3.186,11,4,110
+9,Mikaela Shiffrin,"Alpine skiing, women",1.8,1.56,2.04,3.186,11,4,109
 10,Magdalena Neuner,"Biathlon, women",1.68,1.35,2.0,2.435,6,10,24
-11,Wayne Gretzky,"Ice hockey, forwards",1.66,1.69,1.63,3.37,13,4,141
-12,Lionel Messi,Football,1.64,1.78,1.51,3.17,13,7,158
+11,Wayne Gretzky,"Ice hockey, forwards",1.66,1.69,1.63,3.37,13,4,140
+12,Lionel Messi,Football,1.64,1.78,1.51,3.17,13,8,158
 13,Patrick Roy,"Ice hockey, goalkeepers",1.63,1.55,1.71,2.7,8,3,92
 14,Bjørn Dæhlie,"Cross-country skiing, men",1.55,1.1,2.0,2.922,10,11,164
-15,Roger Federer,"Tennis, men",1.45,1.45,1.45,2.34,14,15,106
+15,Roger Federer,"Tennis, men",1.45,1.45,1.45,2.34,14,15,105
 16,Magdalena Forsberg,"Biathlon, women",1.43,1.86,1.0,2.678,5,6,26
 17,Walter Johnson,"Baseball, pitchers",1.43,0.86,2.0,3.101,11,1,33
 18,Johannes Høsflot Klæbo,"Cross-country skiing, men",1.42,1.67,1.17,3.337,8,12,102
@@ -23,128 +23,128 @@ rank,player,field,X_A,X_level,X_length,level,length,rank_best,rank_worst
 22,Gordie Howe,"Ice hockey, forwards",1.29,0.4,2.17,3.03,14,14,184
 23,Lefty Grove,"Baseball, pitchers",1.27,1.26,1.29,3.192,10,2,28
 24,Robert Lewandowski,Football,1.23,0.65,1.82,2.83,14,13,181
-25,Gunde Svan,"Cross-country skiing, men",1.19,1.22,1.17,3.005,8,21,99
-26,Martin Fourcade,"Biathlon, men",1.19,1.4,0.98,3.221,9,22,77
-27,Novak Djokovic,"Tennis, men",1.18,0.61,1.75,2.07,15,19,86
-28,Lindsey Vonn,"Alpine skiing, women",1.18,1.29,1.07,3.031,9,18,59
-29,Chris Evert,"Tennis, women",1.14,0.63,1.65,2.13,15,18,112
+25,Lindsey Vonn,"Alpine skiing, women",1.21,1.28,1.14,3.031,9,18,59
+26,Gunde Svan,"Cross-country skiing, men",1.19,1.22,1.17,3.005,8,21,99
+27,Martin Fourcade,"Biathlon, men",1.19,1.4,0.98,3.221,9,22,77
+28,Novak Djokovic,"Tennis, men",1.18,0.61,1.75,2.07,15,19,86
+29,Chris Evert,"Tennis, women",1.14,0.63,1.65,2.13,15,18,111
 30,Peyton Manning,"American football, quarterbacks",1.07,0.71,1.44,2.8,13,1,43
-31,Yelena Välbe,"Cross-country skiing, women",1.07,1.23,0.92,2.99,8,24,114
-32,Lewis Hamilton,Formula 1,1.05,0.94,1.16,2.43,9,26,37
-33,Annemarie Moser-Pröll,"Alpine skiing, women",1.03,1.43,0.62,3.111,8,20,69
+31,Yelena Välbe,"Cross-country skiing, women",1.07,1.23,0.92,2.99,8,24,113
+32,Annemarie Moser-Pröll,"Alpine skiing, women",1.05,1.43,0.68,3.111,8,20,69
+33,Lewis Hamilton,Formula 1,1.05,0.94,1.16,2.43,9,26,37
 34,Johannes Thingnes Bø,"Biathlon, men",1.02,1.39,0.64,3.216,8,26,71
-35,Therese Johaug,"Cross-country skiing, women",1.01,1.1,0.92,2.906,8,29,126
+35,Therese Johaug,"Cross-country skiing, women",1.01,1.1,0.92,2.906,8,29,125
 36,Marcel Hirscher,"Alpine skiing, men",0.96,0.64,1.28,2.808,8,30,63
 37,Drew Brees,"American football, quarterbacks",0.96,0.48,1.44,2.76,13,10,88
-38,Juan Manuel Márquez,Boxing,0.96,1.91,0.0,3.47,12,18,125
+38,Juan Manuel Márquez,Boxing,0.96,1.91,0.0,3.47,12,18,124
 39,Martina Navratilova,"Tennis, women",0.92,0.65,1.19,2.14,13,33,157
 40,Barry Bonds,"Baseball, batters",0.9,1.15,0.64,3.358,14,4,42
 41,Pete Sampras,"Tennis, men",0.85,1.76,-0.06,2.44,9,25,171
 42,Steffi Graf,"Tennis, women",0.81,0.89,0.72,2.24,11,40,49
-43,Steve Young,"American football, quarterbacks",0.77,2.35,-0.81,3.09,8,19,78
+43,Steve Young,"American football, quarterbacks",0.77,2.35,-0.81,3.09,8,19,77
 44,Babe Ruth,"Baseball, batters",0.76,0.89,0.64,3.312,14,5,52
 45,Kylian Mbappé,Football,0.73,1.52,-0.06,3.09,8,34,188
 46,Pedro Martinez,"Baseball, pitchers",0.71,1.56,-0.14,3.261,8,4,62
-47,Alexis Argüello,Boxing,0.69,1.38,0.0,3.42,15,30,89
+47,Alexis Argüello,Boxing,0.69,1.38,0.0,3.42,15,31,89
 48,Roger Clemens,"Baseball, pitchers",0.65,0.73,0.57,3.071,9,6,59
 49,Vladimir Kramnik,Chess,0.64,0.22,1.07,2.08,11,38,88
-50,Marco Odermatt,"Alpine skiing, men",0.63,1.09,0.17,3.038,6,40,109
+50,Marco Odermatt,"Alpine skiing, men",0.63,1.1,0.17,3.038,6,40,108
 51,Uschi Disl,"Biathlon, women",0.59,0.18,1.0,1.881,5,25,66
-52,Viswanathan Anand,Chess,0.59,0.59,0.58,2.39,9,44,129
+52,Viswanathan Anand,Chess,0.59,0.59,0.58,2.39,9,44,128
 53,Bobby Orr,"Ice hockey, defencemen",0.56,1.58,-0.46,3.39,9,32,94
 54,Max Verstappen,Formula 1,0.55,0.87,0.23,2.41,7,48,85
 55,Bente Skari,"Cross-country skiing, women",0.54,1.01,0.08,2.844,6,48,74
 56,Canelo Álvarez,Boxing,0.48,0.95,0.0,3.38,15,40,189
 57,Rogers Hornsby,"Baseball, batters",0.46,1.08,-0.16,3.345,13,7,87
-58,Mario Lemieux,"Ice hockey, forwards",0.45,0.89,0.0,3.16,10,53,145
-59,Garry Kasparov,Chess,0.41,1.22,-0.39,2.91,5,28,85
+58,Mario Lemieux,"Ice hockey, forwards",0.45,0.89,0.0,3.16,10,53,144
+59,Garry Kasparov,Chess,0.41,1.22,-0.39,2.91,5,28,84
 60,Magic Johnson,Basketball,0.41,0.04,0.77,2.51,10,45,90
-61,Alain Prost,Formula 1,0.4,0.11,0.7,2.19,8,48,107
-62,Ty Cobb,"Baseball, batters",0.4,-0.64,1.44,3.046,15,4,162
+61,Alain Prost,Formula 1,0.4,0.11,0.7,2.19,8,48,106
+62,Ty Cobb,"Baseball, batters",0.4,-0.64,1.44,3.046,15,4,163
 63,Larry Bird,Basketball,0.37,0.63,0.1,2.73,8,61,93
-64,Fabiano Caruana,Chess,0.36,0.13,0.58,2.01,9,51,153
+64,Fabiano Caruana,Chess,0.36,0.13,0.58,2.01,9,52,153
 65,Darya Domracheva,"Biathlon, women",0.36,0.71,0.0,2.132,4,59,80
-66,Vreni Schneider,"Alpine skiing, women",0.32,0.02,0.62,2.322,8,53,111
-67,Red Kelly,"Ice hockey, defencemen",0.31,1.08,-0.46,3.23,9,47,79
-68,Alberto Tomba,"Alpine skiing, men",0.27,0.93,-0.39,2.955,5,54,78
-69,Elena Golovina,"Biathlon, women",0.18,0.36,0.0,1.964,4,39,86
-70,Vladimir Smirnov,"Cross-country skiing, men",0.16,0.4,-0.08,2.402,5,70,83
-71,Margaret Court,"Tennis, women",0.15,0.75,-0.44,2.18,6,64,168
-72,Hermann Maier,"Alpine skiing, men",0.15,0.68,-0.39,2.832,5,41,83
-73,Veselin Topalov,Chess,0.14,0.42,-0.15,2.25,6,59,97
-74,Rafael Nadal,"Tennis, men",0.12,-0.61,0.85,1.68,12,50,149
+66,Red Kelly,"Ice hockey, defencemen",0.31,1.08,-0.46,3.23,9,47,79
+67,Alberto Tomba,"Alpine skiing, men",0.27,0.93,-0.39,2.955,5,54,78
+68,Elena Golovina,"Biathlon, women",0.18,0.36,0.0,1.964,4,39,86
+69,Vladimir Smirnov,"Cross-country skiing, men",0.16,0.4,-0.08,2.402,5,69,83
+70,Margaret Court,"Tennis, women",0.15,0.75,-0.44,2.18,6,64,168
+71,Hermann Maier,"Alpine skiing, men",0.15,0.69,-0.39,2.832,5,41,83
+72,Veselin Topalov,Chess,0.14,0.42,-0.15,2.25,6,59,97
+73,Vreni Schneider,"Alpine skiing, women",0.13,0.03,0.23,2.331,7,66,110
+74,Rafael Nadal,"Tennis, men",0.12,-0.61,0.85,1.68,12,50,148
 75,Julio César Chávez,Boxing,0.1,0.2,0.0,3.31,15,47,190
 76,Ivan Lendl,"Tennis, men",0.1,0.26,-0.06,1.96,9,67,186
 77,Sidney Crosby,"Ice hockey, forwards",0.02,0.59,-0.54,3.08,9,55,91
 78,Phil Esposito,"Ice hockey, forwards",-0.04,1.01,-1.08,3.19,8,55,175
 79,Ayrton Senna,Formula 1,-0.04,0.14,-0.23,2.2,6,78,179
 80,Emil Hegle Svendsen,"Biathlon, men",-0.05,-0.07,-0.03,2.261,6,78,88
-81,Cristiano Ronaldo,Football,-0.09,-1.05,0.88,2.32,11,49,139
-82,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",-0.1,-0.28,0.08,1.996,6,77,137
+81,Cristiano Ronaldo,Football,-0.09,-1.05,0.88,2.32,11,49,138
+82,Justyna Kowalczyk-Tekieli,"Cross-country skiing, women",-0.1,-0.28,0.08,1.996,6,77,136
 83,Pierre Pilote,"Ice hockey, defencemen",-0.1,0.26,-0.46,2.97,9,64,97
 84,Jimmy Connors,"Tennis, men",-0.14,0.07,-0.36,1.9,8,81,155
 85,Christy Mathewson,"Baseball, pitchers",-0.15,-0.88,0.57,2.704,9,9,153
 86,Juan Fangio,Formula 1,-0.16,0.39,-0.7,2.27,5,77,113
 87,Frank Ullrich,"Biathlon, men",-0.16,0.05,-0.37,2.34,5,85,177
-88,John Stockton,Basketball,-0.18,-1.14,0.77,2.08,10,57,140
-89,Luis Suárez,Football,-0.2,-0.02,-0.38,2.63,7,84,106
+88,John Stockton,Basketball,-0.18,-1.14,0.77,2.08,10,56,139
+89,Luis Suárez,Football,-0.2,-0.02,-0.38,2.63,7,84,107
 90,Petter Northug,"Cross-country skiing, men",-0.21,0.08,-0.5,2.171,4,86,165
 91,Raphaël Poirée,"Biathlon, men",-0.25,-0.12,-0.37,2.227,5,91,152
-92,Léo Santa Cruz,Boxing,-0.27,-0.54,0.0,3.24,12,54,144
+92,Léo Santa Cruz,Boxing,-0.27,-0.54,0.0,3.24,12,54,143
 93,Naoya Inoue,Boxing,-0.27,-0.54,0.0,3.24,12,55,159
-94,Ed Belfour,"Ice hockey, goalkeepers",-0.28,-0.02,-0.54,1.66,3,67,127
+94,Ed Belfour,"Ice hockey, goalkeepers",-0.28,-0.02,-0.54,1.66,3,67,128
 95,Tim Thomas,"Ice hockey, goalkeepers",-0.28,-0.02,-0.54,1.66,3,68,169
 96,Honus Wagner,"Baseball, batters",-0.31,0.35,-0.96,3.218,12,9,157
-97,Justine Henin,"Tennis, women",-0.31,0.05,-0.67,1.89,5,88,146
-98,Harry Kane,Football,-0.32,-0.58,-0.06,2.46,8,85,167
+97,Justine Henin,"Tennis, women",-0.31,0.05,-0.67,1.89,5,88,145
+98,Harry Kane,Football,-0.32,-0.58,-0.06,2.46,8,86,167
 99,Floyd Mayweather Jr.,Boxing,-0.33,-0.65,0.0,3.23,15,58,182
-100,Mo Salah,Football,-0.34,0.02,-0.69,2.64,6,91,162
-101,Tom Barrasso,"Ice hockey, goalkeepers",-0.34,-0.59,-0.09,1.28,4,74,143
-102,Renate Götschl,"Alpine skiing, women",-0.36,-0.89,0.18,1.814,7,86,123
+100,Renate Götschl,"Alpine skiing, women",-0.34,-0.9,0.23,1.814,7,85,122
+101,Mo Salah,Football,-0.34,0.02,-0.69,2.64,6,91,162
+102,Tom Barrasso,"Ice hockey, goalkeepers",-0.34,-0.59,-0.09,1.28,4,73,142
 103,Stan Musial,"Baseball, batters",-0.38,-0.59,-0.16,3.054,13,11,173
 104,Bernard Hopkins,Boxing,-0.38,-0.76,0.0,3.22,15,21,143
 105,Raymond Bourque,"Ice hockey, defencemen",-0.38,-1.46,0.7,2.42,11,69,142
-106,Roberto Luongo,"Ice hockey, goalkeepers",-0.39,-0.69,-0.09,1.21,4,76,140
-107,Sebastian Vettel,Formula 1,-0.39,-0.55,-0.23,2.0,6,91,148
-108,Tom Brady,"American football, quarterbacks",-0.39,-0.88,0.09,2.52,10,2,120
-109,Katja Seizinger,"Alpine skiing, women",-0.4,-0.08,-0.71,2.265,5,60,139
+106,Katja Seizinger,"Alpine skiing, women",-0.39,-0.09,-0.68,2.265,5,60,131
+107,Roberto Luongo,"Ice hockey, goalkeepers",-0.39,-0.69,-0.09,1.21,4,75,140
+108,Sebastian Vettel,Formula 1,-0.39,-0.55,-0.23,2.0,6,91,147
+109,Tom Brady,"American football, quarterbacks",-0.39,-0.88,0.09,2.52,10,2,120
 110,Bjorn Borg,"Tennis, men",-0.4,-0.14,-0.66,1.83,7,90,123
-111,Jaromir Jagr,"Ice hockey, forwards",-0.43,-0.32,-0.54,2.84,9,101,150
+111,Jaromir Jagr,"Ice hockey, forwards",-0.43,-0.32,-0.54,2.84,9,101,149
 112,Al Cole,Boxing,-0.43,-0.86,0.0,3.21,10,63,150
-113,Marc Girardelli,"Alpine skiing, men",-0.47,-0.54,-0.39,2.213,5,32,174
+113,Marc Girardelli,"Alpine skiing, men",-0.45,-0.52,-0.39,2.231,5,32,174
 114,Kaisa Mäkäräinen,"Biathlon, women",-0.47,-0.95,0.0,1.348,4,50,143
-115,Joe Montana,"American football, quarterbacks",-0.51,-0.65,-0.36,2.56,9,67,117
+115,Joe Montana,"American football, quarterbacks",-0.51,-0.65,-0.36,2.56,9,67,118
 116,John Vanbiesbrouck,"Ice hockey, goalkeepers",-0.51,-0.48,-0.54,1.35,3,83,183
 117,Zlatan Ibrahimović,Football,-0.51,-0.02,-1.0,2.63,5,63,137
 118,Levon Aronian,Chess,-0.51,-0.64,-0.39,1.37,5,114,154
 119,Al MacInnis,"Ice hockey, defencemen",-0.52,-1.74,0.7,2.33,11,76,163
 120,Roger Staubach,"American football, quarterbacks",-0.53,0.65,-1.71,2.79,6,82,162
-121,Pernell Whitaker,Boxing,-0.54,-1.08,0.0,3.19,13,38,166
+121,Pernell Whitaker,Boxing,-0.54,-1.08,0.0,3.19,13,38,167
 122,Eirik Kvalfoss,"Biathlon, men",-0.58,-0.78,-0.37,1.797,5,27,129
 123,Dario Cologna,"Cross-country skiing, men",-0.58,-0.67,-0.5,1.621,4,96,134
 124,Eddie Shore,"Ice hockey, defencemen",-0.59,-0.71,-0.46,2.66,9,51,126
 125,James Harden,Basketball,-0.59,-0.26,-0.91,2.4,5,107,164
 126,Fran Tarkenton,"American football, quarterbacks",-0.6,-2.63,1.44,2.21,13,51,181
-127,Chris Paul,Basketball,-0.62,-0.67,-0.57,2.25,6,54,148
-128,Anja Pärson,"Alpine skiing, women",-0.63,-0.54,-0.71,2.008,5,66,151
+127,Anja Pärson,"Alpine skiing, women",-0.62,-0.55,-0.68,2.008,5,66,136
+128,Chris Paul,Basketball,-0.62,-0.67,-0.57,2.25,6,54,150
 129,John McEnroe,"Tennis, men",-0.63,-0.89,-0.36,1.59,8,35,134
 130,Tuukka Rask,"Ice hockey, goalkeepers",-0.64,-0.74,-0.54,1.18,3,61,168
-131,Stephen Curry,Basketball,-0.64,-0.37,-0.91,2.36,5,112,166
-132,Lara Gut-Behrami,"Alpine skiing, women",-0.66,-0.6,-0.71,1.976,5,74,152
+131,Stephen Curry,Basketball,-0.64,-0.37,-0.91,2.36,5,112,165
+132,Lara Gut-Behrami,"Alpine skiing, women",-0.65,-0.61,-0.68,1.976,5,74,137
 133,Johnny Unitas,"American football, quarterbacks",-0.68,-0.99,-0.36,2.5,9,72,139
 134,Bobby Hull,"Ice hockey, forwards",-0.68,-0.81,-0.54,2.71,9,112,163
 135,Clayton Kershaw,"Baseball, pitchers",-0.68,0.2,-1.57,2.951,6,12,169
 136,Martin Brodeur,"Ice hockey, goalkeepers",-0.7,-0.86,-0.54,1.1,3,95,176
 137,Martin Johnsrud Sundby,"Cross-country skiing, men",-0.73,-0.53,-0.92,1.72,3,52,149
-138,Dan Marino,"American football, quarterbacks",-0.73,-0.2,-1.26,2.64,7,105,155
+138,Dan Marino,"American football, quarterbacks",-0.73,-0.2,-1.26,2.64,7,106,155
 139,Doug Harvey,"Ice hockey, defencemen",-0.74,-0.43,-1.05,2.75,8,29,148
-140,Torgny Mogren,"Cross-country skiing, men",-0.77,-1.04,-0.5,1.348,4,125,187
+140,Torgny Mogren,"Cross-country skiing, men",-0.77,-1.04,-0.5,1.348,4,126,187
 141,Carey Price,"Ice hockey, goalkeepers",-0.78,-0.57,-0.99,1.29,2,95,187
 142,Jessie Diggins,"Cross-country skiing, women",-0.78,-0.81,-0.75,1.642,4,71,145
 143,Randy Johnson,"Baseball, pitchers",-0.78,-0.7,-0.86,2.744,7,10,165
 144,Stefania Belmondo,"Cross-country skiing, women",-0.81,-0.86,-0.75,1.606,4,139,173
-145,Bode Miller,"Alpine skiing, men",-0.85,-0.74,-0.95,2.113,4,130,178
-146,Connor McDavid,"Ice hockey, forwards",-0.86,-1.72,0.0,2.47,10,102,176
+145,Bode Miller,"Alpine skiing, men",-0.85,-0.75,-0.95,2.113,4,129,178
+146,Connor McDavid,"Ice hockey, forwards",-0.86,-1.72,0.0,2.47,10,103,176
 147,Brit Pettersen,"Cross-country skiing, women",-0.87,-0.99,-0.75,1.525,4,24,158
 148,Sven Fischer,"Biathlon, men",-0.88,-1.04,-0.71,1.628,4,33,152
 149,Tora Berger,"Biathlon, women",-0.88,-0.77,-1.0,1.433,3,53,161
@@ -152,39 +152,39 @@ rank,player,field,X_A,X_level,X_length,level,length,rank_best,rank_worst
 151,Larisa Lazutina,"Cross-country skiing, women",-0.89,-1.03,-0.75,1.497,4,46,164
 152,Y.A. Tittle,"American football, quarterbacks",-0.9,-0.99,-0.81,2.5,8,30,152
 153,Alexander Bolshunov,"Cross-country skiing, men",-0.91,-0.91,-0.92,1.444,3,86,160
-154,Frank-Peter Roetsch,"Biathlon, men",-0.92,-0.79,-1.05,1.792,3,118,167
-155,Kareem Abdul-Jabbar,Basketball,-0.93,-0.62,-1.25,2.27,4,120,179
+154,Frank-Peter Roetsch,"Biathlon, men",-0.92,-0.79,-1.05,1.792,3,117,167
+155,Kareem Abdul-Jabbar,Basketball,-0.93,-0.62,-1.25,2.27,4,119,179
 156,Maurice Richard,"Ice hockey, forwards",-0.96,-1.38,-0.54,2.56,9,77,175
 157,Fernando Alonso,Formula 1,-0.97,-1.25,-0.7,1.8,5,132,185
 158,Sandrine Bailly,"Biathlon, women",-0.98,-0.96,-1.0,1.342,3,150,180
 159,Nicklas Lidstrom,"Ice hockey, defencemen",-0.99,-0.93,-1.05,2.59,8,56,164
-160,Maria Sharapova,"Tennis, women",-0.99,-1.07,-0.91,1.42,4,138,179
-161,Virpi Sarasvuo,"Cross-country skiing, women",-0.99,-0.81,-1.17,1.64,3,105,177
-162,Jackie Stewart,Formula 1,-1.01,-0.86,-1.16,1.91,4,115,174
+160,Maria Sharapova,"Tennis, women",-0.99,-1.07,-0.91,1.42,4,137,179
+161,Virpi Sarasvuo,"Cross-country skiing, women",-0.99,-0.81,-1.17,1.64,3,104,177
+162,Jackie Stewart,Formula 1,-1.01,-0.86,-1.16,1.91,4,114,174
 163,Laura Dahlmeier,"Biathlon, women",-1.01,-1.03,-1.0,1.311,3,69,178
-164,Monica Seles,"Tennis, women",-1.01,-1.12,-0.91,1.4,4,119,182
-165,Iga Swiatek,"Tennis, women",-1.01,-1.12,-0.91,1.4,4,142,183
-166,Kati Wilhelm,"Biathlon, women",-1.03,-1.05,-1.0,1.297,3,158,179
-167,Aksel Lund Svindal,"Alpine skiing, men",-1.07,-1.74,-0.39,1.611,5,124,187
+164,Monica Seles,"Tennis, women",-1.01,-1.12,-0.91,1.4,4,118,181
+165,Iga Swiatek,"Tennis, women",-1.01,-1.12,-0.91,1.4,4,141,182
+166,Kati Wilhelm,"Biathlon, women",-1.03,-1.05,-1.0,1.297,3,158,180
+167,Aksel Lund Svindal,"Alpine skiing, men",-1.08,-1.76,-0.39,1.611,5,125,187
 168,Greg Maddux,"Baseball, pitchers",-1.08,-0.58,-1.57,2.772,6,12,185
-169,Venus Williams,"Tennis, women",-1.08,-1.26,-0.91,1.34,4,93,186
-170,Shakhriyar Mamedyarov,Chess,-1.09,-1.06,-1.11,1.02,2,100,181
+169,Venus Williams,"Tennis, women",-1.08,-1.26,-0.91,1.34,4,93,185
+170,Shakhriyar Mamedyarov,Chess,-1.09,-1.06,-1.11,1.02,2,100,182
 171,Édinson Cavani,Football,-1.09,-1.18,-1.0,2.28,5,65,171
-172,Alexis Pinturault,"Alpine skiing, men",-1.11,-1.28,-0.95,1.844,4,42,185
-173,Thomas Alsgaard,"Cross-country skiing, men",-1.11,-1.31,-0.92,1.148,3,103,183
-174,Hikaru Nakamura,Chess,-1.12,-1.13,-1.11,0.96,2,127,185
-175,Gustav Thöni,"Alpine skiing, men",-1.13,-1.87,-0.39,1.546,5,123,188
+172,Thomas Alsgaard,"Cross-country skiing, men",-1.11,-1.31,-0.92,1.148,3,103,183
+173,Alexis Pinturault,"Alpine skiing, men",-1.12,-1.29,-0.95,1.844,4,42,185
+174,Hikaru Nakamura,Chess,-1.12,-1.13,-1.11,0.96,2,126,185
+175,Gustav Thöni,"Alpine skiing, men",-1.14,-1.89,-0.39,1.546,5,122,188
 176,Julius Erving,Basketball,-1.16,-1.08,-1.25,2.1,4,57,186
 177,Boris Becker,"Tennis, men",-1.16,-1.36,-0.97,1.44,6,133,178
-178,Federica Brignone,"Alpine skiing, women",-1.2,-1.23,-1.16,1.621,4,34,186
+178,Federica Brignone,"Alpine skiing, women",-1.19,-1.25,-1.14,1.621,4,34,186
 179,Ciro Immobile,Football,-1.22,-1.12,-1.32,2.3,4,98,184
-180,Mark Kirchner,"Biathlon, men",-1.23,-1.41,-1.05,1.389,3,136,182
-181,Marlies Schild,"Alpine skiing, women",-1.26,-1.35,-1.16,1.554,4,104,187
-182,Jean Beliveau,"Ice hockey, forwards",-1.28,-2.02,-0.54,2.39,9,117,188
+180,Mark Kirchner,"Biathlon, men",-1.23,-1.41,-1.05,1.389,3,135,182
+181,Hanni Wenzel,"Alpine skiing, women",-1.23,-1.33,-1.14,1.572,4,151,187
+182,Jean Beliveau,"Ice hockey, forwards",-1.28,-2.02,-0.54,2.39,9,116,188
 183,Ding Liren,Chess,-1.29,-1.46,-1.11,0.69,2,166,190
 184,Cy Young,"Baseball, pitchers",-1.31,-1.77,-0.86,2.501,7,14,186
-185,Jack Brabham,Formula 1,-1.36,-1.56,-1.16,1.71,4,132,186
-186,Andre Agassi,"Tennis, men",-1.47,-1.36,-1.57,1.44,4,130,188
+185,Jack Brabham,Formula 1,-1.36,-1.56,-1.16,1.71,4,131,186
+186,Andre Agassi,"Tennis, men",-1.47,-1.36,-1.57,1.44,4,129,188
 187,Hank Aaron,"Baseball, batters",-1.61,-3.06,-0.16,2.624,13,15,190
 188,Carl Hubbell,"Baseball, pitchers",-1.7,-1.12,-2.29,2.649,5,14,190
 189,Dan Brouthers,"Baseball, batters",-1.81,-1.06,-2.56,2.973,10,17,190

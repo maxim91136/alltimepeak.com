@@ -15,7 +15,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nav as atpnav   # area navigation in three groups (Steve 2026-12-15)
 
 BASE = "https://alltimepeak.com"
-UPDATED = "2026-12-13"
+UPDATED = "2026-12-23"
 SEARCH_V = ""   # version of site/search.js, set in main()
 
 PAGES = {   # path: (file, DE title, EN title, DE description)
@@ -41,6 +41,14 @@ PAGES = {   # path: (file, DE title, EN title, DE description)
 
 # newest first; one sentence each. Only what is live and true on main.
 NEWS = [
+    ("2026-12-23", "korrektur",
+     "Korrigiert: Meistertitel und Skisiege", "Corrected: league titles and ski wins",
+     "Zwei Zählfehler sind behoben. Im Fußball zählten Titel des falschen Vereins mit (Manchester City und United etwa wurden verwechselt), im Ski alpin auch die Nations-Cup-Rennen. Beispiele: Cristiano Ronaldo 4 statt 6 Meistertitel im Zeitraum, Ingemar Stenmark 86 statt 89 Siege. Kein erster Platz ändert sich (RULES v1.83).",
+     "Two counting errors are fixed. In football, titles of the wrong club were counted (Manchester City and United were mixed up, for example), in alpine skiing the Nations Cup races as well. Examples: Cristiano Ronaldo 4 instead of 6 league titles in the period, Ingemar Stenmark 86 instead of 89 wins. No first place changes (RULES v1.83).", "/sport/"),
+    ("2026-12-19", "app",
+     "Neu: die App", "New: the app",
+     "AllTimePeak gibt es jetzt für iPhone, iPad und Mac: alle Bereiche offline, dazu Duell und Zeitreise. Kostenlos, ohne Konto und ohne Tracking.",
+     "AllTimePeak is now available for iPhone, iPad and Mac: all areas offline, plus duel and time travel. Free, no account, no tracking.", "/"),
     ("2026-12-15", "spielen",
      "Neu: Duell und Zeitreise", "New: Duel and time travel",
      "Zum Mitspielen: Im Duell tippt man, wer sich weiter vom Rest seiner Disziplin abgesetzt hat. Die Zeitreise zeigt für jedes Jahr von 1800 bis 2026, wer im Sport und in den anderen Bereichen vorn lag.",
@@ -105,8 +113,9 @@ NOTE = {
 CSS = ("<style>/*atp:launch*/.drs{padding-top:30px}.drs .dr{max-width:900px;margin:0 auto 10px;background:var(--surf);border:1px solid var(--line);border-radius:18px;padding:0 20px}.drs .dr>summary{list-style:none;cursor:pointer;font:800 22px/1.1 var(--disp);padding:16px 0;text-align:center}.drs .dr>summary::-webkit-details-marker{display:none}.drs .dr>summary:after{content:\"  +\";color:var(--gold)}.drs .dr[open]>summary:after{content:\"  −\"}.drs .dr .in{padding:0 0 18px;max-width:72ch;margin:0 auto;text-align:left}.drs .dr p,.drs .dr li{color:var(--mute);font-size:15px}.drs .dr li{margin:0 0 8px}.drs .dr a{color:inherit}*{touch-action:manipulation}@media (max-width:640px){nav.area{min-width:0;flex:1 1 auto;overflow-x:auto;scrollbar-width:none;-webkit-mask:linear-gradient(90deg,#000 88%,transparent)}nav.area::-webkit-scrollbar{display:none}nav.area a{flex:none}}:root[lang=de] [lang=en].atpl,:root[lang=en] [lang=de].atpl{display:none!important}"
        ".atp-note{max-width:760px;margin:56px auto 0;padding:20px 22px;border:1px solid var(--line,#36466f);border-left:4px solid var(--goldf,#f2c46d);"
        "border-radius:14px;background:var(--surf,#1f2a48);color:var(--ink,#f3f5fa);font:15px/1.6 var(--sans,system-ui);text-align:left}"
-       ".atp-note b{font:800 20px/1 var(--disp,sans-serif);letter-spacing:.06em;color:var(--goldf,#f2c46d);margin-right:8px;text-transform:uppercase}"
+       ".atp-note b{font:800 20px/1 var(--disp,sans-serif);letter-spacing:.06em;color:var(--gold,#f2c46d);margin-right:8px;text-transform:uppercase}"
        ".atp-note a{color:inherit;font-weight:600}"
+       "body>footer{padding-left:20px;padding-right:20px}"
        ".atp-news{max-width:760px;margin:56px auto 0;text-align:left}.atp-news h2{font:800 clamp(28px,4vw,40px)/1 var(--disp,sans-serif);margin:0 0 14px;text-align:center}"
        ".atp-news ol{list-style:none;margin:0;padding:0;display:grid;gap:10px}.atp-news li{background:var(--surf,#1f2a48);border:1px solid var(--line,#36466f);border-radius:14px;padding:14px 18px}"
        ".atp-news time{display:block;font:600 12px/1.2 var(--mono,monospace);color:var(--mute,#bcc6da);margin-bottom:4px}"
@@ -239,17 +248,17 @@ def sitemap():
 
 LLMS = """# AllTimePeak.com
 
-> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in six areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak) historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap) books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart; sales are a named gap) and video games (which game is known in the most Wikipedia languages compared with the games of its epoch, games and series apart; sales are a named gap). Public since 11 December 2026; rules and results may still change, every change gets a date and a reason. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
+> Who pulled furthest away from the competition of their own time? AllTimePeak.com measures it in six areas, only from openly available data and by rules fixed before computing: sport (each athlete against the best of the same sport and seasons), the economy of nations (each country's share of the world economy and its own peak), historical figures (physics, mathematics, painting before 1800, universal minds; each person only against contemporaries born up to 50 years apart) and questions (which question led in books since 1800, in AI chats and in web search, in many languages, each window on its own; spoken questions are a named gap), books (which book is known in the most Wikipedia languages compared with the books of its epoch, single books and series apart) and video games (which game is known in the most Wikipedia languages compared with the games of its epoch, games and series apart). Publishers' own sales figures appear only as side information. Public since 11 December 2026; rules and results may still change, every change gets a date and a reason. A result is a model, not a proof. There is no all-time list across sports, eras or centuries. Bilingual German and English. No tracking, no cookies, no accounts.
 
 ## Pages
 
 - [Start](https://alltimepeak.com/): the six areas in three groups: People (sport, history), Culture (books, video games), World (economy, questions)
 - [Sport](https://alltimepeak.com/sport/): field rankings per sport, a console with four building blocks (dominance, best spell, years at the top, titles), named gaps where no fair open measure exists, sources and licences at the foot
 - [Economy](https://alltimepeak.com/economy/): share of the world economy per country, in purchasing power from 1990 and in US dollars from 1960 (World Bank, CC BY 4.0); each country's peak and where it stands today
-- [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each birth century in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
+- [History](https://alltimepeak.com/history/): who was furthest ahead of their contemporaries in each century (of the main work) in physics, mathematics, painting before 1800 and as universal minds (Wikidata CC0, museum open access CC0)
 - [Questions](https://alltimepeak.com/questions/): which question stood furthest ahead of all others in its window: whole question sentences in Google Books Ngram per epoch since 1800, in seven languages, first questions in AI chats in every language (WildChat-1M, ODC-BY, distinct users, minimum 30), the most searched question words worldwide in nine languages (Google Trends since 2004); never added up; spoken questions are a named gap
-- [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales and translations are named gaps
-- [Video games](https://alltimepeak.com/video-games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales are a named gap
+- [Books](https://alltimepeak.com/books/): per epoch from antiquity to today, the single book and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 13 Dec 2026), with the lead over number 2; series show their number of volumes; sales only as side information where the publisher states them; translations are a named gap
+- [Video games](https://alltimepeak.com/video-games/): per epoch from the 1950s to today, the video game and the series with the most Wikipedia language editions (Wikidata CC0, retrieved 15 Dec 2026), with the lead over number 2; series show their number of games, franchises that began as a game are marked; sales only as side information where the publisher states them
 - [Duel](https://alltimepeak.com/duel/): a guessing game of ten rounds; two athletes from different sports, which one has the bigger lead over the rest of their discipline (values of the sport area)
 - [Time travel](https://alltimepeak.com/time-travel/): pick a year from 1800 to 2026; the athletes with the biggest lead active that year, and who led in economy, history, books, video games and questions
 - [What's new (Atom feed)](https://alltimepeak.com/feed.xml)
@@ -261,7 +270,7 @@ The method for sport and historical figures is the Dreier Peak Index, an open mo
 
 ## How to cite
 
-Name the page and its date, for example: "AllTimePeak.com, sport, model 1.6a, as of 11 Dec 2026". Every page states its model and data date in the footer.
+Name the page and its date, for example: "AllTimePeak.com, sport, model 1.6b, as of 23 Dec 2026". Every page states its model and data date in the footer.
 
 ## Contact
 
