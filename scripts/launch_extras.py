@@ -128,7 +128,7 @@ CSS = ("<style>/*atp:launch*/.drs{padding-top:30px}.drs .dr{max-width:900px;marg
        # phone: the extra button must not push the theme switch out of the bar (fits from 360 px; Steve's check width is 390)
        # five areas (Books, 13.12.): smaller link text on phones; under 380 px the theme switch gives way (dark stays the default)
        "@media (max-width:420px){header .wrap{gap:3px!important}.atp-sb{padding:7px 6px!important}.atp-sb svg{width:14px;height:14px}header nav.area a{font-size:11px!important;padding-left:3px!important;padding-right:3px!important}header .tb{padding:7px 7px!important}header .tools{gap:3px!important}header .thm{padding:7px 7px!important}}"
-       "@media (max-width:379px){header nav.area a{font-size:10.5px!important;padding-left:2.5px!important;padding-right:2.5px!important}header #th,header .tools .thm:last-child{display:none!important}}"
+       "@media (max-width:379px){header nav.area a{font-size:10.5px!important;padding-left:2.5px!important;padding-right:2.5px!important}}@media (max-width:339px){header #th,header .tools .thm:last-child{display:none!important}}"
        # four areas (Questions, 13.12.): on phones only the button of the other language shows, it switches; frees the room for the fourth link
        "@media (max-width:480px){header .tb[data-l][aria-pressed=true]{display:none!important}}"
        ".atp-sp{position:fixed;left:0;right:0;top:58px;bottom:0;z-index:21;background:rgba(5,8,18,.55);padding:10px 10px 0;overflow:hidden}.atp-sp[hidden]{display:none}"
