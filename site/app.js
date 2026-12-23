@@ -125,9 +125,9 @@ function hardSet(el){const f=el.dataset.hard,e=fieldOf(f);BS[f]=JSON.parse(JSON.
 // every measured sport has its own page (sport_pages.py): shared links show its name and picture
 const pageOf=g=>(L()?'':'/en')+'/sport/'+g.toLowerCase().replace(/[^a-z0-9]+/g,'-')+'/';
 function share(el){const t=T[lang],f=el.dataset.share,e=fieldOf(f),x=sportOf(e),r=calc(e,bst(e));benchURL(f);
- const txt=fill(t.shareT,{f:flab(x,e),a:r[0][0],d:num((r[0][1]-(r[1]?r[1][1]:0)).toFixed(2)),b:r[1]?r[1][0]:''}),url=isDef(e)&&!location.hash.startsWith('#r=')?location.origin+pageOf(x.g):location.href,cp=el.parentNode.querySelector('.cp');
- const copy=()=>{const done=()=>{if(cp)cp.textContent=t.copied};try{navigator.clipboard.writeText(txt+' '+url).then(done,()=>{if(cp)cp.textContent=url})}catch(z){if(cp)cp.textContent=url}};
- if(navigator.share){navigator.share({title:'AllTimePeak.com',text:txt,url}).catch(z=>{if(z&&z.name!=='AbortError')copy()})}else copy()}
+ const txt=fill(t.shareT,{f:flab(x,e),a:r[0][0],d:num((r[0][1]-(r[1]?r[1][1]:0)).toFixed(2)),b:r[1]?r[1][0]:''}),url=location.href,cp=el.parentNode.querySelector('.cp'),own=isDef(e)&&!location.hash.startsWith('#r=')?'https://alltimepeak.com'+pageOf(x.g):url;
+ const copy=()=>{const done=()=>{if(cp)cp.textContent=t.copied};try{navigator.clipboard.writeText(txt+' '+own).then(done,()=>{if(cp)cp.textContent=own})}catch(z){if(cp)cp.textContent=own}};
+ if(navigator.share){navigator.share({title:'AllTimePeak.com',text:txt,url:own}).catch(z=>{if(z&&z.name!=='AbortError')copy()})}else copy()}
 // state in the address: #r=<field>~<lists>~<n>~<c>
 function benchURL(f){const own=!!f;f=f||HERO;const e=fieldOf(f);if(!e)return;if(!own&&/^#s=/.test(location.hash))return;const S=bst(e);
  const h=isDef(e)?'':'#r='+encodeURIComponent(f)+'~'+S.v.map(x=>+x).join('')+'~'+S.w.join('.');
