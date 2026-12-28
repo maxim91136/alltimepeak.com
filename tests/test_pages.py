@@ -24,8 +24,9 @@ class CrossPage(unittest.TestCase):
         self.assertEqual(hub["eco"]["n"], len(eco["s"]["ppp"]))
         self.assertEqual(set(eco["s"]["ppp"]), res)
 
-    def test_start_page_has_no_names(self):
-        js = rd("site", "hub.js")
+    def test_doors_have_no_names(self):
+        # names stand only in the question of the day (RULES S1.0, Steve 2026-12-28), never on the doors
+        js = re.sub(r'"quiz": \[.*?\], "ranked"', '"ranked"', rd("site", "hub.js"), flags=re.S)
         for n in ("Messi", "Jordan", "Gretzky", "Phelps"):
             self.assertNotIn(n, js)
 

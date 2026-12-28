@@ -949,3 +949,14 @@ Which video games have travelled furthest? Same idea as books (B1.0): how far a 
 
 ## V5. Ties (2026-12-15)
 - Same rule as B5: equal languages → page views of the last 12 months decide; every place is given once (same table).
+
+# Start page question: S1.0 · 2026-12-28 (Steve: „Einer nicht“), fixed with the first version
+
+One question a day on the start page, the same for everyone: the ten best of **one** list as dots on the list's own scale, three names to tap, then the numbers of first and second place. No comparison across sports, books, games or questions; no model points where the list counts something a reader knows (titles, wins, average, languages, frequency).
+
+- **Which lists:** sport: swimming men and women, darts men, Test batting, table tennis men, golf women, road cycling men; books and video games: the all-time top 10 of single works (B1, V3); questions: question words in books 2000–2019 (Q1, five entries, per language of the reader).
+- **A sport list qualifies** only if its first place is alone and stays first under every setting of the console (tests/start.test.mjs). The second name shown is second in the shown list; the field's overall ranking can put another athlete second (Test batting: list Weekes, overall Hobbs).
+- **Headline:** „nine are bunched together, one is not“ only if the lead of first over second is at least 1.5 times the spread from second to last; otherwise „one is out in front“.
+- **Change of the question:** by calendar day, in the fixed order of the ten lists. Every value is read from the published data when the site is built. Nothing about the visitor is stored or sent.
+- **Not asked:** history (the score is no unit a reader knows) and economy (no one stands far enough apart).
+
