@@ -20,9 +20,9 @@ const GART='<svg class="art" viewBox="0 0 324 120" aria-hidden="true"><rect clas
 const QART='<svg class="art" viewBox="0 0 324 120" aria-hidden="true"><rect x="6" y="20" width="62" height="100" rx="10" fill="none" stroke="var(--mute)" stroke-width="2" stroke-dasharray="5 5" opacity=".6"/><text x="37" y="84" text-anchor="middle" font-size="44" font-weight="800" fill="var(--mute)" opacity=".7">?</text><rect class="r" x="90" y="58" width="62" height="62" rx="10"/><rect class="r h" x="174" y="20" width="62" height="100" rx="10"/><rect class="r" x="258" y="44" width="62" height="76" rx="10"/><rect class="b" x="174" y="20" width="62" height="100" rx="10"/><circle class="p" cx="205" cy="52" r="7"/></svg>';
 
 // ---------- the question of the day: one list, ten dots, three names. Same question for everyone, nothing is stored or sent.
-const DAY=(d=>Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,28))/864e5))(new Date());
-const Q=H.quiz[((DAY%H.quiz.length)+H.quiz.length)%H.quiz.length];
-let pick=null;
+const DAY=()=>(d=>Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,28))/864e5))(new Date());
+const listOf=n=>H.quiz[((n%H.quiz.length)+H.quiz.length)%H.quiz.length];
+let day=DAY(),Q=listOf(day),pick=null;
 const W={de:{today:'Heute',n:['','Eins','Zwei','Drei','Vier','Fünf','Sechs','Sieben','Acht','Neun','Zehn'],one:{m:'Einer',f:'Eine',n:'Eines'},who:{m:'Wer',f:'Welche',n:'Welches'},
   together:'{n} liegen beisammen.',not:'{o} nicht.',ahead:'{o} liegt vorn.',askm:'Wer ist der Punkt ganz rechts?',askf:'Wer ist der Punkt ganz rechts?',books:'Welches Buch ist der Punkt ganz rechts?',games:'Welches Spiel ist der Punkt ganz rechts?',questions:'Welche Frage steht in Büchern am häufigsten?',
   top:'die vorderen {n}',right:'Richtig.',is:'Es ist {a}.',second:'Platz 2: {b}',times:'{x}-mal so viele wie Platz 2.',often:'{x}-mal so oft wie Platz 2.',more:'{d} {u} mehr als Platz 2.',go:'Die Liste ansehen',duel:'Die zehn Duelle des Tages',next:'Morgen gibt es eine neue Frage.',list:'Liste: {l}. Ein Ergebnis aus offenen Daten, kein Urteil.',also:'{n} Sportwertungen, dazu:',areas:['Sport','Geschichte','Bücher','Videospiele','Wirtschaft','Fragen','Duell','Zeitreise']},
@@ -41,12 +41,14 @@ function quizHTML(){const w=W[lang],q=Q[lang],v=q.v||Q.v,n=v.length,num=(x,d)=>x
  const kick=`<p class="kick"><b>AllTimePeak.com</b>${w.today} · ${esc(q.where)}</p>`;
  if(pick===null){
   // the order of the three names changes with the day, the same for everyone
-  const names=q.names.map((_,i)=>q.names[(i+((DAY%3)+3)%3+1)%3]);
+  const names=q.names.map((_,i)=>q.names[(i+((day%3)+3)%3+1)%3]);
   const ask=w[Q.k]||(g==='f'?w.askf:w.askm);
   return `${kick}<h1>${head}</h1>${rail}<p class="ask">${ask}</p><div class="pick">${names.map(a=>`<button data-pick="${esc(a)}">${esc(a)}</button>`).join('')}</div>${also}`}
  const r=v[0]/v[1],say=r>=2?fill(Q.k==='questions'?w.often:w.times,{x:num(r,1)}):Q.k==='questions'?fill(w.often,{x:num(r,1)}):fill(w.more,{d:num(v[0]-v[1],Q.dec),u:q.noun});
- return `${kick}<div class="res" aria-live="polite"><h1>${pick===q.names[0]?w.right:esc(fill(w.is,{a:q.names[0]}))}</h1>${rail}<div class="nums"><div><b>${num(v[0],Q.dec)}</b><small>${esc(q.names[0])}</small></div><div><b>${num(v[1],Q.dec)}</b><small>${esc(fill(w.second,{b:q.names[1]}))}</small></div></div><p class="say">${say}</p></div><a class="btn p" href="${esc(q.href)}">${w.go}</a><a class="btn" href="/duel/">${w.duel}</a><p class="fine">${w.next} ${esc(fill(w.list,{l:q.list}))}</p>${also}`}
+ return `${kick}<div class="res" aria-live="polite"><h1>${pick===q.names[0]?w.right:esc(fill(w.is,{a:q.names[0]}).replace('?.','?'))}</h1>${rail}<div class="nums"><div><b>${num(v[0],Q.dec)}</b><small>${esc(q.names[0])}</small></div><div><b>${num(v[1],Q.dec)}</b><small>${esc(fill(w.second,{b:q.names[1]}))}</small></div></div><p class="say">${say}</p></div><a class="btn p" href="${esc(q.href)}">${w.go}</a><a class="btn" href="/duel/">${w.duel}</a><p class="fine">${w.next} ${esc(fill(w.list,{l:q.list}))}</p>${also}`}
 const ask=()=>{$('qz').innerHTML=quizHTML()};
+// a window left open over midnight: the new day brings its question, the old answer goes
+function roll(){const d=DAY();if(d===day)return false;day=d;Q=listOf(d);pick=null;ask();return true}
 function render(){const t=T[lang];document.documentElement.lang=lang;document.title=t.ti;document.querySelector('meta[name=description]').content=t.de_;document.documentElement.dataset.theme=theme;$('th').textContent=theme==='dark'?'☀':'☾';
  document.querySelectorAll('[data-l]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===lang));
  ask();$('credo').textContent=t.credo;$('credoS').textContent=t.credoS;$('aEco').textContent=t.eco;$('aHist').textContent=t.hist;$('aQ').textContent=lang==='de'?'Fragen':'Questions';$('aBk').textContent=lang==='de'?'Bücher':'Books';$('aGm').textContent=lang==='de'?'Videospiele':'Video games';
@@ -55,7 +57,10 @@ function render(){const t=T[lang];document.documentElement.lang=lang;document.ti
  <section class="grp"><h2 class="gl"><span>${t.gC}</span></h2><div class="pair"><a class="door" href="/books/"><p class="k">${t.bK}</p><h2>${t.bH}</h2>${BART}<p>${t.bP}</p><span class="go">${t.bGo}</span></a><a class="door" href="/video-games/"><p class="k">${t.gK}</p><h2>${t.gH}</h2>${GART}<p>${t.gP}</p><span class="go">${t.gGo}</span></a></div></section>
  <section class="grp"><h2 class="gl"><span>${t.gW}</span></h2><div class="pair"><a class="door" href="/economy/"><p class="k">${fill(t.eK,{n:H.eco.n})}</p><h2>${t.eH}</h2>${H.ridge}<p>${fill(t.eP,{y:H.eco.chn,d:H.eco.deu,j:H.eco.jpn})}</p><span class="go">${t.eGo}</span></a><a class="door" href="/questions/"><p class="k">${t.qK}</p><h2>${t.qH}</h2>${QART}<p>${t.qP}</p><span class="go">${t.qGo}</span></a></div></section>
  <section class="grp"><h2 class="gl"><span>${t.gP_}</span></h2><div class="pair"><a class="door" href="/duel/"><p class="k">${t.dK}</p><h2>${t.dH}</h2><p>${t.dP}</p><span class="go">${t.dGo}</span></a><a class="door" href="/time-travel/"><p class="k">${t.tK}</p><h2>${t.tH}</h2><p>${t.tP}</p><span class="go">${t.tGo}</span></a></div></section>`}
-document.addEventListener('click',e=>{const l=e.target.closest('[data-l]');if(l){lang=l.dataset.l;try{localStorage.setItem('atp-lang',lang)}catch(x){}render();return}
- const p=e.target.closest('[data-pick]');if(p){pick=p.dataset.pick;ask();return}
+document.addEventListener('click',e=>{const stale=roll(),l=e.target.closest('[data-l]');if(l){const n=Q[lang].names.indexOf(pick);lang=l.dataset.l;if(n>=0)pick=Q[lang].names[n];   // the same answer in the other language
+try{localStorage.setItem('atp-lang',lang)}catch(x){}render();return}
+ const p=e.target.closest('[data-pick]');if(p){if(stale)return;pick=p.dataset.pick;ask();return}
  if(e.target.closest('#th')){theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
 render();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)roll()});
+addEventListener('pageshow',roll);addEventListener('focus',roll);setInterval(roll,30000);

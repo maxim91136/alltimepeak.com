@@ -53,7 +53,8 @@ const span=(l,j,a=0,b=1)=>l.find(x=>(x[a]==null||x[a]<=j)&&(x[b]==null||j<=x[b])
 
 /* ---------- duel ---------- */
 // One set of ten a day, the same for everyone: the day number seeds the draw. Within the set from the clearest gap to the closest one.
-const DAY=(d=>Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,23))/864e5)+1)(new Date());
+const dayNo=()=>(d=>Math.round((Date.UTC(d.getFullYear(),d.getMonth(),d.getDate())-Date.UTC(2026,11,23))/864e5)+1)(new Date());
+let DAY=dayNo();
 const seeded=n=>()=>{n=n+0x6D2B79F5|0;let x=Math.imul(n^n>>>15,1|n);x=x+Math.imul(x^x>>>7,61|x)^x;return((x^x>>>14)>>>0)/4294967296};
 function pairs(rnd){const P=PLAY.duel,out=[],used=new Set();for(let v=0;out.length<N&&v<N*50;v++){const a=P[Math.floor(rnd()*P.length)],b=P[Math.floor(rnd()*P.length)];
  if(a[1]!==b[1]&&a[5]!==b[5]&&!used.has(a[0])&&!used.has(b[0])){used.add(a[0]).add(b[0]);out.push([a,b])}}
@@ -62,7 +63,7 @@ let game=null;
 const winner=([a,b])=>a[5]>b[5]?0:1,hits=g=>g.p.filter((w,i)=>w===winner(g.pairs[i])).length;
 function newGame(day){let p=[];if(day)try{const o=JSON.parse(localStorage.getItem('atp-duel'));if(o&&o.n===DAY&&Array.isArray(o.p))p=o.p.slice(0,N).filter(w=>w===0||w===1)}catch(e){}
  game={day:day?DAY:0,pairs:pairs(day?seeded(DAY):Math.random),i:p.length,p,ans:null}}
-const keep=()=>{if(game.day)try{localStorage.setItem('atp-duel',JSON.stringify({n:DAY,p:game.p}))}catch(e){}};
+const keep=()=>{if(game.day)try{localStorage.setItem('atp-duel',JSON.stringify({n:game.day,p:game.p}))}catch(e){}};
 const marks=g=>`<div class="pl-dots" aria-hidden="true">${g.pairs.map((x,i)=>`<i class="${i<g.p.length?(g.p[i]===winner(x)?'ok':'no'):i===g.i?'now':''}"></i>`).join('')}</div>`;
 function result(t,g){const r=hits(g),j=t.judge.find(([m])=>r>=m)[1];
  return `${marks(g)}<div class="pl-card pl-mid"><b class="pl-big">${r} / ${N}</b><p class="lead">${j}</p>
@@ -135,3 +136,7 @@ document.addEventListener('click',e=>{
  if(e.target.closest('#th')){film(false);theme=theme==='dark'?'light':'dark';try{localStorage.setItem('atp-theme',theme)}catch(x){}render()}});
 document.addEventListener('input',e=>{const k=e.target.id;if(k==='plR'||k==='plI'){film(false);go(+e.target.value,k)}});
 render();
+// a duel page left open over midnight: the new ten, unless a set is half played
+function roll(){const d=dayNo();if(d===DAY)return;DAY=d;if(PAGE==='duel'&&game&&game.day&&(!game.p.length||game.p.length>=game.pairs.length)){game=null;render()}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)roll()});
+addEventListener('pageshow',roll);addEventListener('focus',roll);(function tick(){setTimeout(()=>{roll();tick()},30000)})();
