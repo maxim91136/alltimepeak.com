@@ -10,11 +10,11 @@ function browser(files, { page, hash = '', store = {}, date = '2026-12-24T10:00:
   const els = {}, on = {}, out = { shared: [], address: null };
   const el = () => ({ dataset: {}, style: { setProperty() {} }, attributes: {}, innerHTML: '', textContent: '', value: '', setAttribute(k, v) { this.attributes[k] = v }, getAttribute: () => 'M0 0', scrollIntoView() {}, querySelector: () => el(), getBoundingClientRect: () => ({ left: 0, width: 226 }) });
   const get = id => els[id] ??= el();
-  class Fixed extends Date { constructor(...a) { if (a.length) super(...a); else super(date) } }
+  class Fixed extends Date { constructor(...a) { if (a.length) super(...a); else super(out.now ?? date) } }
   const document = { body: { dataset: { page } }, documentElement: { dataset: {}, lang: 'de' }, getElementById: get, querySelectorAll: () => [], title: '',
     querySelector: s => s === '.pl-range' || s.startsWith('[data-act') || s === '.pl-say' ? get(s) : s.startsWith('link[') ? { href: 'https://alltimepeak.com/en/sport/tennis/' } : null, addEventListener: (k, f) => { (on[k] ??= []).push(f) } };
   const ctx = vm.createContext({ document, localStorage: { getItem: k => store[k] ?? null, setItem: (k, v) => { store[k] = v } }, location: { search: '', hash, href: '' }, navigator: { language: 'de-DE', share: async x => { out.shared.push(x) } },
-    history: { replaceState: (a, b, u) => { out.address = u } }, innerWidth: 390, scrollY: 0, scrollTo() {}, URL, URLSearchParams, Date: Fixed, setInterval: f => { out.tick = f; return 1 }, clearInterval() { out.tick = null }, console });
+    history: { replaceState: (a, b, u) => { out.address = u } }, innerWidth: 390, scrollY: 0, scrollTo() {}, URL, URLSearchParams, Date: Fixed, setInterval: f => { out.tick = f; return 1 }, setTimeout: f => { out.later = f; return 2 }, addEventListener() {}, clearInterval() { out.tick = null }, console });
   for (const f of files) vm.runInContext(read(f), ctx, { filename: new URL('../site/' + f, import.meta.url).pathname });
   const click = (selector, target = {}) => on.click.forEach(f => f({ target: { closest: s => s === selector ? { ...el(), ...target } : null } }));
   return { ctx, els, get, click, input: (id, value) => on.input.forEach(f => f({ target: { id, value } })), store, out, run: c => vm.runInContext(c, ctx), document };
@@ -82,4 +82,14 @@ test('sport page: theme and language switch', () => {
   b.click('[data-l]', { dataset: { l: 'en' } });
   assert.equal(b.store['atp-lang'], 'en');
   assert.equal(b.ctx.location.href, '/en/sport/tennis/');
+});
+
+test('a duel page left open over midnight moves to the new day, but not in the middle of a set', () => {
+  const b = browser(FILES, { page: 'duel', date: '2026-12-24T23:59:00' });
+  b.click('[data-pick]', { dataset: { pick: 0 } });
+  b.out.now = '2026-12-25T00:01:00'; b.out.later();
+  assert.equal(b.run('game.day'), 2);
+  const fresh = browser(FILES, { page: 'duel', date: '2026-12-24T23:59:00' });
+  fresh.out.now = '2026-12-25T00:01:00'; fresh.out.later();
+  assert.equal(fresh.run('game.day'), 3);
 });
