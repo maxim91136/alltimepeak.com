@@ -102,7 +102,7 @@ function raceHTML(){const t=T[lang],Y=ECO.y[view],Y2=ECO.y[view==='ppp'?'usd':'p
  ends.sort((a,b)=>a[1]-b[1]);for(let i=1;i<ends.length;i++)if(ends[i][1]-ends[i-1][1]<17)ends[i][1]=ends[i-1][1]+17;
  for(const [c,y] of ends)g+=`<rect x="${X(y1)+8}" y="${y-4}" width="8" height="8" rx="2" style="fill:${cv(c)}"/><text class="nm" style="fill:var(--ink)" x="${X(y1)+20}" y="${y+5}">${esc(nm(c))}</text>`;
  const L=ECO.l[view];for(let i=1;i<L.length;i++)if(L[i][1]!==L[i-1][1]){const a=L[i][1],b=L[i-1][1],yy=L[i][0],va=Y[a]&&Y[a].find(r=>r[0]===yy);if(!va)continue;const x=X(yy),y=V(va[1]);
-  g+=`<circle class="x" style="stroke:var(--ink)" cx="${x}" cy="${y}" r="7"/><text class="xt" x="${x}" y="${y-16}" text-anchor="middle">${fill(t.xOver,{a:esc(nm(a)),b:esc(nm(b))})} · ${yy}</text>`}
+  const s=`${fill(t.xOver,{a:esc(nm(a)),b:esc(nm(b))})} · ${yy}`;g+=`<circle class="x" style="stroke:var(--ink)" cx="${x}" cy="${y}" r="7"/><text class="xt" x="${Math.min(x,W-R-20-s.length*3.5)}" y="${y-16}" text-anchor="middle">${s}</text>`}
  for(const yy of [y0,1970,1980,1990,2000,2010,2020,y1].filter((v,i,a)=>v>=y0&&(v===y0||v-y0>=6)&&(v===y1||y1-v>=4)&&a.indexOf(v)===i))g+=`<text class="yr" x="${X(yy)}" y="${H-6}" text-anchor="middle">${yy}</text>`;
  return `<svg class="chart" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(t.nH)}"><line class="ax" x1="${P}" x2="${W-R}" y1="${B}" y2="${B}"/>${g}</svg>`}
 function scatterHTML(){const t=T[lang],L=all().filter(s=>s.c in ECO.pop),W=Math.min(1000,innerWidth-24),H=Math.round(Math.max(320,Math.min(520,W*.55))),P=46,B=H-34;
